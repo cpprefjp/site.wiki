@@ -1,1 +1,1 @@
-* [進捗状況](/wiki/progress)
+* [進捗状況](https://github.com/cpprefjp/site/wiki/progress)

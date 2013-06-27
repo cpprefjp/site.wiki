@@ -1,1 +1,1 @@
-* [進捗状況](progress)
+* [進捗状況](/wiki/progress)

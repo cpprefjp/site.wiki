@@ -85,7 +85,7 @@
 | ヘッダ                                 | 担当 | 状況 |
 |----------------------------------------|------|------------------------------------------------|
 | [`<complex>`](/reference/complex.md)   | @USAGI_WRP | <span style="background-color:rgb(0,255,0)"><strike>完了</strike><br/>※もっと詳しく具体的に必要なので作業続行</span> |
-| [`<random>`](/reference/random.md)     | @USAGI_WRP |<span style="background-color:rgb(255,153,0)">tasks:<br/>  // エンジン系<br/>  mersenne_twister_engine<br/>  subtract_with_carry_engine<br/>  discard_block_engine<br/>  independent_bits_engine<br/>  shuffle_order_engine<br/><br/>  // エンジンアダプタ系<br/>  minstd_rand0<br/>  minstd_rand<br/>  mt19937<br/>  mt19937_64<br/>  ranlux24_base<br/>  ranlux48_base<br/>  ranlux24<br/>  ranlux48<br/>  knuth_b<br/>  default_random_engine<br/><br/>  // ほか分布系など<br/>  random_device<br/>  seed_seq<br/>  generate_canonical<br/>  uniform_int_distribution<br/>  uniform_real_distribution<br/>  bernoulli_distribution<br/>  binomial_distribution<br/>  geometric_distribution<br/>  egative_binomial_distribution<br/>  poisson_distribution<br/>  exponential_distribution<br/>  gamma_distribution<br/>  weibull_distribution<br/>  extreme_value_distribution</span><br/> |
+| [`<random>`](/reference/random.md)     | @USAGI_WRP<br/>@cpp_akira | 着手中 |
 | [`<valarray>`](/reference/valarray.md) | @USAGI_WRP | <span style="background-color:rgb(0,255,0)"><strike>完了</strike><br/>※もっと詳しく具体的に必要なので作業続行</span><br/> |
 | [`<numeric>`](/reference/numeric.md)   | @USAGI_WRP<br/> @sscrisk | <span style="background-color:rgb(0,255,0)">完了</span> |
 

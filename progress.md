@@ -1,3 +1,4 @@
+
 #進捗状況
 ##言語サポートライブラリ(Language support library) 5/5
 
@@ -14,8 +15,8 @@
 
 | ヘッダ                                         | 担当 | 状況 |
 |------------------------------------------------|------------|---------------------------------------------------------|
-| [`<stdexcept>`](/reference/stdexcept.md)       | @uchan_nos | <span style="background-color:rgb(0,255,0)">完了</span> |
-| [`<system_error>`](/reference/system_error.md) | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
+| [`<stdexcept>`](/reference/stdexcept.md)       | @uchan_nos | 完了 |
+| [`<system_error>`](/reference/system_error.md) | @cpp_akira | 完了 |
 
 
 ##一般的なユーティリティライブラリ(General utilities library) 4/10
@@ -94,15 +95,15 @@
 
 | ヘッダ        | 担当 | 状況 |
 |---------------|--------|-----------------------------------------------------------|
-| `<iosfwd>`    | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
-| `<iostream>`  | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
-| `<ios>`       | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
-| `<streambuf>` | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
-| `<istream>`   | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
-| `<ostream>`   | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
-| `<iomanip>`   | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
-| `<sstream>`   | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
-| `<fstream>`   | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
+| `<iosfwd>`    | @egtra | 未着手 |
+| `<iostream>`  | @egtra | 着手中 |
+| `<ios>`       | @egtra | 未着手 |
+| `<streambuf>` | @egtra | 未着手 |
+| `<istream>`   | @egtra | 未着手 |
+| `<ostream>`   | @egtra | 未着手 |
+| `<iomanip>`   | @egtra | 未着手 |
+| `<sstream>`   | @egtra | 未着手 |
+| `<fstream>`   | @egtra | 未着手 |
 
 
 ##正規表現ライブラリ(Regular expressions library) 0/1

@@ -1,4 +1,3 @@
-
 #進捗状況
 ##言語サポートライブラリ(Language support library) 5/5
 
@@ -81,12 +80,12 @@
 | [`<algorithm>`](/reference/algorithm.md) | @melponn<br/> @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-##数値ライブラリ(Numerics library) 1/4
+##数値ライブラリ(Numerics library) 2/4
 
 | ヘッダ                                 | 担当 | 状況 |
 |----------------------------------------|------|------------------------------------------------|
 | [`<complex>`](/reference/complex.md)   | @USAGI_WRP | <span style="background-color:rgb(0,255,0)"><strike>完了</strike><br/>※もっと詳しく具体的に必要なので作業続行</span> |
-| [`<random>`](/reference/random.md)     | @USAGI_WRP<br/>@cpp_akira | 着手中 |
+| [`<random>`](/reference/random.md)     | @USAGI_WRP<br/>@cpp_akira | 完了 |
 | [`<valarray>`](/reference/valarray.md) | @USAGI_WRP | <span style="background-color:rgb(0,255,0)"><strike>完了</strike><br/>※もっと詳しく具体的に必要なので作業続行</span><br/> |
 | [`<numeric>`](/reference/numeric.md)   | @USAGI_WRP<br/> @sscrisk | <span style="background-color:rgb(0,255,0)">完了</span> |
 
@@ -130,7 +129,7 @@
 | [`<future>`](/reference/future.md)                         | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-全体： 26/52
+全体： 27/52
 
 
 

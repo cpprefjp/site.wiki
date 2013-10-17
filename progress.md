@@ -26,7 +26,7 @@
 | [`<bitset>`](/reference/bitset.md)           | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
 | [`<ratio>`](/reference/ratio.md)             | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
 | [`<tuple>`](/reference/tuple.md)             | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
-| [`<type_traits>`](/reference/type_traits.md) | @bolero_MURAKAMI<br/> @sscrisk |<span style="background-color:rgb(255,153,0)"> 44/89 (49%) 残り45</span> |
+| [`<type_traits>`](/reference/type_traits.md) | @bolero_MURAKAMI<br/> @sscrisk<br/> @cpp_akira | 45/89 残り44 |
 | [`<functional>`](/reference/functional.md)   | @kikairoya | under construction |
 | [`<memory>`](/reference/memory.md)           | @krustf | <span style="background-color:rgb(255,153,0)">着手開始。 10%程度</span> |
 | [`<scoped_allocator>`](/reference/scoped_allocator.md) | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |

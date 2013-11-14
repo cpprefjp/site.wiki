@@ -49,14 +49,14 @@
 | [`<codecvt>`](/reference/codecvt.md) | @egtra | <span style="background-color:rgb(255,0,0)">未着手</span> |
 
 
-##コンテナライブラリ(Container library) 7/11
+##コンテナライブラリ(Container library) 8/11
 
 | ヘッダ                                           | 担当 | 状況 |
 |--------------------------------------------------|------------|---------------------------------------------|
 | [`<array>`](/reference/array.md)                 | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 | [`<deque>`](/reference/deque.md)                 | @PG_kura | <span style="background-color:rgb(0,255,0)">完了</span> |
 | [`<forward_list>`](/reference/forward_list.md)   | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
-| [`<list>`](/reference/list.md)                   | @mikiemon_h | <span style="background-color:rgb(255,153,0)">着手開始。</span> |
+| [`<list>`](/reference/list.md)                   | @mikiemon_h<br/> @cpp_akira | 完了 |
 | [`<queue>`](/reference/queue.md)                 | @lunatic_star<br/> @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 | [`<stack>`](/reference/stack.md)                 | @mikiemon_h<br/> @nishiken | <span style="background-color:rgb(0,255,0)">完了</span> |
 | [`<vector>`](/reference/vector.md)               | @coiledcoil<br/> @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
@@ -129,7 +129,7 @@
 | [`<future>`](/reference/future.md)                         | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-全体： 27/52
+全体： 28/52
 
 
 

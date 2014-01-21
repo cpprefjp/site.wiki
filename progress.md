@@ -1,4 +1,5 @@
 #進捗状況
+
 ##言語サポートライブラリ(Language support library) 5/5
 
 | ヘッダ                                                 | 担当 | 状況 |
@@ -26,7 +27,7 @@
 | [`<bitset>`](/reference/bitset.md)           | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
 | [`<ratio>`](/reference/ratio.md)             | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
 | [`<tuple>`](/reference/tuple.md)             | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
-| [`<type_traits>`](/reference/type_traits.md) | @bolero_MURAKAMI<br/> @sscrisk<br/> @cpp_akira | 85/89 残り4 |
+| [`<type_traits>`](/reference/type_traits.md) | @bolero_MURAKAMI<br/> @sscrisk<br/> @cpp_akira | 86/89 残り3 |
 | [`<functional>`](/reference/functional.md)   | @kikairoya | under construction |
 | [`<memory>`](/reference/memory.md)           | @krustf | <span style="background-color:rgb(255,153,0)">着手開始。 10%程度</span> |
 | [`<scoped_allocator>`](/reference/scoped_allocator.md) | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |

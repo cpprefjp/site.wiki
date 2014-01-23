@@ -19,7 +19,7 @@
 | [`<system_error>`](/reference/system_error.md) | @cpp_akira | 完了 |
 
 
-##一般的なユーティリティライブラリ(General utilities library) 4/10
+##一般的なユーティリティライブラリ(General utilities library) 5/10
 
 | ヘッダ                                       | 担当 | 状況 |
 |----------------------------------------------|----------|--------------------------------------------------------------|
@@ -27,7 +27,7 @@
 | [`<bitset>`](/reference/bitset.md)           | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
 | [`<ratio>`](/reference/ratio.md)             | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
 | [`<tuple>`](/reference/tuple.md)             | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
-| [`<type_traits>`](/reference/type_traits.md) | @bolero_MURAKAMI<br/> @sscrisk<br/> @cpp_akira | 88/89 残り1 |
+| [`<type_traits>`](/reference/type_traits.md) | @bolero_MURAKAMI<br/> @sscrisk<br/> @cpp_akira | 完了 |
 | [`<functional>`](/reference/functional.md)   | @kikairoya | under construction |
 | [`<memory>`](/reference/memory.md)           | @krustf | <span style="background-color:rgb(255,153,0)">着手開始。 10%程度</span> |
 | [`<scoped_allocator>`](/reference/scoped_allocator.md) | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
@@ -130,7 +130,7 @@
 | [`<future>`](/reference/future.md)                         | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-全体： 31/52
+全体： 32/52
 
 
 

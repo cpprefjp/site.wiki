@@ -39,7 +39,7 @@
 
 | ヘッダ                             | 担当 | 状況 |
 |------------------------------------|------------|--------------------------------------------------------|
-| [`<string>`](/reference/string.md) | @uchan_nos | <span style="background-color:rgb(255,153,0)">?</span> |
+| [`<string>`](/reference/string.md) | @uchan_nos<br/> @cpp_akira<br/> @kariya_mitsuru<br/> @egtra | 残り1関数 |
 
 
 ##ローカライズライブラリ(Localization library) 0/2

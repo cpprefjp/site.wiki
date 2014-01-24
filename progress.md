@@ -97,9 +97,9 @@
 |---------------|--------|-----------------------------------------------------------|
 | `<iosfwd>`    | @egtra | 未着手 |
 | `<iostream>`  | @egtra | 着手中 |
-| `<ios>`       | @egtra | 未着手 |
+| `<ios>`       | @egtra | 着手中 |
 | `<streambuf>` | @egtra | 未着手 |
-| `<istream>`   | @egtra | 未着手 |
+| `<istream>`   | @egtra | 着手中 |
 | `<ostream>`   | @egtra | 未着手 |
 | `<iomanip>`   | @egtra | 未着手 |
 | `<sstream>`   | @egtra | 未着手 |

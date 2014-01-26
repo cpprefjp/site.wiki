@@ -35,11 +35,11 @@
 | [`<typeindex>`](/reference/typeindex.md)     | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-##文字列ライブラリ(Strings library) 0/1
+##文字列ライブラリ(Strings library) 1/1
 
 | ヘッダ                             | 担当 | 状況 |
 |------------------------------------|------------|--------------------------------------------------------|
-| [`<string>`](/reference/string.md) | @uchan_nos<br/> @cpp_akira<br/> @kariya_mitsuru<br/> @egtra | 残り1関数 |
+| [`<string>`](/reference/string.md) | @uchan_nos<br/> @cpp_akira<br/> @kariya_mitsuru<br/> @egtra | 完了 |
 
 
 ##ローカライズライブラリ(Localization library) 0/2
@@ -130,7 +130,7 @@
 | [`<future>`](/reference/future.md)                         | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-全体： 32/52
+全体： 35/52
 
 
 

@@ -24,7 +24,7 @@
 | ヘッダ                                       | 担当 | 状況 |
 |----------------------------------------------|----------|--------------------------------------------------------------|
 | [`<utility>`](/reference/utility.md)         | @SubaruG<br/> @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
-| [`<bitset>`](/reference/bitset.md)           | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
+| [`<bitset>`](/reference/bitset.md)           | @cpp_akira | 着手中 |
 | [`<ratio>`](/reference/ratio.md)             | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
 | [`<tuple>`](/reference/tuple.md)             | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 | [`<type_traits>`](/reference/type_traits.md) | @bolero_MURAKAMI<br/> @sscrisk<br/> @cpp_akira | 完了 |

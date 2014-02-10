@@ -29,7 +29,7 @@
 | [`<tuple>`](/reference/tuple.md)             | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 | [`<type_traits>`](/reference/type_traits.md) | @bolero_MURAKAMI<br/> @sscrisk<br/> @cpp_akira | 完了 |
 | [`<functional>`](/reference/functional.md)   | @kikairoya<br/> @cpp_akira | 完了 |
-| [`<memory>`](/reference/memory.md)           | @krustf | <span style="background-color:rgb(255,153,0)">着手開始。 10%程度</span> |
+| [`<memory>`](/reference/memory.md)           | @krustf<br/> @cpp_akira | 着手中 |
 | [`<scoped_allocator>`](/reference/scoped_allocator.md) | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
 | [`<chrono>`](/reference/chrono.md)           | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了。</span>他が一段落したらどこかにClock Conceptを書く予定。 |
 | [`<typeindex>`](/reference/typeindex.md)     | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |

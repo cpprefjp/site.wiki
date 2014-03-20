@@ -28,7 +28,6 @@
 | 3657 | Adding heterogeneous comparison lookup to associative containers | |
 | 3672 | A proposal to add a utility class to represent optional objects  | |
 | 3669 | Fixing constexpr member functions without const                  | |
-| 3662 | C++ Dynamic Arrays (dynarray)	Bristol	Removed from Draft Standard | |
 | 3659 | Shared Locking in C++                                              | |
 | 3779 | User-defined Literals for std::complex                             | |
 | 3789 | Constexpr Library Additions: functional                            | |

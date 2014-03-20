@@ -47,3 +47,158 @@
 
 
 ##小さな変更
+
+| 提案文書       | 説明                                 | 対応状況(空 or 完了 or 対応しない) |
+|----------------|--------------------------------------|----------------------|
+| 1214 | Insufficient/inconsistent key immutability requirements for associative containers | |
+| 2009 | Reporting out-of-bound values on numeric string conversions | |
+| 2010 | is_* traits for binding operations can't be meaningfully specialized | |
+| 2015 | Incorrect pre-conditions for some type traits | |
+| 2021 | Further incorrect usages of result_of | |
+| 2028 | messages_base::catalog overspecified | |
+| 2033 | Preconditions of reserve, shrink_to_fit, and resize functions | |
+| 2039 | Issues with std::reverse and std::copy_if | |
+| 2044 | No definition of "Stable" for copy algorithms | |
+| 2045 | forward_list::merge and forward_list::splice_after with unequal allocators | |
+| 2047 | Incorrect "mixed" move-assignment semantics of unique_ptr | |
+| 2050 | Unordered associative containers do not use allocator_traits to define member types | |
+| 2053 | Errors in regex bitmask types | |
+| 2061 | make_move_iterator and arrays | |
+| 2064 | More noexcept issues in basic_string | |
+| 2065 | Minimal allocator interface | |
+| 2067 | packaged_task should have deleted copy c'tor with const parameter | |
+| 2069 | Inconsistent exception spec for basic_string move constructor | |
+| 2096 | Incorrect constraints of future::get in regard to MoveAssignable | |
+| 2102 | Why is std::launch an implementation-defined type? | |
+| 2071 | std::valarray move-assignment | |
+| 2074 | Off by one error in std::reverse_copy | |
+| 2081 | Allocator requirements should include CopyConstructible 2083 const-qualification on weak_ptr::owner_before | |
+| 2083 | const-qualification on weak_ptr::owner_before | |
+| 2086 | Overly generic type support for math functions | |
+| 2099 | Unnecessary constraints of va_start() usage | |
+| 2103 | std::allocator_traits<std::allocator<T>>::propagate_on_container_move_assignment | |
+| 2105 | Inconsistent requirements on const_iterator's value_type | |
+| 2110 | remove can't swap but note says it might | |
+| 2123 | merge() allocator requirements for lists versus forward lists | |
+| 2005 | unordered_map::insert(T&&) protection should apply to map too | |
+| 2011 | Unexpected output required of strings | |
+| 2048 | Unnecessary mem_fn overloads | |
+| 2049 | is_destructible is underspecified | |
+| 2056 | future_errc enums start with value 0 (invalid value for broken_promise) | |
+| 2058 | valarray and begin/end | |
+| 2091 | Misplaced effect in m.try_lock_for() | |
+| 2092 | Vague Wording for condition_variable_any | |
+| 2093 | Throws clause of condition_variable::wait with predicate | |
+| 2094 | duration conversion overflow shouldn't participate in overload resolution | |
+| 2122 | merge() stability for lists versus forward lists | |
+| 2128 | Absence of global functions cbegin/cend | |
+| 2145 | error_category default constructor | |
+| 2147 | Unclear hint type in Allocator's allocate function | |
+| 2148 | Hashing enums should be supported directly by std::hash | |
+| 2149 | Concerns about 20.8/5 | |
+| 2162 | allocator_traits::max_size missing noexcept | |
+| 2163 | nth_element requires inconsistent post-conditions | |
+| 2169 | Missing reset() requirements in unique_ptr specialization | |
+| 2172 | Does atomic_compare_exchange_* accept v == nullptr arguments? | |
+| 2080 | Specify when once_flag becomes invalid | |
+| 2098 | promise throws clauses | |
+| 2109 | Incorrect requirements for hash specializations | |
+| 2130 | missing ordering constraints for fences | |
+| 2138 | atomic_flag::clear ordering constraints | |
+| 2140 | notify_all_at_thread_exit synchronization | |
+| 2144 | Missing noexcept specification in type_index | |
+| 2174 | wstring_convert::converted() should be noexcept | |
+| 2175 | string_convert and wbuffer_convert validity | |
+| 2176 | Special members for wstring_convert and wbuffer_convert | |
+| 2177 | Requirements on Copy/MoveInsertable | |
+| 2185 | Missing throws clause for future/shared_future::wait_for/wait_until | |
+| 2187 | vector<bool> is missing emplace and emplace_back member functions | |
+| 2190 | ordering of condition variable operations, reflects Posix discussion | |
+| 2196 | Specification of is_*[copy/move]_[constructible/assignable] unclear for non-referencable types | |
+| 2197 | Specification of is_[un]signed unclear for non-arithmetic types | |
+| 2200 | Data race avoidance for all containers, not only for sequences | |
+| 2203 | scoped_allocator_adaptor uses wrong argument types for piecewise construction | |
+| 2207 | basic_string::at should not have a Requires clause | |
+| 2209 | assign() overspecified for sequence containers | |
+| 2210 | Missing allocator-extended constructor for allocator-aware containers | |
+| 2211 | Replace ambiguous use of "Allocator" in container requirements | |
+| 2222 | Inconsistency in description of forward_list::splice_after single-element overload | |
+| 2225 | Unrealistic header inclusion checks required | |
+| 2229 | Standard code conversion facets underspecified | |
+| 2231 | DR 704 removes complexity guarantee for clear() | |
+| 2235 | Undefined behavior without proper requirements on basic_string constructors | |
+| 2141 | common_type trait produces reference types | |
+| 2246 | unique_ptr assignment effects w.r.t. deleter | |
+| 2247 | Type traits and std::nullptr_t | |
+| 2085 | Wrong description of effect 1 of basic_istream::ignore | |
+| 2087 | iostream_category() and noexcept | |
+| 2143 | ios_base::xalloc should be thread-safe | |
+| 2150 | Unclear specification of find_end | |
+| 2180 | Exceptions from std::seed_seq operations | |
+| 2194 | Impossible container requirements for adaptor types | |
+| 2013 | Do library implementers have the freedom to add constexpr? | |
+| 2018 | regex_traits::isctype Returns clause is wrong | |
+| 2078 | Throw specification of async() incomplete | |
+| 2097 | packaged_task constructors should be constrained | |
+| 2100 | Timed waiting functions cannot timeout if launch::async policy used | |
+| 2120 | What should async do if neither 'async' nor 'deferred' is set in policy? | |
+| 2159 | atomic_flag initialization | |
+| 2275 | Why is forward_as_tuple not constexpr? | |
+| 2284 | Inconsistency in allocator_traits::max_size | |
+| 2298 | is_nothrow_constructible is always false because of `create<>` | |
+| 2300 | Redundant sections for map and multimap members should be removed | |
+| | NB comment: GB9	Remove gets from C++14 | |
+| 2135 | Unclear requirement for exceptions thrown in condition_variable::wait() | |
+| 2291 | std::hash is vulnerable to collision DoS attack | |
+| 2142 | packaged_task::operator() synchronization too broad? | |
+| 2240 | Probable misuse of term "function scope" in [thread.condition] | |
+| 2252 | Strong guarantee on vector::push_back() still broken with C++11? | |
+| 2257 | Simplify container requirements with the new algorithms | |
+| 2268 | Setting a default argument in the declaration of a member function assign of std::basic_string | |
+| 2271 | regex_traits::lookup_classname specification unclear | |
+| 2272 | quoted should use char_traits::eq for character comparison | |
+| 2278 | User-defined literals for Standard Library types | |
+| 2280 | begin / end for arrays should be constexpr and noexcept | |
+| 2285 | make_reverse_iterator | |
+| 2299 | Effects of inaccessible key_compare::is_transparent type are not clear | |
+| 1450 | Contradiction in regex_constants | |
+| 2003 | String exception inconsistency in erase. | |
+| 2112 | User-defined classes that cannot be derived from | |
+| 2132 | std::function ambiguity | |
+| 2182 | Container::[const_]reference types are misleadingly specified | |
+| 2188 | Reverse iterator does not fully support targets that overload operator& | |
+| 2193 | Default constructors for standard library containers are explicit | |
+| 2205 | Problematic postconditions of regex_match and regex_search | |
+| 2213 | Return value of std::regex_replace | |
+| 2258 | a.erase(q1, q2) unable to directly return q2 | |
+| 2263 | Comparing iterators and allocator pointers with different const-character | |
+| 2293 | Wrong facet used by num_put::do_put | |
+| 2301 | Why is std::tie not constexpr? | |
+| 2304 | Complexity of count in unordered associative containers | |
+| 2306 | match_results::reference should be value_type&, not const value_type& | |
+| 2308 | Clarify container destructor requirements w.r.t. std::array | |
+| 2313 | tuple_size should always derive from integral_constant | |
+| 2314 | apply() should return decltype(auto) and use decay_t before tuple_size | |
+| 2315 | weak_ptr should be movable | |
+| 2316 | `weak_ptr::lock()`をアトミックに | 完了 |
+| 2317 | The type property queries should be UnaryTypeTraits returning size_t | |
+| 2320 | select_on_container_copy_construction() takes allocators, not containers | |
+| 2322 | Associative(initializer_list, stuff) constructors are underspecified | |
+| 2323 | vector::resize(n, t)'s specification should be simplified | |
+| 2324 | Insert iterator constructors should use addressof() | |
+| 2329 | regex_match()/regex_search() with match_results should forbid temporary strings | |
+| 2330 | regex("meow", regex::icase) is technically forbidden but should be permitted | |
+| 2332 | regex_iterator/regex_token_iterator should forbid temporary regexes | |
+| 2339 | Wording issue in nth_element | |
+| 2341 | Inconsistency between basic_ostream::seekp(pos) and basic_ostream::seekp(off, dir) | |
+| 2344 | quoted()'s interaction with padding is unclear | |
+| 2346 | integral_constant's member functions should be marked noexcept | |
+| 2350 | min, max, and minmax should be constexpr | |
+| 2356 | Stability of erasure in unordered associative containers | |
+| 2357 | Remaining "Assignable" requirement | |
+| 2359 | How does regex_constants::nosubs affect basic_regex::mark_count()? | |
+| 2360 | reverse_iterator::operator*() is unimplementable | |
+| 2104 | unique_lock move-assignment should not be noexcept | |
+| 2186 | Incomplete action on async/launch::deferred | |
+| 2075 | Progress guarantees, lock-free property, and scheduling assumptions | |
+| 2288 | Inconsistent requirements for shared mutexes | |

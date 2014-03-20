@@ -76,7 +76,7 @@
 | 2083 | const-qualification on weak_ptr::owner_before | |
 | 2086 | Overly generic type support for math functions | |
 | 2099 | Unnecessary constraints of va_start() usage | |
-| 2103 | std::allocator_traits<std::allocator<T>>::propagate_on_container_move_assignment | |
+| 2103 | std::allocator_traits<std::allocator<T>>::propagate_on_container_move_assignment | 完了 |
 | 2105 | Inconsistent requirements on const_iterator's value_type | |
 | 2110 | remove can't swap but note says it might | |
 | 2123 | merge() allocator requirements for lists versus forward lists | |

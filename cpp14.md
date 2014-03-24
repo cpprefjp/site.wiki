@@ -63,7 +63,7 @@
 | 2050 | Unordered associative containers do not use allocator_traits to define member types | |
 | 2053 | Errors in regex bitmask types | |
 | 2061 | make_move_iterator and arrays | |
-| 2064 | More noexcept issues in basic_string | |
+| [2064][lwg2064] | basic_stringのnoexcept仕様に問題あり | 対応完了 |
 | 2065 | Minimal allocator interface | |
 | 2067 | packaged_task should have deleted copy c'tor with const parameter | |
 | 2069 | Inconsistent exception spec for basic_string move constructor | |
@@ -202,5 +202,6 @@
 | 2075 | Progress guarantees, lock-free property, and scheduling assumptions | |
 | 2288 | Inconsistent requirements for shared mutexes | |
 
+[lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162

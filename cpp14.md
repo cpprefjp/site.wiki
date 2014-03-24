@@ -83,7 +83,7 @@
 | 2011 | Unexpected output required of strings | |
 | 2048 | Unnecessary mem_fn overloads | |
 | 2049 | is_destructible is underspecified | |
-| 2056 | future_errc enums start with value 0 (invalid value for broken_promise) | |
+| [2056](lwg2056) | `future_errc`の列挙値が0から始まってしまっている | 完了 |
 | 2058 | valarray and begin/end | |
 | 2091 | Misplaced effect in m.try_lock_for() | |
 | 2092 | Vague Wording for condition_variable_any | |
@@ -202,6 +202,7 @@
 | 2075 | Progress guarantees, lock-free property, and scheduling assumptions | |
 | 2288 | Inconsistent requirements for shared mutexes | |
 
+[lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162

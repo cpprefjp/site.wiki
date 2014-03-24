@@ -142,7 +142,7 @@
 | 2100 | Timed waiting functions cannot timeout if launch::async policy used | |
 | 2120 | What should async do if neither 'async' nor 'deferred' is set in policy? | |
 | 2159 | atomic_flag initialization | |
-| 2275 | Why is forward_as_tuple not constexpr? | |
+| [2275][lwg2275] | `forward_as_tuple()`が`constexpr`になっていない | 完了 |
 | 2284 | Inconsistency in allocator_traits::max_size | |
 | 2298 | is_nothrow_constructible is always false because of `create<>` | |
 | 2300 | Redundant sections for map and multimap members should be removed | |
@@ -206,4 +206,5 @@
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
+[lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301

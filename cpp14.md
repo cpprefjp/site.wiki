@@ -95,7 +95,7 @@
 | 2147 | Unclear hint type in Allocator's allocate function | |
 | 2148 | Hashing enums should be supported directly by std::hash | |
 | 2149 | Concerns about 20.8/5 | |
-| 2162 | allocator_traits::max_size missing noexcept | |
+| [2162](lwg2162) | `allocator_traits::max_size()`に`noexcept`が付いていない | 完了 |
 | 2163 | nth_element requires inconsistent post-conditions | |
 | 2169 | Missing reset() requirements in unique_ptr specialization | |
 | 2172 | Does atomic_compare_exchange_* accept v == nullptr arguments? | |
@@ -203,3 +203,4 @@
 | 2288 | Inconsistent requirements for shared mutexes | |
 
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
+[lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162

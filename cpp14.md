@@ -72,7 +72,7 @@
 | 2071 | std::valarray move-assignment | |
 | 2074 | Off by one error in std::reverse_copy | |
 | 2081 | Allocator requirements should include CopyConstructible 2083 const-qualification on weak_ptr::owner_before | |
-| 2083 | const-qualification on weak_ptr::owner_before | |
+| [2083][lwg2083] | `weak_ptr::owner_before()`の`const`修飾 | 対応しない(ぎりぎりC++11から) |
 | 2086 | Overly generic type support for math functions | |
 | 2099 | Unnecessary constraints of va_start() usage | |
 | 2103 | std::allocator_traits<std::allocator<T>>::propagate_on_container_move_assignment | 完了 |
@@ -201,3 +201,5 @@
 | 2186 | Incomplete action on async/launch::deferred | |
 | 2075 | Progress guarantees, lock-free property, and scheduling assumptions | |
 | 2288 | Inconsistent requirements for shared mutexes | |
+
+[lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083

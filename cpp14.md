@@ -63,7 +63,7 @@
 | 2050 | Unordered associative containers do not use allocator_traits to define member types | |
 | 2053 | Errors in regex bitmask types | |
 | 2061 | make_move_iterator and arrays | |
-| [2064][lwg2064] | basic_stringのnoexcept仕様に問題あり | 対応完了 |
+| [2064][lwg2064] | `basic_string`の`noexcept`仕様に問題あり | 完了 |
 | 2065 | Minimal allocator interface | |
 | 2067 | packaged_task should have deleted copy c'tor with const parameter | |
 | 2069 | Inconsistent exception spec for basic_string move constructor | |
@@ -83,7 +83,7 @@
 | 2011 | Unexpected output required of strings | |
 | 2048 | Unnecessary mem_fn overloads | |
 | 2049 | is_destructible is underspecified | |
-| [2056](lwg2056) | `future_errc`の列挙値が0から始まってしまっている | 完了 |
+| [2056][lwg2056] | `future_errc`の列挙値が0から始まってしまっている | 完了 |
 | 2058 | valarray and begin/end | |
 | 2091 | Misplaced effect in m.try_lock_for() | |
 | 2092 | Vague Wording for condition_variable_any | |
@@ -179,7 +179,7 @@
 | 2313 | tuple_size should always derive from integral_constant | |
 | 2314 | apply() should return decltype(auto) and use decay_t before tuple_size | |
 | 2315 | weak_ptr should be movable | |
-| 2316 | `weak_ptr::lock()`をアトミックに | 完了 |
+| [2316][lwg2316] | `weak_ptr::lock()`をアトミックに | 完了 |
 | 2317 | The type property queries should be UnaryTypeTraits returning size_t | |
 | 2320 | select_on_container_copy_construction() takes allocators, not containers | |
 | 2322 | Associative(initializer_list, stuff) constructors are underspecified | |
@@ -209,3 +209,4 @@
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301
+[lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316

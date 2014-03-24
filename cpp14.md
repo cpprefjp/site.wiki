@@ -172,7 +172,7 @@
 | 2258 | a.erase(q1, q2) unable to directly return q2 | |
 | 2263 | Comparing iterators and allocator pointers with different const-character | |
 | 2293 | Wrong facet used by num_put::do_put | |
-| 2301 | Why is std::tie not constexpr? | |
+| [2301][lwg2301] | `std::tie()`が`constexpr`になっていない | 完了 |
 | 2304 | Complexity of count in unordered associative containers | |
 | 2306 | match_results::reference should be value_type&, not const value_type& | |
 | 2308 | Clarify container destructor requirements w.r.t. std::array | |
@@ -206,3 +206,4 @@
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
+[lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301

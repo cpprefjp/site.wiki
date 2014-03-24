@@ -157,7 +157,7 @@
 | 2271 | regex_traits::lookup_classname specification unclear | |
 | 2272 | quoted should use char_traits::eq for character comparison | |
 | 2278 | User-defined literals for Standard Library types | |
-| 2280 | begin / end for arrays should be constexpr and noexcept | |
+| [2280][lwg2280] | 組み込み配列版の`begin()`と`end()`は`constexpr`と`noexcept`を付けるべき | 完了 |
 | 2285 | make_reverse_iterator | |
 | 2299 | Effects of inaccessible key_compare::is_transparent type are not clear | |
 | 1450 | Contradiction in regex_constants | |
@@ -207,4 +207,5 @@
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
+[lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301

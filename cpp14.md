@@ -192,7 +192,7 @@
 | 2341 | Inconsistency between basic_ostream::seekp(pos) and basic_ostream::seekp(off, dir) | |
 | 2344 | quoted()'s interaction with padding is unclear | |
 | 2346 | integral_constant's member functions should be marked noexcept | |
-| 2350 | min, max, and minmax should be constexpr | |
+| [2350][lwg2350] | `min`、`max`、`minmax`の`constexpr`化 | 完了 |
 | 2356 | Stability of erasure in unordered associative containers | |
 | 2357 | Remaining "Assignable" requirement | |
 | 2359 | How does regex_constants::nosubs affect basic_regex::mark_count()? | |
@@ -210,3 +210,4 @@
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
+[lwg2350]: http://cplusplus.github.io/LWG/lwg-defects.html#2350

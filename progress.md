@@ -19,7 +19,7 @@
 | [`<system_error>`](/reference/system_error.md) | @cpp_akira | 完了 |
 
 
-##一般的なユーティリティライブラリ(General utilities library) 8/10
+##一般的なユーティリティライブラリ(General utilities library) 9/10
 
 | ヘッダ                                       | 担当 | 状況 |
 |----------------------------------------------|----------|--------------------------------------------------------------|
@@ -29,7 +29,7 @@
 | [`<tuple>`](/reference/tuple.md)             | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 | [`<type_traits>`](/reference/type_traits.md) | @bolero_MURAKAMI<br/> @sscrisk<br/> @cpp_akira | 完了 |
 | [`<functional>`](/reference/functional.md)   | @kikairoya<br/> @cpp_akira | 完了 |
-| [`<memory>`](/reference/memory.md)           | @krustf<br/> @cpp_akira | 着手中 |
+| [`<memory>`](/reference/memory.md)           | @krustf<br/> @cpp_akira | 完了 |
 | [`<scoped_allocator>`](/reference/scoped_allocator.md) | 担当不在 | <span style="background-color:rgb(255,0,0)">未着手</span> |
 | [`<chrono>`](/reference/chrono.md)           | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了。</span>他が一段落したらどこかにClock Conceptを書く予定。 |
 | [`<typeindex>`](/reference/typeindex.md)     | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
@@ -130,7 +130,7 @@
 | [`<future>`](/reference/future.md)                         | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-全体： 38/52
+全体： 39/52
 
 
 

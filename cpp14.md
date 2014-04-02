@@ -32,7 +32,7 @@
 | 3779 | User-defined Literals for std::complex                             | |
 | 3789 | Constexpr Library Additions: functional                            | |
 | 3778 | Sized deallocation                                                 | |
-| 3924 | Discouraging rand() in C++14                                       | |
+| [N3924][n3924] | `rand()`の非推奨化                                       | 完了 |
 | 3887 | Consistent Metafunction Aliases                                    | |
 | 3891 | A proposal to rename shared_mutex to shared_timed_mutex            | |
 
@@ -43,6 +43,7 @@
 [n3470]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3470.html
 [n3471]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3471.html
 [n3302]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2011/n3302.html
+[n3924]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3924.pdf
 
 
 ##小さな変更

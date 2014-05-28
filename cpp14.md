@@ -29,7 +29,7 @@
 | 3672 | A proposal to add a utility class to represent optional objects  | |
 | 3669 | Fixing constexpr member functions without const                  | |
 | 3659 | Shared Locking in C++                                              | |
-| 3779 | User-defined Literals for std::complex                             | |
+| [N3779][n3779] | `std::complex`のユーザー定義リテラル                             | 完了 |
 | 3789 | Constexpr Library Additions: functional                            | |
 | 3778 | Sized deallocation                                                 | |
 | [N3924][n3924] | `rand()`の非推奨化                                       | 完了 |
@@ -43,6 +43,7 @@
 [n3470]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3470.html
 [n3471]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3471.html
 [n3302]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2011/n3302.html
+[n3779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3779.pdf
 [n3924]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3924.pdf
 
 

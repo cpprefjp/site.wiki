@@ -95,7 +95,7 @@
 | 2128 | Absence of global functions cbegin/cend | |
 | 2145 | error_category default constructor | |
 | 2147 | Unclear hint type in Allocator's allocate function | |
-| 2148 | Hashing enums should be supported directly by std::hash | |
+| [2148](lwg2148) | `std::hash`で`enum`を直接サポートするべき | 完了 |
 | 2149 | Concerns about 20.8/5 | |
 | [2162](lwg2162) | `allocator_traits::max_size()`に`noexcept`が付いていない | 完了 |
 | 2163 | nth_element requires inconsistent post-conditions | |
@@ -207,6 +207,7 @@
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
+[lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280

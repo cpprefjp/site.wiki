@@ -150,7 +150,7 @@
 | 2300 | Redundant sections for map and multimap members should be removed | |
 | | NB comment: GB9	Remove gets from C++14 | |
 | 2135 | Unclear requirement for exceptions thrown in condition_variable::wait() | |
-| 2291 | std::hash is vulnerable to collision DoS attack | |
+| [2291](lwg2291) | `std::hash`が衝突DoS攻撃に対して脆弱である | 完了 |
 | 2142 | packaged_task::operator() synchronization too broad? | |
 | 2240 | Probable misuse of term "function scope" in [thread.condition] | |
 | 2252 | Strong guarantee on vector::push_back() still broken with C++11? | |
@@ -212,6 +212,7 @@
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
+[lwg2291]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2291
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
 [lwg2350]: http://cplusplus.github.io/LWG/lwg-defects.html#2350

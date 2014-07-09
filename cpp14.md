@@ -86,7 +86,7 @@
 | 2048 | Unnecessary mem_fn overloads | |
 | 2049 | is_destructible is underspecified | |
 | [2056][lwg2056] | `future_errc`の列挙値が0から始まってしまっている | 完了 |
-| 2058 | valarray and begin/end | |
+| [2058][lwg2058] | `valarray`のイテレータが無効になる条件 | 終了 |
 | 2091 | Misplaced effect in m.try_lock_for() | |
 | 2092 | Vague Wording for condition_variable_any | |
 | 2093 | Throws clause of condition_variable::wait with predicate | |
@@ -205,6 +205,7 @@
 | 2288 | Inconsistent requirements for shared mutexes | |
 
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
+[lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2103]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2103

@@ -85,10 +85,10 @@
 
 | ヘッダ                                 | 担当 | 状況 |
 |----------------------------------------|------|------------------------------------------------|
-| [`<complex>`](/reference/complex.md)   | @USAGI_WRP | <span style="background-color:rgb(0,255,0)"><strike>完了</strike><br/>※もっと詳しく具体的に必要なので作業続行</span> |
+| [`<complex>`](/reference/complex.md)   | @USAGI_WRP<br/> @cpp_akira<br/> @kariya-mitsuru | 着手中 |
 | [`<random>`](/reference/random.md)     | @USAGI_WRP<br/>@cpp_akira | 完了 |
-| [`<valarray>`](/reference/valarray.md) | @USAGI_WRP | <span style="background-color:rgb(0,255,0)"><strike>完了</strike><br/>※もっと詳しく具体的に必要なので作業続行</span><br/> |
-| [`<numeric>`](/reference/numeric.md)   | @USAGI_WRP<br/> @sscrisk | <span style="background-color:rgb(0,255,0)">完了</span> |
+| [`<valarray>`](/reference/valarray.md) | @USAGI_WRP<br/>@cpp_akira | 着手中 |
+| [`<numeric>`](/reference/numeric.md)   | @USAGI_WRP<br/> @sscrisk | 完了 |
 
 
 ##入出力ライブラリ(Input/output library) 2/9

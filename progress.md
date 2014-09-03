@@ -81,13 +81,13 @@
 | [`<algorithm>`](/reference/algorithm.md) | @melponn<br/> @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-##数値ライブラリ(Numerics library) 3/4
+##数値ライブラリ(Numerics library) 4/4
 
 | ヘッダ                                 | 担当 | 状況 |
 |----------------------------------------|------|------------------------------------------------|
 | [`<complex>`](/reference/complex.md)   | @USAGI_WRP<br/> @cpp_akira<br/> @kariya-mitsuru | 完了 |
 | [`<random>`](/reference/random.md)     | @USAGI_WRP<br/>@cpp_akira | 完了 |
-| [`<valarray>`](/reference/valarray.md) | @USAGI_WRP<br/>@cpp_akira | 着手中 |
+| [`<valarray>`](/reference/valarray.md) | @USAGI_WRP<br/>@cpp_akira | 完了 |
 | [`<numeric>`](/reference/numeric.md)   | @USAGI_WRP<br/> @sscrisk | 完了 |
 
 
@@ -130,7 +130,7 @@
 | [`<future>`](/reference/future.md)                         | @cpp_akira | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-全体： 41/52
+全体： 42/52
 
 
 

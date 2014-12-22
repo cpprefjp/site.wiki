@@ -17,7 +17,7 @@
 | [N3302][n3302] | complexのconstexpr対応               | |
 | 3545 | An Incremental Improvement to integral_constant      | |
 | 3644 | Null Forward Iterators                               | |
-| 3668 | std::exchange()                                      | |
+| [3668][n3558] | std::exchange()                                      | 完了 |
 | 3658 | Compile-time integer sequences                       | |
 | 3670 | Addressing Tuples by Type                            | |
 | 3671 | Making non-modifying sequence operations more robust | |
@@ -43,6 +43,7 @@
 [n3470]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3470.html
 [n3471]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3471.html
 [n3302]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2011/n3302.html
+[n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html
 [n3779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3779.pdf
 [n3924]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3924.pdf
 

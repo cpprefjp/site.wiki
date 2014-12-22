@@ -133,7 +133,7 @@
 | 2246 | unique_ptr assignment effects w.r.t. deleter | |
 | 2247 | Type traits and std::nullptr_t | |
 | 2085 | Wrong description of effect 1 of basic_istream::ignore | |
-| 2087 | iostream_category() and noexcept | |
+| [2087](lwg2087) | `iostream_category()`と`noexcept` | 完了 |
 | 2143 | ios_base::xalloc should be thread-safe | |
 | 2150 | Unclear specification of find_end | |
 | 2180 | Exceptions from std::seed_seq operations | |
@@ -209,6 +209,7 @@
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
+[lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087
 [lwg2103]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2103
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162

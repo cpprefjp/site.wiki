@@ -165,7 +165,7 @@
 | 2299 | Effects of inaccessible key_compare::is_transparent type are not clear | |
 | 1450 | Contradiction in regex_constants | |
 | 2003 | String exception inconsistency in erase. | |
-| 2112 | User-defined classes that cannot be derived from | |
+| [2112][lwg2112] | 派生できないユーザー定義クラス(`is_final`) | 完了 |
 | 2132 | std::function ambiguity | |
 | 2182 | Container::[const_]reference types are misleadingly specified | |
 | 2188 | Reverse iterator does not fully support targets that overload operator& | |
@@ -211,6 +211,7 @@
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087
 [lwg2103]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2103
+[lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275

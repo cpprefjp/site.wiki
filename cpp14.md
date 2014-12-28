@@ -21,7 +21,7 @@
 | 3658 | Compile-time integer sequences                       | |
 | 3670 | Addressing Tuples by Type                            | |
 | 3671 | Making non-modifying sequence operations more robust | |
-| 3656 | make_unique                                          | |
+| [N3656][n3656] | make_unique                                          | 完了 |
 | 3654 | Quoted Strings                                       | |
 | 3642 | User-defined literals                                | |
 | 3655 | TransformationTraits Redux (excluding part 4)        | |
@@ -43,6 +43,7 @@
 [n3470]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3470.html
 [n3471]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3471.html
 [n3302]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2011/n3302.html
+[n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html
 [n3779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3779.pdf
 [n3924]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3924.pdf

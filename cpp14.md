@@ -33,7 +33,7 @@
 | 3789 | Constexpr Library Additions: functional                            | |
 | 3778 | Sized deallocation                                                 | |
 | [N3924][n3924] | `rand()`の非推奨化                                       | 完了 |
-| 3887 | Consistent Metafunction Aliases                                    | |
+| [N3887][n3887] | `tuple_element`のエイリアステンプレート対応                  | 完了 |
 | 3891 | A proposal to rename shared_mutex to shared_timed_mutex            | |
 
 
@@ -47,6 +47,7 @@
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html
 [n3779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3779.pdf
+[n3887]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3887.pdf
 [n3924]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3924.pdf
 
 

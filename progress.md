@@ -110,7 +110,7 @@
 
 | ヘッダ                           | 担当 | 状況 |
 |----------------------------------|------------|--------------------------------------------------------|
-| [`<regex>`](/cpprefjp/site/blob/master/reference/regex.md) | @uchan_nos | <span style="background-color:rgb(255,153,0)">?</span> |
+| [`<regex>`](/cpprefjp/site/blob/master/reference/regex.md) | @uchan_nos<br/> @sscrisk<br/> @kariya_mitsuru | 着手中 |
 
 
 ##アトミック操作ライブラリ(Atomic operations library) 1/1

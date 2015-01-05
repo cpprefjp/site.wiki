@@ -30,7 +30,7 @@
 | 3669 | Fixing constexpr member functions without const                  | |
 | 3659 | Shared Locking in C++                                              | |
 | [N3779][n3779] | `std::complex`のユーザー定義リテラル                             | 完了 |
-| 3789 | Constexpr Library Additions: functional                            | |
+| [N3789][n3789] | `<functional>`ライブラリに`constexpr`を追加                      | 完了 |
 | 3778 | Sized deallocation                                                 | |
 | [N3924][n3924] | `rand()`の非推奨化                                       | 完了 |
 | [N3887][n3887] | `tuple_element`のエイリアステンプレート対応                  | 完了 |
@@ -47,6 +47,7 @@
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html
 [n3779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3779.pdf
+[n3789]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3789.htm
 [n3887]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3887.pdf
 [n3924]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3924.pdf
 

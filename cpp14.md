@@ -169,7 +169,7 @@
 | 2299 | Effects of inaccessible key_compare::is_transparent type are not clear | |
 | 1450 | Contradiction in regex_constants | |
 | 2003 | String exception inconsistency in erase. | |
-| [2112][lwg2112] | 派生できないユーザー定義クラス(`is_final`) | 完了 |
+| [2112][lwg2112] | 派生できないユーザー定義クラスの判定用に、`is_final`を追加 | 完了 |
 | 2132 | std::function ambiguity | |
 | 2182 | Container::[const_]reference types are misleadingly specified | |
 | 2188 | Reverse iterator does not fully support targets that overload operator& | |

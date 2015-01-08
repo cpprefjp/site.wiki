@@ -15,7 +15,7 @@
 | [N3470][n3470] | コンテナのconstexpr対応              | |
 | [N3471][n3471] | ユーティリティのconstexpr対応        | |
 | [N3302][n3302] | complexのconstexpr対応               | |
-| 3545 | An Incremental Improvement to integral_constant      | |
+| [N3545][n3545] | `integral_constant`を改善し、関数呼び出し演算子を追加      | 完了 |
 | 3644 | Null Forward Iterators                               | |
 | [N3668][n3668] | `std::exchange()`                                    | 完了 |
 | 3658 | Compile-time integer sequences                       | |
@@ -43,6 +43,7 @@
 [n3470]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3470.html
 [n3471]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3471.html
 [n3302]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2011/n3302.html
+[n3545]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3545.pdf
 [n3655]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3655.pdf
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html

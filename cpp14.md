@@ -26,7 +26,7 @@
 | 3642 | User-defined literals                                | |
 | [N3655][n3655] | TransformationTraits Redux (excluding part 4)        | 完了 |
 | 3657 | Adding heterogeneous comparison lookup to associative containers | functional側は完了 |
-| 3669 | Fixing constexpr member functions without const                  | |
+| [N3669][n3669] | `constexpr`メンバ関数に`const`修飾を付けられるようになったので、標準ライブラリに適用 | 完了 |
 | 3659 | Shared Locking in C++                                              | |
 | [N3779][n3779] | `std::complex`のユーザー定義リテラル                             | 完了 |
 | [N3789][n3789] | `<functional>`ライブラリに`constexpr`を追加                      | 完了 |
@@ -46,6 +46,7 @@
 [n3655]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3655.pdf
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html
+[n3669]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3669.pdf
 [n3779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3779.pdf
 [n3789]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3789.htm
 [n3887]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3887.pdf

@@ -26,7 +26,6 @@
 | 3642 | User-defined literals                                | |
 | [N3655][n3655] | TransformationTraits Redux (excluding part 4)        | 完了 |
 | 3657 | Adding heterogeneous comparison lookup to associative containers | functional側は完了 |
-| 3672 | A proposal to add a utility class to represent optional objects  | |
 | 3669 | Fixing constexpr member functions without const                  | |
 | 3659 | Shared Locking in C++                                              | |
 | [N3779][n3779] | `std::complex`のユーザー定義リテラル                             | 完了 |

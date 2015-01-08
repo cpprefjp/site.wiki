@@ -199,7 +199,7 @@
 | 2339 | Wording issue in nth_element | |
 | 2341 | Inconsistency between basic_ostream::seekp(pos) and basic_ostream::seekp(off, dir) | |
 | 2344 | quoted()'s interaction with padding is unclear | |
-| 2346 | integral_constant's member functions should be marked noexcept | |
+| [2346][lwg2346] | `integral_constant`のメンバ関数に、`noexcept`指定を付けるべき | 完了 |
 | [2350][lwg2350] | `min`、`max`、`minmax`の`constexpr`化 | 完了 |
 | 2356 | Stability of erasure in unordered associative containers | |
 | 2357 | Remaining "Assignable" requirement | |
@@ -225,4 +225,5 @@
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
 [lwg2332]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2332
+[lwg2346]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2346
 [lwg2350]: http://cplusplus.github.io/LWG/lwg-defects.html#2350

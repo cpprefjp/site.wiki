@@ -14,7 +14,7 @@
 | [N3469][n3469] | chronoのconstexpr対応                | |
 | [N3470][n3470] | コンテナのconstexpr対応              | |
 | [N3471][n3471] | ユーティリティのconstexpr対応        | |
-| [N3302][n3302] | complexのconstexpr対応               | |
+| [N3302][n3302] | `complex`の`constexpr`対応               | 完了 |
 | [N3545][n3545] | `integral_constant`を改善し、関数呼び出し演算子を追加      | 完了 |
 | 3644 | Null Forward Iterators                               | |
 | [N3668][n3668] | `std::exchange()`                                    | 完了 |

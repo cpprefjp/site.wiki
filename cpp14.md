@@ -55,8 +55,8 @@
 
 ##小さな変更
 
-| 提案文書       | 説明                                 | 対応状況(空 or 完了 or 対応しない) |
-|----------------|--------------------------------------|----------------------|
+| [LWG DR](www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html) | 説明                                 | 対応状況(空 or 完了 or 対応しない) |
+|------|--------------------------------------|----------------------|
 | 1214 | Insufficient/inconsistent key immutability requirements for associative containers | |
 | 2009 | Reporting out-of-bound values on numeric string conversions | |
 | 2010 | is_* traits for binding operations can't be meaningfully specialized | |

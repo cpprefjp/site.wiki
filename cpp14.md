@@ -13,7 +13,7 @@
 | [N3462][n3462] | result_ofをSFINAEフレンドリーに      | |
 | [N3469][n3469] | `chrono`の`constexpr`対応                | 完了 |
 | [N3470][n3470] | `array`の`constexpr`対応              | 完了 |
-| [N3471][n3471] | ユーティリティの`constexpr`対応        | ムーブ関係は完了 |
+| [N3471][n3471] | ユーティリティの`constexpr`対応        | ムーブ関係、`pair`は完了 |
 | [N3302][n3302] | `complex`の`constexpr`対応               | 完了 |
 | [N3545][n3545] | `integral_constant`を改善し、関数呼び出し演算子を追加      | 完了 |
 | 3644 | Null Forward Iterators                               | |

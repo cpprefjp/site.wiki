@@ -24,7 +24,7 @@
 | [N3656][n3656] | `make_unique`                                        | 完了 |
 | 3654 | Quoted Strings                                       | |
 | 3642 | User-defined literals                                | |
-| [N3655][n3655] | TransformationTraits Redux (excluding part 4)        | 完了 |
+| [N3655][n3655] | Type Traitsのエイリアステンプレート版を追加 (part 4以外)        | 完了 |
 | 3657 | Adding heterogeneous comparison lookup to associative containers | functional側は完了 |
 | [N3669][n3669] | `constexpr`メンバ関数に`const`修飾を付けられるようになったので、標準ライブラリに適用 | 完了 |
 | 3659 | Shared Locking in C++                                              | |

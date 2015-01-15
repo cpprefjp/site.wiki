@@ -186,7 +186,7 @@
 | 2308 | Clarify container destructor requirements w.r.t. std::array | |
 | 2313 | tuple_size should always derive from integral_constant | |
 | 2314 | apply() should return decltype(auto) and use decay_t before tuple_size | |
-| 2315 | weak_ptr should be movable | |
+| [2315][lwg2315] | `weak_ptr`をムーブ可能にすべき   | 完了 |
 | [2316][lwg2316] | `weak_ptr::lock()`をアトミックに | 完了 |
 | 2317 | The type property queries should be UnaryTypeTraits returning size_t | |
 | 2320 | select_on_container_copy_construction() takes allocators, not containers | |
@@ -224,6 +224,7 @@
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
 [lwg2291]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2291
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301
+[lwg2315]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2315
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
 [lwg2332]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2332
 [lwg2346]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2346

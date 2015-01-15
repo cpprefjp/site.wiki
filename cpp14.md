@@ -205,7 +205,7 @@
 | 2357 | Remaining "Assignable" requirement | |
 | 2359 | How does regex_constants::nosubs affect basic_regex::mark_count()? | |
 | 2360 | reverse_iterator::operator*() is unimplementable | |
-| 2104 | unique_lock move-assignment should not be noexcept | |
+| [2104][lwg2104] | `unique_lock`のムーブ代入演算子から`noexcept`を外すべき | 完了 |
 | 2186 | Incomplete action on async/launch::deferred | |
 | 2075 | Progress guarantees, lock-free property, and scheduling assumptions | |
 | 2288 | Inconsistent requirements for shared mutexes | |
@@ -216,6 +216,7 @@
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087
 [lwg2103]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2103
+[lwg2104]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2104
 [lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162

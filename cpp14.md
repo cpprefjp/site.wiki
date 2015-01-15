@@ -27,13 +27,13 @@
 | [N3655][n3655] | Type Traitsのエイリアステンプレート版を追加 (part 4以外)        | 完了 |
 | 3657 | Adding heterogeneous comparison lookup to associative containers | functional側は完了 |
 | [N3669][n3669] | `constexpr`メンバ関数に`const`修飾を付けられるようになったので、標準ライブラリに適用 | 完了 |
-| 3659 | Shared Locking in C++                                              | |
+| 3659 | Shared Locking in C++                                              | 予約(faithandbrave) |
 | [N3779][n3779] | `std::complex`のユーザー定義リテラル                             | 完了 |
 | [N3789][n3789] | `<functional>`ライブラリに`constexpr`を追加                      | 完了 |
 | 3778 | Sized deallocation                                                 | |
 | [N3924][n3924] | `rand()`の非推奨化                                       | 完了 |
 | [N3887][n3887] | `tuple_element`のエイリアステンプレート対応                  | 完了 |
-| 3891 | A proposal to rename shared_mutex to shared_timed_mutex            | |
+| 3891 | A proposal to rename shared_mutex to shared_timed_mutex            | 予約(faithandbrave) |
 
 
 [n3421]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3421.htm

@@ -27,13 +27,13 @@
 | [N3655][n3655] | Type Traitsのエイリアステンプレート版を追加 (part 4以外)        | 完了 |
 | 3657 | Adding heterogeneous comparison lookup to associative containers | functional側は完了 |
 | [N3669][n3669] | `constexpr`メンバ関数に`const`修飾を付けられるようになったので、標準ライブラリに適用 | 完了 |
-| 3659 | Shared Locking in C++                                              | 予約(faithandbrave) |
+| [N3659][n3659] | Shared Locking in C++                                              | 予約(faithandbrave) |
 | [N3779][n3779] | `std::complex`のユーザー定義リテラル                             | 完了 |
 | [N3789][n3789] | `<functional>`ライブラリに`constexpr`を追加                      | 完了 |
 | 3778 | Sized deallocation                                                 | |
 | [N3924][n3924] | `rand()`の非推奨化                                       | 完了 |
 | [N3887][n3887] | `tuple_element`のエイリアステンプレート対応                  | 完了 |
-| 3891 | A proposal to rename shared_mutex to shared_timed_mutex            | 予約(faithandbrave) |
+| [N3891][n3891] | A proposal to rename shared_mutex to shared_timed_mutex   | 予約(faithandbrave) |
 
 
 [n3421]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3421.htm
@@ -45,12 +45,14 @@
 [n3545]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3545.pdf
 [n3655]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3655.pdf
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
+[n3659]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3659.html
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html
 [n3669]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3669.pdf
 [n3779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3779.pdf
 [n3789]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3789.htm
 [n3887]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3887.pdf
-[n3924]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3924.pdf
+[n3891]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3891.pdf
+[n3924]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3924.htm
 
 
 ##小さな変更

@@ -100,7 +100,7 @@
 | 2093 | Throws clause of condition_variable::wait with predicate | |
 | 2094 | duration conversion overflow shouldn't participate in overload resolution | |
 | 2122 | merge() stability for lists versus forward lists | |
-| 2128 | Absence of global functions cbegin/cend | |
+| [2128][lwg2128] | イテレータを取得する非メンバ関数として、`cbegin`/`cend`、`rbegin`/`rend`、`crbegin`/`crend`を追加 | cbeginとcendは完了 |
 | 2145 | error_category default constructor | |
 | 2147 | Unclear hint type in Allocator's allocate function | |
 | [2148](lwg2148) | `std::hash`で`enum`を直接サポートするべき | 完了 |
@@ -221,6 +221,7 @@
 [lwg2104]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2104
 [lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112
 [lwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2120
+[lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275

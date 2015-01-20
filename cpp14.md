@@ -105,7 +105,7 @@
 | 2147 | Unclear hint type in Allocator's allocate function | |
 | [2148](lwg2148) | `std::hash`で`enum`を直接サポートするべき | 完了 |
 | 2149 | Concerns about 20.8/5 | |
-| [2162](lwg2162) | `allocator_traits::max_size()`に`noexcept`が付いていない | 完了 |
+| [2162][lwg2162] | `allocator_traits::max_size()`に`noexcept`が付いていない | 完了 |
 | 2163 | nth_element requires inconsistent post-conditions | |
 | 2169 | Missing reset() requirements in unique_ptr specialization | |
 | 2172 | Does atomic_compare_exchange_* accept v == nullptr arguments? | |

@@ -196,7 +196,7 @@
 | 2323 | vector::resize(n, t)'s specification should be simplified | |
 | 2324 | Insert iterator constructors should use addressof() | |
 | [2329][lwg2329] | `match_results` を伴う `regex_match()`/`regex_search()` は一時`string`オブジェクトを禁止すべし | 完了 |
-| 2330 | regex("meow", regex::icase) is technically forbidden but should be permitted | |
+| [2330][lwg2330] | `regex("meow", regex::icase)` のような文法指定が無いものは禁止されてるが、許可すべきだ | |
 | [2332][lwg2332] | `regex_iterator`と`regex_token_iterator`は、一時`regex`オブジェクトを禁止すべし | 完了 |
 | 2339 | Wording issue in nth_element | |
 | 2341 | Inconsistency between basic_ostream::seekp(pos) and basic_ostream::seekp(off, dir) | |
@@ -233,6 +233,7 @@
 [lwg2315]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2315
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
 [lwg2329]: http://cplusplus.github.io/LWG/lwg-defects.html#2329
+[lwg2330]: http://cplusplus.github.io/LWG/lwg-defects.html#2330
 [lwg2332]: http://cplusplus.github.io/LWG/lwg-defects.html#2332
 [lwg2346]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2346
 [lwg2350]: http://cplusplus.github.io/LWG/lwg-defects.html#2350

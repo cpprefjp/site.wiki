@@ -205,7 +205,7 @@
 | [2350][lwg2350] | `min`、`max`、`minmax`の`constexpr`化 | 完了 |
 | 2356 | Stability of erasure in unordered associative containers | |
 | 2357 | Remaining "Assignable" requirement | |
-| 2359 | How does regex_constants::nosubs affect basic_regex::mark_count()? | |
+| [2359][lwg2359] | `regex_constants::nosubs` は `basic_regex::mark_count()` にどのような影響を与えるのか？ | |
 | 2360 | reverse_iterator::operator*() is unimplementable | |
 | [2104][lwg2104] | `unique_lock`のムーブ代入演算子から`noexcept`を外すべき | 完了 |
 | 2186 | Incomplete action on async/launch::deferred | |

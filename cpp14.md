@@ -178,7 +178,7 @@
 | 2188 | Reverse iterator does not fully support targets that overload operator& | |
 | 2193 | Default constructors for standard library containers are explicit | |
 | [2205][lwg2205] | `regex_match`/`regex_search` の事後条件の表の表記は問題がある | 完了 |
-| 2213 | Return value of std::regex_replace | |
+| [2213][lwg2213] | `regex_replace` の戻り値は引数のコピーではない | 完了 |
 | 2258 | a.erase(q1, q2) unable to directly return q2 | |
 | 2263 | Comparing iterators and allocator pointers with different const-character | |
 | 2293 | Wrong facet used by num_put::do_put | |

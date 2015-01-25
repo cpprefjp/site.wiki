@@ -239,3 +239,4 @@
 [lwg2332]: http://cplusplus.github.io/LWG/lwg-defects.html#2332
 [lwg2346]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2346
 [lwg2350]: http://cplusplus.github.io/LWG/lwg-defects.html#2350
+[lwg2359]: http://cplusplus.github.io/LWG/lwg-defects.html#2359

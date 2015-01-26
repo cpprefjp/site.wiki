@@ -115,7 +115,7 @@
 | 2130 | missing ordering constraints for fences | |
 | 2138 | atomic_flag::clear ordering constraints | |
 | 2140 | notify_all_at_thread_exit synchronization | |
-| 2144 | Missing noexcept specification in type_index | |
+| [2144][lwg2144] | `type_index`の仕様に`noexcept`が抜けている | 完了 |
 | 2174 | wstring_convert::converted() should be noexcept | |
 | 2175 | string_convert and wbuffer_convert validity | |
 | 2176 | Special members for wstring_convert and wbuffer_convert | |
@@ -224,6 +224,7 @@
 [lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112
 [lwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2120
 [lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
+[lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275

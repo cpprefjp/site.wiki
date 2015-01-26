@@ -210,7 +210,7 @@
 | [2104][lwg2104] | `unique_lock`のムーブ代入演算子から`noexcept`を外すべき | 完了 |
 | 2186 | Incomplete action on async/launch::deferred | |
 | 2075 | Progress guarantees, lock-free property, and scheduling assumptions | |
-| 2288 | Inconsistent requirements for shared mutexes | |
+| [2288][lwg2288] | shared mutexの要件に不整合 | 完了 |
 
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
@@ -235,6 +235,7 @@
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
+[lwg2288]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2288
 [lwg2329]: http://cplusplus.github.io/LWG/lwg-defects.html#2329
 [lwg2330]: http://cplusplus.github.io/LWG/lwg-defects.html#2330
 [lwg2332]: http://cplusplus.github.io/LWG/lwg-defects.html#2332

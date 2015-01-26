@@ -209,12 +209,13 @@
 | 2360 | reverse_iterator::operator*() is unimplementable | |
 | [2104][lwg2104] | `unique_lock`のムーブ代入演算子から`noexcept`を外すべき | 完了 |
 | 2186 | Incomplete action on async/launch::deferred | |
-| 2075 | Progress guarantees, lock-free property, and scheduling assumptions | |
+| [2075][lwg2075] | 進行保証、ロックフリーのプロパティ、仮定のスケジューリング | 対応なし(ロックフリーという言葉の定義を追加) |
 | [2288][lwg2288] | shared mutexの要件に不整合 | 完了 |
 
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
+[lwg2075]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2075
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087
 [lwg2091]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2091

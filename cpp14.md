@@ -33,7 +33,7 @@
 | 3778 | Sized deallocation                                                 | |
 | [N3924][n3924] | `rand()`の非推奨化                                       | 完了 |
 | [N3887][n3887] | `tuple_element`のエイリアステンプレート対応                  | 完了 |
-| [N3891][n3891] | A proposal to rename shared_mutex to shared_timed_mutex   | 予約(faithandbrave) |
+| [N3891][n3891] | `shared_mutex`クラスを`shared_timed_mutex`に改名   | 完了 |
 
 
 [n3421]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3421.htm

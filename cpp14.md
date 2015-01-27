@@ -228,14 +228,14 @@
 [lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
+[lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205
+[lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
 [lwg2291]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2291
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301
 [lwg2315]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2315
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
-[lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205
-[lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2288]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2288
 [lwg2324]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2324
 [lwg2329]: http://cplusplus.github.io/LWG/lwg-defects.html#2329

@@ -194,7 +194,7 @@
 | 2320 | select_on_container_copy_construction() takes allocators, not containers | |
 | 2322 | Associative(initializer_list, stuff) constructors are underspecified | |
 | 2323 | vector::resize(n, t)'s specification should be simplified | |
-| 2324 | Insert iterator constructors should use addressof() | |
+| [2324][lwg2324] | 挿入イテレータのコンストラクタは、ポインタ取得に`addressof()`関数を使用すべき | 完了 |
 | [2329][lwg2329] | `match_results` を伴う `regex_match()`/`regex_search()` は一時`string`オブジェクトを禁止すべし | 完了 |
 | [2330][lwg2330] | `regex("meow", regex::icase)` のような文法指定が無いものは禁止されてるが、許可すべきだ | |
 | [2332][lwg2332] | `regex_iterator`と`regex_token_iterator`は、一時`regex`オブジェクトを禁止すべし | 完了 |
@@ -237,6 +237,7 @@
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2288]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2288
+[lwg2324]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2324
 [lwg2329]: http://cplusplus.github.io/LWG/lwg-defects.html#2329
 [lwg2330]: http://cplusplus.github.io/LWG/lwg-defects.html#2330
 [lwg2332]: http://cplusplus.github.io/LWG/lwg-defects.html#2332

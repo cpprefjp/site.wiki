@@ -94,7 +94,7 @@
 | 2048 | Unnecessary mem_fn overloads | |
 | 2049 | is_destructible is underspecified | |
 | [2056][lwg2056] | `future_errc`の列挙値が0から始まってしまっている | 完了 |
-| [2058][lwg2058] | `valarray`のイテレータが無効になる条件 | 終了 |
+| [2058][lwg2058] | `valarray`のイテレータが無効になる条件 | 完了 |
 | [2091][lwg2091] | `m.try_lock_for()`の要件に、効果が書いていた | 完了 |
 | 2092 | Vague Wording for condition_variable_any | |
 | [2093][lwg2093] | wait系関数の「例外」節を見直し | 完了 |

@@ -183,7 +183,7 @@
 | 2263 | Comparing iterators and allocator pointers with different const-character | |
 | 2293 | Wrong facet used by num_put::do_put | |
 | [2301][lwg2301] | `std::tie()`が`constexpr`になっていない | 完了 |
-| 2304 | Complexity of count in unordered associative containers | |
+| [2304][lwg2304] | 非順序連想コンテナの`count()`メンバ関数について、計算量が間違っている | 完了 |
 | 2306 | match_results::reference should be value_type&, not const value_type& | |
 | 2308 | Clarify container destructor requirements w.r.t. std::array | |
 | 2313 | tuple_size should always derive from integral_constant | |
@@ -238,6 +238,7 @@
 [lwg2315]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2315
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
 [lwg2288]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2288
+[lwg2304]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2304
 [lwg2324]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2324
 [lwg2329]: http://cplusplus.github.io/LWG/lwg-defects.html#2329
 [lwg2330]: http://cplusplus.github.io/LWG/lwg-defects.html#2330

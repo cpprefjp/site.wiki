@@ -175,7 +175,7 @@
 | [2112][lwg2112] | 派生できないユーザー定義クラスの判定用に、`is_final`を追加 | 完了 |
 | 2132 | std::function ambiguity | |
 | 2182 | Container::[const_]reference types are misleadingly specified | |
-| 2188 | Reverse iterator does not fully support targets that overload operator& | |
+| [2188][lwg2188] | `reverse_iterator`を、`operator&`のオーバーロードに対応する | 完了 |
 | 2193 | Default constructors for standard library containers are explicit | |
 | [2205][lwg2205] | `regex_match`/`regex_search` の事後条件の表の表記は問題がある | 完了 |
 | [2213][lwg2213] | `regex_replace` の戻り値は引数のコピーではない | 完了 |
@@ -229,6 +229,7 @@
 [lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
+[lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275

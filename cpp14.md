@@ -168,7 +168,7 @@
 | 2272 | quoted should use char_traits::eq for character comparison | |
 | 2278 | User-defined literals for Standard Library types | |
 | [2280][lwg2280] | 組み込み配列版の`begin()`と`end()`は`constexpr`と`noexcept`を付けるべき | 完了 |
-| 2285 | make_reverse_iterator | |
+| [2285][lwg2285] | `make_reverse_iterator()`関数を追加 | 完了 |
 | 2299 | Effects of inaccessible key_compare::is_transparent type are not clear | |
 | 1450 | Contradiction in regex_constants | |
 | 2003 | String exception inconsistency in erase. | |
@@ -234,6 +234,7 @@
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
+[lwg2285]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2285
 [lwg2291]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2291
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301
 [lwg2315]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2315

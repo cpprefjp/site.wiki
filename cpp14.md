@@ -76,7 +76,7 @@
 | [2064][lwg2064] | `basic_string`の`noexcept`仕様に問題あり | 完了 |
 | 2065 | Minimal allocator interface | |
 | 2067 | packaged_task should have deleted copy c'tor with const parameter | |
-| 2069 | Inconsistent exception spec for basic_string move constructor | |
+| [2069][lwg2069] | `basic_string`のムーブコンストラクタについて、例外の仕様が不整合を起こしている | 完了 |
 | 2096 | Incorrect constraints of future::get in regard to MoveAssignable | |
 | 2102 | Why is std::launch an implementation-defined type? | |
 | 2071 | std::valarray move-assignment | |
@@ -215,6 +215,7 @@
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
+[lwg2069]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2069
 [lwg2075]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2075
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087

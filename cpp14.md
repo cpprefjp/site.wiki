@@ -151,7 +151,7 @@
 | 2097 | packaged_task constructors should be constrained | |
 | 2100 | Timed waiting functions cannot timeout if launch::async policy used | |
 | [2120][lwg2120] | `async()`関数に`async`と`deferred`以外のポリシーが設定されていたら、どういう挙動をすべきか | 完了 |
-| 2159 | atomic_flag initialization | |
+| [2159][lwg2159] | `atomic_flag`の初期化 | 完了 |
 | [2275][lwg2275] | `forward_as_tuple()`が`constexpr`になっていない | 完了 |
 | 2284 | Inconsistency in allocator_traits::max_size | |
 | 2298 | is_nothrow_constructible is always false because of `create<>` | |
@@ -229,6 +229,7 @@
 [lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
 [lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
+[lwg2159]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2159
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205

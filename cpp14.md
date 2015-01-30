@@ -134,7 +134,7 @@
 | 2222 | Inconsistency in description of forward_list::splice_after single-element overload | |
 | 2225 | Unrealistic header inclusion checks required | |
 | 2229 | Standard code conversion facets underspecified | |
-| 2231 | DR 704 removes complexity guarantee for clear() | |
+| [2231][lwg2231] | DR 704で削除された、シーケンスコンテナの`clear()`メンバ関数の計算量保証を再度入れる | 完了 |
 | 2235 | Undefined behavior without proper requirements on basic_string constructors | |
 | 2141 | common_type trait produces reference types | |
 | 2246 | unique_ptr assignment effects w.r.t. deleter | |
@@ -236,6 +236,7 @@
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
+[lwg2231]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2231
 [lwg2285]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2285
 [lwg2291]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2291
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301

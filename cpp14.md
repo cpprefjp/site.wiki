@@ -69,7 +69,7 @@
 | 2039 | Issues with std::reverse and std::copy_if | |
 | 2044 | No definition of "Stable" for copy algorithms | |
 | 2045 | forward_list::merge and forward_list::splice_after with unequal allocators | |
-| 2047 | Incorrect "mixed" move-assignment semantics of unique_ptr | |
+| [2047][lwg2047] | `unique_ptr`のムーブ代入演算子の、効果が間違っている | 完了 |
 | 2050 | Unordered associative containers do not use allocator_traits to define member types | |
 | 2053 | Errors in regex bitmask types | |
 | 2061 | make_move_iterator and arrays | |
@@ -212,6 +212,7 @@
 | [2075][lwg2075] | 進行保証、ロックフリーのプロパティ、仮定のスケジューリング | 対応なし(ロックフリーという言葉の定義を追加) |
 | [2288][lwg2288] | shared mutexの要件に不整合 | 完了 |
 
+[lwg2047]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2047
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064

@@ -79,7 +79,7 @@
 | [2069][lwg2069] | `basic_string`のムーブコンストラクタについて、例外の仕様が不整合を起こしている | 完了 |
 | 2096 | Incorrect constraints of future::get in regard to MoveAssignable | |
 | 2102 | Why is std::launch an implementation-defined type? | |
-| 2071 | std::valarray move-assignment | |
+| [2071][lwg2071] | `std::valarray`のムーブ代入について、計算量が定数時間と記載していたが、線形時間の間違い | 完了 |
 | 2074 | Off by one error in std::reverse_copy | |
 | 2081 | Allocator requirements should include CopyConstructible 2083 const-qualification on weak_ptr::owner_before | |
 | [2083][lwg2083] | `weak_ptr::owner_before()`の`const`修飾 | 対応しない(ぎりぎりC++11から) |
@@ -217,6 +217,7 @@
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
 [lwg2069]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2069
+[lwg2071]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2071
 [lwg2075]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2075
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087

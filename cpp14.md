@@ -1,5 +1,7 @@
 #C++14の対応状況
 
+本Webサイトが提供する、ライブラリリファレンスの、C++14への対応状況です。
+
 以下のページを参考に、対応状況の表を作りました。
 
 - [libc++ C++1Y Status](http://libcxx.llvm.org/cxx1y_status.html)

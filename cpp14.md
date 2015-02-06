@@ -87,7 +87,7 @@
 | [2083][lwg2083] | `weak_ptr::owner_before()`の`const`修飾 | 対応しない(ぎりぎりC++11から) |
 | 2086 | Overly generic type support for math functions | |
 | 2099 | Unnecessary constraints of va_start() usage | |
-| [2103](lwg2103) | `propagate_on_container_move_assignment`をデフォルトで`true`に | 完了 |
+| [2103][lwg2103] | `propagate_on_container_move_assignment`をデフォルトで`true`に | 完了 |
 | 2105 | Inconsistent requirements on const_iterator's value_type | |
 | 2110 | remove can't swap but note says it might | |
 | 2123 | merge() allocator requirements for lists versus forward lists | |

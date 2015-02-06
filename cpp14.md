@@ -102,7 +102,7 @@
 | [2093][lwg2093] | wait系関数の「例外」節を見直し | 完了 |
 | 2094 | duration conversion overflow shouldn't participate in overload resolution | |
 | 2122 | merge() stability for lists versus forward lists | |
-| [2128][lwg2128] | イテレータを取得する非メンバ関数として、`cbegin`/`cend`、`rbegin`/`rend`、`crbegin`/`crend`を追加 | cbeginとcendは完了 |
+| [2128][lwg2128] | イテレータを取得する非メンバ関数として、`cbegin`/`cend`、`rbegin`/`rend`、`crbegin`/`crend`を追加 |  完了 |
 | 2145 | error_category default constructor | |
 | 2147 | Unclear hint type in Allocator's allocate function | |
 | [2148](lwg2148) | `std::hash`で`enum`を直接サポートするべき | 完了 |

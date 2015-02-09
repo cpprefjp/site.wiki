@@ -25,7 +25,7 @@
 | 3671 | Making non-modifying sequence operations more robust | |
 | [N3656][n3656] | `make_unique`                                        | 完了 |
 | 3654 | Quoted Strings                                       | |
-| 3642 | User-defined literals                                | |
+| [N3642][n3642] | `basic_string`と`duration`のリテラル               | basic_stringは完了 |
 | [N3655][n3655] | Type Traitsのエイリアステンプレート版を追加 (part 4以外)        | 完了 |
 | 3657 | Adding heterogeneous comparison lookup to associative containers | functional側は完了 |
 | [N3669][n3669] | `constexpr`メンバ関数に`const`修飾を付けられるようになったので、標準ライブラリに適用 | 完了 |
@@ -45,6 +45,7 @@
 [n3471]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3471.html
 [n3302]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2011/n3302.html
 [n3545]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3545.pdf
+[n3642]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3642.pdf
 [n3655]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3655.pdf
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
 [n3659]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3659.html

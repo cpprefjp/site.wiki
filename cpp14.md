@@ -61,7 +61,7 @@
 
 ##小さな変更
 
-| [LWG DR](www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html) | 説明                                 | 対応状況(空 or 完了 or 対応しない) |
+| [LWG DR](http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html) | 説明                                 | 対応状況(空 or 完了 or 対応しない) |
 |------|--------------------------------------|----------------------|
 | 1214 | Insufficient/inconsistent key immutability requirements for associative containers | |
 | 2009 | Reporting out-of-bound values on numeric string conversions | |

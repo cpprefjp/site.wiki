@@ -18,7 +18,7 @@
 | [N3471][n3471] | ユーティリティの`constexpr`対応(ムーブ関係、`pair`、`tuple`、`initializer_list`が対象) | 完了 |
 | [N3302][n3302] | `complex`の`constexpr`対応               | 完了 |
 | [N3545][n3545] | `integral_constant`を改善し、関数呼び出し演算子を追加      | 完了 |
-| 3644 | Null Forward Iterators                               | |
+| [N3644][n3644] | Null Forward Iterators                               | 対応しない<br/> 現状、イテレータの要件を書く場所がない |
 | [N3668][n3668] | `std::exchange()`                                    | 完了 |
 | 3658 | Compile-time integer sequences                       | |
 | 3670 | Addressing Tuples by Type                            | |
@@ -46,6 +46,7 @@
 [n3302]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2011/n3302.html
 [n3545]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3545.pdf
 [n3642]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3642.pdf
+[n3644]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3644.pdf
 [n3655]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3655.pdf
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
 [n3659]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3659.html

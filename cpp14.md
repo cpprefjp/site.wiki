@@ -78,7 +78,7 @@
 | 2053 | Errors in regex bitmask types | |
 | 2061 | make_move_iterator and arrays | |
 | [2064][lwg2064] | `basic_string`の`noexcept`仕様に問題あり | 完了 |
-| 2065 | Minimal allocator interface | |
+| [2065][lwg2065] | アロケータインタフェースの最小要件 | 対応しない<br/>現状、アロケータの要件を書く場所がない |
 | [2067][lwg2067] | `packaged_task`と`basic_ostream`のコピー不可指定が間違っている | `packaged_task`は完了 |
 | [2069][lwg2069] | `basic_string`のムーブコンストラクタについて、例外の仕様が不整合を起こしている | 完了 |
 | 2096 | Incorrect constraints of future::get in regard to MoveAssignable | |
@@ -220,6 +220,7 @@
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
+[lwg2065]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2065
 [lwg2067]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2067
 [lwg2069]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2069
 [lwg2071]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2071

@@ -76,7 +76,7 @@
 | [2047][lwg2047] | `unique_ptr`のムーブ代入演算子の、効果が間違っている | 完了 |
 | 2050 | Unordered associative containers do not use allocator_traits to define member types | |
 | 2053 | Errors in regex bitmask types | |
-| 2061 | make_move_iterator and arrays | |
+| [2061][lwg2061] | `make_move_iterator()`関数に配列を渡すと、ポインタに推論されない問題 | 完了 |
 | [2064][lwg2064] | `basic_string`の`noexcept`仕様に問題あり | 完了 |
 | [2065][lwg2065] | アロケータインタフェースの最小要件 | 対応しない<br/>現状、アロケータの要件を書く場所がない |
 | [2067][lwg2067] | `packaged_task`と`basic_ostream`のコピー不可指定が間違っている | `packaged_task`は完了 |
@@ -219,6 +219,7 @@
 [lwg2047]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2047
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
+[lwg2061]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2061
 [lwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2064
 [lwg2065]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2065
 [lwg2067]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2067

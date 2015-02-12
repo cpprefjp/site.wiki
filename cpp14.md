@@ -69,7 +69,7 @@
 | 2015 | Incorrect pre-conditions for some type traits | |
 | 2021 | Further incorrect usages of result_of | |
 | 2028 | messages_base::catalog overspecified | |
-| 2033 | Preconditions of reserve, shrink_to_fit, and resize functions | |
+| [2033][lwg2033] | `reserve()`、`shrink_to_fit()`、`resize()`メンバ関数の事前条件 | `deque`は完了。残りは`vector`。 |
 | 2039 | Issues with std::reverse and std::copy_if | |
 | 2044 | No definition of "Stable" for copy algorithms | |
 | 2045 | forward_list::merge and forward_list::splice_after with unequal allocators | |
@@ -217,6 +217,7 @@
 | [2288][lwg2288] | shared mutexの要件に不整合 | 完了 |
 
 [lwg2009]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2009
+[lwg2033]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2033
 [lwg2047]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2047
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058

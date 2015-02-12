@@ -64,7 +64,7 @@
 | [LWG DR](http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html) | 説明                                 | 対応状況(空 or 完了 or 対応しない) |
 |------|--------------------------------------|----------------------|
 | 1214 | Insufficient/inconsistent key immutability requirements for associative containers | |
-| 2009 | Reporting out-of-bound values on numeric string conversions | |
+| [2009][lwg2009] | 数値-文字列間の変換での、範囲外の値が発生したエラー報告に、`ERANGE`を考慮する | 完了 |
 | 2010 | is_* traits for binding operations can't be meaningfully specialized | |
 | 2015 | Incorrect pre-conditions for some type traits | |
 | 2021 | Further incorrect usages of result_of | |
@@ -216,6 +216,7 @@
 | [2075][lwg2075] | 進行保証、ロックフリーのプロパティ、仮定のスケジューリング | 対応なし(ロックフリーという言葉の定義を追加) |
 | [2288][lwg2288] | shared mutexの要件に不整合 | 完了 |
 
+[lwg2009]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2009
 [lwg2047]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2047
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058

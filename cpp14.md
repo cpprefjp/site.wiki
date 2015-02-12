@@ -117,7 +117,7 @@
 | 2098 | promise throws clauses | |
 | 2109 | Incorrect requirements for hash specializations | |
 | 2130 | missing ordering constraints for fences | |
-| 2138 | atomic_flag::clear ordering constraints | |
+| [2138][lwg2138] | `atomic_flag::clear`の制限として、`consume`メモリオーダーを受け付けないようにする | 完了 |
 | 2140 | notify_all_at_thread_exit synchronization | |
 | [2144][lwg2144] | `type_index`の仕様に`noexcept`が抜けている | 完了 |
 | 2174 | wstring_convert::converted() should be noexcept | |
@@ -235,6 +235,7 @@
 [lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112
 [lwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2120
 [lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
+[lwg2138]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2138
 [lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2159]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2159

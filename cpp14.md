@@ -69,7 +69,7 @@
 | 2015 | Incorrect pre-conditions for some type traits | |
 | 2021 | Further incorrect usages of result_of | |
 | 2028 | messages_base::catalog overspecified | |
-| [2033][lwg2033] | `reserve()`、`shrink_to_fit()`、`resize()`メンバ関数の事前条件 | `deque`は完了。残りは`vector`。 |
+| [2033][lwg2033] | `reserve()`、`shrink_to_fit()`、`resize()`メンバ関数の事前条件 | 完了 |
 | 2039 | Issues with std::reverse and std::copy_if | |
 | 2044 | No definition of "Stable" for copy algorithms | |
 | 2045 | forward_list::merge and forward_list::splice_after with unequal allocators | |

@@ -81,7 +81,7 @@
 | [2065][lwg2065] | アロケータインタフェースの最小要件 | 対応しない<br/>現状、アロケータの要件を書く場所がない |
 | [2067][lwg2067] | `packaged_task`と`basic_ostream`のコピー不可指定が間違っている | `packaged_task`は完了 |
 | [2069][lwg2069] | `basic_string`のムーブコンストラクタについて、例外の仕様が不整合を起こしている | 完了 |
-| 2096 | Incorrect constraints of future::get in regard to MoveAssignable | |
+| [2096][lwg2096] | `future::get`の制約が不正 | 完了 |
 | 2102 | Why is std::launch an implementation-defined type? | |
 | [2071][lwg2071] | `std::valarray`のムーブ代入について、計算量が定数時間と記載していたが、線形時間の間違い | 完了 |
 | 2074 | Off by one error in std::reverse_copy | |
@@ -232,6 +232,7 @@
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087
 [lwg2091]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2091
 [lwg2093]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2093
+[lwg2096]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2096
 [lwg2103]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2103
 [lwg2104]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2104
 [lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112

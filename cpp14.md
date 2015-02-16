@@ -85,7 +85,7 @@
 | [2102][lwg2102] | `std::launch`が「実装定義のビットマスク型」という仕様になっているが、実装定義である必要はない | 完了 |
 | [2071][lwg2071] | `std::valarray`のムーブ代入について、計算量が定数時間と記載していたが、線形時間の間違い | 完了 |
 | [2074][lwg2074] | `std::reverse_copy`の効果が間違っている | 完了 |
-| 2081 | Allocator requirements should include CopyConstructible 2083 const-qualification on weak_ptr::owner_before | |
+| [2081][lwg2081] | `Allocator`要件は、`CopyConstructible`要件をincludeすべき | 対応しない<br/>現状、現状、アロケータの要件を書く場所がない |
 | [2083][lwg2083] | `weak_ptr::owner_before()`の`const`修飾 | 対応しない(ぎりぎりC++11から) |
 | 2086 | Overly generic type support for math functions | |
 | 2099 | Unnecessary constraints of va_start() usage | |
@@ -229,6 +229,7 @@
 [lwg2071]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2071
 [lwg2074]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2074
 [lwg2075]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2075
+[lwg2081]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2081
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087
 [lwg2091]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2091

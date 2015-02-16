@@ -124,7 +124,7 @@
 | 2175 | string_convert and wbuffer_convert validity | |
 | 2176 | Special members for wstring_convert and wbuffer_convert | |
 | 2177 | Requirements on Copy/MoveInsertable | |
-| 2185 | Missing throws clause for future/shared_future::wait_for/wait_until | |
+| [2185][lwg2185] | `future`と`shared_future`の`wait_for`/`wait_until`に、例外仕様が漏れている | 完了 |
 | 2187 | vector<bool> is missing emplace and emplace_back member functions | |
 | 2190 | ordering of condition variable operations, reflects Posix discussion | |
 | 2196 | Specification of is_*[copy/move]_[constructible/assignable] unclear for non-referencable types | |
@@ -250,6 +250,7 @@
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2159]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2159
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
+[lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213

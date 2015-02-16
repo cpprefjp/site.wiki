@@ -105,7 +105,7 @@
 | 2094 | duration conversion overflow shouldn't participate in overload resolution | |
 | 2122 | merge() stability for lists versus forward lists | |
 | [2128][lwg2128] | イテレータを取得する非メンバ関数として、`cbegin`/`cend`、`rbegin`/`rend`、`crbegin`/`crend`を追加 |  完了 |
-| 2145 | error_category default constructor | |
+| [2145][lwg2145] | `error_category`クラスのデフォルトコンストラクタが定義されていない | 完了 |
 | 2147 | Unclear hint type in Allocator's allocate function | |
 | [2148](lwg2148) | `std::hash`で`enum`を直接サポートするべき | 完了 |
 | 2149 | Concerns about 20.8/5 | |
@@ -245,6 +245,7 @@
 [lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
 [lwg2138]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2138
 [lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144
+[lwg2145]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2145
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2159]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2159
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162

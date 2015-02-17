@@ -131,7 +131,7 @@
 | 2197 | Specification of is_[un]signed unclear for non-arithmetic types | |
 | 2200 | Data race avoidance for all containers, not only for sequences | |
 | 2203 | scoped_allocator_adaptor uses wrong argument types for piecewise construction | |
-| 2207 | basic_string::at should not have a Requires clause | |
+| [2207][lwg2207] | `basic_string::at`には要件節が必要ない | 完了 |
 | 2209 | assign() overspecified for sequence containers | |
 | 2210 | Missing allocator-extended constructor for allocator-aware containers | |
 | 2211 | Replace ambiguous use of "Allocator" in container requirements | |
@@ -253,6 +253,7 @@
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205
+[lwg2207]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2207
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280

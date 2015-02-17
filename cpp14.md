@@ -110,7 +110,7 @@
 | [2148](lwg2148) | `std::hash`で`enum`を直接サポートするべき | 完了 |
 | 2149 | Concerns about 20.8/5 | |
 | [2162][lwg2162] | `allocator_traits::max_size()`に`noexcept`が付いていない | 完了 |
-| 2163 | nth_element requires inconsistent post-conditions | |
+| [2163][lwg2163] | `nth_element`の事後状態に、`operator>`ではなく`operator<`を使用する | 完了 |
 | 2169 | Missing reset() requirements in unique_ptr specialization | |
 | 2172 | Does atomic_compare_exchange_* accept v == nullptr arguments? | |
 | 2080 | Specify when once_flag becomes invalid | |
@@ -251,6 +251,7 @@
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2159]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2159
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
+[lwg2163]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2163
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205

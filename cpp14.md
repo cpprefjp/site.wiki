@@ -170,7 +170,7 @@
 | 2268 | Setting a default argument in the declaration of a member function assign of std::basic_string | |
 | 2271 | regex_traits::lookup_classname specification unclear | |
 | 2272 | quoted should use char_traits::eq for character comparison | |
-| 2278 | User-defined literals for Standard Library types | |
+| [2278][lwg2278] | `duration`のリテラルを、`std::chrono`名前空間でも使用できるようにする | 完了 |
 | [2280][lwg2280] | 組み込み配列版の`begin()`と`end()`は`constexpr`と`noexcept`を付けるべき | 完了 |
 | [2285][lwg2285] | `make_reverse_iterator()`関数を追加 | 完了 |
 | 2299 | Effects of inaccessible key_compare::is_transparent type are not clear | |
@@ -258,6 +258,7 @@
 [lwg2207]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2207
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
+[lwg2278]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2278
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
 [lwg2231]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2231
 [lwg2285]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2285

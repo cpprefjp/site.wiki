@@ -114,7 +114,7 @@
 | 2169 | Missing reset() requirements in unique_ptr specialization | |
 | 2172 | Does atomic_compare_exchange_* accept v == nullptr arguments? | |
 | 2080 | Specify when once_flag becomes invalid | |
-| 2098 | promise throws clauses | |
+| [2098][lwg2098] | `promise::set_value()`、`set_value_at_thread_exit()`の例外節を見直し | 完了 |
 | 2109 | Incorrect requirements for hash specializations | |
 | 2130 | missing ordering constraints for fences | |
 | [2138][lwg2138] | `atomic_flag::clear`の制限として、`consume`メモリオーダーを受け付けないようにする | 完了 |
@@ -235,6 +235,7 @@
 [lwg2091]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2091
 [lwg2093]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2093
 [lwg2096]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2096
+[lwg2098]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2098
 [lwg2099]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2099
 [lwg2102]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2102
 [lwg2103]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2103

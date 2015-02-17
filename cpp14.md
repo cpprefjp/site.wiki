@@ -102,7 +102,7 @@
 | [2091][lwg2091] | `m.try_lock_for()`の要件に、効果が書いていた | 完了 |
 | 2092 | Vague Wording for condition_variable_any | |
 | [2093][lwg2093] | wait系関数の「例外」節を見直し | 完了 |
-| 2094 | duration conversion overflow shouldn't participate in overload resolution | |
+| [2094][lwg2094] | `duration`の変換コンストラクタのオーバーロード解決条件に、オーバーフローしないことを追加 | 完了 |
 | 2122 | merge() stability for lists versus forward lists | |
 | [2128][lwg2128] | イテレータを取得する非メンバ関数として、`cbegin`/`cend`、`rbegin`/`rend`、`crbegin`/`crend`を追加 |  完了 |
 | [2145][lwg2145] | `error_category`クラスのデフォルトコンストラクタが定義されていない | 完了 |
@@ -234,6 +234,7 @@
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087
 [lwg2091]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2091
 [lwg2093]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2093
+[lwg2094]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2094
 [lwg2096]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2096
 [lwg2098]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2098
 [lwg2099]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2099

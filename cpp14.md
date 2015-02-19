@@ -153,7 +153,7 @@
 | 2018 | regex_traits::isctype Returns clause is wrong | |
 | [2078][lwg2078] | `async()`の例外節が不完全 | 対応しない<br/>意味はとくに変わっていない |
 | [2097][lwg2097] | `thread`と`packaged_task`の関数テンプレート版コンストラクタに制約を設けるべき | 完了 |
-| 2100 | Timed waiting functions cannot timeout if launch::async policy used | |
+| [2100][lwg2100] | Timed waiting functions cannot timeout if launch::async policy used | 対応しない<br/>現状、同期節を取り扱っていない |
 | [2120][lwg2120] | `async()`関数に`async`と`deferred`以外のポリシーが設定されていたら、どういう挙動をすべきか | 完了 |
 | [2159][lwg2159] | `atomic_flag`の初期化 | 完了 |
 | [2275][lwg2275] | `forward_as_tuple()`が`constexpr`になっていない | 完了 |

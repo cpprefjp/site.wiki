@@ -147,7 +147,7 @@
 | [2087](lwg2087) | `iostream_category()`と`noexcept` | 完了 |
 | 2143 | ios_base::xalloc should be thread-safe | |
 | 2150 | Unclear specification of find_end | |
-| 2180 | Exceptions from std::seed_seq operations | |
+| [2180][lwg2180] | `std::seed_seq`オブジェクトの操作から投げられる例外 | 完了 |
 | 2194 | Impossible container requirements for adaptor types | |
 | 2013 | Do library implementers have the freedom to add constexpr? | |
 | 2018 | regex_traits::isctype Returns clause is wrong | |
@@ -256,6 +256,7 @@
 [lwg2159]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2159
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2163]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2163
+[lwg2180]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2180
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205

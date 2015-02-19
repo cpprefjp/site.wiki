@@ -152,7 +152,7 @@
 | 2013 | Do library implementers have the freedom to add constexpr? | |
 | 2018 | regex_traits::isctype Returns clause is wrong | |
 | [2078][lwg2078] | `async()`の例外節が不完全 | 対応しない<br/>意味はとくに変わっていない |
-| 2097 | packaged_task constructors should be constrained | |
+| [2097][lwg2097] | `thread`と`packaged_task`の関数テンプレート版コンストラクタに制約を設けるべき | 完了 |
 | 2100 | Timed waiting functions cannot timeout if launch::async policy used | |
 | [2120][lwg2120] | `async()`関数に`async`と`deferred`以外のポリシーが設定されていたら、どういう挙動をすべきか | 完了 |
 | [2159][lwg2159] | `atomic_flag`の初期化 | 完了 |
@@ -237,6 +237,7 @@
 [lwg2093]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2093
 [lwg2094]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2094
 [lwg2096]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2096
+[lwg2097]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2097
 [lwg2098]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2098
 [lwg2099]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2099
 [lwg2102]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2102

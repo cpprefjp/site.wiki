@@ -157,7 +157,7 @@
 | [2120][lwg2120] | `async()`関数に`async`と`deferred`以外のポリシーが設定されていたら、どういう挙動をすべきか | 完了 |
 | [2159][lwg2159] | `atomic_flag`の初期化 | 完了 |
 | [2275][lwg2275] | `forward_as_tuple()`が`constexpr`になっていない | 完了 |
-| 2284 | Inconsistency in allocator_traits::max_size | |
+| [2284][lwg2284] | `allocator_traits::max_size`のパラメータに`const`が付いていない | 完了 |
 | 2298 | is_nothrow_constructible is always false because of `create<>` | |
 | 2300 | Redundant sections for map and multimap members should be removed | |
 | | NB comment: GB9	Remove gets from C++14 | |
@@ -269,6 +269,7 @@
 [lwg2278]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2278
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
 [lwg2231]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2231
+[lwg2284]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2284
 [lwg2285]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2285
 [lwg2291]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2291
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301

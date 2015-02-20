@@ -112,7 +112,7 @@
 | [2162][lwg2162] | `allocator_traits::max_size()`に`noexcept`が付いていない | 完了 |
 | [2163][lwg2163] | `nth_element`の事後状態に、`operator>`ではなく`operator<`を使用する | 完了 |
 | [2169][lwg2169] | `unique_ptr::reset()`の`nullptr_t`バージョンに、効果が記載されていない | 完了 |
-| 2172 | Does atomic_compare_exchange_* accept v == nullptr arguments? | |
+| [2172][lwg2172] | `shared_ptr`の`atomic_compare_exchange_*`関数に、ヌルポインタを受け付けない要件が漏れている | 完了 |
 | 2080 | Specify when once_flag becomes invalid | |
 | [2098][lwg2098] | `promise::set_value()`、`set_value_at_thread_exit()`の例外節を見直し | 完了 |
 | 2109 | Incorrect requirements for hash specializations | |
@@ -258,6 +258,7 @@
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2163]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2163
 [lwg2169]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2169
+[lwg2172]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2172
 [lwg2180]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2180
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188

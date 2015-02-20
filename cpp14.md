@@ -128,7 +128,7 @@
 | 2187 | vector<bool> is missing emplace and emplace_back member functions | |
 | 2190 | ordering of condition variable operations, reflects Posix discussion | |
 | 2196 | Specification of is_*[copy/move]_[constructible/assignable] unclear for non-referencable types | |
-| 2197 | Specification of is_[un]signed unclear for non-arithmetic types | |
+| [2197][lwg2197] | `is_[un]signed`の算術型以外が渡された場合の仕様が明確でない | 完了 |
 | 2200 | Data race avoidance for all containers, not only for sequences | |
 | 2203 | scoped_allocator_adaptor uses wrong argument types for piecewise construction | |
 | [2207][lwg2207] | `basic_string::at`には要件節が必要ない | 完了 |
@@ -263,6 +263,7 @@
 [lwg2180]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2180
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
+[lwg2197]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2197
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205
 [lwg2207]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2207
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213

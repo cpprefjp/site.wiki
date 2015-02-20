@@ -188,7 +188,7 @@
 | 2293 | Wrong facet used by num_put::do_put | |
 | [2301][lwg2301] | `std::tie()`が`constexpr`になっていない | 完了 |
 | [2304][lwg2304] | 非順序連想コンテナの`count()`メンバ関数について、計算量が間違っている | 完了 |
-| 2306 | match_results::reference should be value_type&, not const value_type& | |
+| [2306][lwg2306] | `match_results::reference`が`const value_type&`になっているが、`value_type&`が正しい | 完了 |
 | [2308][lwg2308] | コンテナのデストラクタの要件を、動的メモリ確保しない`std::array`を考慮したものにする | 対応しない |
 | 2313 | tuple_size should always derive from integral_constant | |
 | 2314 | apply() should return decltype(auto) and use decay_t before tuple_size | |
@@ -280,6 +280,7 @@
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
 [lwg2288]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2288
 [lwg2304]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2304
+[lwg2306]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2306
 [lwg2308]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2308
 [lwg2324]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2324
 [lwg2329]: http://cplusplus.github.io/LWG/lwg-defects.html#2329

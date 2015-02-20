@@ -140,7 +140,7 @@
 | 2229 | Standard code conversion facets underspecified | |
 | [2231][lwg2231] | DR 704で削除された、シーケンスコンテナの`clear()`メンバ関数の計算量保証を再度入れる | 完了 |
 | 2235 | Undefined behavior without proper requirements on basic_string constructors | |
-| 2141 | common_type trait produces reference types | |
+| [2141][lwg2141] | `common_type`は参照型を返すべきではない | 完了 |
 | 2246 | unique_ptr assignment effects w.r.t. deleter | |
 | 2247 | Type traits and std::nullptr_t | |
 | 2085 | Wrong description of effect 1 of basic_istream::ignore | |
@@ -250,6 +250,7 @@
 [lwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2120
 [lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
 [lwg2138]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2138
+[lwg2141]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2141
 [lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144
 [lwg2145]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2145
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148

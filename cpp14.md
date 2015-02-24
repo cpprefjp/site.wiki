@@ -195,7 +195,7 @@
 | [2315][lwg2315] | `weak_ptr`をムーブ可能にすべき   | 完了 |
 | [2316][lwg2316] | `weak_ptr::lock()`をアトミックに | 完了 |
 | 2317 | The type property queries should be UnaryTypeTraits returning size_t | |
-| 2320 | select_on_container_copy_construction() takes allocators, not containers | |
+| [2320][lwg2320] | `select_on_container_copy_construction()`によって返されるアロケータオブジェクトを、コンテナのコピーコンストラクタの第1パラメータに使用する、と書かれていたが、アロケータのパラメータ位置は任意なので間違い | 対応しない |
 | 2322 | Associative(initializer_list, stuff) constructors are underspecified | |
 | 2323 | vector::resize(n, t)'s specification should be simplified | |
 | [2324][lwg2324] | 挿入イテレータのコンストラクタは、ポインタ取得に`addressof()`関数を使用すべき | 完了 |

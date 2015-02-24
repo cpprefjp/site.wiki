@@ -107,8 +107,8 @@
 | [2128][lwg2128] | イテレータを取得する非メンバ関数として、`cbegin`/`cend`、`rbegin`/`rend`、`crbegin`/`crend`を追加 |  完了 |
 | [2145][lwg2145] | `error_category`クラスのデフォルトコンストラクタが定義されていない | 完了 |
 | 2147 | Unclear hint type in Allocator's allocate function | |
-| [2148](lwg2148) | `std::hash`で`enum`を直接サポートするべき | 完了 |
-| 2149 | Concerns about 20.8/5 | |
+| [2148][lwg2148] | `std::hash`で`enum`を直接サポートするべき | 完了 |
+| [2149][lwg2149] | 関数オブジェクトに、`argument_type`と`result_type`を要求していたが、持っていないものも多いため、要件から外した | 対応しない |
 | [2162][lwg2162] | `allocator_traits::max_size()`に`noexcept`が付いていない | 完了 |
 | [2163][lwg2163] | `nth_element`の事後状態に、`operator>`ではなく`operator<`を使用する | 完了 |
 | [2169][lwg2169] | `unique_ptr::reset()`の`nullptr_t`バージョンに、効果が記載されていない | 完了 |
@@ -256,6 +256,7 @@
 [lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144
 [lwg2145]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2145
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
+[lwg2149]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2149
 [lwg2159]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2159
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2163]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2163

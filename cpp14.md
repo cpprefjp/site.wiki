@@ -96,7 +96,7 @@
 | 2005 | unordered_map::insert(T&&) protection should apply to map too | |
 | 2011 | Unexpected output required of strings | |
 | 2048 | Unnecessary mem_fn overloads | |
-| 2049 | is_destructible is underspecified | |
+| [2049][lwg2049] | `is_destructible`の仕様が不十分 | 完了 |
 | [2056][lwg2056] | `future_errc`の列挙値が0から始まってしまっている | 完了 |
 | [2058][lwg2058] | `valarray`のイテレータが無効になる条件 | 完了 |
 | [2091][lwg2091] | `m.try_lock_for()`の要件に、効果が書いていた | 完了 |
@@ -219,6 +219,7 @@
 [lwg2009]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2009
 [lwg2033]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2033
 [lwg2047]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2047
+[lwg2049]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2049
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
 [lwg2061]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2061

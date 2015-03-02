@@ -100,7 +100,7 @@
 | [2056][lwg2056] | `future_errc`の列挙値が0から始まってしまっている | 完了 |
 | [2058][lwg2058] | `valarray`のイテレータが無効になる条件 | 完了 |
 | [2091][lwg2091] | `m.try_lock_for()`の要件に、効果が書いていた | 完了 |
-| 2092 | Vague Wording for condition_variable_any | |
+| [2092][lwg2092] | `condition_variable_any`のエラー文言があいまい | 完了 |
 | [2093][lwg2093] | wait系関数の「例外」節を見直し | 完了 |
 | [2094][lwg2094] | `duration`の変換コンストラクタのオーバーロード解決条件に、オーバーフローしないことを追加 | 完了 |
 | 2122 | merge() stability for lists versus forward lists | |
@@ -238,6 +238,7 @@
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087
 [lwg2091]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2091
+[lwg2092]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2092
 [lwg2093]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2093
 [lwg2094]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2094
 [lwg2096]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2096

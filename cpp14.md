@@ -32,7 +32,7 @@
 | [N3659][n3659] | 共有ロック機能として、`<shared_mutex>`ヘッダを追加                | 完了 |
 | [N3779][n3779] | `std::complex`のユーザー定義リテラル                             | 完了 |
 | [N3789][n3789] | `<functional>`ライブラリに`constexpr`を追加                      | 完了 |
-| 3778 | Sized deallocation                                                 | |
+| [N3778][n3778] | サイズ付きのデアロケート                                          | 完了 |
 | [N3924][n3924] | `rand()`の非推奨化                                       | 完了 |
 | [N3887][n3887] | `tuple_element`のエイリアステンプレート対応                  | 完了 |
 | [N3891][n3891] | `shared_mutex`クラスを`shared_timed_mutex`に改名   | 完了 |
@@ -52,6 +52,7 @@
 [n3659]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3659.html
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html
 [n3669]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3669.pdf
+[n3778]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3778.html
 [n3779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3779.pdf
 [n3789]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3789.htm
 [n3887]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3887.pdf

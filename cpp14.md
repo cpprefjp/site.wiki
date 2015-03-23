@@ -162,8 +162,8 @@
 | 2298 | is_nothrow_constructible is always false because of `create<>` | |
 | 2300 | Redundant sections for map and multimap members should be removed | |
 | | NB comment: GB9	Remove gets from C++14 | |
-| 2135 | Unclear requirement for exceptions thrown in condition_variable::wait() | |
-| [2291](lwg2291) | `std::hash`が衝突DoS攻撃に対して脆弱である | 完了 |
+| [2135][lwg2135] | `condition_variable::wait()`の例外送出する仕様が明確でない | 完了 |
+| [2291][lwg2291] | `std::hash`が衝突DoS攻撃に対して脆弱である | 完了 |
 | 2142 | packaged_task::operator() synchronization too broad? | |
 | 2240 | Probable misuse of term "function scope" in [thread.condition] | |
 | 2252 | Strong guarantee on vector::push_back() still broken with C++11? | |
@@ -255,6 +255,7 @@
 [lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112
 [lwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2120
 [lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
+[lwg2135]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2135
 [lwg2138]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2138
 [lwg2141]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2141
 [lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144

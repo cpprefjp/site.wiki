@@ -143,7 +143,7 @@
 | 2235 | Undefined behavior without proper requirements on basic_string constructors | |
 | [2141][lwg2141] | `common_type`は参照型を返すべきではない | 完了 |
 | [2246][lwg2246] | `unique_ptr`のデリータを代入する文言が曖昧 | 完了 |
-| 2247 | Type traits and std::nullptr_t | |
+| [2247][lwg2247] | `is_null_pointer`型特性を追加 | 完了 |
 | 2085 | Wrong description of effect 1 of basic_istream::ignore | |
 | [2087](lwg2087) | `iostream_category()`と`noexcept` | 完了 |
 | 2143 | ios_base::xalloc should be thread-safe | |
@@ -276,6 +276,7 @@
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2225]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2225
 [lwg2246]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2246
+[lwg2247]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2247
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2278]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2278
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280

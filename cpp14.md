@@ -192,7 +192,7 @@
 | [2306][lwg2306] | `match_results::reference`が`const value_type&`になっているが、`value_type&`が正しい | 完了 |
 | [2308][lwg2308] | コンテナのデストラクタの要件を、動的メモリ確保しない`std::array`を考慮したものにする | 対応しない |
 | [2313][lwg2313] | `tuple_size`は常に`integral_constant`から派生すべき | 完了 |
-| 2314 | apply() should return decltype(auto) and use decay_t before tuple_size | |
+| [2314][lwg2314] | `apply()`は`decltype(auto)`を返し、`tuple_size`の前に`decay_t`を使うべき | 対応しない<br/>規格書中のサンプルコードの問題 |
 | [2315][lwg2315] | `weak_ptr`をムーブ可能にすべき   | 完了 |
 | [2316][lwg2316] | `weak_ptr::lock()`をアトミックに | 完了 |
 | [2317][lwg2317] | 型のクエリに関する特性クラスは、`size_t`を返す`UnaryTypeTraits`であるべき | 対応しない |

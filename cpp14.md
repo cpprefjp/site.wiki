@@ -104,7 +104,7 @@
 | [2092][lwg2092] | `condition_variable_any`のエラー文言があいまい | 完了 |
 | [2093][lwg2093] | wait系関数の「例外」節を見直し | 完了 |
 | [2094][lwg2094] | `duration`の変換コンストラクタのオーバーロード解決条件に、オーバーフローしないことを追加 | 完了 |
-| 2122 | merge() stability for lists versus forward lists | |
+| [2122][lwg2122] | `list`と`forward_list`における`merge()`の安定性 | 完了<br/>安定の定義については未対応 |
 | [2128][lwg2128] | イテレータを取得する非メンバ関数として、`cbegin`/`cend`、`rbegin`/`rend`、`crbegin`/`crend`を追加 |  完了 |
 | [2145][lwg2145] | `error_category`クラスのデフォルトコンストラクタが定義されていない | 完了 |
 | 2147 | Unclear hint type in Allocator's allocate function | |
@@ -257,6 +257,7 @@
 [lwg2110]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2110
 [lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112
 [lwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2120
+[lwg2122]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2122
 [lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
 [lwg2135]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2135
 [lwg2138]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2138

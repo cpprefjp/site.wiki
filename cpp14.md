@@ -64,7 +64,7 @@
 
 | [LWG DR](http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html) | 説明                                 | 対応状況(空 or 完了 or 対応しない) |
 |------|--------------------------------------|----------------------|
-| 1214 | Insufficient/inconsistent key immutability requirements for associative containers | |
+| [1214][lwg1214] | キーの不変性に関する連想コンテナの要件が不足いている & 一貫していない | 対応しない<br/>文面整理のため、こちらのサイトに影響がない |
 | [2009][lwg2009] | 数値-文字列間の変換での、範囲外の値が発生したエラー報告に、`ERANGE`を考慮する | 完了 |
 | [2010][lwg2010] | `is_bind_expression`と`is_placeholder`が特殊化できないように読める | 完了 |
 | [2015][lwg2015] | いくつかの型特性の要件が間違っている | 完了 |
@@ -217,6 +217,7 @@
 | [2075][lwg2075] | 進行保証、ロックフリーのプロパティ、仮定のスケジューリング | 対応なし(ロックフリーという言葉の定義を追加) |
 | [2288][lwg2288] | shared mutexの要件に不整合 | 完了 |
 
+[lwg1214]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#1214
 [lwg2009]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2009
 [lwg2010]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2010
 [lwg2015]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2015

@@ -71,7 +71,7 @@
 | 2021 | Further incorrect usages of result_of | |
 | 2028 | messages_base::catalog overspecified | |
 | [2033][lwg2033] | `reserve()`、`shrink_to_fit()`、`resize()`メンバ関数の事前条件 | 完了 |
-| 2039 | Issues with std::reverse and std::copy_if | |
+| [2039][lwg2039] | `std::reverse`の効果が間違っている。`std::copy_if`に戻り値の仕様がない。 | 完了 |
 | [2044][lwg2044] | copy関係のアルゴリズムについて、「Stable」の定義がない | 対応しない |
 | 2045 | forward_list::merge and forward_list::splice_after with unequal allocators | |
 | [2047][lwg2047] | `unique_ptr`のムーブ代入演算子の、効果が間違っている | 完了 |
@@ -222,6 +222,7 @@
 [lwg2010]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2010
 [lwg2015]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2015
 [lwg2033]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2033
+[lwg2039]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2039
 [lwg2044]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2044
 [lwg2047]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2047
 [lwg2049]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2049

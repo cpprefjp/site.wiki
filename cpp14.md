@@ -225,6 +225,7 @@
 [lwg2039]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2039
 [lwg2044]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2044
 [lwg2047]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2047
+[lwg2048]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2048
 [lwg2049]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2049
 [lwg2050]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2050
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056

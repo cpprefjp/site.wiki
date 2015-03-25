@@ -96,7 +96,7 @@
 | 2123 | merge() allocator requirements for lists versus forward lists | |
 | 2005 | unordered_map::insert(T&&) protection should apply to map too | |
 | 2011 | Unexpected output required of strings | |
-| 2048 | Unnecessary mem_fn overloads | |
+| [2048][lwg2048] | `mem_fn`の不要なオーバーロードを削除 | 完了 |
 | [2049][lwg2049] | `is_destructible`の仕様が不十分 | 完了 |
 | [2056][lwg2056] | `future_errc`の列挙値が0から始まってしまっている | 完了 |
 | [2058][lwg2058] | `valarray`のイテレータが無効になる条件 | 完了 |

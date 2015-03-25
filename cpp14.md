@@ -116,7 +116,7 @@
 | [2172][lwg2172] | `shared_ptr`の`atomic_compare_exchange_*`関数に、ヌルポインタを受け付けない要件が漏れている | 完了 |
 | [2080][lwg2080] | `once_flag`は無効にならない | 完了 |
 | [2098][lwg2098] | `promise::set_value()`、`set_value_at_thread_exit()`の例外節を見直し | 完了 |
-| 2109 | Incorrect requirements for hash specializations | |
+| [2109][lwg2109] | `hash`特殊化の要件が間違っている | 対応しない<br/>元々、要件については特に書いていなかった |
 | 2130 | missing ordering constraints for fences | |
 | [2138][lwg2138] | `atomic_flag::clear`の制限として、`consume`メモリオーダーを受け付けないようにする | 完了 |
 | 2140 | notify_all_at_thread_exit synchronization | |
@@ -252,6 +252,7 @@
 [lwg2103]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2103
 [lwg2104]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2104
 [lwg2105]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2105
+[lwg2109]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2109
 [lwg2110]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2110
 [lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112
 [lwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2120

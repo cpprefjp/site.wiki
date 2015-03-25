@@ -160,7 +160,7 @@
 | [2275][lwg2275] | `forward_as_tuple()`が`constexpr`になっていない | 完了 |
 | [2284][lwg2284] | `allocator_traits::max_size`のパラメータに`const`が付いていない | 完了 |
 | 2298 | is_nothrow_constructible is always false because of `create<>` | |
-| 2300 | Redundant sections for map and multimap members should be removed | |
+| [2300][lwg2300] | `map`と`multimap`のメンバ関数の節を削減 | 対応しない<br/>規格書の書き方整理 |
 | | NB comment: GB9	Remove gets from C++14 | |
 | [2135][lwg2135] | `condition_variable::wait()`の例外送出する仕様が明確でない | 完了 |
 | [2291][lwg2291] | `std::hash`が衝突DoS攻撃に対して脆弱である | 完了 |
@@ -291,9 +291,10 @@
 [lwg2284]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2284
 [lwg2285]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2285
 [lwg2291]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2291
-[lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2301
+[lwg2300]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2300
+[lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2301
 [lwg2315]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2315
-[lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2316
+[lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2316
 [lwg2288]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2288
 [lwg2304]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2304
 [lwg2306]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2306

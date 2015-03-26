@@ -145,9 +145,9 @@
 | [2246][lwg2246] | `unique_ptr`のデリータを代入する文言が曖昧 | 完了 |
 | [2247][lwg2247] | `is_null_pointer`型特性を追加 | 完了 |
 | 2085 | Wrong description of effect 1 of basic_istream::ignore | |
-| [2087](lwg2087) | `iostream_category()`と`noexcept` | 完了 |
+| [2087][lwg2087] | `iostream_category()`と`noexcept` | 完了 |
 | 2143 | ios_base::xalloc should be thread-safe | |
-| 2150 | Unclear specification of find_end | |
+| [2150][lwg2150] | `find_end`の仕様が明確でない | 対応しない<br/>cpprefjpの解説には影響がなかった |
 | [2180][lwg2180] | `std::seed_seq`オブジェクトの操作から投げられる例外 | 完了 |
 | 2194 | Impossible container requirements for adaptor types | |
 | 2013 | Do library implementers have the freedom to add constexpr? | |
@@ -270,6 +270,7 @@
 [lwg2145]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2145
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148
 [lwg2149]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2149
+[lwg2150]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2150
 [lwg2159]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2159
 [lwg2162]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2162
 [lwg2163]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2163

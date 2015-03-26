@@ -126,7 +126,7 @@
 | 2176 | Special members for wstring_convert and wbuffer_convert | |
 | 2177 | Requirements on Copy/MoveInsertable | |
 | [2185][lwg2185] | `future`と`shared_future`の`wait_for`/`wait_until`に、例外仕様が漏れている | 完了 |
-| 2187 | vector<bool> is missing emplace and emplace_back member functions | |
+| [2187][lwg2187] | `vector<bool>`に`emplace`と`emplace_back`が追加されていない | 完了 |
 | 2190 | ordering of condition variable operations, reflects Posix discussion | |
 | 2196 | Specification of is_*[copy/move]_[constructible/assignable] unclear for non-referencable types | |
 | [2197][lwg2197] | `is_[un]signed`の算術型以外が渡された場合の仕様が明確でない | 完了 |
@@ -278,6 +278,7 @@
 [lwg2172]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2172
 [lwg2180]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2180
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
+[lwg2187]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2187
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
 [lwg2197]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2197
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205

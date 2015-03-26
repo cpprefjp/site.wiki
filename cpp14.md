@@ -178,7 +178,7 @@
 | 1450 | Contradiction in regex_constants | |
 | 2003 | String exception inconsistency in erase. | |
 | [2112][lwg2112] | 派生できないユーザー定義クラスの判定用に、`is_final`を追加 | 完了 |
-| 2132 | std::function ambiguity | |
+| [2132][lwg2132] | `std::function`に、シグニチャが異なる関数オブジェクトが渡された場合の挙動があいまい | 完了 |
 | 2182 | Container::[const_]reference types are misleadingly specified | |
 | [2188][lwg2188] | `reverse_iterator`を、`operator&`のオーバーロードに対応する | 完了 |
 | 2193 | Default constructors for standard library containers are explicit | |
@@ -262,6 +262,7 @@
 [lwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2120
 [lwg2122]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2122
 [lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
+[lwg2132]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2132
 [lwg2135]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2135
 [lwg2138]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2138
 [lwg2141]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2141

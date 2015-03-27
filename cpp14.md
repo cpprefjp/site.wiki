@@ -159,7 +159,7 @@
 | [2159][lwg2159] | `atomic_flag`の初期化 | 完了 |
 | [2275][lwg2275] | `forward_as_tuple()`が`constexpr`になっていない | 完了 |
 | [2284][lwg2284] | `allocator_traits::max_size`のパラメータに`const`が付いていない | 完了 |
-| 2298 | is_nothrow_constructible is always false because of `create<>` | |
+| [2298][lwg2298] | `add_rvalue_reference`のコード例に、`noexcept`を追加<br/>`std::declval()`と同じ定義であるため | 対応しない |
 | [2300][lwg2300] | `map`と`multimap`のメンバ関数の節を削減 | 対応しない<br/>規格書の書き方整理 |
 | | NB comment: GB9	Remove gets from C++14 | |
 | [2135][lwg2135] | `condition_variable::wait()`の例外送出する仕様が明確でない | 完了 |
@@ -296,6 +296,7 @@
 [lwg2284]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2284
 [lwg2285]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2285
 [lwg2291]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2291
+[lwg2298]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2298
 [lwg2300]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2300
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2301
 [lwg2315]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2315

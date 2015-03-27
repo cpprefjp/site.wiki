@@ -149,7 +149,7 @@
 | 2143 | ios_base::xalloc should be thread-safe | |
 | [2150][lwg2150] | `find_end`の仕様が明確でない | 対応しない<br/>cpprefjpの解説には影響がなかった |
 | [2180][lwg2180] | `std::seed_seq`オブジェクトの操作から投げられる例外 | 完了 |
-| 2194 | Impossible container requirements for adaptor types | |
+| [2194][lwg2194] | コンテナアダプタが「シーケンスコンテナの要件を満たす」とあるが、そんなことはないので間違い | 対応しない<br/>cpprefjpに影響なし |
 | 2013 | Do library implementers have the freedom to add constexpr? | |
 | 2018 | regex_traits::isctype Returns clause is wrong | |
 | [2078][lwg2078] | `async()`の例外節が不完全 | 対応しない<br/>意味はとくに変わっていない |
@@ -280,6 +280,7 @@
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2187]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2187
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
+[lwg2194]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2194
 [lwg2197]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2197
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205
 [lwg2207]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2207

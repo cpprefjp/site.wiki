@@ -166,7 +166,7 @@
 | [2291][lwg2291] | `std::hash`が衝突DoS攻撃に対して脆弱である | 完了 |
 | 2142 | packaged_task::operator() synchronization too broad? | |
 | 2240 | Probable misuse of term "function scope" in [thread.condition] | |
-| 2252 | Strong guarantee on vector::push_back() still broken with C++11? | |
+| [2252][lwg2252] | `vector`と`deque`の挿入操作において、例外に対する保証が強すぎる | 完了 |
 | [2257][lwg2257] | コンテナの等値比較を、新たなアルゴリズムを使ってシンプルにする | 完了<br/>非順序連想コンテナは非対応。 |
 | 2268 | Setting a default argument in the declaration of a member function assign of std::basic_string | |
 | 2271 | regex_traits::lookup_classname specification unclear | |
@@ -289,6 +289,7 @@
 [lwg2225]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2225
 [lwg2246]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2246
 [lwg2247]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2247
+[lwg2252]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2252
 [lwg2257]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2257
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2278]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2278

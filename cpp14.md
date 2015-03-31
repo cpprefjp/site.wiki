@@ -88,7 +88,7 @@
 | [2074][lwg2074] | `std::reverse_copy`の効果が間違っている | 完了 |
 | [2081][lwg2081] | `Allocator`要件は、`CopyConstructible`要件をincludeすべき | 対応しない<br/>現状、アロケータの要件を書く場所がない |
 | [2083][lwg2083] | `weak_ptr::owner_before()`の`const`修飾 | 対応しない(ぎりぎりC++11から) |
-| 2086 | Overly generic type support for math functions | |
+| [2086][lwg2086] | Overly generic type support for math functions | 完了<br/>ヘッダページに記載 |
 | [2099][lwg2099] | `va_start()`の用途に、不要な制約がある | 対応しない<br/>C互換ライブラリの対応は任意 |
 | [2103][lwg2103] | `propagate_on_container_move_assignment`をデフォルトで`true`に | 完了 |
 | [2105][lwg2105] | `const_iterator`の`value_type`に、不要な要件。 | 対応しない<br/>現状、イテレータの要件を書く場所がない |
@@ -242,6 +242,7 @@
 [lwg2080]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2080
 [lwg2081]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2081
 [lwg2083]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2083
+[lwg2086]: http://cplusplus.github.io/LWG/lwg-defects.html#2086
 [lwg2087]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2087
 [lwg2091]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2091
 [lwg2092]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2092

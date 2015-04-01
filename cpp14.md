@@ -175,7 +175,7 @@
 | [2280][lwg2280] | 組み込み配列版の`begin()`と`end()`は`constexpr`と`noexcept`を付けるべき | 完了 |
 | [2285][lwg2285] | `make_reverse_iterator()`関数を追加 | 完了 |
 | 2299 | Effects of inaccessible key_compare::is_transparent type are not clear | |
-| 1450 | Contradiction in regex_constants | |
+| [1450][lwg1450] | `regex_constants`の矛盾 | 対応しない<br/>cpprefjpには、とくに影響がなかった |
 | 2003 | String exception inconsistency in erase. | |
 | [2112][lwg2112] | 派生できないユーザー定義クラスの判定用に、`is_final`を追加 | 完了 |
 | [2132][lwg2132] | `std::function`に、シグニチャが異なる関数オブジェクトが渡された場合の挙動があいまい | 完了 |
@@ -218,6 +218,7 @@
 | [2288][lwg2288] | shared mutexの要件に不整合 | 完了 |
 
 [lwg1214]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#1214
+[lwg1450]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#1450
 [lwg2009]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2009
 [lwg2010]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2010
 [lwg2015]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2015

@@ -76,7 +76,7 @@
 | 2045 | forward_list::merge and forward_list::splice_after with unequal allocators | |
 | [2047][lwg2047] | `unique_ptr`のムーブ代入演算子の、効果が間違っている | 完了 |
 | [2050][lwg2050] | 非順序連想コンテナがデータメンバ型の定義に`allocator_traits`を使用していない | 完了 |
-| 2053 | Errors in regex bitmask types | |
+| [2053][lwg2053] | `regex_constants`のビットマスク定数に、不要な`static`が付いている | 完了 |
 | [2061][lwg2061] | `make_move_iterator()`関数に配列を渡すと、ポインタに推論されない問題 | 完了 |
 | [2064][lwg2064] | `basic_string`の`noexcept`仕様に問題あり | 完了 |
 | [2065][lwg2065] | アロケータインタフェースの最小要件 | 対応しない<br/>現状、アロケータの要件を書く場所がない |
@@ -229,6 +229,7 @@
 [lwg2048]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2048
 [lwg2049]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2049
 [lwg2050]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2050
+[lwg2053]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2053
 [lwg2056]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2056
 [lwg2058]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2058
 [lwg2061]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2061

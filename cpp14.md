@@ -201,7 +201,7 @@
 | [2323][lwg2323] | `vector::resize(n, t)`と`deque::resize(n, t)`の仕様を簡易化すべし | 完了 |
 | [2324][lwg2324] | 挿入イテレータのコンストラクタは、ポインタ取得に`addressof()`関数を使用すべき | 完了 |
 | [2329][lwg2329] | `match_results` を伴う `regex_match()`/`regex_search()` は一時`string`オブジェクトを禁止すべし | 完了 |
-| [2330][lwg2330] | `regex("meow", regex::icase)` のような文法指定が無いものは禁止されてるが、許可すべきだ | |
+| [2330][lwg2330] | `regex("meow", regex::icase)` のような文法指定が無いものは禁止されてるが、許可すべきだ | 完了 |
 | [2332][lwg2332] | `regex_iterator`と`regex_token_iterator`は、一時`regex`オブジェクトを禁止すべし | 完了 |
 | 2339 | Wording issue in nth_element | |
 | 2341 | Inconsistency between basic_ostream::seekp(pos) and basic_ostream::seekp(off, dir) | |

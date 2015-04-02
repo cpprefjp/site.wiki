@@ -68,7 +68,7 @@
 | [2009][lwg2009] | 数値-文字列間の変換での、範囲外の値が発生したエラー報告に、`ERANGE`を考慮する | 完了 |
 | [2010][lwg2010] | `is_bind_expression`と`is_placeholder`が特殊化できないように読める | 完了 |
 | [2015][lwg2015] | いくつかの型特性の要件が間違っている | 完了 |
-| 2021 | Further incorrect usages of result_of | |
+| [2021][lwg2021] | `result_of`の使い方が間違っている | 完了<br/>bind側はとくに対応していない |
 | 2028 | messages_base::catalog overspecified | |
 | [2033][lwg2033] | `reserve()`、`shrink_to_fit()`、`resize()`メンバ関数の事前条件 | 完了 |
 | [2039][lwg2039] | `std::reverse`の効果が間違っている。`std::copy_if`に戻り値の仕様がない。 | 完了 |
@@ -222,6 +222,7 @@
 [lwg2009]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2009
 [lwg2010]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2010
 [lwg2015]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2015
+[lwg2021]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2021
 [lwg2033]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2033
 [lwg2039]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2039
 [lwg2044]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2044

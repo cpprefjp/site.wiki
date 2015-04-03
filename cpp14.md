@@ -146,7 +146,7 @@
 | [2247][lwg2247] | `is_null_pointer`型特性を追加 | 完了 |
 | 2085 | Wrong description of effect 1 of basic_istream::ignore | |
 | [2087][lwg2087] | `iostream_category()`と`noexcept` | 完了 |
-| 2143 | ios_base::xalloc should be thread-safe | |
+| [2143][lwg2143] | `ios_base::xalloc`はスレッドセーフにすべき | 完了 |
 | [2150][lwg2150] | `find_end`の仕様が明確でない | 対応しない<br/>cpprefjpの解説には影響がなかった |
 | [2180][lwg2180] | `std::seed_seq`オブジェクトの操作から投げられる例外 | 完了 |
 | [2194][lwg2194] | コンテナアダプタが「シーケンスコンテナの要件を満たす」とあるが、そんなことはないので間違い | 対応しない<br/>cpprefjpに影響なし |
@@ -270,6 +270,7 @@
 [lwg2135]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2135
 [lwg2138]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2138
 [lwg2141]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2141
+[lwg2143]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2143
 [lwg2144]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2144
 [lwg2145]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2145
 [lwg2148]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2148

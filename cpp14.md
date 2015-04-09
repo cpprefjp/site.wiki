@@ -21,7 +21,7 @@
 | [N3644][n3644] | Null Forward Iterators                               | 対応しない<br/> 現状、イテレータの要件を書く場所がない |
 | [N3668][n3668] | `std::exchange()`                                    | 完了 |
 | 3658 | Compile-time integer sequences                       | |
-| 3670 | Addressing Tuples by Type                            | |
+| [N3670][n3670] | 型を指定して、タプルの要素を取得する                    | 完了 |
 | 3671 | Making non-modifying sequence operations more robust | |
 | [N3656][n3656] | `make_unique`                                        | 完了 |
 | 3654 | Quoted Strings                                       | |
@@ -52,6 +52,7 @@
 [n3659]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3659.html
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html
 [n3669]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3669.pdf
+[n3670]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3670.html
 [n3778]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3778.html
 [n3779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3779.pdf
 [n3789]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3789.htm

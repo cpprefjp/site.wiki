@@ -22,7 +22,7 @@
 | [N3668][n3668] | `std::exchange()`                                    | 完了 |
 | 3658 | Compile-time integer sequences                       | |
 | [N3670][n3670] | 型を指定して、タプルの要素を取得する                    | 完了 |
-| [N3671][n3671] | Making non-modifying sequence operations more robust | |
+| [N3671][n3671] | 2つのシーケンス範囲を扱うアルゴリズムに、`last2`を受け取るオーバーロードを追加 | 完了 |
 | [N3656][n3656] | `make_unique`                                        | 完了 |
 | 3654 | Quoted Strings                                       | |
 | [N3642][n3642] | `basic_string`と`duration`のリテラル               | 完了 |

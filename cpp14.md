@@ -20,7 +20,7 @@
 | [N3545][n3545] | `integral_constant`を改善し、関数呼び出し演算子を追加      | 完了 |
 | [N3644][n3644] | Null Forward Iterators                               | 対応しない<br/> 現状、イテレータの要件を書く場所がない |
 | [N3668][n3668] | `std::exchange()`                                    | 完了 |
-| 3658 | Compile-time integer sequences                       | |
+| [N3658][n3658] | Compile-time integer sequences                       | |
 | [N3670][n3670] | 型を指定して、タプルの要素を取得する                    | 完了 |
 | [N3671][n3671] | 2つのシーケンス範囲を扱うアルゴリズムに、`last2`を受け取るオーバーロードを追加 | 完了 |
 | [N3656][n3656] | `make_unique`                                        | 完了 |
@@ -49,6 +49,7 @@
 [n3644]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3644.pdf
 [n3655]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3655.pdf
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
+[n3658]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3658.html
 [n3659]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3659.html
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html
 [n3669]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3669.pdf

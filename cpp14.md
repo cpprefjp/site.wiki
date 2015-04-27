@@ -27,7 +27,7 @@
 | 3654 | Quoted Strings                                       | |
 | [N3642][n3642] | `basic_string`と`duration`のリテラル               | 完了 |
 | [N3655][n3655] | Type Traitsのエイリアステンプレート版を追加 (part 4以外)        | 完了 |
-| 3657 | Adding heterogeneous comparison lookup to associative containers | functional側は完了 |
+| [N3657][n3657] | Adding heterogeneous comparison lookup to associative containers | functional側は完了 |
 | [N3669][n3669] | `constexpr`メンバ関数に`const`修飾を付けられるようになったので、標準ライブラリに適用 | 完了 |
 | [N3659][n3659] | 共有ロック機能として、`<shared_mutex>`ヘッダを追加                | 完了 |
 | [N3779][n3779] | `std::complex`のユーザー定義リテラル                             | 完了 |
@@ -49,6 +49,7 @@
 [n3644]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3644.pdf
 [n3655]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3655.pdf
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
+[n3657]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3657.htm
 [n3658]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3658.html
 [n3659]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3659.html
 [n3668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3668.html

@@ -27,7 +27,7 @@
 | 3654 | Quoted Strings                                       | |
 | [N3642][n3642] | `basic_string`と`duration`のリテラル               | 完了 |
 | [N3655][n3655] | Type Traitsのエイリアステンプレート版を追加 (part 4以外)        | 完了 |
-| [N3657][n3657] | Adding heterogeneous comparison lookup to associative containers | functional側は完了 |
+| [N3657][n3657] | 連想コンテナに、異種混合の比較を追加する | 完了 |
 | [N3669][n3669] | `constexpr`メンバ関数に`const`修飾を付けられるようになったので、標準ライブラリに適用 | 完了 |
 | [N3659][n3659] | 共有ロック機能として、`<shared_mutex>`ヘッダを追加                | 完了 |
 | [N3779][n3779] | `std::complex`のユーザー定義リテラル                             | 完了 |

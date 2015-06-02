@@ -24,7 +24,7 @@
 | [N3670][n3670] | 型を指定して、タプルの要素を取得する                    | 完了 |
 | [N3671][n3671] | 2つのシーケンス範囲を扱うアルゴリズムに、`last2`を受け取るオーバーロードを追加 | 完了 |
 | [N3656][n3656] | `make_unique`                                        | 完了 |
-| 3654 | Quoted Strings                                       | |
+| [N3654][n3654] | 文字列のクォート修飾                                   | |
 | [N3642][n3642] | `basic_string`と`duration`のリテラル               | 完了 |
 | [N3655][n3655] | Type Traitsのエイリアステンプレート版を追加 (part 4以外)        | 完了 |
 | [N3657][n3657] | 連想コンテナに、異種混合の比較を追加する | 完了 |
@@ -47,6 +47,7 @@
 [n3545]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3545.pdf
 [n3642]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3642.pdf
 [n3644]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3644.pdf
+[n3654]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3654.html
 [n3655]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3655.pdf
 [n3656]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm
 [n3657]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3657.htm

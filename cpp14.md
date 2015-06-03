@@ -24,7 +24,7 @@
 | [N3670][n3670] | 型を指定して、タプルの要素を取得する                    | 完了 |
 | [N3671][n3671] | 2つのシーケンス範囲を扱うアルゴリズムに、`last2`を受け取るオーバーロードを追加 | 完了 |
 | [N3656][n3656] | `make_unique`                                        | 完了 |
-| [N3654][n3654] | 文字列のクォート修飾                                   | |
+| [N3654][n3654] | 文字列のクォート修飾                                   | 完了 |
 | [N3642][n3642] | `basic_string`と`duration`のリテラル               | 完了 |
 | [N3655][n3655] | Type Traitsのエイリアステンプレート版を追加 (part 4以外)        | 完了 |
 | [N3657][n3657] | 連想コンテナに、異種混合の比較を追加する | 完了 |
@@ -175,7 +175,7 @@
 | [2257][lwg2257] | コンテナの等値比較を、新たなアルゴリズムを使ってシンプルにする | 完了<br/>非順序連想コンテナは非対応。 |
 | 2268 | Setting a default argument in the declaration of a member function assign of std::basic_string | |
 | 2271 | regex_traits::lookup_classname specification unclear | |
-| 2272 | quoted should use char_traits::eq for character comparison | |
+| [2272][lwg2272] | `quoted`は文字の比較に`char_traits::eq`を使用すべき | 完了 |
 | [2278][lwg2278] | `duration`のリテラルを、`std::chrono`名前空間でも使用できるようにする | 完了 |
 | [2280][lwg2280] | 組み込み配列版の`begin()`と`end()`は`constexpr`と`noexcept`を付けるべき | 完了 |
 | [2285][lwg2285] | `make_reverse_iterator()`関数を追加 | 完了 |
@@ -210,7 +210,7 @@
 | [2332][lwg2332] | `regex_iterator`と`regex_token_iterator`は、一時`regex`オブジェクトを禁止すべし | 完了 |
 | 2339 | Wording issue in nth_element | |
 | 2341 | Inconsistency between basic_ostream::seekp(pos) and basic_ostream::seekp(off, dir) | |
-| 2344 | quoted()'s interaction with padding is unclear | |
+| [2344][lwg2344] | `quoted()`が、パディングとの相互作用について不明確 | |
 | [2346][lwg2346] | `integral_constant`のメンバ関数に、`noexcept`指定を付けるべき | 完了 |
 | [2350][lwg2350] | `min`、`max`、`minmax`の`constexpr`化 | 完了 |
 | 2356 | Stability of erasure in unordered associative containers | |
@@ -301,19 +301,20 @@
 [lwg2247]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2247
 [lwg2252]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2252
 [lwg2257]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2257
+[lwg2272]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2272
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2278]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2278
 [lwg2280]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-active.html#2280
 [lwg2231]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2231
 [lwg2284]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2284
 [lwg2285]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2285
+[lwg2288]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2288
 [lwg2291]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2291
 [lwg2298]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2298
 [lwg2300]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2300
 [lwg2301]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2301
 [lwg2315]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2315
 [lwg2316]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2316
-[lwg2288]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2288
 [lwg2304]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2304
 [lwg2306]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2306
 [lwg2308]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2308
@@ -327,6 +328,7 @@
 [lwg2329]: http://cplusplus.github.io/LWG/lwg-defects.html#2329
 [lwg2330]: http://cplusplus.github.io/LWG/lwg-defects.html#2330
 [lwg2332]: http://cplusplus.github.io/LWG/lwg-defects.html#2332
+[lwg2344]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2344
 [lwg2346]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2346
 [lwg2350]: http://cplusplus.github.io/LWG/lwg-defects.html#2350
 [lwg2359]: http://cplusplus.github.io/LWG/lwg-defects.html#2359

@@ -210,7 +210,7 @@
 | [2332][lwg2332] | `regex_iterator`と`regex_token_iterator`は、一時`regex`オブジェクトを禁止すべし | 完了 |
 | 2339 | Wording issue in nth_element | |
 | 2341 | Inconsistency between basic_ostream::seekp(pos) and basic_ostream::seekp(off, dir) | |
-| [2344][lwg2344] | `quoted()`が、パディングとの相互作用について不明確 | |
+| [2344][lwg2344] | `quoted()`が、パディングとの相互作用について不明確 | 完了 |
 | [2346][lwg2346] | `integral_constant`のメンバ関数に、`noexcept`指定を付けるべき | 完了 |
 | [2350][lwg2350] | `min`、`max`、`minmax`の`constexpr`化 | 完了 |
 | 2356 | Stability of erasure in unordered associative containers | |

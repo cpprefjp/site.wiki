@@ -186,7 +186,7 @@
 | [2132][lwg2132] | `std::function`に、シグニチャが異なる関数オブジェクトが渡された場合の挙動があいまい | 完了 |
 | 2182 | Container::[const_]reference types are misleadingly specified | |
 | [2188][lwg2188] | `reverse_iterator`を、`operator&`のオーバーロードに対応する | 完了 |
-| 2193 | Default constructors for standard library containers are explicit | |
+| [2193][lwg2193] | コンテナのデフォルトコンストラクタを非explicitにする | シーケンスコンテナは完了 |
 | [2205][lwg2205] | `regex_match`/`regex_search` の事後条件の表の表記は問題がある | 完了 |
 | [2213][lwg2213] | `regex_replace` の戻り値は引数のコピーではない | 完了 |
 | 2258 | a.erase(q1, q2) unable to directly return q2 | |
@@ -290,6 +290,7 @@
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2187]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2187
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
+[lwg2193]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2193
 [lwg2194]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2194
 [lwg2197]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2197
 [lwg2200]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2200

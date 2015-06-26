@@ -181,7 +181,7 @@
 | [2285][lwg2285] | `make_reverse_iterator()`関数を追加 | 完了 |
 | [2299][lwg2299] | `key_compare::is_transparent`型へのアクセスについての効果が明確ではない | 完了 |
 | [1450][lwg1450] | `regex_constants`の矛盾 | 対応しない<br/>cpprefjpには、とくに影響がなかった |
-| 2003 | String exception inconsistency in erase. | |
+| [2003][lwg2003] | `basic_string::erase`の、例外仕様が矛盾している | 完了 |
 | [2112][lwg2112] | 派生できないユーザー定義クラスの判定用に、`is_final`を追加 | 完了 |
 | [2132][lwg2132] | `std::function`に、シグニチャが異なる関数オブジェクトが渡された場合の挙動があいまい | 完了 |
 | 2182 | Container::[const_]reference types are misleadingly specified | |
@@ -224,6 +224,7 @@
 
 [lwg1214]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#1214
 [lwg1450]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#1450
+[lwg2003]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2003
 [lwg2009]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2009
 [lwg2010]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2010
 [lwg2015]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2015

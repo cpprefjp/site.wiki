@@ -139,7 +139,7 @@
 | 2203 | scoped_allocator_adaptor uses wrong argument types for piecewise construction | |
 | [2207][lwg2207] | `basic_string::at`には要件節が必要ない | 完了 |
 | 2209 | assign() overspecified for sequence containers | |
-| [2210][lwg2210] | コンテナに、アロケータを伝搬させるコンストラクタが不足している | 残りは`set`、`unordered_map`、`unordered_set` |
+| [2210][lwg2210] | コンテナに、アロケータを伝搬させるコンストラクタが不足している | 残りは`unordered_map`、`unordered_set` |
 | 2211 | Replace ambiguous use of "Allocator" in container requirements | |
 | 2222 | Inconsistency in description of forward_list::splice_after single-element overload | |
 | [2225][lwg2225] | ヘッダのインクルードチェックに関する要件が現実的ではない | 対応しない |

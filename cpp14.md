@@ -78,7 +78,7 @@
 | [2033][lwg2033] | `reserve()`、`shrink_to_fit()`、`resize()`メンバ関数の事前条件 | 完了 |
 | [2039][lwg2039] | `std::reverse`の効果が間違っている。`std::copy_if`に戻り値の仕様がない。 | 完了 |
 | [2044][lwg2044] | copy関係のアルゴリズムについて、「Stable」の定義がない | 対応しない |
-| 2045 | forward_list::merge and forward_list::splice_after with unequal allocators | |
+| [2045][lwg2045] | `forward_list::merge()`と`forward_list::splice_after()`に、アロケータが等価であることの要件を追加 | 完了 |
 | [2047][lwg2047] | `unique_ptr`のムーブ代入演算子の、効果が間違っている | 完了 |
 | [2050][lwg2050] | 非順序連想コンテナがデータメンバ型の定義に`allocator_traits`を使用していない | 完了 |
 | [2053][lwg2053] | `regex_constants`のビットマスク定数に、不要な`static`が付いている | 完了 |
@@ -232,6 +232,7 @@
 [lwg2033]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2033
 [lwg2039]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2039
 [lwg2044]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2044
+[lwg2045]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2045
 [lwg2047]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2047
 [lwg2048]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2048
 [lwg2049]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2049

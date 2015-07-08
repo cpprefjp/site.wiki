@@ -98,7 +98,7 @@
 | [2103][lwg2103] | `propagate_on_container_move_assignment`をデフォルトで`true`に | 完了 |
 | [2105][lwg2105] | `const_iterator`の`value_type`に、不要な要件。 | 対応しない<br/>現状、イテレータの要件を書く場所がない |
 | [2110][lwg2110] | `remove`と`remove_if`は、アルゴリズムの要件に反するswap操作はできない | 完了 |
-| 2123 | merge() allocator requirements for lists versus forward lists | |
+| [2123][lwg2123] | `forward_list::merge()`のアロケータ要件を満たさなかった場合の挙動を、`list`に合わせて記載 | 完了 |
 | 2005 | unordered_map::insert(T&&) protection should apply to map too | |
 | 2011 | Unexpected output required of strings | |
 | [2048][lwg2048] | `mem_fn`の不要なオーバーロードを削除 | 完了 |
@@ -272,6 +272,7 @@
 [lwg2112]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2112
 [lwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2120
 [lwg2122]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2122
+[lwg2123]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2123
 [lwg2128]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2128
 [lwg2132]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2132
 [lwg2135]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2135

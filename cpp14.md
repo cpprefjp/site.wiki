@@ -141,7 +141,7 @@
 | 2209 | assign() overspecified for sequence containers | |
 | [2210][lwg2210] | コンテナに、アロケータを伝搬させるコンストラクタが不足している | 完了 |
 | 2211 | Replace ambiguous use of "Allocator" in container requirements | |
-| 2222 | Inconsistency in description of forward_list::splice_after single-element overload | |
+| [2222][lwg2222] | `forward_list`の単一要素版`splice_after()`について、ポインタと参照の有効性を説明する対象が間違っている | 完了 |
 | [2225][lwg2225] | ヘッダのインクルードチェックに関する要件が現実的ではない | 対応しない |
 | 2229 | Standard code conversion facets underspecified | |
 | [2231][lwg2231] | DR 704で削除された、シーケンスコンテナの`clear()`メンバ関数の計算量保証を再度入れる | 完了 |
@@ -301,6 +301,7 @@
 [lwg2207]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2207
 [lwg2210]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2210
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
+[lwg2222]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2222
 [lwg2225]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2225
 [lwg2246]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2246
 [lwg2247]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2247

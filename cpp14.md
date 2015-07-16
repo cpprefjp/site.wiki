@@ -133,7 +133,7 @@
 | [2185][lwg2185] | `future`と`shared_future`の`wait_for`/`wait_until`に、例外仕様が漏れている | 完了 |
 | [2187][lwg2187] | `vector<bool>`に`emplace`と`emplace_back`が追加されていない | 完了 |
 | 2190 | ordering of condition variable operations, reflects Posix discussion | |
-| 2196 | Specification of is_*[copy/move]_[constructible/assignable] unclear for non-referencable types | |
+| [2196][lwg2196] | `is_*[copy/move]_[constructible/assignable]`の非参照型に対する振る舞いを明確化 | 完了 |
 | [2197][lwg2197] | `is_[un]signed`の算術型以外が渡された場合の仕様が明確でない | 完了 |
 | [2200][lwg2200] | Container requirementsの「データ競合の回避」のところに「シーケンスコンテナ」と書いてあるが、正しい対象は全てのコンテナ | 対応しない<br/>cpprefjpに影響なし |
 | 2203 | scoped_allocator_adaptor uses wrong argument types for piecewise construction | |
@@ -295,6 +295,7 @@
 [lwg2188]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2188
 [lwg2193]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2193
 [lwg2194]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2194
+[lwg2196]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2196
 [lwg2197]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2197
 [lwg2200]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2200
 [lwg2205]: http://cplusplus.github.io/LWG/lwg-defects.html#2205

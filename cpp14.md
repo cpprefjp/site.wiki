@@ -189,7 +189,7 @@
 | [2193][lwg2193] | コンテナのデフォルトコンストラクタを非explicitにする | 完了 |
 | [2205][lwg2205] | `regex_match`/`regex_search` の事後条件の表の表記は問題がある | 完了 |
 | [2213][lwg2213] | `regex_replace` の戻り値は引数のコピーではない | 完了 |
-| 2258 | a.erase(q1, q2) unable to directly return q2 | |
+| [2258][lwg2258] | 順序付き連想コンテナの`a.erase(q1, q2)`が、`q2`を直接返せない場合がある | 完了 |
 | 2263 | Comparing iterators and allocator pointers with different const-character | |
 | 2293 | Wrong facet used by num_put::do_put | |
 | [2301][lwg2301] | `std::tie()`が`constexpr`になっていない | 完了 |
@@ -308,6 +308,7 @@
 [lwg2247]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2247
 [lwg2252]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2252
 [lwg2257]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2257
+[lwg2258]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2258
 [lwg2272]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2272
 [lwg2275]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2275
 [lwg2278]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2278

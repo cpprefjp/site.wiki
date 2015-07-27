@@ -133,7 +133,7 @@
 | [2185][lwg2185] | `future`と`shared_future`の`wait_for`/`wait_until`に、<br/>例外仕様が漏れている | 完了 |
 | [2187][lwg2187] | `vector<bool>`に`emplace`と`emplace_back`が追加されていない | 完了 |
 | 2190 | ordering of condition variable operations, reflects Posix discussion | |
-| [2196][lwg2196] | `is_*[copy/move]_[constructible/assignable]`の非参照型に対する振る舞いを明確化 | 完了 |
+| [2196][lwg2196] | `is_*[copy/move]_[constructible/assignable]`の<br/>非参照型に対する振る舞いを明確化 | 完了 |
 | [2197][lwg2197] | `is_[un]signed`の算術型以外が渡された場合の仕様が明確でない | 完了 |
 | [2200][lwg2200] | Container requirementsの「データ競合の回避」のところに<br/>「シーケンスコンテナ」と書いてあるが、正しい対象は全てのコンテナ | 対応しない<br/>cpprefjpに影響なし |
 | 2203 | scoped_allocator_adaptor uses wrong argument types for piecewise construction | |

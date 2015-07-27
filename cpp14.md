@@ -145,7 +145,7 @@
 | [2225][lwg2225] | ヘッダのインクルードチェックに関する要件が現実的ではない | 対応しない |
 | 2229 | Standard code conversion facets underspecified | |
 | [2231][lwg2231] | DR 704で削除された、シーケンスコンテナの`clear()`メンバ関数の計算量保証を再度入れる | 完了 |
-| 2235 | Undefined behavior without proper requirements on basic_string constructors | |
+| [2235][lwg2235] | `basic_string`のコンストラクタに、適切な要件を設定して未定義動作をなくす | 完了 |
 | [2141][lwg2141] | `common_type`は参照型を返すべきではない | 完了 |
 | [2246][lwg2246] | `unique_ptr`のデリータを代入する文言が曖昧 | 完了 |
 | [2247][lwg2247] | `is_null_pointer`型特性を追加 | 完了 |
@@ -304,6 +304,7 @@
 [lwg2213]: http://cplusplus.github.io/LWG/lwg-defects.html#2213
 [lwg2222]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2222
 [lwg2225]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2225
+[lwg2235]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2235
 [lwg2246]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2246
 [lwg2247]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2247
 [lwg2252]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2252

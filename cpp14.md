@@ -179,7 +179,7 @@
 | [2278][lwg2278] | `duration`のリテラルを、`std::chrono`名前空間でも使用できるようにする | 完了 |
 | [2280][lwg2280] | 組み込み配列版の`begin()`と`end()`は`constexpr`と`noexcept`を付けるべき | 完了 |
 | [2285][lwg2285] | `make_reverse_iterator()`関数を追加 | 完了 |
-| [2299][lwg2299] | `key_compare::is_transparent`型へのアクセスについての効果が明確ではない | 完了 |
+| [2299][lwg2299] | `key_compare::is_transparent`型へのアクセスに<br/>ついての効果が明確ではない | 完了 |
 | [1450][lwg1450] | `regex_constants`の矛盾 | 対応しない<br/>cpprefjpには、とくに影響がなかった |
 | [2003][lwg2003] | `basic_string::erase`の、例外仕様が矛盾している | 完了 |
 | [2112][lwg2112] | 派生できないユーザー定義クラスの判定用に、`is_final`を追加 | 完了 |

@@ -216,7 +216,7 @@
 | 2356 | Stability of erasure in unordered associative containers | |
 | 2357 | Remaining "Assignable" requirement | |
 | [2359][lwg2359] | `regex_constants::nosubs` は `basic_regex::mark_count()` にどのような影響を与えるのか？ | |
-| 2360 | reverse_iterator::operator*() is unimplementable | |
+| [2360][lwg2360] | `reverse_iterator`の間接参照演算子が、<br/>データ競合を考慮していない | 完了 |
 | [2104][lwg2104] | `unique_lock`のムーブ代入演算子から`noexcept`を外すべき | 完了 |
 | 2186 | Incomplete action on async/launch::deferred | |
 | [2075][lwg2075] | 進行保証、ロックフリーのプロパティ、仮定のスケジューリング | 対応なし(ロックフリーという言葉の定義を追加) |
@@ -343,3 +343,4 @@
 [lwg2346]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2346
 [lwg2350]: http://cplusplus.github.io/LWG/lwg-defects.html#2350
 [lwg2359]: http://cplusplus.github.io/LWG/lwg-defects.html#2359
+[lwg2360]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2360

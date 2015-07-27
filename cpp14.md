@@ -120,7 +120,7 @@
 | [2169][lwg2169] | `unique_ptr::reset()`の`nullptr_t`バージョンに、効果が記載されていない | 完了 |
 | [2172][lwg2172] | `shared_ptr`の`atomic_compare_exchange_*`関数に、<br/>ヌルポインタを受け付けない要件が漏れている | 完了 |
 | [2080][lwg2080] | `once_flag`は無効にならない | 完了 |
-| [2098][lwg2098] | `promise::set_value()`、`set_value_at_thread_exit()`の例外節を見直し | 完了 |
+| [2098][lwg2098] | `promise::set_value()`、`set_value_at_thread_exit()`の<br/>例外節を見直し | 完了 |
 | [2109][lwg2109] | `hash`特殊化の要件が間違っている | 対応しない<br/>元々、要件については特に書いていなかった |
 | 2130 | missing ordering constraints for fences | |
 | [2138][lwg2138] | `atomic_flag::clear`の制限として、<br/>`consume`メモリオーダーを受け付けないようにする | 完了 |
@@ -176,7 +176,7 @@
 | [2268][lwg2268] | `std::basic_string`の`append`, `assign`,<br/> `insert`, `replace`, `compare`に、デフォルト引数を追加 | 完了 |
 | 2271 | regex_traits::lookup_classname specification unclear | |
 | [2272][lwg2272] | `quoted`は文字の比較に`char_traits::eq`を使用すべき | 完了 |
-| [2278][lwg2278] | `duration`のリテラルを、`std::chrono`名前空間でも使用できるようにする | 完了 |
+| [2278][lwg2278] | `duration`のリテラルを、`std::chrono`名前空間でも<br/>使用できるようにする | 完了 |
 | [2280][lwg2280] | 組み込み配列版の`begin()`と`end()`は<br/>`constexpr`と`noexcept`を付けるべき | 完了 |
 | [2285][lwg2285] | `make_reverse_iterator()`関数を追加 | 完了 |
 | [2299][lwg2299] | `key_compare::is_transparent`型へのアクセスに<br/>ついての効果が明確ではない | 完了 |

@@ -173,7 +173,7 @@
 | 2240 | Probable misuse of term "function scope" in [thread.condition] | |
 | [2252][lwg2252] | `vector`と`deque`の挿入操作において、例外に対する保証が強すぎる | 完了 |
 | [2257][lwg2257] | コンテナの等値比較を、新たなアルゴリズムを使ってシンプルにする | 完了<br/>非順序連想コンテナは非対応。 |
-| [2268][lwg2268] | `std::basic_string`の`append`、`assign`、`insert`、`replace`、`compare`に、デフォルト引数を追加 | 残りは`assign`、`insert`、`replace`、`compare` |
+| [2268][lwg2268] | `std::basic_string`の`append`、`assign`、`insert`、`replace`、`compare`に、デフォルト引数を追加 | 完了 |
 | 2271 | regex_traits::lookup_classname specification unclear | |
 | [2272][lwg2272] | `quoted`は文字の比較に`char_traits::eq`を使用すべき | 完了 |
 | [2278][lwg2278] | `duration`のリテラルを、`std::chrono`名前空間でも使用できるようにする | 完了 |

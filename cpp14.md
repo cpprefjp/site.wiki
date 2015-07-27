@@ -177,7 +177,7 @@
 | 2271 | regex_traits::lookup_classname specification unclear | |
 | [2272][lwg2272] | `quoted`は文字の比較に`char_traits::eq`を使用すべき | 完了 |
 | [2278][lwg2278] | `duration`のリテラルを、`std::chrono`名前空間でも使用できるようにする | 完了 |
-| [2280][lwg2280] | 組み込み配列版の`begin()`と`end()`は`constexpr`と`noexcept`を付けるべき | 完了 |
+| [2280][lwg2280] | 組み込み配列版の`begin()`と`end()`は<br/>`constexpr`と`noexcept`を付けるべき | 完了 |
 | [2285][lwg2285] | `make_reverse_iterator()`関数を追加 | 完了 |
 | [2299][lwg2299] | `key_compare::is_transparent`型へのアクセスに<br/>ついての効果が明確ではない | 完了 |
 | [1450][lwg1450] | `regex_constants`の矛盾 | 対応しない<br/>cpprefjpには、とくに影響がなかった |

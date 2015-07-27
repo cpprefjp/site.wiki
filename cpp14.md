@@ -80,25 +80,25 @@
 | [2044][lwg2044] | copy関係のアルゴリズムについて、<br/>「Stable」の定義がない | 対応しない |
 | [2045][lwg2045] | `forward_list`の`merge()`と`splice_after()`に、<br/>アロケータが等価であることの要件を追加 | 完了 |
 | [2047][lwg2047] | `unique_ptr`のムーブ代入演算子の、効果が間違っている | 完了 |
-| [2050][lwg2050] | 非順序連想コンテナがデータメンバ型の定義に`allocator_traits`を使用していない | 完了 |
-| [2053][lwg2053] | `regex_constants`のビットマスク定数に、不要な`static`が付いている | 完了 |
-| [2061][lwg2061] | `make_move_iterator()`関数に配列を渡すと、ポインタに推論されない問題 | 完了 |
+| [2050][lwg2050] | 非順序連想コンテナがデータメンバ型の定義に<br/>`allocator_traits`を使用していない | 完了 |
+| [2053][lwg2053] | `regex_constants`のビットマスク定数に、<br/>不要な`static`が付いている | 完了 |
+| [2061][lwg2061] | `make_move_iterator()`関数に配列を渡すと、<br/>ポインタに推論されない問題 | 完了 |
 | [2064][lwg2064] | `basic_string`の`noexcept`仕様に問題あり | 完了 |
 | [2065][lwg2065] | アロケータインタフェースの最小要件 | 対応しない<br/>現状、アロケータの要件を書く場所がない |
-| [2067][lwg2067] | `packaged_task`と`basic_ostream`のコピー不可指定が間違っている | `packaged_task`は完了 |
-| [2069][lwg2069] | `basic_string`のムーブコンストラクタについて、例外の仕様が不整合を起こしている | 完了 |
+| [2067][lwg2067] | `packaged_task`と`basic_ostream`の<br/>コピー不可指定が間違っている | `packaged_task`は完了 |
+| [2069][lwg2069] | `basic_string`のムーブコンストラクタについて、<br/>例外の仕様が不整合を起こしている | 完了 |
 | [2096][lwg2096] | `future::get`の制約が不正 | 完了 |
-| [2102][lwg2102] | `std::launch`が「実装定義のビットマスク型」という仕様になっているが、実装定義である必要はない | 完了 |
-| [2071][lwg2071] | `std::valarray`のムーブ代入について、計算量が定数時間と記載していたが、線形時間の間違い | 完了 |
+| [2102][lwg2102] | `std::launch`が「実装定義のビットマスク型」という<br/>仕様になっているが、実装定義である必要はない | 完了 |
+| [2071][lwg2071] | `std::valarray`のムーブ代入について、計算量が<br/>定数時間と記載していたが、線形時間の間違い | 完了 |
 | [2074][lwg2074] | `std::reverse_copy`の効果が間違っている | 完了 |
 | [2081][lwg2081] | `Allocator`要件は、`CopyConstructible`要件をincludeすべき | 対応しない<br/>現状、アロケータの要件を書く場所がない |
 | [2083][lwg2083] | `weak_ptr::owner_before()`の`const`修飾 | 対応しない(ぎりぎりC++11から) |
 | [2086][lwg2086] | Overly generic type support for math functions | 完了<br/>ヘッダページに記載 |
 | [2099][lwg2099] | `va_start()`の用途に、不要な制約がある | 対応しない<br/>C互換ライブラリの対応は任意 |
-| [2103][lwg2103] | `propagate_on_container_move_assignment`をデフォルトで`true`に | 完了 |
+| [2103][lwg2103] | `propagate_on_container_move_assignment`を<br/>デフォルトで`true`に | 完了 |
 | [2105][lwg2105] | `const_iterator`の`value_type`に、不要な要件。 | 対応しない<br/>現状、イテレータの要件を書く場所がない |
-| [2110][lwg2110] | `remove`と`remove_if`は、アルゴリズムの要件に反するswap操作はできない | 完了 |
-| [2123][lwg2123] | `forward_list::merge()`のアロケータ要件を満たさなかった場合の挙動を、`list`に合わせて記載 | 完了 |
+| [2110][lwg2110] | `remove`と`remove_if`は、アルゴリズムの要件に<br/>反するswap操作はできない | 完了 |
+| [2123][lwg2123] | `forward_list::merge()`のアロケータ要件を<br/>満たさなかった場合の挙動を、`list`に合わせて記載 | 完了 |
 | 2005 | unordered_map::insert(T&&) protection should apply to map too | |
 | 2011 | Unexpected output required of strings | |
 | [2048][lwg2048] | `mem_fn`の不要なオーバーロードを削除 | 完了 |
@@ -108,17 +108,17 @@
 | [2091][lwg2091] | `m.try_lock_for()`の要件に、効果が書いていた | 完了 |
 | [2092][lwg2092] | `condition_variable_any`のエラー文言があいまい | 完了 |
 | [2093][lwg2093] | wait系関数の「例外」節を見直し | 完了 |
-| [2094][lwg2094] | `duration`の変換コンストラクタのオーバーロード解決条件に、オーバーフローしないことを追加 | 完了 |
+| [2094][lwg2094] | `duration`の変換コンストラクタのオーバーロード解決条件に、<br/>オーバーフローしないことを追加 | 完了 |
 | [2122][lwg2122] | `list`と`forward_list`における`merge()`の安定性 | 完了<br/>安定の定義については未対応 |
-| [2128][lwg2128] | イテレータを取得する非メンバ関数として、`cbegin`/`cend`、`rbegin`/`rend`、`crbegin`/`crend`を追加 |  完了 |
+| [2128][lwg2128] | イテレータを取得する非メンバ関数として、<br/>`cbegin`/`cend`, `rbegin`/`rend`, `crbegin`/`crend`を追加 |  完了 |
 | [2145][lwg2145] | `error_category`クラスのデフォルトコンストラクタが定義されていない | 完了 |
 | 2147 | Unclear hint type in Allocator's allocate function | |
 | [2148][lwg2148] | `std::hash`で`enum`を直接サポートするべき | 完了 |
-| [2149][lwg2149] | 関数オブジェクトに、`argument_type`と`result_type`を要求していたが、持っていないものも多いため、要件から外した | 対応しない |
+| [2149][lwg2149] | 関数オブジェクトに、`argument_type`と`result_type`を要求していたが、<br/>持っていないものも多いため、要件から外した | 対応しない |
 | [2162][lwg2162] | `allocator_traits::max_size()`に`noexcept`が付いていない | 完了 |
 | [2163][lwg2163] | `nth_element`の事後状態に、`operator>`ではなく`operator<`を使用する | 完了 |
 | [2169][lwg2169] | `unique_ptr::reset()`の`nullptr_t`バージョンに、効果が記載されていない | 完了 |
-| [2172][lwg2172] | `shared_ptr`の`atomic_compare_exchange_*`関数に、ヌルポインタを受け付けない要件が漏れている | 完了 |
+| [2172][lwg2172] | `shared_ptr`の`atomic_compare_exchange_*`関数に、<br/>ヌルポインタを受け付けない要件が漏れている | 完了 |
 | [2080][lwg2080] | `once_flag`は無効にならない | 完了 |
 | [2098][lwg2098] | `promise::set_value()`、`set_value_at_thread_exit()`の例外節を見直し | 完了 |
 | [2109][lwg2109] | `hash`特殊化の要件が間違っている | 対応しない<br/>元々、要件については特に書いていなかった |

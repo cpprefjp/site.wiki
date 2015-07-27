@@ -189,11 +189,11 @@
 | [2193][lwg2193] | コンテナのデフォルトコンストラクタを非explicitにする | 完了 |
 | [2205][lwg2205] | `regex_match`/`regex_search` の事後条件の表の表記は問題がある | 完了 |
 | [2213][lwg2213] | `regex_replace` の戻り値は引数のコピーではない | 完了 |
-| [2258][lwg2258] | 順序付き連想コンテナの`a.erase(q1, q2)`が、`q2`を直接返せない場合がある | 完了 |
+| [2258][lwg2258] | 順序付き連想コンテナの`a.erase(q1, q2)`が、<br/>`q2`を直接返せない場合がある | 完了 |
 | 2263 | Comparing iterators and allocator pointers with different const-character | |
 | 2293 | Wrong facet used by num_put::do_put | |
 | [2301][lwg2301] | `std::tie()`が`constexpr`になっていない | 完了 |
-| [2304][lwg2304] | 非順序連想コンテナの`count()`メンバ関数について、計算量が間違っている | 完了 |
+| [2304][lwg2304] | 非順序連想コンテナの`count()`メンバ関数について、<br/>計算量が間違っている | 完了 |
 | [2306][lwg2306] | `match_results::reference`が`const value_type&`になっているが、<br/>`value_type&`が正しい | 完了 |
 | [2308][lwg2308] | コンテナのデストラクタの要件を、<br/>動的メモリ確保しない`std::array`を考慮したものにする | 対応しない |
 | [2313][lwg2313] | `tuple_size`は常に`integral_constant`から派生すべき | 完了 |

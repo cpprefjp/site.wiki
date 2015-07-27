@@ -123,29 +123,29 @@
 | [2098][lwg2098] | `promise::set_value()`、`set_value_at_thread_exit()`の例外節を見直し | 完了 |
 | [2109][lwg2109] | `hash`特殊化の要件が間違っている | 対応しない<br/>元々、要件については特に書いていなかった |
 | 2130 | missing ordering constraints for fences | |
-| [2138][lwg2138] | `atomic_flag::clear`の制限として、`consume`メモリオーダーを受け付けないようにする | 完了 |
+| [2138][lwg2138] | `atomic_flag::clear`の制限として、<br/>`consume`メモリオーダーを受け付けないようにする | 完了 |
 | 2140 | notify_all_at_thread_exit synchronization | |
 | [2144][lwg2144] | `type_index`の仕様に`noexcept`が抜けている | 完了 |
 | 2174 | wstring_convert::converted() should be noexcept | |
 | 2175 | string_convert and wbuffer_convert validity | |
 | 2176 | Special members for wstring_convert and wbuffer_convert | |
 | 2177 | Requirements on Copy/MoveInsertable | |
-| [2185][lwg2185] | `future`と`shared_future`の`wait_for`/`wait_until`に、例外仕様が漏れている | 完了 |
+| [2185][lwg2185] | `future`と`shared_future`の`wait_for`/`wait_until`に、<br/>例外仕様が漏れている | 完了 |
 | [2187][lwg2187] | `vector<bool>`に`emplace`と`emplace_back`が追加されていない | 完了 |
 | 2190 | ordering of condition variable operations, reflects Posix discussion | |
 | [2196][lwg2196] | `is_*[copy/move]_[constructible/assignable]`の非参照型に対する振る舞いを明確化 | 完了 |
 | [2197][lwg2197] | `is_[un]signed`の算術型以外が渡された場合の仕様が明確でない | 完了 |
-| [2200][lwg2200] | Container requirementsの「データ競合の回避」のところに「シーケンスコンテナ」と書いてあるが、正しい対象は全てのコンテナ | 対応しない<br/>cpprefjpに影響なし |
+| [2200][lwg2200] | Container requirementsの「データ競合の回避」のところに<br/>「シーケンスコンテナ」と書いてあるが、正しい対象は全てのコンテナ | 対応しない<br/>cpprefjpに影響なし |
 | 2203 | scoped_allocator_adaptor uses wrong argument types for piecewise construction | |
 | [2207][lwg2207] | `basic_string::at`には要件節が必要ない | 完了 |
 | 2209 | assign() overspecified for sequence containers | |
 | [2210][lwg2210] | コンテナに、アロケータを伝搬させるコンストラクタが不足している | 完了 |
 | 2211 | Replace ambiguous use of "Allocator" in container requirements | |
-| [2222][lwg2222] | `forward_list`の単一要素版`splice_after()`について、ポインタと参照の有効性を説明する対象が間違っている | 完了 |
+| [2222][lwg2222] | `forward_list`の単一要素版`splice_after()`について、<br/>ポインタと参照の有効性を説明する対象が間違っている | 完了 |
 | [2225][lwg2225] | ヘッダのインクルードチェックに関する要件が現実的ではない | 対応しない |
 | 2229 | Standard code conversion facets underspecified | |
-| [2231][lwg2231] | DR 704で削除された、シーケンスコンテナの`clear()`メンバ関数の計算量保証を再度入れる | 完了 |
-| [2235][lwg2235] | `basic_string`のコンストラクタに、適切な要件を設定して未定義動作をなくす | 完了 |
+| [2231][lwg2231] | DR 704で削除された、シーケンスコンテナの<br/>`clear()`メンバ関数の計算量保証を再度入れる | 完了 |
+| [2235][lwg2235] | `basic_string`のコンストラクタに、<br/>適切な要件を設定して未定義動作をなくす | 完了 |
 | [2141][lwg2141] | `common_type`は参照型を返すべきではない | 完了 |
 | [2246][lwg2246] | `unique_ptr`のデリータを代入する文言が曖昧 | 完了 |
 | [2247][lwg2247] | `is_null_pointer`型特性を追加 | 完了 |
@@ -158,9 +158,9 @@
 | 2013 | Do library implementers have the freedom to add constexpr? | |
 | 2018 | regex_traits::isctype Returns clause is wrong | |
 | [2078][lwg2078] | `async()`の例外節が不完全 | 対応しない<br/>意味はとくに変わっていない |
-| [2097][lwg2097] | `thread`と`packaged_task`の関数テンプレート版コンストラクタに制約を設けるべき | 完了 |
+| [2097][lwg2097] | `thread`と`packaged_task`の関数テンプレート版コンストラクタに<br/>制約を設けるべき | 完了 |
 | [2100][lwg2100] | Timed waiting functions cannot timeout if launch::async policy used | 対応しない<br/>現状、同期節を取り扱っていない |
-| [2120][lwg2120] | `async()`関数に`async`と`deferred`以外のポリシーが設定されていたら、どういう挙動をすべきか | 完了 |
+| [2120][lwg2120] | `async()`関数に`async`と`deferred`以外の<br/>ポリシーが設定されていたら、どういう挙動をすべきか | 完了 |
 | [2159][lwg2159] | `atomic_flag`の初期化 | 完了 |
 | [2275][lwg2275] | `forward_as_tuple()`が`constexpr`になっていない | 完了 |
 | [2284][lwg2284] | `allocator_traits::max_size`のパラメータに`const`が付いていない | 完了 |
@@ -173,7 +173,7 @@
 | 2240 | Probable misuse of term "function scope" in [thread.condition] | |
 | [2252][lwg2252] | `vector`と`deque`の挿入操作において、例外に対する保証が強すぎる | 完了 |
 | [2257][lwg2257] | コンテナの等値比較を、新たなアルゴリズムを使ってシンプルにする | 完了<br/>非順序連想コンテナは非対応。 |
-| [2268][lwg2268] | `std::basic_string`の`append`, `assign`, `insert`, `replace`, `compare`に、デフォルト引数を追加 | 完了 |
+| [2268][lwg2268] | `std::basic_string`の`append`, `assign`,<br/> `insert`, `replace`, `compare`に、デフォルト引数を追加 | 完了 |
 | 2271 | regex_traits::lookup_classname specification unclear | |
 | [2272][lwg2272] | `quoted`は文字の比較に`char_traits::eq`を使用すべき | 完了 |
 | [2278][lwg2278] | `duration`のリテラルを、`std::chrono`名前空間でも使用できるようにする | 完了 |
@@ -183,7 +183,7 @@
 | [1450][lwg1450] | `regex_constants`の矛盾 | 対応しない<br/>cpprefjpには、とくに影響がなかった |
 | [2003][lwg2003] | `basic_string::erase`の、例外仕様が矛盾している | 完了 |
 | [2112][lwg2112] | 派生できないユーザー定義クラスの判定用に、`is_final`を追加 | 完了 |
-| [2132][lwg2132] | `std::function`に、シグニチャが異なる関数オブジェクトが渡された場合の挙動があいまい | 完了 |
+| [2132][lwg2132] | `std::function`に、シグニチャが異なる<br/>関数オブジェクトが渡された場合の挙動があいまい | 完了 |
 | 2182 | Container::[const_]reference types are misleadingly specified | |
 | [2188][lwg2188] | `reverse_iterator`を、`operator&`のオーバーロードに対応する | 完了 |
 | [2193][lwg2193] | コンテナのデフォルトコンストラクタを非explicitにする | 完了 |
@@ -194,14 +194,14 @@
 | 2293 | Wrong facet used by num_put::do_put | |
 | [2301][lwg2301] | `std::tie()`が`constexpr`になっていない | 完了 |
 | [2304][lwg2304] | 非順序連想コンテナの`count()`メンバ関数について、計算量が間違っている | 完了 |
-| [2306][lwg2306] | `match_results::reference`が`const value_type&`になっているが、`value_type&`が正しい | 完了 |
-| [2308][lwg2308] | コンテナのデストラクタの要件を、動的メモリ確保しない`std::array`を考慮したものにする | 対応しない |
+| [2306][lwg2306] | `match_results::reference`が`const value_type&`になっているが、<br/>`value_type&`が正しい | 完了 |
+| [2308][lwg2308] | コンテナのデストラクタの要件を、<br/>動的メモリ確保しない`std::array`を考慮したものにする | 対応しない |
 | [2313][lwg2313] | `tuple_size`は常に`integral_constant`から派生すべき | 完了 |
-| [2314][lwg2314] | `apply()`は`decltype(auto)`を返し、`tuple_size`の前に`decay_t`を使うべき | 対応しない<br/>規格書中のサンプルコードの問題 |
+| [2314][lwg2314] | `apply()`は`decltype(auto)`を返し、<br/>`tuple_size`の前に`decay_t`を使うべき | 対応しない<br/>規格書中のサンプルコードの問題 |
 | [2315][lwg2315] | `weak_ptr`をムーブ可能にすべき   | 完了 |
 | [2316][lwg2316] | `weak_ptr::lock()`をアトミックに | 完了 |
-| [2317][lwg2317] | 型のクエリに関する特性クラスは、`size_t`を返す`UnaryTypeTraits`であるべき | 対応しない |
-| [2320][lwg2320] | `select_on_container_copy_construction()`によって返されるアロケータオブジェクトを、コンテナのコピーコンストラクタの第1パラメータに使用する、と書かれていたが、アロケータのパラメータ位置は任意なので間違い | 対応しない |
+| [2317][lwg2317] | 型のクエリに関する特性クラスは、<br/>`size_t`を返す`UnaryTypeTraits`であるべき | 対応しない |
+| [2320][lwg2320] | `select_on_container_copy_construction()`によって<br/>返されるアロケータオブジェクトを、コンテナのコピーコンストラクタの第1パラメータに使用する、<br/>と書かれていたが、アロケータのパラメータ位置は任意なので間違い | 対応しない |
 | [2322][lwg2322] | `Associative(initializer_list, stuff)`のコンストラクタ仕様が不十分 | 完了 |
 | [2323][lwg2323] | `vector::resize(n, t)`と`deque::resize(n, t)`の仕様を簡易化すべし | 完了 |
 | [2324][lwg2324] | 挿入イテレータのコンストラクタは、ポインタ取得に`addressof()`関数を使用すべき | 完了 |

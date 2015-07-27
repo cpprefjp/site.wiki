@@ -116,7 +116,7 @@
 | [2148][lwg2148] | `std::hash`で`enum`を直接サポートするべき | 完了 |
 | [2149][lwg2149] | 関数オブジェクトに、`argument_type`と`result_type`を要求していたが、<br/>持っていないものも多いため、要件から外した | 対応しない |
 | [2162][lwg2162] | `allocator_traits::max_size()`に`noexcept`が付いていない | 完了 |
-| [2163][lwg2163] | `nth_element`の事後状態に、`operator>`ではなく`operator<`を使用する | 完了 |
+| [2163][lwg2163] | `nth_element`の事後状態に、`operator>`ではなく<br/>`operator<`を使用する | 完了 |
 | [2169][lwg2169] | `unique_ptr::reset()`の`nullptr_t`バージョンに、効果が記載されていない | 完了 |
 | [2172][lwg2172] | `shared_ptr`の`atomic_compare_exchange_*`関数に、<br/>ヌルポインタを受け付けない要件が漏れている | 完了 |
 | [2080][lwg2080] | `once_flag`は無効にならない | 完了 |
@@ -202,8 +202,8 @@
 | [2316][lwg2316] | `weak_ptr::lock()`をアトミックに | 完了 |
 | [2317][lwg2317] | 型のクエリに関する特性クラスは、<br/>`size_t`を返す`UnaryTypeTraits`であるべき | 対応しない |
 | [2320][lwg2320] | `select_on_container_copy_construction()`によって<br/>返されるアロケータオブジェクトを、コンテナのコピーコンストラクタの第1パラメータに使用する、<br/>と書かれていたが、アロケータのパラメータ位置は任意なので間違い | 対応しない |
-| [2322][lwg2322] | `Associative(initializer_list, stuff)`のコンストラクタ仕様が不十分 | 完了 |
-| [2323][lwg2323] | `vector::resize(n, t)`と`deque::resize(n, t)`の仕様を簡易化すべし | 完了 |
+| [2322][lwg2322] | `Associative(initializer_list, stuff)`の<br/>コンストラクタ仕様が不十分 | 完了 |
+| [2323][lwg2323] | `vector::resize(n, t)`と`deque::resize(n, t)`の<br/>仕様を簡易化すべし | 完了 |
 | [2324][lwg2324] | 挿入イテレータのコンストラクタは、ポインタ取得に`addressof()`関数を使用すべき | 完了 |
 | [2329][lwg2329] | `match_results` を伴う `regex_match()`/`regex_search()` は一時`string`オブジェクトを禁止すべし | 完了 |
 | [2330][lwg2330] | `regex("meow", regex::icase)` のような文法指定が無いものは禁止されてるが、許可すべきだ | 完了 |

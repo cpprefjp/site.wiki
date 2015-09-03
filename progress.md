@@ -159,7 +159,7 @@
 | [`<cstddef>`](/cpprefjp/site/blob/master/reference/cstddef.md) | | <span style="background-color:rgb(255,255,255)">完了</span> |
 | [`<cstdint>`](/cpprefjp/site/blob/master/reference/cstdint.md) | | 完了 |
 | `<cstdio>`                           | | |
-| [`<cstdlib>`](/cpprefjp/site/blob/master/reference/cstdlib.md) | faithandbrave | 着手中 |
+| [`<cstdlib>`](/cpprefjp/site/blob/master/reference/cstdlib.md) | faithandbrave | プロセス終了関係は完了。それ以外は今のところ作業する予定はない。 |
 | `<cstring>`                          | | |
 | `<ctgmath>`                          | | |
 | `<ctime>`                            | | |

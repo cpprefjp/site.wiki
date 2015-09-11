@@ -126,7 +126,7 @@
 | [2138][lwg2138] | `atomic_flag::clear`の制限として、<br/>`consume`メモリオーダーを受け付けないようにする | 完了 |
 | 2140 | notify_all_at_thread_exit synchronization | |
 | [2144][lwg2144] | `type_index`の仕様に`noexcept`が抜けている | 完了 |
-| 2174 | wstring_convert::converted() should be noexcept | |
+| [2174][lwg2174] | `wstring_convert::converted()`は`noexcept`にすべき | 完了 |
 | 2175 | string_convert and wbuffer_convert validity | |
 | 2176 | Special members for wstring_convert and wbuffer_convert | |
 | 2177 | Requirements on Copy/MoveInsertable | |
@@ -290,6 +290,7 @@
 [lwg2163]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2163
 [lwg2169]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2169
 [lwg2172]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2172
+[lwg2174]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2174
 [lwg2180]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2180
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2187]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2187

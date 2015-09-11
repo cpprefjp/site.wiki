@@ -128,7 +128,7 @@
 | [2144][lwg2144] | `type_index`の仕様に`noexcept`が抜けている | 完了 |
 | [2174][lwg2174] | `wstring_convert::converted()`は`noexcept`にすべき | 完了 |
 | 2175 | string_convert and wbuffer_convert validity | |
-| 2176 | Special members for wstring_convert and wbuffer_convert | |
+| [2176][lwg2176] | `wstring_convert`と`wbuffer_convert`の特殊メンバ関数 | 完了 |
 | 2177 | Requirements on Copy/MoveInsertable | |
 | [2185][lwg2185] | `future`と`shared_future`の`wait_for`/`wait_until`に、<br/>例外仕様が漏れている | 完了 |
 | [2187][lwg2187] | `vector<bool>`に`emplace`と`emplace_back`が追加されていない | 完了 |
@@ -291,6 +291,7 @@
 [lwg2169]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2169
 [lwg2172]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2172
 [lwg2174]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2174
+[lwg2176]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2176
 [lwg2180]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2180
 [lwg2185]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2185
 [lwg2187]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2187

@@ -1,4 +1,4 @@
-#進捗状況
+#C++までの進捗状況
 
 ##言語サポートライブラリ(Language support library) 5/5
 

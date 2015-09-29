@@ -106,11 +106,11 @@
 | [`<fstream>`](/cpprefjp/site/blob/master/reference/fstream.md)     | @egtra | 未着手 |
 
 
-##正規表現ライブラリ(Regular expressions library) 0/1
+##正規表現ライブラリ(Regular expressions library) 1/1
 
 | ヘッダ                           | 担当 | 状況 |
 |----------------------------------|------------|--------------------------------------------------------|
-| [`<regex>`](/cpprefjp/site/blob/master/reference/regex.md) | @uchan_nos<br/> @sscrisk<br/> @kariya_mitsuru | 着手中 |
+| [`<regex>`](/cpprefjp/site/blob/master/reference/regex.md) | @uchan_nos<br/> @sscrisk<br/> @kariya_mitsuru | 完了 |
 
 
 ##アトミック操作ライブラリ(Atomic operations library) 1/1
@@ -130,7 +130,7 @@
 | [`<future>`](/cpprefjp/site/blob/master/reference/future.md)                         | faithandbrave | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-全体： 42/52
+全体： 43/52
 
 
 

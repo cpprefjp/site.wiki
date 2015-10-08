@@ -156,7 +156,7 @@
 | [2180][lwg2180] | `std::seed_seq`オブジェクトの操作から投げられる例外 | 完了 |
 | [2194][lwg2194] | コンテナアダプタが「シーケンスコンテナの要件を満たす」とあるが、そんなことはないので間違い | 対応しない<br/>cpprefjpに影響なし |
 | 2013 | Do library implementers have the freedom to add constexpr? | |
-| 2018 | regex_traits::isctype Returns clause is wrong | |
+| [2018][lwg2018] | `regex_traits::isctype`の戻り値節がおかしい | 完了 |
 | [2078][lwg2078] | `async()`の例外節が不完全 | 対応しない<br/>意味はとくに変わっていない |
 | [2097][lwg2097] | `thread`と`packaged_task`の関数テンプレート版コンストラクタに<br/>制約を設けるべき | 完了 |
 | [2100][lwg2100] | Timed waiting functions cannot timeout if launch::async policy used | 対応しない<br/>現状、同期節を取り扱っていない |
@@ -229,6 +229,7 @@
 [lwg2009]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2009
 [lwg2010]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2010
 [lwg2015]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2015
+[lwg2018]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2018
 [lwg2021]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2021
 [lwg2033]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2033
 [lwg2039]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2039

@@ -127,8 +127,8 @@
 | 2140 | notify_all_at_thread_exit synchronization | |
 | [2144][lwg2144] | `type_index`の仕様に`noexcept`が抜けている | 完了 |
 | [2174][lwg2174] | `wstring_convert::converted()`は`noexcept`にすべき | 完了 |
-| [2175][lwg2175] | `wstring_convert`と`wbuffer_convert`のコンストラクタ要件 | 完了 |
-| [2176][lwg2176] | `wstring_convert`と`wbuffer_convert`の特殊メンバ関数 | 完了 |
+| [2175][lwg2175] | `wstring_convert`と`wbuffer_convert`のコンストラクタ要件 | `wstring_convert`は完了 |
+| [2176][lwg2176] | `wstring_convert`と`wbuffer_convert`の特殊メンバ関数 | `wstring_convert`は完了 |
 | 2177 | Requirements on Copy/MoveInsertable | |
 | [2185][lwg2185] | `future`と`shared_future`の`wait_for`/`wait_until`に、<br/>例外仕様が漏れている | 完了 |
 | [2187][lwg2187] | `vector<bool>`に`emplace`と`emplace_back`が追加されていない | 完了 |

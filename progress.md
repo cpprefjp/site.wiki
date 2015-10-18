@@ -97,7 +97,7 @@
 |---------------|--------|-----------------------------------------------------------|
 | `<iosfwd>`    | @egtra | 未着手 |
 | [`<iostream>`](/cpprefjp/site/blob/master/reference/iostream.md)   | @egtra | 着手中 |
-| [`<ios>`](/cpprefjp/site/blob/master/reference/ios.md)             | @egtra | 着手中 |
+| [`<ios>`](/cpprefjp/site/blob/master/reference/ios.md)             | @egtra<br/>@kariya_mitsuru | 完了 |
 | [`<streambuf>`](/cpprefjp/site/blob/master/reference/streambuf.md) | @egtra | 着手中 |
 | [`<istream>`](/cpprefjp/site/blob/master/reference/istream.md)     | @egtra | 完了   |
 | [`<ostream>`](/cpprefjp/site/blob/master/reference/ostream.md)     | @egtra | 完了   |

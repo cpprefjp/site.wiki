@@ -221,6 +221,7 @@
 | 2186 | Incomplete action on async/launch::deferred | |
 | [2075][lwg2075] | 進行保証、ロックフリーのプロパティ、仮定のスケジューリング | 対応なし(ロックフリーという言葉の定義を追加) |
 | [2288][lwg2288] | shared mutexの要件に不整合 | 完了 |
+| [2396][lwg2396] | `underlying_type`に完全型であることの要件が明記された | 完了 |
 
 [lwg1214]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#1214
 [lwg1450]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#1450
@@ -349,3 +350,4 @@
 [lwg2350]: http://cplusplus.github.io/LWG/lwg-defects.html#2350
 [lwg2359]: http://cplusplus.github.io/LWG/lwg-defects.html#2359
 [lwg2360]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2360
+[lwg2396]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2396

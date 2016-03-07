@@ -5,3 +5,4 @@
     - MicrosoftのStephan T. Lavavejによる投稿
 - [What we added to the C++17 working draft](https://www.reddit.com/r/cpp/comments/48zp05/what_we_added_to_the_c17_working_draft/)
     - [Happy with C++17](http://jfbastien.github.io/papers/2016-02.html)
+    - [Trip report: C++ meeting at Jacksonville - Jornadas using std::cpp](http://usingstdcpp.org/2016/03/05/trip-report-c-meeting-at-jacksonville/)

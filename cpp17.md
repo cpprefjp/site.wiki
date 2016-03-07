@@ -4,3 +4,4 @@
 - [C++17 progress update! (Oct 2015)](https://gist.github.com/StephanTLavavej/996c41f7d3732c968ede)
     - MicrosoftのStephan T. Lavavejによる投稿
 - [What we added to the C++17 working draft](https://www.reddit.com/r/cpp/comments/48zp05/what_we_added_to_the_c17_working_draft/)
+    - [Happy with C++17](http://jfbastien.github.io/papers/2016-02.html)

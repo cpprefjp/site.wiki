@@ -91,7 +91,7 @@
 | [`<numeric>`](/cpprefjp/site/blob/master/reference/numeric.md)   | @USAGI_WRP<br/> @sscrisk | 完了 |
 
 
-##入出力ライブラリ(Input/output library) 2/9
+##入出力ライブラリ(Input/output library) 3/9
 
 | ヘッダ        | 担当 | 状況 |
 |---------------|--------|-----------------------------------------------------------|
@@ -130,7 +130,7 @@
 | [`<future>`](/cpprefjp/site/blob/master/reference/future.md)                         | faithandbrave | <span style="background-color:rgb(0,255,0)">完了</span> |
 
 
-全体： 43/52
+全体： 44/52
 
 
 

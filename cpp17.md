@@ -112,6 +112,6 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 - 2485. `get()` should be overloaded for `const tuple&&`
 - 2486. `mem_fn()` should be required to use perfect forwarding
 - 2487. `bind()` should be const-overloaded, not cv-overloaded
-- 2489. `mem_fn()` should be noexcept
+- 2489. `mem_fn()` should be `noexcept`
 - 2492. Clarify requirements for comp
 - 2495. There is no such thing as an Exception Safety element

@@ -39,6 +39,7 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 - `clamp()`関数
 - `basic_string`の非`const`版`data()`メンバ関数
 - `weak_from_this()` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html>
+- swap可能かを判定する型特性クラス <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html>
 
 
 ##採択されたCore Issue

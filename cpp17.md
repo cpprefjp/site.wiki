@@ -1,5 +1,8 @@
 #C++17 (C++1z) の採択状況
 
+##参照記事
+Working DraftとEditors Reportがリリースされないので、会議のレポートを参照する
+
 - [C++17の新機能予定, 2014年11月](http://faithandbrave.hateblo.jp/entry/2014/11/25/145617)
 - [C++17 progress update! (Oct 2015)](https://gist.github.com/StephanTLavavej/996c41f7d3732c968ede)
     - MicrosoftのStephan T. Lavavejによる投稿
@@ -7,3 +10,100 @@
     - [Happy with C++17](http://jfbastien.github.io/papers/2016-02.html)
     - [Trip report: C++ meeting at Jacksonville - Jornadas using std::cpp](http://usingstdcpp.org/2016/03/05/trip-report-c-meeting-at-jacksonville/)
     - [Trip report: Winter ISO C++ standards meeting - Sutter's Mill](http://herbsutter.com/2016/03/11/trip-report-winter-iso-c-standards-meeting/)
+
+
+##採択されたもの
+
+- 非推奨だったiostreamsのエイリアスを削除 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0004r1.html>
+- 値を返す型特性クラスの`constexpr`変数テンプレート版 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html>
+- `<chrono>`の`duration`と`time_point`に対する丸め演算関数 `floor()`, `ceil()`, `round()`。および`duration`に対する絶対値関数 `abs()` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0092r1.html>
+- オブジェクトを`const`にする`as_const()`関数 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0007r1.html>
+- `lock_guard`の可変引数版。複数のミューテックスオブジェクトをロックする <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0156r0.html>
+- `owner_less`関数オブジェクトを`shared_ptr<void>`に対応し、関数呼び出し演算子をテンプレートにしたバージョンを追加 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html>
+- コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html>
+- Concurrency TS <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0159r0.html>
+- Filesystem TS <http://isocpp.org/files/papers/P0218r1.html>
+- Library Fundamentals TS 1のほとんど。採択されなかったものがどれか不明だが、採択された具体的な機能を以下に列挙する <http://isocpp.org/files/papers/p0220r1.html>
+    - `any`
+    - `optional`
+    - `string_view`
+    - `shared_ptr`の配列版
+    - メモリプール
+    - 検索アルゴリズム
+    - サンプリングアルゴリズム
+    - タプルを展開して関数呼び出しする`apply`関数
+- Parallelism TS http://isocpp.org/files/papers/P0024R2.html
+- 数学の特殊関数 http://isocpp.org/files/papers/P0226R1.pdf
+- `hardware_*_interference_size`関数
+- `atomic<T>`クラスの`.is_always_lockfree()`メンバ関数
+- `clamp()`関数
+- `basic_string`の非`const`版`data()`メンバ関数
+
+
+##採択されたCore Issue
+
+- 1274. Common nonterminal for expression and braced-init-list
+- 1391. Conversions to parameter types with non-deduced template arguments
+- 1722. Should lambda to function pointer conversion function be noexcept?
+- 1847. Clarifying compatibility during partial ordering
+- 1863. Requirements on thrown object type to support std::current_exception()
+- 1949. "sequenced after" instead of "sequenced before"
+- 1975. Permissible declarations for exception-specifications
+- 1981. Implicit contextual conversions and explicit
+- 1990. Ambiguity due to optional decl-specifier-seq
+- 2000. header-name outside #include directive
+- 2004. Unions with mutable members in constant expressions
+- 2006. Cv-qualified void types
+- 2015. odr-use of deleted virtual functions
+- 2016. Confusing wording in description of conversion function
+- 2019. Member references omitted from description of storage duration
+- 2024. Dependent types and unexpanded parameter packs
+- 2026. Zero-initialization and constexpr
+- 2027. Unclear requirements for multiple alignas specifiers
+- 2031. Missing incompatibility for &&
+- 2052. Template argument deduction vs overloaded operators
+- 2075. Passing short initializer lists to array reference parameters
+- 2101. Incorrect description of type- and value-dependence
+- 2120. Array as first non-static data member in standard-layout class
+
+
+##採択されたLibrary Issue
+
+- 1169. `num_get` not fully compatible with `strto*`
+- 2072. Unclear wording about capacity of temporary buffers
+- 2101. Some transformation types can produce impossible types
+- 2111. Which unexpected/terminate handler is called from the exception handling runtime?
+- 2119. Missing hash specializations for extended integer types
+- 2127. Move-construction with `raw_storage_iterator`
+- 2133. Attitude to overloaded comma for iterators
+- 2156. Unordered containers' `reserve(n)` reserves for n-1 elements
+- 2218. Unclear how containers use `allocator_traits::construct()`
+- 2219. INVOKE-ing a pointer to member with a `reference_wrapper` as the object expression
+- 2224. Ambiguous status of access to non-live objects
+- 2234. `assert()` should allow usage in constant expressions
+- 2244. Issue on `basic_istream::seekg`
+- 2250. Follow-up On Library Issue 2207
+- 2259. Issues in 17.6.5.5 rules for member functions
+- 2273. regex_match ambiguity
+- 2336. `is_trivially_constructible`/`is_trivially_assignable` traits are always false
+- 2353. `std::next` is over-constrained
+- 2367. `pair` and `tuple` are not correctly implemented for `is_constructible` with no args
+- 2380. May `<cstdlib>` provide long `::abs(long)` and `long long` `::abs(long long)`?
+- 2384. Allocator's deallocate function needs better specification
+- 2385. `function::assign` allocator argument doesn't make sense
+- 2435. `reference_wrapper::operator()`'s Remark should be deleted
+- 2447. Allocators and volatile-qualified value types
+- 2462. `std::ios_base::failure` is overspecified
+- 2466. `allocator_traits::max_size()` default behavior is incorrect
+- 2469. Wrong specification of Requires clause of `operator[]` for `map` and `unordered_map`
+- 2473. `basic_filebuf`'s relation to C FILE semantics
+- 2476. `scoped_allocator_adaptor` is not assignable
+- 2477. Inconsistency of wordings in `std::vector::erase()` and `std::deque::erase()`
+- 2483. `throw_with_nested()` should use `is_final`
+- 2484. `rethrow_if_nested()` is doubly unimplementable
+- 2485. `get()` should be overloaded for `const tuple&&`
+- 2486. `mem_fn()` should be required to use perfect forwarding
+- 2487. `bind()` should be const-overloaded, not cv-overloaded
+- 2489. `mem_fn()` should be noexcept
+- 2492. Clarify requirements for comp
+- 2495. There is no such thing as an Exception Safety element

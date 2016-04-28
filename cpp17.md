@@ -38,6 +38,7 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 - `atomic<T>`クラスの`.is_always_lockfree()`メンバ関数
 - `clamp()`関数
 - `basic_string`の非`const`版`data()`メンバ関数
+- `weak_from_this()` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html>
 
 
 ##採択されたCore Issue

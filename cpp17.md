@@ -92,8 +92,8 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 - 2244. Issue on `basic_istream::seekg`
 - 2250. Follow-up On Library Issue 2207
 - 2259. Issues in 17.6.5.5 rules for member functions
-- 2273. regex_match ambiguity
-- 2336. `is_trivially_constructible`/`is_trivially_assignable` traits are always false
+- 2273. `regex_match` ambiguity
+- 2336. `is_trivially_constructible`/`is_trivially_assignable` traits are always `false`
 - 2353. `std::next` is over-constrained
 - 2367. `pair` and `tuple` are not correctly implemented for `is_constructible` with no args
 - 2380. May `<cstdlib>` provide long `::abs(long)` and `long long` `::abs(long long)`?

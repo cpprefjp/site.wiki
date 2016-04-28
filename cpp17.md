@@ -14,6 +14,7 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 
 ##採択されたもの
 
+- `void_t` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf>
 - 非推奨だったiostreamsのエイリアスを削除 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0004r1.html>
 - 値を返す型特性クラスの`constexpr`変数テンプレート版 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html>
 - `<chrono>`の`duration`と`time_point`に対する丸め演算関数 `floor()`, `ceil()`, `round()`。および`duration`に対する絶対値関数 `abs()` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0092r1.html>
@@ -40,6 +41,7 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 - `basic_string`の非`const`版`data()`メンバ関数
 - `weak_from_this()` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html>
 - swap可能かを判定する型特性クラス <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html>
+- `not_fn` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html>
 
 
 ##採択されたCore Issue

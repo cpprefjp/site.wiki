@@ -18,17 +18,17 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 - [N4258](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4258.pdf) 標準ライブラリの`noexcept`指定を整理
 - [N4277](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4277.html) TriviallyCopyable `reference_wrapper`
 - [N4190](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4190.htm) 非推奨になっていた`auto_ptr`, `random_shuffle`, 古い`<functional>`の機能を削除
-- `void_t` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf>
-- 非推奨だったiostreamsのエイリアスを削除 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0004r1.html>
-- 値を返す型特性クラスの`constexpr`変数テンプレート版 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html>
-- `<chrono>`の`duration`と`time_point`に対する丸め演算関数 `floor()`, `ceil()`, `round()`。および`duration`に対する絶対値関数 `abs()` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0092r1.html>
-- オブジェクトを`const`にする`as_const()`関数 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0007r1.html>
-- `lock_guard`の可変引数版。複数のミューテックスオブジェクトをロックする <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0156r0.html>
-- `owner_less`関数オブジェクトを`shared_ptr<void>`に対応し、関数呼び出し演算子をテンプレートにしたバージョンを追加 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html>
-- コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html>
-- Concurrency TS <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0159r0.html>
-- Filesystem TS <http://isocpp.org/files/papers/P0218r1.html>
-- Library Fundamentals TS 1のほとんど。採択されなかったものがどれか不明だが、採択された具体的な機能を以下に列挙する <http://isocpp.org/files/papers/p0220r1.html>
+- [N3911](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf) `void_t`
+- [P0004R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0004r1.html) 非推奨だったiostreamsのエイリアスを削除
+- [P0006R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html) 値を返す型特性クラスの`constexpr`変数テンプレート版
+- [P0092R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0092r1.html) `<chrono>`の`duration`と`time_point`に対する丸め演算関数 `floor()`, `ceil()`, `round()`。および`duration`に対する絶対値関数 `abs()`
+- [P0007R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0007r1.html) オブジェクトを`const`にする`as_const()`関数
+- [P0156R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0156r0.html) `lock_guard`の可変引数版。複数のミューテックスオブジェクトをロックする
+- [P0074R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html) `owner_less`関数オブジェクトを`shared_ptr<void>`に対応し、関数呼び出し演算子をテンプレートにしたバージョンを追加
+- [P0013R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html) コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加
+- [P0159R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0159r0.html) Concurrency TS
+- [P0218R1](http://isocpp.org/files/papers/P0218r1.html) Filesystem TS
+- [P0220R1](http://isocpp.org/files/papers/p0220r1.html) Library Fundamentals TS 1のほとんど。採択されなかったものがどれか不明だが、採択された具体的な機能を以下に列挙する
     - `any`
     - `optional`
     - `string_view`
@@ -37,15 +37,15 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
     - 検索アルゴリズム
     - サンプリングアルゴリズム
     - タプルを展開して関数呼び出しする`apply`関数
-- Parallelism TS http://isocpp.org/files/papers/P0024R2.html
-- 数学の特殊関数 http://isocpp.org/files/papers/P0226R1.pdf
+- [P0024R2](http://isocpp.org/files/papers/P0024R2.html) Parallelism TS
+- [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) 数学の特殊関数
 - `hardware_*_interference_size`関数
 - `atomic<T>`クラスの`.is_always_lockfree()`メンバ関数
 - `clamp()`関数
 - `basic_string`の非`const`版`data()`メンバ関数
-- `weak_from_this()` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html>
-- swap可能かを判定する型特性クラス <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html>
-- `not_fn` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html>
+- [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) `weak_from_this()`
+- [P0185R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html) swap可能かを判定する型特性クラス
+- [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) `not_fn`
 
 
 ##採択されたCore Issue
@@ -68,7 +68,7 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 - 2024. Dependent types and unexpanded parameter packs
 - 2026. Zero-initialization and constexpr
 - 2027. Unclear requirements for multiple alignas specifiers
-- 2031. Missing incompatibility for &&
+- 2031. Missing incompatibility for `&&`
 - 2052. Template argument deduction vs overloaded operators
 - 2075. Passing short initializer lists to array reference parameters
 - 2101. Incorrect description of type- and value-dependence

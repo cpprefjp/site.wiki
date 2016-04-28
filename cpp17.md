@@ -52,21 +52,21 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 
 - 1274. Common nonterminal for expression and braced-init-list
 - 1391. Conversions to parameter types with non-deduced template arguments
-- 1722. Should lambda to function pointer conversion function be noexcept?
+- 1722. Should lambda to function pointer conversion function be `noexcept`?
 - 1847. Clarifying compatibility during partial ordering
-- 1863. Requirements on thrown object type to support std::current_exception()
+- 1863. Requirements on thrown object type to support `std::current_exception()`
 - 1949. "sequenced after" instead of "sequenced before"
 - 1975. Permissible declarations for exception-specifications
-- 1981. Implicit contextual conversions and explicit
+- 1981. Implicit contextual conversions and `explicit`
 - 1990. Ambiguity due to optional decl-specifier-seq
-- 2000. header-name outside #include directive
+- 2000. header-name outside `#include` directive
 - 2004. Unions with mutable members in constant expressions
-- 2006. Cv-qualified void types
+- 2006. Cv-qualified `void` types
 - 2015. odr-use of deleted virtual functions
 - 2016. Confusing wording in description of conversion function
 - 2019. Member references omitted from description of storage duration
 - 2024. Dependent types and unexpanded parameter packs
-- 2026. Zero-initialization and constexpr
+- 2026. Zero-initialization and `constexpr`
 - 2027. Unclear requirements for multiple alignas specifiers
 - 2031. Missing incompatibility for `&&`
 - 2052. Template argument deduction vs overloaded operators

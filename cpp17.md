@@ -12,8 +12,12 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
     - [Trip report: Winter ISO C++ standards meeting - Sutter's Mill](http://herbsutter.com/2016/03/11/trip-report-winter-iso-c-standards-meeting/)
 
 
-##採択されたもの
+##ライブラリで採択されたもの
 
+- [N4089](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4089.pdf) Safe conversions in `unique_ptr<T[]>`, revision 2
+- [N4258](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4258.pdf) 標準ライブラリの`noexcept`指定を整理
+- [N4277](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4277.html) TriviallyCopyable `reference_wrapper`
+- [N4190](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4190.htm) 非推奨になっていた`auto_ptr`, `random_shuffle`, 古い`<functional>`の機能を削除
 - `void_t` <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf>
 - 非推奨だったiostreamsのエイリアスを削除 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0004r1.html>
 - 値を返す型特性クラスの`constexpr`変数テンプレート版 <http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html>

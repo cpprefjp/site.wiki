@@ -15,6 +15,10 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 - [cplusplus/draftリポジトリのコミットログ](https://github.com/cplusplus/draft)
 
 
+##言語機能で採択されたもの
+[implementation-statusページにまとめた](https://github.com/cpprefjp/site/blob/master/implementation-status.md#cpp1z)
+
+
 ##ライブラリで採択されたもの
 
 - [N3911](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf) `void_t`

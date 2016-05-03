@@ -11,7 +11,8 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
     - [Trip report: C++ meeting at Jacksonville - Jornadas using std::cpp](http://usingstdcpp.org/2016/03/05/trip-report-c-meeting-at-jacksonville/)
     - [Trip report: Winter ISO C++ standards meeting - Sutter's Mill](http://herbsutter.com/2016/03/11/trip-report-winter-iso-c-standards-meeting/)
 - [C++ Defect Report Support in Clang](http://clang.llvm.org/cxx_dr_status.html)
-- libc++ : [libc++ C++1z Status](http://libcxx.llvm.org/cxx1z_status.html)
+- [libc++ C++1z Status](http://libcxx.llvm.org/cxx1z_status.html)
+- [cplusplus/draftリポジトリのコミットログ](https://github.com/cplusplus/draft)
 
 
 ##ライブラリで採択されたもの

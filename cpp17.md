@@ -10,6 +10,8 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
     - [Happy with C++17](http://jfbastien.github.io/papers/2016-02.html)
     - [Trip report: C++ meeting at Jacksonville - Jornadas using std::cpp](http://usingstdcpp.org/2016/03/05/trip-report-c-meeting-at-jacksonville/)
     - [Trip report: Winter ISO C++ standards meeting - Sutter's Mill](http://herbsutter.com/2016/03/11/trip-report-winter-iso-c-standards-meeting/)
+- [C++ Defect Report Support in Clang](http://clang.llvm.org/cxx_dr_status.html)
+- libc++ : [libc++ C++1z Status](http://libcxx.llvm.org/cxx1z_status.html)
 
 
 ##ライブラリで採択されたもの

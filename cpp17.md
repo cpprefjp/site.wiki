@@ -16,7 +16,7 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 
 
 ##言語機能で採択されたもの
-[コンパイラの実装状況ページにまとめた](http://cpprefjp.github.io/implementation-status.html#cpp1z)
+[コンパイラの実装状況](http://cpprefjp.github.io/implementation-status.html#cpp1z)ページにまとめた
 
 
 ##ライブラリで採択されたもの

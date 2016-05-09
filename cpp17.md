@@ -71,68 +71,131 @@ Working DraftとEditors Reportがリリースされないので、会議のレ�
 
 ##採択されたCore Issue
 
-- 1274. Common nonterminal for expression and braced-init-list
-- 1391. Conversions to parameter types with non-deduced template arguments
-- 1722. Should lambda to function pointer conversion function be `noexcept`?
-- 1847. Clarifying compatibility during partial ordering
-- 1863. Requirements on thrown object type to support `std::current_exception()`
-- 1949. "sequenced after" instead of "sequenced before"
-- 1975. Permissible declarations for exception-specifications
-- 1981. Implicit contextual conversions and `explicit`
-- 1990. Ambiguity due to optional decl-specifier-seq
-- 2000. header-name outside `#include` directive
-- 2004. Unions with mutable members in constant expressions
-- 2006. Cv-qualified `void` types
-- 2015. odr-use of deleted virtual functions
-- 2016. Confusing wording in description of conversion function
-- 2019. Member references omitted from description of storage duration
-- 2024. Dependent types and unexpanded parameter packs
-- 2026. Zero-initialization and `constexpr`
-- 2027. Unclear requirements for multiple alignas specifiers
-- 2031. Missing incompatibility for `&&`
-- 2052. Template argument deduction vs overloaded operators
-- 2075. Passing short initializer lists to array reference parameters
-- 2101. Incorrect description of type- and value-dependence
-- 2120. Array as first non-static data member in standard-layout class
+- [1274][cwg1274]. Common nonterminal for expression and braced-init-list
+- [1391][cwg1391]. Conversions to parameter types with non-deduced template arguments
+- [1722][cwg1722]. Should lambda to function pointer conversion function be `noexcept`?
+- [1847][cwg1847]. Clarifying compatibility during partial ordering
+- [1863][cwg1863]. Requirements on thrown object type to support `std::current_exception()`
+- [1949][cwg1949]. "sequenced after" instead of "sequenced before"
+- [1975][cwg1975]. Permissible declarations for exception-specifications
+- [1981][cwg1981]. Implicit contextual conversions and `explicit`
+- [1990][cwg1990]. Ambiguity due to optional decl-specifier-seq
+- [2000][cwg2000]. header-name outside `#include` directive
+- [2004][cwg2004]. Unions with mutable members in constant expressions
+- [2006][cwg2006]. Cv-qualified `void` types
+- [2015][cwg2015]. odr-use of deleted virtual functions
+- [2016][cwg2016]. Confusing wording in description of conversion function
+- [2019][cwg2019]. Member references omitted from description of storage duration
+- [2024][cwg2024]. Dependent types and unexpanded parameter packs
+- [2026][cwg2026]. Zero-initialization and `constexpr`
+- [2027][cwg2027]. Unclear requirements for multiple alignas specifiers
+- [2031][cwg2031]. Missing incompatibility for `&&`
+- [2052][cwg2052]. Template argument deduction vs overloaded operators
+- [2075][cwg2075]. Passing short initializer lists to array reference parameters
+- [2101][cwg2101]. Incorrect description of type- and value-dependence
+- [2120][cwg2120]. Array as first non-static data member in standard-layout class
+
+[cwg1274]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1274
+[cwg1391]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1391
+[cwg1722]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1722
+[cwg1847]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1847
+[cwg1863]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1863
+[cwg1949]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1949
+[cwg1975]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1975
+[cwg1981]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1981
+[cwg1990]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1990
+[cwg2000]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2000
+[cwg2004]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2004
+[cwg2006]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2006
+[cwg2015]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2015
+[cwg2016]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2016
+[cwg2019]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2019
+[cwg2024]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2024
+[cwg2026]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2026
+[cwg2027]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2027
+[cwg2031]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2031
+[cwg2052]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2052
+[cwg2075]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2075
+[cwg2101]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2101
+[cwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2120
 
 
 ##採択されたLibrary Issue
 
-- 1169. `num_get` not fully compatible with `strto*`
-- 2072. Unclear wording about capacity of temporary buffers
-- 2101. Some transformation types can produce impossible types
-- 2111. Which unexpected/terminate handler is called from the exception handling runtime?
-- 2119. Missing hash specializations for extended integer types
-- 2127. Move-construction with `raw_storage_iterator`
-- 2133. Attitude to overloaded comma for iterators
-- 2156. Unordered containers' `reserve(n)` reserves for n-1 elements
-- 2218. Unclear how containers use `allocator_traits::construct()`
-- 2219. INVOKE-ing a pointer to member with a `reference_wrapper` as the object expression
-- 2224. Ambiguous status of access to non-live objects
-- 2234. `assert()` should allow usage in constant expressions
-- 2244. Issue on `basic_istream::seekg`
-- 2250. Follow-up On Library Issue 2207
-- 2259. Issues in 17.6.5.5 rules for member functions
-- 2273. `regex_match` ambiguity
-- 2336. `is_trivially_constructible`/`is_trivially_assignable` traits are always `false`
-- 2353. `std::next` is over-constrained
-- 2367. `pair` and `tuple` are not correctly implemented for `is_constructible` with no args
-- 2380. May `<cstdlib>` provide long `::abs(long)` and `long long` `::abs(long long)`?
-- 2384. Allocator's deallocate function needs better specification
-- 2385. `function::assign` allocator argument doesn't make sense
-- 2435. `reference_wrapper::operator()`'s Remark should be deleted
-- 2447. Allocators and volatile-qualified value types
-- 2462. `std::ios_base::failure` is overspecified
-- 2466. `allocator_traits::max_size()` default behavior is incorrect
-- 2469. Wrong specification of Requires clause of `operator[]` for `map` and `unordered_map`
-- 2473. `basic_filebuf`'s relation to C FILE semantics
-- 2476. `scoped_allocator_adaptor` is not assignable
-- 2477. Inconsistency of wordings in `std::vector::erase()` and `std::deque::erase()`
-- 2483. `throw_with_nested()` should use `is_final`
-- 2484. `rethrow_if_nested()` is doubly unimplementable
-- 2485. `get()` should be overloaded for `const tuple&&`
-- 2486. `mem_fn()` should be required to use perfect forwarding
-- 2487. `bind()` should be const-overloaded, not cv-overloaded
-- 2489. `mem_fn()` should be `noexcept`
-- 2492. Clarify requirements for comp
-- 2495. There is no such thing as an Exception Safety element
+- [1169][lwg1169]. `num_get` not fully compatible with `strto*`
+- [2072][lwg2072]. Unclear wording about capacity of temporary buffers
+- [2101][lwg2101]. Some transformation types can produce impossible types
+- [2111][lwg2111]. Which unexpected/terminate handler is called from the exception handling runtime?
+- [2119][lwg2119]. Missing hash specializations for extended integer types
+- [2127][lwg2127]. Move-construction with `raw_storage_iterator`
+- [2133][lwg2133]. Attitude to overloaded comma for iterators
+- [2156][lwg2156]. Unordered containers' `reserve(n)` reserves for n-1 elements
+- [2218][lwg2218]. Unclear how containers use `allocator_traits::construct()`
+- [2219][lwg2219]. INVOKE-ing a pointer to member with a `reference_wrapper` as the object expression
+- [2224][lwg2224]. Ambiguous status of access to non-live objects
+- [2234][lwg2234]. `assert()` should allow usage in constant expressions
+- [2244][lwg2244]. Issue on `basic_istream::seekg`
+- [2250][lwg2250]. Follow-up On Library Issue 2207
+- [2259][lwg2259]. Issues in 17.6.5.5 rules for member functions
+- [2273][lwg2273]. `regex_match` ambiguity
+- [2336][lwg2336]. `is_trivially_constructible`/`is_trivially_assignable` traits are always `false`
+- [2353][lwg2353]. `std::next` is over-constrained
+- [2367][lwg2367]. `pair` and `tuple` are not correctly implemented for `is_constructible` with no args
+- [2380][lwg2380]. May `<cstdlib>` provide long `::abs(long)` and `long long` `::abs(long long)`?
+- [2384][lwg2384]. Allocator's deallocate function needs better specification
+- [2385][lwg2385]. `function::assign` allocator argument doesn't make sense
+- [2435][lwg2435]. `reference_wrapper::operator()`'s Remark should be deleted
+- [2447][lwg2447]. Allocators and volatile-qualified value types
+- [2462][lwg2462]. `std::ios_base::failure` is overspecified
+- [2466][lwg2466]. `allocator_traits::max_size()` default behavior is incorrect
+- [2469][lwg2469]. Wrong specification of Requires clause of `operator[]` for `map` and `unordered_map`
+- [2473][lwg2473]. `basic_filebuf`'s relation to C FILE semantics
+- [2476][lwg2476]. `scoped_allocator_adaptor` is not assignable
+- [2477][lwg2477]. Inconsistency of wordings in `std::vector::erase()` and `std::deque::erase()`
+- [2483][lwg2483]. `throw_with_nested()` should use `is_final`
+- [2484][lwg2484]. `rethrow_if_nested()` is doubly unimplementable
+- [2485][lwg2485]. `get()` should be overloaded for `const tuple&&`
+- [2486][lwg2486]. `mem_fn()` should be required to use perfect forwarding
+- [2487][lwg2487]. `bind()` should be const-overloaded, not cv-overloaded
+- [2489][lwg2489]. `mem_fn()` should be `noexcept`
+- [2492][lwg2492]. Clarify requirements for comp
+- [2495][lwg2495]. There is no such thing as an Exception Safety element
+
+[lwg1169]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#1169
+[lwg2072]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2072
+[lwg2101]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2101
+[lwg2111]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2111
+[lwg2119]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2119
+[lwg2127]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2127
+[lwg2133]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2133
+[lwg2156]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2156
+[lwg2218]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2218
+[lwg2219]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2219
+[lwg2224]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2224
+[lwg2234]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2234
+[lwg2244]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2244
+[lwg2250]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2250
+[lwg2259]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2259
+[lwg2273]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2273
+[lwg2336]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2336
+[lwg2353]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2353
+[lwg2367]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2367
+[lwg2380]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2380
+[lwg2384]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2384
+[lwg2385]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2385
+[lwg2435]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2435
+[lwg2447]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2447
+[lwg2462]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2462
+[lwg2466]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2466
+[lwg2469]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2469
+[lwg2473]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2473
+[lwg2476]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2476
+[lwg2477]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2477
+[lwg2483]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2483
+[lwg2484]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2484
+[lwg2485]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2485
+[lwg2486]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2486
+[lwg2487]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2487
+[lwg2489]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2489
+[lwg2492]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2492
+[lwg2495]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2495

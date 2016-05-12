@@ -99,7 +99,7 @@
 | [2105][lwg2105] | `const_iterator`の`value_type`に、不要な要件。 | 対応しない<br/>現状、イテレータの要件を書く場所がない |
 | [2110][lwg2110] | `remove`と`remove_if`は、アルゴリズムの要件に<br/>反するswap操作はできない | 完了 |
 | [2123][lwg2123] | `forward_list::merge()`のアロケータ要件を<br/>満たさなかった場合の挙動を、`list`に合わせて記載 | 完了 |
-| [2005][lwg2005] | `unordered_map::insert(T&&)`の効果を、`mapPと同様に簡易化 | 完了 |
+| [2005][lwg2005] | `unordered_map::insert(T&&)`の効果を、`map`と同様に簡易化 | 完了 |
 | 2011 | Unexpected output required of strings | |
 | [2048][lwg2048] | `mem_fn`の不要なオーバーロードを削除 | 完了 |
 | [2049][lwg2049] | `is_destructible`の仕様が不十分 | 完了 |

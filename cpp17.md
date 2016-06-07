@@ -13,6 +13,8 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [C++ Defect Report Support in Clang](http://clang.llvm.org/cxx_dr_status.html)
 - [libc++ C++1z Status](http://libcxx.llvm.org/cxx1z_status.html)
 - [cplusplus/draftリポジトリのコミットログ](https://github.com/cplusplus/draft)
+- [N4583 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4583.html)
+- [N4593 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4593.html)
 
 
 ##言語機能で採択されたもの

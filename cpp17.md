@@ -48,15 +48,15 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [P0013R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html) コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加
 - [P0024R2](http://isocpp.org/files/papers/P0024R2.html) Parallelism TS
 - [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) 数学の特殊関数
-- [P0220R1](http://isocpp.org/files/papers/p0220r1.html) Library Fundamentals TS 1のほとんど。採択されなかったものがどれか不明だが、採択された具体的な機能を以下に列挙する
+- [P0220R1](http://isocpp.org/files/papers/p0220r1.html) Library Fundamentals TS 1のほとんど
     - `any`
     - `optional`
     - `string_view`
-    - `shared_ptr`の配列版
     - メモリプール
     - 検索アルゴリズム
     - サンプリングアルゴリズム
     - タプルを展開して関数呼び出しする`apply`関数
+    - (採択されていないのは、`shared_ptr`の配列版, [N4583 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4583.html)を参照)
 - [P0218R1](http://isocpp.org/files/papers/P0218r1.html) Filesystem TS
 - [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) `shared_from_this`の指す先が書き換わらないことを規定
 - [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) `not_fn`

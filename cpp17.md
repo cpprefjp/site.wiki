@@ -69,13 +69,6 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [P0031R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0031r0.html) `reverse_iterator`, `move_iterator`, `array`の変更操作とランダムアクセスに`constexpr`を追加
 - [P0272R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0272r1.html) `basic_string`の非`const`版`data()`メンバ関数
 - [P0077R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0077r2.html) `is_callable`と`is_nothrow_callable`
-- [P0159R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0159r0.html) Concurrency TS
-    - Future関係のAPI
-        - 最初から準備完了状態の`future`を作る関数 `make_ready_future()`と、準備完了しているかを判定する`future::is_ready()`メンバ関数
-        - 複数の`future`を待機する関数`when_all()`, `when_any()`
-        - 非同期処理の平坦化をする`future::then()`メンバ関数
-    - ラッチとバリア
-    - アトミックなスマートポインタ `atomic_shared_ptr<T>`と`atomic_weak_ptr<T>`
 
 
 ##採択されたCore Issue

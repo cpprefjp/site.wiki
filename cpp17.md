@@ -15,6 +15,7 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [cplusplus/draftリポジトリのコミットログ](https://github.com/cplusplus/draft)
 - [N4583 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4583.html)
 - [N4593 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4593.html)
+- [What the ISO C++ committee added to the C++17 working draft at the Oulu 2016 meeting](https://www.reddit.com/r/cpp/comments/4pmlpz/what_the_iso_c_committee_added_to_the_c17_working/?compact=true)
 
 
 ##言語機能で採択されたもの
@@ -69,6 +70,11 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [P0031R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0031r0.html) `reverse_iterator`, `move_iterator`, `array`の変更操作とランダムアクセスに`constexpr`を追加
 - [P0272R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0272r1.html) `basic_string`の非`const`版`data()`メンバ関数
 - [P0077R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0077r2.html) `is_callable`と`is_nothrow_callable`
+- [P0063R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0063r2.html) Cの参照をC99からC11に変更
+- [P0088R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0088r2.html) `variant`
+- [P0040R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0040r2.html) 未初期化メモリのアルゴリズムと、デストラクタ呼び出しの関数
+- [P0083R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0083r2.pdf) 連想コンテナのsplice
+- [P0180R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0180r1.html) `std[0-9]+`名前空間を将来のために予約
 
 
 ##採択されたCore Issue

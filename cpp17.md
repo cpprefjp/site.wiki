@@ -102,30 +102,158 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [2075][cwg2075]. Passing short initializer lists to array reference parameters
 - [2101][cwg2101]. Incorrect description of type- and value-dependence
 - [2120][cwg2120]. Array as first non-static data member in standard-layout class
+- [1734][cwg1734]. Nontrivial deleted copy functions
+- [1895][cwg1895]. Deleted conversions in conditional operator operands
+- [1930][cwg1930]. init-declarator-list vs member-declarator-list
+- [1932][cwg1932]. Bit-field results of conditional operators (no changes, resolved by 1895)
+- [1955][cwg1955]. `#elif` with invalid controlling expression
+- [2001][cwg2001]. non-directive is underspecified
+- [2008][cwg2008]. Default template-arguments underspecified
+- [2017][cwg2017]. Flowing off end is not equivalent to no-expression return (with normative correction, see below)
+- [2082][cwg2082]. Referring to parameters in unevaluated operands of default arguments
+- [2084][cwg2084]. NSDMIs and deleted union default constructors
+- [2093][cwg2093]. Qualification conversion for pointer-to-member handler matching
+- [2099][cwg2099]. Inferring the bound of an array static data member
+- [2124][cwg2124]. Signature of constructor template
+- [2130][cwg2130]. Over-aligned types in new-expressions
+- [2157][cwg2157]. Further disambiguation of enumeration elaborated-type-specifier
+- [212][cwg212]. Implicit instantiation is not described clearly enough
+- [238][cwg238]. Precision and accuracy constraints on floating point
+- [242][cwg242]. Interpretation of old-style casts
+- [1284][cwg1284]. Should the lifetime of an array be independent of that of its elements?
+- [1315][cwg1315]. Restrictions on non-type template arguments in partial specializations
+- [1496][cwg1496]. Triviality with deleted and missing default constructors
+- [1638][cwg1638]. Declaring an explicit specialization of a scoped enumeration
+- [1872][cwg1872]. Instantiations of constexpr templates that cannot appear in constant expressions
+- [1992][cwg1992]. `new (std::nothrow) int[N]` can throw
+- [2012][cwg2012]. Lifetime of references
+- [2032][cwg2032]. Default template-arguments of variable templates
+- [2033][cwg2033]. Redundant restriction on partial specialization argument
+- [2038][cwg2038]. Document C++14 incompatibility of new braced deduction rule
+- [2039][cwg2039]. Constant conversions to `bool`
+- [2040][cwg2040]. trailing-return-type no longer ambiguous
+- [2041][cwg2041]. Namespace for explicit class template specialization
+- [2044][cwg2044]. `decltype(auto)` and `void`
+- [2047][cwg2047]. Coordinating “throws anything” specifications
+- [2061][cwg2061]. Inline namespace after simplifications
+- [2063][cwg2063]. Type/nontype hiding in class scope
+- [2064][cwg2064]. Conflicting specifications for dependent decltype-specifiers
+- [2066][cwg2066]. Does type-dependent imply value-dependent? (no changes, resolved by 2109)
+- [2068][cwg2068]. When can/must a defaulted virtual destructor be defined?
+- [2069][cwg2069]. Do destructors have names?
+- [2071][cwg2071]. `typedef` with no declarator
+- [2079][cwg2079]. `[[` appearing in a balanced-token-seq
+- [2085][cwg2085]. Invalid example of adding special member function via default argument
+- [2095][cwg2095]. Capturing rvalue references to functions by copy
+- [2096][cwg2096]. Constraints on literal unions
+- [2098][cwg2098]. Is `uncaught_exceptions()` per-thread?
+- [2104][cwg2104]. Internal-linkage constexpr references and ODR requirements
+- [2106][cwg2106]. Unclear restrictions on use of function-type template arguments
+- [2107][cwg2107]. Lifetime of temporaries for default arguments in array copying
+- [2109][cwg2109]. Value dependence underspecified
+- [2113][cwg2113]. Incomplete specification of types for declarators
+- [2122][cwg2122]. Glvalues of `void` type
+- [2129][cwg2129]. Non-object prvalues and constant expressions
+- [2140][cwg2140]. Lvalue-to-rvalue conversion of `std::nullptr_t`
+- [2141][cwg2141]. Ambiguity in new-expression with elaborated-type-specifier
+- [2146][cwg2146]. Scalar object vs memory location in definition of “unsequenced”
+- [2147][cwg2147]. Initializer-list arguments and pack deduction
+- [2153][cwg2153]. pure-specifier in friend declaration
+- [2154][cwg2154]. Ambiguity of pure-specifier
+- [2156][cwg2156]. Definition of enumeration declared by using-declaration
+- [2163][cwg2163]. Labels in constexpr functions
+- [2167][cwg2167]. Non-member references with lifetimes within the current evaluation
+- [2175][cwg2175]. Ambiguity with attribute in conversion operator declaration
+- [2176][cwg2176]. Destroying the returned object when a destructor throws
+- [2180][cwg2180]. Virtual bases in destructors and defaulted assignment operators
 
+[cwg212]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#212
+[cwg238]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#238
+[cwg242]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#242
 [cwg1274]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1274
+[cwg1284]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1284
+[cwg1315]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1315
 [cwg1391]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1391
+[cwg1496]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1496
+[cwg1638]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1638
 [cwg1722]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1722
+[cwg1734]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1734
 [cwg1847]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1847
 [cwg1863]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1863
+[cwg1872]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1872
+[cwg1895]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1895
+[cwg1930]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1930
+[cwg1932]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1932
 [cwg1949]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1949
+[cwg1955]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1955
 [cwg1975]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1975
 [cwg1981]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1981
 [cwg1990]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1990
+[cwg1992]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#1992
 [cwg2000]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2000
+[cwg2001]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2001
 [cwg2004]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2004
 [cwg2006]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2006
+[cwg2008]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2008
+[cwg2012]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2012
 [cwg2015]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2015
 [cwg2016]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2016
+[cwg2017]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2017
 [cwg2019]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2019
 [cwg2024]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2024
 [cwg2026]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2026
 [cwg2027]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2027
 [cwg2031]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2031
+[cwg2032]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2032
+[cwg2033]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2033
+[cwg2038]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2038
+[cwg2039]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2039
+[cwg2040]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2040
+[cwg2041]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2041
+[cwg2044]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2044
+[cwg2047]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2047
 [cwg2052]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2052
+[cwg2061]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2061
+[cwg2063]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2063
+[cwg2064]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2064
+[cwg2066]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2066
+[cwg2068]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2068
+[cwg2069]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2069
+[cwg2071]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2071
 [cwg2075]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2075
+[cwg2079]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2079
+[cwg2082]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2082
+[cwg2084]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2084
+[cwg2085]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2085
+[cwg2093]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2093
+[cwg2095]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2095
+[cwg2096]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2096
+[cwg2098]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2098
+[cwg2099]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2099
 [cwg2101]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2101
+[cwg2104]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2104
+[cwg2106]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2106
+[cwg2107]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2107
+[cwg2109]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2109
+[cwg2113]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2113
 [cwg2120]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2120
+[cwg2122]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2122
+[cwg2124]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2124
+[cwg2129]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2129
+[cwg2130]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2130
+[cwg2140]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2140
+[cwg2141]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2141
+[cwg2146]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2146
+[cwg2147]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2147
+[cwg2153]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2153
+[cwg2154]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2154
+[cwg2156]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2156
+[cwg2157]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2157
+[cwg2163]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2163
+[cwg2167]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2167
+[cwg2175]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2175
+[cwg2176]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2176
+[cwg2180]: http://www.open-std.org/jtc1/sc22/wg21/docs/cwg_defects.html#2180
 
 
 ##採択されたLibrary Issue

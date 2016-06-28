@@ -168,6 +168,35 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [2489][lwg2489]. `mem_fn()` should be `noexcept`
 - [2492][lwg2492]. Clarify requirements for comp
 - [2495][lwg2495]. There is no such thing as an Exception Safety element
+- [2192][lwg2192]. Validity and return type of `std::abs(0u)` is unclear
+- [2276][lwg2276]. Missing requirement on `std::promise::set_exception`
+- [2296][lwg2296]. `std::addressof` should be `constexpr`
+- [2450][lwg2450]. (`greater`|`less`|`greater_equal`|`less_equal`)`<void>` do not yield a total order for pointers
+- [2520][lwg2520]. N4089 broke initializing `unique_ptr<T[]>` from a `nullptr`
+- [2522][lwg2522]. [fund.ts.v2] Contradiction in `set_default_resource` specification
+- [2523][lwg2523]. `std::promise` synopsis shows two `set_value_at_thread_exit()` for no apparent reason
+- [2537][lwg2537]. Constructors for `priority_queue` taking allocators should call `make_heap`
+- [2539][lwg.2539] [fund.ts.v2] `invocation_trait` definition definition doesn't work for surrogate call functions
+- [2545][lwg2545]. Simplify wording for `bind` without explicitly specified return type
+- [2557][lwg2557]. Logical operator traits are broken in the zero-argument case
+- [2558][lwg2558]. [fund.ts.v2] Logical operator traits are broken in the zero-argument case
+- [2559][lwg2559]. Error in LWG 2234's resolution
+- [2560][lwg2560]. `is_constructible` underspecified when applied to a function type
+- [2565][lwg2565]. `std::function`'s move constructor should guarantee nothrow for reference_wrappers and function pointers
+- [2566][lwg2566]. Requirements on the first template parameter of container adaptors
+- [2571][lwg2571]. §[map.modifiers]/2 imposes nonsensical requirement on `insert(InputIterator, InputIterator)`
+- [2572][lwg2572]. The remarks for `shared_ptr::operator*` should apply to cv-qualified `void` as well
+- [2574][lwg2574]. [fund.ts.v2] `std::experimental::function::operator=(F&&)` should be constrained
+- [2575][lwg2575]. [fund.ts.v2] `experimental::function::assign` should be removed
+- [2576][lwg2576]. `istream_iterator` and `ostream_iterator` should use `std::addressof`
+- [2577][lwg2577]. {`shared`,`unique`}`_lock` should use `std::addressof`
+- [2579][lwg2579]. Inconsistency wrt Allocators in `basic_string` assignment vs. `basic_string::assign`
+- [2581][lwg2581]. Specialization of `<type_traits>` variable templates should be prohibited
+- [2582][lwg2582]. §[res.on.functions]/2's prohibition against incomplete types shouldn't apply to type traits
+- [2583][lwg2583]. There is no way to supply an allocator for `basic_string(str, pos)`
+- [2585][lwg2585]. `forward_list::resize(size_type, const value_type&)` effects incorrect
+- [2586][lwg2586]. Wrong value category used in `scoped_allocator_adaptor::construct()`
+- [2590][lwg2590]. Aggregate initialization for `std::array`
 
 [lwg1169]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#1169
 [lwg2072]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2072
@@ -177,6 +206,7 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 [lwg2127]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2127
 [lwg2133]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2133
 [lwg2156]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2156
+[lwg2192]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2192
 [lwg2218]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2218
 [lwg2219]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2219
 [lwg2224]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2224
@@ -185,6 +215,8 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 [lwg2250]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2250
 [lwg2259]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2259
 [lwg2273]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2273
+[lwg2276]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2276
+[lwg2296]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2296
 [lwg2336]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2336
 [lwg2353]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2353
 [lwg2367]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2367
@@ -193,6 +225,7 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 [lwg2385]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2385
 [lwg2435]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2435
 [lwg2447]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2447
+[lwg2450]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2450
 [lwg2462]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2462
 [lwg2466]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2466
 [lwg2469]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2469
@@ -207,3 +240,28 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 [lwg2489]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2489
 [lwg2492]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2492
 [lwg2495]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2495
+[lwg2520]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2520
+[lwg2522]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2522
+[lwg2523]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2523
+[lwg2537]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2537
+[lwg2539]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2539
+[lwg2545]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2545
+[lwg2557]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2557
+[lwg2558]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2558
+[lwg2559]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2559
+[lwg2560]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2560
+[lwg2565]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2565
+[lwg2566]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2566
+[lwg2571]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2571
+[lwg2572]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2572
+[lwg2574]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2574
+[lwg2575]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2575
+[lwg2576]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2576
+[lwg2577]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2577
+[lwg2579]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2579
+[lwg2581]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2581
+[lwg2582]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2582
+[lwg2583]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2583
+[lwg2585]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2585
+[lwg2586]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2586
+[lwg2590]: http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#2590

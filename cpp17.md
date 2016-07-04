@@ -78,6 +78,34 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [P0040R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0040r2.html) 未初期化メモリのアルゴリズムと、デストラクタ呼び出しの関数
 - [P0083R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0083r2.pdf) 連想コンテナのsplice
 - [P0180R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0180r1.html) `std[0-9]+`名前空間を将来のために予約
+- [P0175R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r0.html) C互換ライブラリの概要を記載する
+- [P0307R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0307r0.pdf) `optional`の`>=`比較
+- P0393 `variant`の`>=`比較
+- [P0032R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0032r2.pdf) `variant`と`any`と`optional`を一様のインタフェースにする
+- [P0067R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0067r2.html) ロケール依存なし、フォーマット解析なしの高速な文字列・数値変換
+- [P0254R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0254r1.pdf) `basic_string`側に`basic_string_view`をパラメータとして受け取るオーバーロードを追加
+- [P0258R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0258r1.html) `is_contiguous_layout`型特性
+- [P0084R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0084r1.pdf) `emplace_front()`と`emplace_back()`の戻り値として追加した要素への参照を返す
+- [P0302R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0302r0.html) `std::function`のアロケータサポートを非推奨
+- [P0209R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0209r1.pdf) タプルから`T`型オブジェクトを構築する`make_from_tuple()`関数
+- [P0337R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0337r0.html) `polymorphic_allocator`の代入演算子を`delete`定義
+- [P0358R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r0.html) `not_fn`の仕様整理
+- P0392 `path`クラスによる`string_view`のアダプト
+- P0394 並列アルゴリズムでの`terminate()`のハンドリング
+- [P0181R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0181r0.html) `default_order`
+- [P0219R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0219r0.html) パス同士の関係演算
+- [P0163R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0163r0.html) `shared_ptr::weak_type`
+- [P0295R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0295r0.pdf) `gcd()`と`lcm()`
+- [P0174R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r1.html) 古くなった機能を非推奨化
+    - `std::iterator`
+    - `std::allocator<void>`特殊化
+    - `std::allocator`のメンバ`size_type`、`difference_type`、`pointer`、`const_pointer`、`reference`、`const_reference`、`rebind`、`address()`、`allocate()`メンバ関数の`hint`パラメータ、`max_size()`、`construct()`、`destroy()`
+    - `std::raw_storage_iterator`
+    - `get_temporary_buffer()`、`return_temporary_buffer()`
+    - `is_literal_type`
+- [P0336R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0336r0.pdf) 並列アルゴリズムの実行ポリシーを名称変更
+- [P0371R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0371r0.html) `memory_order_consume`を一時的に非推奨化
+- [P0346R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0346r0.pdf) 乱数ライブラリの言葉づかいを変更。s/UniformRandomNumberGenerator/UniformRandomBitGenerator。s/URNG/URBG/
 
 
 ##採択されたCore Issue

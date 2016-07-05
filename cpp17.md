@@ -335,7 +335,7 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [2522][lwg2522]. [fund.ts.v2] Contradiction in `set_default_resource` specification
 - [2523][lwg2523]. `std::promise` synopsis shows two `set_value_at_thread_exit()` for no apparent reason
 - [2537][lwg2537]. Constructors for `priority_queue` taking allocators should call `make_heap`
-- [2539][lwg.2539] [fund.ts.v2] `invocation_trait` definition definition doesn't work for surrogate call functions
+- [2539][lwg2539] [fund.ts.v2] `invocation_trait` definition definition doesn't work for surrogate call functions
 - [2545][lwg2545]. Simplify wording for `bind` without explicitly specified return type
 - [2557][lwg2557]. Logical operator traits are broken in the zero-argument case
 - [2558][lwg2558]. [fund.ts.v2] Logical operator traits are broken in the zero-argument case

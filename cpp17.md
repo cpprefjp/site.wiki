@@ -19,6 +19,7 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
     - [C++17: will it be great or just ok?](https://codeplay.com/public/uploaded/filehost/0cbdaf_c++17post-oulu2016.pdf)
     - [Final features of C++17 - Meeting C++](https://meetingcpp.com/index.php/br/items/final-features-of-c17.html)
     - [Trip report: Summer ISO C++ standards meeting (Oulu) - Sutter's Mill](https://herbsutter.com/2016/06/30/trip-report-summer-iso-c-standards-meeting-oulu/)
+- [What are the new features in C++17? - StackOverflow](https://stackoverflow.com/questions/38060436/what-are-the-new-features-in-c17)
 
 
 ##言語機能で採択されたもの

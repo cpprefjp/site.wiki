@@ -49,7 +49,7 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [P0092R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0092r1.html) `<chrono>`の`duration`と`time_point`に対する丸め演算関数 `floor()`, `ceil()`, `round()`。および`duration`に対する絶対値関数 `abs()`
 - [P0007R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0007r1.html) オブジェクトを`const`にする`as_const()`関数
 - [P0156R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0156r0.html) `lock_guard`の可変引数版。複数のミューテックスオブジェクトをロックする
-- [P0074R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html) `owner_less`関数オブジェクトを`shared_ptr<void>`に対応し、関数呼び出し演算子をテンプレートにしたバージョンを追加
+- [P0074R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html) `owner_less`で任意の要素型を持つ`shared_ptr`同士を比較できるようにする
 - [P0013R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html) コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加
 - [P0024R2](http://isocpp.org/files/papers/P0024R2.html) Parallelism TS
 - [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) 数学の特殊関数

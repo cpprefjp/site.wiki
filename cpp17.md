@@ -92,8 +92,8 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [P0209R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0209r1.pdf) タプルから`T`型オブジェクトを構築する`make_from_tuple()`関数
 - [P0337R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0337r0.html) `polymorphic_allocator`の代入演算子を`delete`定義
 - [P0358R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r0.html) `not_fn`の仕様整理
-- P0392 `path`クラスによる`string_view`のアダプト
-- P0394 並列アルゴリズムでの`terminate()`のハンドリング
+- [P0392R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0392r0.pdf) `path`クラスによる`string_view`のアダプト
+- [P0394R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0394r4.html) 並列アルゴリズムでの`terminate()`のハンドリング
 - [P0181R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0181r0.html) `default_order`
 - [P0219R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0219r0.html) パス同士の関係演算
 - [P0163R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0163r0.html) `shared_ptr::weak_type`

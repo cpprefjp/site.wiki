@@ -372,6 +372,50 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [2585][lwg2585]. `forward_list::resize(size_type, const value_type&)` effects incorrect
 - [2586][lwg2586]. Wrong value category used in `scoped_allocator_adaptor::construct()`
 - [2590][lwg2590]. Aggregate initialization for `std::array`
+- [2181][lwg2181] Exceptions from seed sequence operations
+- [2309][lwg2309] `mutex::lock()` should not throw `device_or_resource_busy`
+- [2310][lwg2310] Public exposition only member in `std::array`
+- [2328][lwg2328] Rvalue stream extraction should use perfect forwarding
+- [2393][lwg2893] `std::function`'s Callable definition is broken
+- [2426][lwg2426] Issue about `compare_exchange`
+- [2436][lwg2436] Comparators for associative containers should always be CopyConstructible
+- [2441][lwg2441] Exact-width atomic `typedef`s should be provided
+- [2542][lwg2542] Missing `const` requirements for associative containers
+- [2549][lwg2549] `tuple` EXPLICIT constructor templates that take tuple parameters end up taking references to temporaries and will create dangling references
+- [2550][lwg2550] Wording of unordered container's `clear()` method complexity
+- [2667][lwg2667] `path::root_directory()` description is confusing
+- [2669][lwg2669] `recursive_directory_iterator` effects refers to non-existent functions
+- [2670][lwg2670] `system_complete` refers to undefined variable base
+- [2671][lwg2671] Errors in `copy`
+- [2673][lwg2673] `status()` effects cannot be implemented as specified
+- [2596][lwg2596] `vector::data()` should use `addressof`
+- [2674][lwg2674] Bidirectional iterator requirement on `path::iterator` is very expensive
+- [2683][lwg2683] `filesystem::copy()` says "no effects" (see below)
+- [2684][lwg2684] `priority_queue` lacking comparator `typedef`
+- [2685][lwg2685] `shared_ptr` deleters must not throw on move construction
+- [2688][lwg2688] `clamp` misses preconditions and has extraneous condition on result
+- [2689][lwg2689] Parallel versions of `std::copy` and `std::move` shouldn't be in order
+- [2698][lwg2698] Effect of `assign()` on iterators/pointers/references
+- [2706][lwg2706] Error reporting for `recursive_directory_iterator::pop()` is under-specified
+- [2707][lwg2707] path construction and assignment should have `string_type&&` overloads
+- [2710][lwg2710] "Effects: Equivalent to ..." doesn't count "Synchronization:" as determined semantics
+- [2687][lwg2687] `{inclusive,exclusive}_scan` misspecified
+- [2704][lwg2704] `recursive_directory_iterator`'s members should require '`*this` is dereferenceable'
+- [2711][lwg2711] `path` is convertible from approximately everything under the sun
+- [2725][lwg2725] `filesystem::exists(const path&, error_code&)` error reporting
+- [2312][lwg2312] `tuple`'s constructor constraints need to be phrased more precisely
+- [2422][lwg2422] `std::numeric_limits<T>::is_modulo` description: "most machines" errata
+- [2709][lwg2709] `offsetof` is unnecessarily imprecise
+- [2716][lwg2716] Specification of `shuffle` and `sample` disallows lvalue URNGs
+- [2718][lwg2718] Parallelism bug in [algorithms.parallel.exec] p2
+- [2719][lwg2719] `permissions` function should not be `noexcept` due to narrow contract
+- [2720][lwg2720] `permissions` function incorrectly specified for symlinks
+- [2721][lwg2721] `remove_all` has incorrect post conditions
+- [2723][lwg2723] Do `directory_iterator` and `recursive_directory_iterator` become the end iterator upon error?
+- [2724][lwg2724] The `protected virtual` member functions of `memory_resource` should be `private`
+- [2726][lwg2726] `[recursive_]directory_iterator::increment(error_code&)` is underspecified
+- [2727][lwg2727] Parallel algorithms with `constexpr` specifier
+- [2728][lwg2728] `status(p).permissions()` and `symlink_status(p).permissions()` are not specified
 
 [lwg1169]: http://wg21.cmeerw.net/lwg/issue1169
 [lwg2072]: http://wg21.cmeerw.net/lwg/issue2072
@@ -440,3 +484,47 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 [lwg2585]: http://wg21.cmeerw.net/lwg/issue2585
 [lwg2586]: http://wg21.cmeerw.net/lwg/issue2586
 [lwg2590]: http://wg21.cmeerw.net/lwg/issue2590
+[lwg2181]: http://wg21.cmeerw.net/lwg/issue2181
+[lwg2309]: http://wg21.cmeerw.net/lwg/issue2309
+[lwg2310]: http://wg21.cmeerw.net/lwg/issue2310
+[lwg2328]: http://wg21.cmeerw.net/lwg/issue2328
+[lwg2393]: http://wg21.cmeerw.net/lwg/issue2393
+[lwg2426]: http://wg21.cmeerw.net/lwg/issue2426
+[lwg2436]: http://wg21.cmeerw.net/lwg/issue2436
+[lwg2441]: http://wg21.cmeerw.net/lwg/issue2441
+[lwg2542]: http://wg21.cmeerw.net/lwg/issue2542
+[lwg2549]: http://wg21.cmeerw.net/lwg/issue2549
+[lwg2550]: http://wg21.cmeerw.net/lwg/issue2550
+[lwg2667]: http://wg21.cmeerw.net/lwg/issue2667
+[lwg2669]: http://wg21.cmeerw.net/lwg/issue2669
+[lwg2670]: http://wg21.cmeerw.net/lwg/issue2670
+[lwg2671]: http://wg21.cmeerw.net/lwg/issue2671
+[lwg2673]: http://wg21.cmeerw.net/lwg/issue2673
+[lwg2596]: http://wg21.cmeerw.net/lwg/issue2596
+[lwg2674]: http://wg21.cmeerw.net/lwg/issue2674
+[lwg2683]: http://wg21.cmeerw.net/lwg/issue2683
+[lwg2684]: http://wg21.cmeerw.net/lwg/issue2684
+[lwg2685]: http://wg21.cmeerw.net/lwg/issue2685
+[lwg2688]: http://wg21.cmeerw.net/lwg/issue2688
+[lwg2689]: http://wg21.cmeerw.net/lwg/issue2689
+[lwg2698]: http://wg21.cmeerw.net/lwg/issue2698
+[lwg2706]: http://wg21.cmeerw.net/lwg/issue2706
+[lwg2707]: http://wg21.cmeerw.net/lwg/issue2707
+[lwg2710]: http://wg21.cmeerw.net/lwg/issue2710
+[lwg2687]: http://wg21.cmeerw.net/lwg/issue2687
+[lwg2704]: http://wg21.cmeerw.net/lwg/issue2704
+[lwg2711]: http://wg21.cmeerw.net/lwg/issue2711
+[lwg2725]: http://wg21.cmeerw.net/lwg/issue2725
+[lwg2312]: http://wg21.cmeerw.net/lwg/issue2312
+[lwg2422]: http://wg21.cmeerw.net/lwg/issue2422
+[lwg2709]: http://wg21.cmeerw.net/lwg/issue2709
+[lwg2716]: http://wg21.cmeerw.net/lwg/issue2716
+[lwg2718]: http://wg21.cmeerw.net/lwg/issue2718
+[lwg2719]: http://wg21.cmeerw.net/lwg/issue2719
+[lwg2720]: http://wg21.cmeerw.net/lwg/issue2720
+[lwg2721]: http://wg21.cmeerw.net/lwg/issue2721
+[lwg2723]: http://wg21.cmeerw.net/lwg/issue2723
+[lwg2724]: http://wg21.cmeerw.net/lwg/issue2724
+[lwg2726]: http://wg21.cmeerw.net/lwg/issue2726
+[lwg2727]: http://wg21.cmeerw.net/lwg/issue2727
+[lwg2728]: http://wg21.cmeerw.net/lwg/issue2728

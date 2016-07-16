@@ -199,6 +199,13 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 - [2175][cwg2175]. Ambiguity with attribute in conversion operator declaration
 - [2176][cwg2176]. Destroying the returned object when a destructor throws
 - [2180][cwg2180]. Virtual bases in destructors and defaulted assignment operators
+- [1861][cwg1861]. Values of a bit-field
+- [2022][cwg2022]. Copy elision in constant expressions (example updated to match P0135R1)
+- [2076][cwg2076]. List-initialization of arguments for constructor parameters
+- [2091][cwg2091]. Deducing reference non-type template arguments
+- [2137][cwg2137]. List-initialization from object of same type
+- [2145][cwg2145]. Parenthesized declarator in function definition
+- [2171][cwg2171]. Triviality of copy constructor with less-qualified parameter
 
 [cwg212]: http://wg21.cmeerw.net/cwg/issue212
 [cwg238]: http://wg21.cmeerw.net/cwg/issue238
@@ -287,6 +294,13 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
 [cwg2175]: http://wg21.cmeerw.net/cwg/issue2175
 [cwg2176]: http://wg21.cmeerw.net/cwg/issue2176
 [cwg2180]: http://wg21.cmeerw.net/cwg/issue2180
+[cwg1861]: http://wg21.cmeerw.net/cwg/issue1861
+[cwg2022]: http://wg21.cmeerw.net/cwg/issue2022
+[cwg2076]: http://wg21.cmeerw.net/cwg/issue2076
+[cwg2091]: http://wg21.cmeerw.net/cwg/issue2091
+[cwg2137]: http://wg21.cmeerw.net/cwg/issue2137
+[cwg2145]: http://wg21.cmeerw.net/cwg/issue2145
+[cwg2171]: http://wg21.cmeerw.net/cwg/issue2171
 
 
 ##採択されたLibrary Issue

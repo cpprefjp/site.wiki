@@ -19,6 +19,8 @@ Working DraftとEditors Reportがリリースされないので、以下のリ�
     - [C++17: will it be great or just ok?](https://codeplay.com/public/uploaded/filehost/0cbdaf_c++17post-oulu2016.pdf)
     - [Final features of C++17 - Meeting C++](https://meetingcpp.com/index.php/br/items/final-features-of-c17.html)
     - [Trip report: Summer ISO C++ standards meeting (Oulu) - Sutter's Mill](https://herbsutter.com/2016/06/30/trip-report-summer-iso-c-standards-meeting-oulu/)
+    - [Red Hat at the ISO C++ Standards Meeting (June 2016, Oulu): Core Language](http://developerblog.redhat.com/2016/07/13/red-hat-iso-c-standards-meeting-june-2016-core-language/)
+    - [Red Hat at the ISO C++ Standards Meeting (June 2016, Oulu): Library](http://developerblog.redhat.com/2016/07/18/red-hat-at-the-iso-c-standards-meeting-june-2016-oulu-library/)
 - [What are the new features in C++17? - StackOverflow](https://stackoverflow.com/questions/38060436/what-are-the-new-features-in-c17)
 - [N4603 Editor's Report -- Committee Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4603.html)
 

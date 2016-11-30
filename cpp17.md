@@ -111,7 +111,7 @@
 - [P0180R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0180r2.html) `std[0-9]+`名前空間を将来のために予約
 - [P0426R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0426r0.html) `char_traits`の`constexpr`対応
 - [P0403R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0403r0.html) `basic_string_view`のリテラル
-- [P0505R0](http://wg21.link/p0505r0) `std::chrono`の`constexpr`対応
+- [P0505R0](http://wg21.link/p0505r0) Chronoライブラリ `duration`クラスと`time_point`クラスの変更操作を`constexpr`対応
 - [P0418R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0418r1.html) atomicメモリオーダーの調整
 - [P0508R0](http://wg21.link/p0508r0) `node_handle`の構造化束縛対応
 - [P0414R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0414r1.html), [P0497R0](http://wg21.link/p0497) `shared_ptr`の配列対応

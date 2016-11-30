@@ -21,6 +21,7 @@
     - [Red Hat at the ISO C++ Standards Meeting (June 2016, Oulu): Library](http://developerblog.redhat.com/2016/07/18/red-hat-at-the-iso-c-standards-meeting-june-2016-oulu-library/)
 - [What are the new features in C++17? - StackOverflow](https://stackoverflow.com/questions/38060436/what-are-the-new-features-in-c17)
 - [N4603 Editor's Report -- Committee Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4603.html)
+- [Trip Report: C++ Standards Meeting in Issaquah, November 2016 - There's Waldo!](https://botondballo.wordpress.com/2016/11/25/trip-report-c-standards-meeting-in-issaquah-november-2016/)
 
 
 ##言語機能で採択されたもの
@@ -108,6 +109,18 @@
 - [P0371R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0371r1.html) `memory_order_consume`を一時的に非推奨化
 - [P0346R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0346r1.pdf) 乱数ライブラリの言葉づかいを変更。s/UniformRandomNumberGenerator/UniformRandomBitGenerator。s/URNG/URBG/
 - [P0180R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0180r2.html) `std[0-9]+`名前空間を将来のために予約
+- [P0426R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0426r0.html) `char_traits`の`constexpr`対応
+- [P0403R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0403r0.html) `basic_string_view`のリテラル
+- [P0505R0](http://wg21.link/p0505r0) `std::chrono`の`constexpr`対応
+- [P0418R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0418r1.html) atomicメモリオーダーの調整
+- [P0508R0](http://wg21.link/p0508r0) `node_handle`の構造化束縛対応
+- [P0414R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0414r1.html), [P0497R0](http://wg21.link/p0497) `shared_ptr`の配列対応
+- [P0504R0](http://wg21.link/p0504r0) `in_place`タグの見直し
+- [P0510R0](http://wg21.link/p0510r0) `variant`のテンプレート引数に指定する型として、参照、不完全型、配列を許可しない。および空の`variant`を許可しない
+- [P0509R0](http://wg21.link/p0509) 例外ハンドリングの制限を更新
+- [P0502R0](http://wg21.link/p0502r0) 並列アルゴリズムからの例外脱出の処理を更新
+- [P0521R0](http://wg21.link/p0521r0) `shared_ptr::use_count()`の仕様を明確化。デバッグでしか使用しない`shared_ptr::unique()`メンバ関数を非推奨化
+- [P0513R0](http://wg21.link/p0513r0) `hash`の特殊化をやめて、文章仕様としてハッシュ化できる条件を記載
 
 
 ##採択されたCore Issue

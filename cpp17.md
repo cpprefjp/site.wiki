@@ -84,7 +84,7 @@
 - [P0307R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0307r2.pdf) `optional`の`>=`比較
 - [P0393R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0393r3.html) `variant`の`>=`比較
 - [P0032R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0032r3.pdf) `variant`と`any`と`optional`を一様のインタフェースにする
-- [P0067R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0067r3.html) ロケール依存なし、フォーマット解析なしの高速な文字列・数値変換
+- [P0067R5](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0067r5.html) ロケール依存なし、フォーマット解析なしの高速な文字列・数値変換
 - [P0254R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0254r2.pdf) `basic_string`側に`basic_string_view`をパラメータとして受け取るオーバーロードを追加
 - [P0258R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0258r2.html) `has_unique_object_representations`型特性
 - [P0040R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0040r3.html) 未初期化メモリのアルゴリズムと、デストラクタ呼び出しの関数
@@ -121,8 +121,11 @@
 - [P0510R0](http://wg21.link/p0510r0) `variant`のテンプレート引数に指定する型として、参照、不完全型、配列を許可しない。および空の`variant`を許可しない
 - [P0509R0](http://wg21.link/p0509) 例外ハンドリングの制限を更新
 - [P0502R0](http://wg21.link/p0502r0) 並列アルゴリズムからの例外脱出の処理を更新
+- [P0503R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0503r0.html) "literal type"の使い方を正す
 - [P0521R0](http://wg21.link/p0521r0) `shared_ptr::use_count()`の仕様を明確化。デバッグでしか使用しない`shared_ptr::unique()`メンバ関数を非推奨化
 - [P0513R0](http://wg21.link/p0513r0) `hash`の特殊化をやめて、文章仕様としてハッシュ化できる条件を記載
+- [P0517R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0517r0.html) `future_error`のオブジェクトを作れるようにする
+- [P0435R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0435r1.pdf) `common_type`の問題を修正
 
 
 ##採択されたCore Issue

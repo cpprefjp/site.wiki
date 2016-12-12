@@ -23,6 +23,7 @@
 - [N4603 Editor's Report -- Committee Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4603.html)
 - [Trip Report: C++ Standards Meeting in Issaquah, November 2016 - There's Waldo!](https://botondballo.wordpress.com/2016/11/25/trip-report-c-standards-meeting-in-issaquah-november-2016/)
     - [The view from Nov 2016 C++ Standard Meeting Issaquah](https://www.codeplay.com/portal/12-09-16-the-view-from-nov-2016-cpp-standard-meeting-issaquah)
+- [N4619 Editors' Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4619.html)
 
 
 ##言語機能で採択されたもの
@@ -220,6 +221,14 @@
 - [2137][cwg2137]. List-initialization from object of same type
 - [2145][cwg2145]. Parenthesized declarator in function definition
 - [2171][cwg2171]. Triviality of copy constructor with less-qualified parameter
+- [1395][cwg1395] Partial ordering of variadic templates reconsidered
+- [1825][cwg1825] Partial ordering between variadic and non-variadic function templates (no changes, resolved by 1395)
+- [1961][cwg1961] Potentially-concurrent actions within a signal handler
+- [2143][cwg2143] Value-dependency via injected-class-name
+- [2155][cwg2155] Defining classes and enumerations via using-declarations
+- [2271][cwg2271] Aliasing this
+- [2100][cwg2100] Value-dependent address of static data member of class template
+- [2094][cwg2094] Trivial copy/move constructor for class with volatile member
 
 [cwg212]: http://wg21.cmeerw.net/cwg/issue212
 [cwg238]: http://wg21.cmeerw.net/cwg/issue238
@@ -227,11 +236,14 @@
 [cwg1274]: http://wg21.cmeerw.net/cwg/issue1274
 [cwg1284]: http://wg21.cmeerw.net/cwg/issue1284
 [cwg1315]: http://wg21.cmeerw.net/cwg/issue1315
+[cwg1343]: http://wg21.cmeerw.net/cwg/issue1343
 [cwg1391]: http://wg21.cmeerw.net/cwg/issue1391
+[cwg1395]: http://wg21.cmeerw.net/cwg/issue1395
 [cwg1496]: http://wg21.cmeerw.net/cwg/issue1496
 [cwg1638]: http://wg21.cmeerw.net/cwg/issue1638
 [cwg1722]: http://wg21.cmeerw.net/cwg/issue1722
 [cwg1734]: http://wg21.cmeerw.net/cwg/issue1734
+[cwg1825]: http://wg21.cmeerw.net/cwg/issue1825
 [cwg1847]: http://wg21.cmeerw.net/cwg/issue1847
 [cwg1863]: http://wg21.cmeerw.net/cwg/issue1863
 [cwg1872]: http://wg21.cmeerw.net/cwg/issue1872
@@ -240,6 +252,7 @@
 [cwg1932]: http://wg21.cmeerw.net/cwg/issue1932
 [cwg1949]: http://wg21.cmeerw.net/cwg/issue1949
 [cwg1955]: http://wg21.cmeerw.net/cwg/issue1955
+[cwg1961]: http://wg21.cmeerw.net/cwg/issue1961
 [cwg1975]: http://wg21.cmeerw.net/cwg/issue1975
 [cwg1981]: http://wg21.cmeerw.net/cwg/issue1981
 [cwg1990]: http://wg21.cmeerw.net/cwg/issue1990
@@ -280,10 +293,12 @@
 [cwg2084]: http://wg21.cmeerw.net/cwg/issue2084
 [cwg2085]: http://wg21.cmeerw.net/cwg/issue2085
 [cwg2093]: http://wg21.cmeerw.net/cwg/issue2093
+[cwg2094]: http://wg21.cmeerw.net/cwg/issue2094
 [cwg2095]: http://wg21.cmeerw.net/cwg/issue2095
 [cwg2096]: http://wg21.cmeerw.net/cwg/issue2096
 [cwg2098]: http://wg21.cmeerw.net/cwg/issue2098
 [cwg2099]: http://wg21.cmeerw.net/cwg/issue2099
+[cwg2100]: http://wg21.cmeerw.net/cwg/issue2100
 [cwg2101]: http://wg21.cmeerw.net/cwg/issue2101
 [cwg2104]: http://wg21.cmeerw.net/cwg/issue2104
 [cwg2106]: http://wg21.cmeerw.net/cwg/issue2106
@@ -297,10 +312,12 @@
 [cwg2130]: http://wg21.cmeerw.net/cwg/issue2130
 [cwg2140]: http://wg21.cmeerw.net/cwg/issue2140
 [cwg2141]: http://wg21.cmeerw.net/cwg/issue2141
+[cwg2143]: http://wg21.cmeerw.net/cwg/issue2143
 [cwg2146]: http://wg21.cmeerw.net/cwg/issue2146
 [cwg2147]: http://wg21.cmeerw.net/cwg/issue2147
 [cwg2153]: http://wg21.cmeerw.net/cwg/issue2153
 [cwg2154]: http://wg21.cmeerw.net/cwg/issue2154
+[cwg2155]: http://wg21.cmeerw.net/cwg/issue2155
 [cwg2156]: http://wg21.cmeerw.net/cwg/issue2156
 [cwg2157]: http://wg21.cmeerw.net/cwg/issue2157
 [cwg2163]: http://wg21.cmeerw.net/cwg/issue2163
@@ -315,6 +332,7 @@
 [cwg2137]: http://wg21.cmeerw.net/cwg/issue2137
 [cwg2145]: http://wg21.cmeerw.net/cwg/issue2145
 [cwg2171]: http://wg21.cmeerw.net/cwg/issue2171
+[cwg2271]: http://wg21.cmeerw.net/cwg/issue2271
 
 
 ##採択されたLibrary Issue

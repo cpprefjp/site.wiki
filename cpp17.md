@@ -448,8 +448,74 @@
 - [2726][lwg2726] `[recursive_]directory_iterator::increment(error_code&)` is underspecified
 - [2727][lwg2727] Parallel algorithms with `constexpr` specifier
 - [2728][lwg2728] `status(p).permissions()` and `symlink_status(p).permissions()` are not specified
+- [2770][lwg2770] `tuple_size<const T>` specialization breaks decomposition declarations
+- [2062][lwg2062] Effect contradictions w/o no-throw guarantee of `std::function` swaps
+- [2166][lwg2166] Heap property underspecified?
+- [2221][lwg2221] No formatted output operator for `nullptr`
+- [2223][lwg2223] `shrink_to_fit` effect on iterator validity
+- [2261][lwg2261] Are containers required to use their `pointer` type internally?
+- [2394][lwg2394] `locale::name` specification unclear — what is implementation-defined?
+- [2460][lwg2460] LWG issue 2408 and value categories
+- [2468][lwg2468] Self-move-assignment of library types
+- [2475][lwg2475] Allow overwriting of `std::basic_string` terminator with `charT()` to allow cleaner interoperation with legacy APIs
+- [2503][lwg2503] `multiline` option should be added to `syntax_option_type`
+- [2510][lwg2510] Tag types should not be `DefaultConstructible`
+- [2514][lwg2514] Type traits must not be `final`
+- [2519][lwg2519] Iterator `operator-=` has gratuitous undefined behaviour
+- [2531][lwg2531] `future::get` should explicitly state that the shared state is released
+- [2534][lwg2534] Constrain rvalue stream operators (with normative changes, see below)
+- [2536][lwg2536] What should <complex.h> do?
+- [2540][lwg2540] `unordered_multimap::insert` hint iterator
+- [2544][lwg2544] `istreambuf_iterator(basic_streambuf<charT, traits>* s)` effects unclear when `s` is `0`
+- [2556][lwg2556] Wide contract for `future::share()`
+- [2562][lwg2562] Consistent total ordering of pointers by comparison functors
+- [2567][lwg2567] Specification of logical operator traits uses `BaseCharacteristic`, which is defined only for `UnaryTypeTraits` and `BinaryTypeTraits`
+- [2569][lwg2569] `conjunction` and `disjunction` requirements are too strict
+- [2578][lwg2578] Iterator requirements should reference iterator traits
+- [2584][lwg2584] `<regex>` ECMAScript `IdentityEscape` is ambiguous
+- [2589][lwg2589] `match_results` can't satisfy the requirements of a container
+- [2591][lwg2591] `std::function`'s member template `target()` should not lead to undefined behaviour
+- [2598][lwg2598] `addressof` works on temporaries
+- [2664][lwg2664] `operator/` (and other append) semantics not useful if argument has root
+- [2672][lwg2672] Should `is_empty` use `error_code` in its specification?
+- [2678][lwg2678] `std::filesystem` `enum class`es overspecified
+- [2679][lwg2679] Inconsistent use of "Effects: Equivalent to"
+- [2680][lwg2680] Add "Equivalent to" to filesystem
+- [2681][lwg2681] `filesystem::copy()` cannot copy symlinks
+- [2686][lwg2686] Why is `std::hash` specialized for `error_code`, but not `error_condition`?
+- [2694][lwg2694] Application of LWG 436 accidentally deleted definition of "facet"
+- [2696][lwg2696] Interaction between `make_shared` and `enable_shared_from_this` is underspecified
+- [2699][lwg2699] Missing restriction in [numeric.requirements]
+- [2712][lwg2712] `copy_file(from, to, ...)` has a number of unspecified error conditions
+- [2722][lwg2722] `equivalent` incorrectly specifies throws clause
+- [2729][lwg2729] Missing SFINAE on `std::pair::operator=`
+- [2732][lwg2732] Questionable specification of `path::operator/=` and `path::append`
+- [2735][lwg2735] `std::abs(short)`, `std::abs(signed char)` and others should return `int` instead of `double` in order to be compatible with C++98 and C
+- [2736][lwg2736] `nullopt_t` insufficiently constrained
+- [2738][lwg2738] `is_constructible` with `void` types
+- [2739][lwg2739] Issue with `time_point` non-member subtraction with an `unsigned` duration
+- [2740][lwg2740] `constexpr optional<T>::operator->`
+- [2742][lwg2742] Inconsistent `string` interface taking `string_view`
+- [2744][lwg2744] `any`'s `in_place` constructors
+- [2747][lwg2747] Possibly redundant `std::move` in [alg.foreach]
+- [2748][lwg2748] swappable traits for `optional`s
+- [2749][lwg2749] swappable traits for `variant`s
+- [2752][lwg2752] Throws: clauses of `async` and `packaged_task` are unimplementable
+- [2754][lwg2754] The `in_place` constructors and `emplace` functions added by P0032R3 don't require `CopyConstructible`
+- [2755][lwg2755] [string.view.io] uses non-existent `basic_string_view::to_string` function
+- [2756][lwg2756] `optional<T>` should 'forward' `T`'s implicit conversions
+- [2758][lwg2578] `std::string{}.assign("ABCDE", 0, 1)` is ambiguous
+- [2759][lwg2759] `gcd` / `lcm` and `bool`
+- [2760][lwg2760] non-`const` `basic_string::data` should not invalidate iterators
+- [2765][lwg2765] Did LWG 1123 go too far?
+- [2767][lwg2767] `not_fn` `call_wrapper` can form invalid types
+- [2771][lwg2771] Broken Effects: of some `basic_string::compare` functions in terms of `basic_string_view`
+- [2773][lwg2773] Making `std::ignore` `constexpr`
+- [2777][lwg2777] `basic_string_view::copy` should use `char_traits::copy`
+- [2778][lwg2778] `basic_string_view` is missing `constexpr`
 
 [lwg1169]: http://wg21.cmeerw.net/lwg/issue1169
+[lwg2062]: http://wg21.cmeerw.net/lwg/issue2062
 [lwg2072]: http://wg21.cmeerw.net/lwg/issue2072
 [lwg2101]: http://wg21.cmeerw.net/lwg/issue2101
 [lwg2111]: http://wg21.cmeerw.net/lwg/issue2111
@@ -457,14 +523,18 @@
 [lwg2127]: http://wg21.cmeerw.net/lwg/issue2127
 [lwg2133]: http://wg21.cmeerw.net/lwg/issue2133
 [lwg2156]: http://wg21.cmeerw.net/lwg/issue2156
+[lwg2166]: http://wg21.cmeerw.net/lwg/issue2166
 [lwg2192]: http://wg21.cmeerw.net/lwg/issue2192
 [lwg2218]: http://wg21.cmeerw.net/lwg/issue2218
 [lwg2219]: http://wg21.cmeerw.net/lwg/issue2219
+[lwg2221]: http://wg21.cmeerw.net/lwg/issue2221
+[lwg2223]: http://wg21.cmeerw.net/lwg/issue2223
 [lwg2224]: http://wg21.cmeerw.net/lwg/issue2224
 [lwg2234]: http://wg21.cmeerw.net/lwg/issue2234
 [lwg2244]: http://wg21.cmeerw.net/lwg/issue2244
 [lwg2250]: http://wg21.cmeerw.net/lwg/issue2250
 [lwg2259]: http://wg21.cmeerw.net/lwg/issue2259
+[lwg2261]: http://wg21.cmeerw.net/lwg/issue2261
 [lwg2273]: http://wg21.cmeerw.net/lwg/issue2273
 [lwg2276]: http://wg21.cmeerw.net/lwg/issue2276
 [lwg2296]: http://wg21.cmeerw.net/lwg/issue2296
@@ -477,10 +547,13 @@
 [lwg2435]: http://wg21.cmeerw.net/lwg/issue2435
 [lwg2447]: http://wg21.cmeerw.net/lwg/issue2447
 [lwg2450]: http://wg21.cmeerw.net/lwg/issue2450
+[lwg2460]: http://wg21.cmeerw.net/lwg/issue2460
 [lwg2462]: http://wg21.cmeerw.net/lwg/issue2462
 [lwg2466]: http://wg21.cmeerw.net/lwg/issue2466
+[lwg2468]: http://wg21.cmeerw.net/lwg/issue2468
 [lwg2469]: http://wg21.cmeerw.net/lwg/issue2469
 [lwg2473]: http://wg21.cmeerw.net/lwg/issue2473
+[lwg2475]: http://wg21.cmeerw.net/lwg/issue2475
 [lwg2476]: http://wg21.cmeerw.net/lwg/issue2476
 [lwg2477]: http://wg21.cmeerw.net/lwg/issue2477
 [lwg2483]: http://wg21.cmeerw.net/lwg/issue2483
@@ -491,72 +564,125 @@
 [lwg2489]: http://wg21.cmeerw.net/lwg/issue2489
 [lwg2492]: http://wg21.cmeerw.net/lwg/issue2492
 [lwg2495]: http://wg21.cmeerw.net/lwg/issue2495
+[lwg2503]: http://wg21.cmeerw.net/lwg/issue2503
+[lwg2510]: http://wg21.cmeerw.net/lwg/issue2510
+[lwg2514]: http://wg21.cmeerw.net/lwg/issue2514
+[lwg2519]: http://wg21.cmeerw.net/lwg/issue2519
 [lwg2520]: http://wg21.cmeerw.net/lwg/issue2520
 [lwg2522]: http://wg21.cmeerw.net/lwg/issue2522
 [lwg2523]: http://wg21.cmeerw.net/lwg/issue2523
+[lwg2531]: http://wg21.cmeerw.net/lwg/issue2531
+[lwg2534]: http://wg21.cmeerw.net/lwg/issue2534
+[lwg2536]: http://wg21.cmeerw.net/lwg/issue2536
 [lwg2537]: http://wg21.cmeerw.net/lwg/issue2537
 [lwg2539]: http://wg21.cmeerw.net/lwg/issue2539
+[lwg2544]: http://wg21.cmeerw.net/lwg/issue2544
 [lwg2545]: http://wg21.cmeerw.net/lwg/issue2545
+[lwg2556]: http://wg21.cmeerw.net/lwg/issue2556
 [lwg2557]: http://wg21.cmeerw.net/lwg/issue2557
 [lwg2558]: http://wg21.cmeerw.net/lwg/issue2558
 [lwg2559]: http://wg21.cmeerw.net/lwg/issue2559
 [lwg2560]: http://wg21.cmeerw.net/lwg/issue2560
 [lwg2565]: http://wg21.cmeerw.net/lwg/issue2565
 [lwg2566]: http://wg21.cmeerw.net/lwg/issue2566
+[lwg2567]: http://wg21.cmeerw.net/lwg/issue2567
+[lwg2569]: http://wg21.cmeerw.net/lwg/issue2569
 [lwg2571]: http://wg21.cmeerw.net/lwg/issue2571
 [lwg2572]: http://wg21.cmeerw.net/lwg/issue2572
 [lwg2574]: http://wg21.cmeerw.net/lwg/issue2574
 [lwg2575]: http://wg21.cmeerw.net/lwg/issue2575
 [lwg2576]: http://wg21.cmeerw.net/lwg/issue2576
 [lwg2577]: http://wg21.cmeerw.net/lwg/issue2577
+[lwg2578]: http://wg21.cmeerw.net/lwg/issue2578
 [lwg2579]: http://wg21.cmeerw.net/lwg/issue2579
 [lwg2581]: http://wg21.cmeerw.net/lwg/issue2581
 [lwg2582]: http://wg21.cmeerw.net/lwg/issue2582
 [lwg2583]: http://wg21.cmeerw.net/lwg/issue2583
+[lwg2584]: http://wg21.cmeerw.net/lwg/issue2584
 [lwg2585]: http://wg21.cmeerw.net/lwg/issue2585
 [lwg2586]: http://wg21.cmeerw.net/lwg/issue2586
 [lwg2590]: http://wg21.cmeerw.net/lwg/issue2590
 [lwg2181]: http://wg21.cmeerw.net/lwg/issue2181
 [lwg2309]: http://wg21.cmeerw.net/lwg/issue2309
 [lwg2310]: http://wg21.cmeerw.net/lwg/issue2310
+[lwg2312]: http://wg21.cmeerw.net/lwg/issue2312
 [lwg2328]: http://wg21.cmeerw.net/lwg/issue2328
 [lwg2393]: http://wg21.cmeerw.net/lwg/issue2393
+[lwg2422]: http://wg21.cmeerw.net/lwg/issue2422
 [lwg2426]: http://wg21.cmeerw.net/lwg/issue2426
 [lwg2436]: http://wg21.cmeerw.net/lwg/issue2436
 [lwg2441]: http://wg21.cmeerw.net/lwg/issue2441
 [lwg2542]: http://wg21.cmeerw.net/lwg/issue2542
 [lwg2549]: http://wg21.cmeerw.net/lwg/issue2549
 [lwg2550]: http://wg21.cmeerw.net/lwg/issue2550
+[lwg2589]: http://wg21.cmeerw.net/lwg/issue2589
+[lwg2591]: http://wg21.cmeerw.net/lwg/issue2591
+[lwg2598]: http://wg21.cmeerw.net/lwg/issue2598
 [lwg2667]: http://wg21.cmeerw.net/lwg/issue2667
 [lwg2669]: http://wg21.cmeerw.net/lwg/issue2669
 [lwg2670]: http://wg21.cmeerw.net/lwg/issue2670
 [lwg2671]: http://wg21.cmeerw.net/lwg/issue2671
 [lwg2673]: http://wg21.cmeerw.net/lwg/issue2673
 [lwg2596]: http://wg21.cmeerw.net/lwg/issue2596
+[lwg2664]: http://wg21.cmeerw.net/lwg/issue2664
+[lwg2672]: http://wg21.cmeerw.net/lwg/issue2672
 [lwg2674]: http://wg21.cmeerw.net/lwg/issue2674
+[lwg2678]: http://wg21.cmeerw.net/lwg/issue2678
+[lwg2679]: http://wg21.cmeerw.net/lwg/issue2679
+[lwg2680]: http://wg21.cmeerw.net/lwg/issue2680
+[lwg2681]: http://wg21.cmeerw.net/lwg/issue2681
 [lwg2683]: http://wg21.cmeerw.net/lwg/issue2683
 [lwg2684]: http://wg21.cmeerw.net/lwg/issue2684
 [lwg2685]: http://wg21.cmeerw.net/lwg/issue2685
+[lwg2686]: http://wg21.cmeerw.net/lwg/issue2686
+[lwg2687]: http://wg21.cmeerw.net/lwg/issue2687
 [lwg2688]: http://wg21.cmeerw.net/lwg/issue2688
 [lwg2689]: http://wg21.cmeerw.net/lwg/issue2689
+[lwg2694]: http://wg21.cmeerw.net/lwg/issue2694
 [lwg2698]: http://wg21.cmeerw.net/lwg/issue2698
+[lwg2699]: http://wg21.cmeerw.net/lwg/issue2699
 [lwg2706]: http://wg21.cmeerw.net/lwg/issue2706
 [lwg2707]: http://wg21.cmeerw.net/lwg/issue2707
 [lwg2710]: http://wg21.cmeerw.net/lwg/issue2710
-[lwg2687]: http://wg21.cmeerw.net/lwg/issue2687
 [lwg2704]: http://wg21.cmeerw.net/lwg/issue2704
-[lwg2711]: http://wg21.cmeerw.net/lwg/issue2711
-[lwg2725]: http://wg21.cmeerw.net/lwg/issue2725
-[lwg2312]: http://wg21.cmeerw.net/lwg/issue2312
-[lwg2422]: http://wg21.cmeerw.net/lwg/issue2422
 [lwg2709]: http://wg21.cmeerw.net/lwg/issue2709
+[lwg2711]: http://wg21.cmeerw.net/lwg/issue2711
+[lwg2712]: http://wg21.cmeerw.net/lwg/issue2712
 [lwg2716]: http://wg21.cmeerw.net/lwg/issue2716
 [lwg2718]: http://wg21.cmeerw.net/lwg/issue2718
 [lwg2719]: http://wg21.cmeerw.net/lwg/issue2719
 [lwg2720]: http://wg21.cmeerw.net/lwg/issue2720
 [lwg2721]: http://wg21.cmeerw.net/lwg/issue2721
+[lwg2722]: http://wg21.cmeerw.net/lwg/issue2722
 [lwg2723]: http://wg21.cmeerw.net/lwg/issue2723
 [lwg2724]: http://wg21.cmeerw.net/lwg/issue2724
+[lwg2725]: http://wg21.cmeerw.net/lwg/issue2725
 [lwg2726]: http://wg21.cmeerw.net/lwg/issue2726
 [lwg2727]: http://wg21.cmeerw.net/lwg/issue2727
 [lwg2728]: http://wg21.cmeerw.net/lwg/issue2728
+[lwg2729]: http://wg21.cmeerw.net/lwg/issue2729
+[lwg2732]: http://wg21.cmeerw.net/lwg/issue2732
+[lwg2735]: http://wg21.cmeerw.net/lwg/issue2735
+[lwg2736]: http://wg21.cmeerw.net/lwg/issue2736
+[lwg2738]: http://wg21.cmeerw.net/lwg/issue2738
+[lwg2739]: http://wg21.cmeerw.net/lwg/issue2739
+[lwg2740]: http://wg21.cmeerw.net/lwg/issue2740
+[lwg2742]: http://wg21.cmeerw.net/lwg/issue2742
+[lwg2744]: http://wg21.cmeerw.net/lwg/issue2744
+[lwg2747]: http://wg21.cmeerw.net/lwg/issue2747
+[lwg2748]: http://wg21.cmeerw.net/lwg/issue2748
+[lwg2749]: http://wg21.cmeerw.net/lwg/issue2749
+[lwg2752]: http://wg21.cmeerw.net/lwg/issue2752
+[lwg2754]: http://wg21.cmeerw.net/lwg/issue2754
+[lwg2755]: http://wg21.cmeerw.net/lwg/issue2755
+[lwg2756]: http://wg21.cmeerw.net/lwg/issue2756
+[lwg2758]: http://wg21.cmeerw.net/lwg/issue2758
+[lwg2759]: http://wg21.cmeerw.net/lwg/issue2759
+[lwg2760]: http://wg21.cmeerw.net/lwg/issue2760
+[lwg2765]: http://wg21.cmeerw.net/lwg/issue2765
+[lwg2767]: http://wg21.cmeerw.net/lwg/issue2767
+[lwg2770]: http://wg21.cmeerw.net/lwg/issue2770
+[lwg2771]: http://wg21.cmeerw.net/lwg/issue2771
+[lwg2773]: http://wg21.cmeerw.net/lwg/issue2773
+[lwg2777]: http://wg21.cmeerw.net/lwg/issue2777
+[lwg2778]: http://wg21.cmeerw.net/lwg/issue2778

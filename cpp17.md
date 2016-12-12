@@ -408,7 +408,7 @@
 - [2309][lwg2309] `mutex::lock()` should not throw `device_or_resource_busy`
 - [2310][lwg2310] Public exposition only member in `std::array`
 - [2328][lwg2328] Rvalue stream extraction should use perfect forwarding
-- [2393][lwg2893] `std::function`'s Callable definition is broken
+- [2393][lwg2393] `std::function`'s Callable definition is broken
 - [2426][lwg2426] Issue about `compare_exchange`
 - [2436][lwg2436] Comparators for associative containers should always be CopyConstructible
 - [2441][lwg2441] Exact-width atomic `typedef`s should be provided

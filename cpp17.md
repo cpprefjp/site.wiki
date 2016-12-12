@@ -544,6 +544,7 @@
 [lwg2380]: http://wg21.cmeerw.net/lwg/issue2380
 [lwg2384]: http://wg21.cmeerw.net/lwg/issue2384
 [lwg2385]: http://wg21.cmeerw.net/lwg/issue2385
+[lwg2394]: http://wg21.cmeerw.net/lwg/issue2394
 [lwg2435]: http://wg21.cmeerw.net/lwg/issue2435
 [lwg2447]: http://wg21.cmeerw.net/lwg/issue2447
 [lwg2450]: http://wg21.cmeerw.net/lwg/issue2450
@@ -576,6 +577,7 @@
 [lwg2536]: http://wg21.cmeerw.net/lwg/issue2536
 [lwg2537]: http://wg21.cmeerw.net/lwg/issue2537
 [lwg2539]: http://wg21.cmeerw.net/lwg/issue2539
+[lwg2540]: http://wg21.cmeerw.net/lwg/issue2540
 [lwg2544]: http://wg21.cmeerw.net/lwg/issue2544
 [lwg2545]: http://wg21.cmeerw.net/lwg/issue2545
 [lwg2556]: http://wg21.cmeerw.net/lwg/issue2556
@@ -583,6 +585,7 @@
 [lwg2558]: http://wg21.cmeerw.net/lwg/issue2558
 [lwg2559]: http://wg21.cmeerw.net/lwg/issue2559
 [lwg2560]: http://wg21.cmeerw.net/lwg/issue2560
+[lwg2562]: http://wg21.cmeerw.net/lwg/issue2562
 [lwg2565]: http://wg21.cmeerw.net/lwg/issue2565
 [lwg2566]: http://wg21.cmeerw.net/lwg/issue2566
 [lwg2567]: http://wg21.cmeerw.net/lwg/issue2567
@@ -617,13 +620,14 @@
 [lwg2550]: http://wg21.cmeerw.net/lwg/issue2550
 [lwg2589]: http://wg21.cmeerw.net/lwg/issue2589
 [lwg2591]: http://wg21.cmeerw.net/lwg/issue2591
+[lwg2596]: http://wg21.cmeerw.net/lwg/issue2596
 [lwg2598]: http://wg21.cmeerw.net/lwg/issue2598
 [lwg2667]: http://wg21.cmeerw.net/lwg/issue2667
 [lwg2669]: http://wg21.cmeerw.net/lwg/issue2669
 [lwg2670]: http://wg21.cmeerw.net/lwg/issue2670
 [lwg2671]: http://wg21.cmeerw.net/lwg/issue2671
 [lwg2673]: http://wg21.cmeerw.net/lwg/issue2673
-[lwg2596]: http://wg21.cmeerw.net/lwg/issue2596
+[lwg2696]: http://wg21.cmeerw.net/lwg/issue2696
 [lwg2664]: http://wg21.cmeerw.net/lwg/issue2664
 [lwg2672]: http://wg21.cmeerw.net/lwg/issue2672
 [lwg2674]: http://wg21.cmeerw.net/lwg/issue2674

@@ -159,7 +159,7 @@
 | `<cstddef>`                          | | 完了 |
 | `<cstdint>`                          | | 完了 |
 | `<cstdio>`                           | | |
-| [`<cstdlib>`](/cpprefjp/site/blob/master/reference/cstdlib.md) | faithandbrave | プロセス終了関係は完了。それ以外は今のところ作業する予定はない。 |
+| `<cstdlib>`                          | faithandbrave | プロセス終了関係は完了。それ以外は今のところ作業する予定はない。 |
 | `<cstring>`                          | | |
 | `<ctgmath>`                          | | |
 | `<ctime>`                            | | |

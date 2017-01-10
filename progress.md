@@ -42,12 +42,12 @@
 | `<string>` | @uchan_nos<br/> faithandbrave, @kariya_mitsuru, @egtra | 完了 |
 
 
-##ローカライズライブラリ(Localization library) 0/2
+##ローカライズライブラリ(Localization library) 1/2
 
 | ヘッダ                               | 担当 | 状況 |
 |--------------------------------------|--------|--------------------------------------------------------------|
 | `<locale>`  | @egtra | ? |
-| `<codecvt>` | @egtra | 未着手 |
+| `<codecvt>` | @egtra | 完了 |
 
 
 ##コンテナライブラリ(Container library) 11/11
@@ -130,7 +130,7 @@
 | `<future>`             | faithandbrave          | 完了 |
 
 
-全体： 44/52
+全体： 45/52
 
 
 

@@ -1,6 +1,6 @@
-#C++11までの進捗状況
+# C++11までの進捗状況
 
-##言語サポートライブラリ(Language support library) 5/5
+## 言語サポートライブラリ(Language support library) 5/5
 
 | ヘッダ | 担当 | 状況 |
 |--------|------|------|
@@ -11,7 +11,7 @@
 | `<initializer_list>` | faithandbrave            | 完了 |
 
 
-##診断ライブラリ(Diagnostics library) 2/2
+## 診断ライブラリ(Diagnostics library) 2/2
 
 | ヘッダ | 担当 | 状況 |
 |--------|------|------|
@@ -19,7 +19,7 @@
 | `<system_error>` | faithandbrave | 完了 |
 
 
-##一般的なユーティリティライブラリ(General utilities library) 10/10
+## 一般的なユーティリティライブラリ(General utilities library) 10/10
 
 | ヘッダ | 担当 | 状況 |
 |--------|------|------|
@@ -35,14 +35,14 @@
 | `<typeindex>`        | faithandbrave             | 完了 |
 
 
-##文字列ライブラリ(Strings library) 1/1
+## 文字列ライブラリ(Strings library) 1/1
 
 | ヘッダ                             | 担当 | 状況 |
 |------------------------------------|------------|--------------------------------------------------------|
 | `<string>` | @uchan_nos<br/> faithandbrave, @kariya_mitsuru, @egtra | 完了 |
 
 
-##ローカライズライブラリ(Localization library) 1/2
+## ローカライズライブラリ(Localization library) 1/2
 
 | ヘッダ                               | 担当 | 状況 |
 |--------------------------------------|--------|--------------------------------------------------------------|
@@ -50,7 +50,7 @@
 | `<codecvt>` | @egtra | 完了 |
 
 
-##コンテナライブラリ(Container library) 11/11
+## コンテナライブラリ(Container library) 11/11
 
 | ヘッダ                                           | 担当 | 状況 |
 |--------------------------------------------------|------------|---------------------------------------------|
@@ -67,21 +67,21 @@
 | `<unordered_set>` | @kariya_mitsuru              | 一応完了。ツッコミ希望 |
 
 
-##イテレータライブラリ(Iterator library) 1/1
+## イテレータライブラリ(Iterator library) 1/1
 
 | ヘッダ                                 | 担当 | 状況 |
 |----------------------------------------|------------|------------------------------------------------------|
 | `<iterator>` | faithandbrave | 完了 |
 
 
-##アルゴリズムライブラリ(Algorithm library) 1/1
+## アルゴリズムライブラリ(Algorithm library) 1/1
 
 | ヘッダ | 担当 | 状況 |
 |--------|------|------|
 | `<algorithm>` | @melponn, faithandbrave | 完了 |
 
 
-##数値ライブラリ(Numerics library) 4/4
+## 数値ライブラリ(Numerics library) 4/4
 
 | ヘッダ | 担当 | 状況 |
 |--------|------|------|
@@ -91,7 +91,7 @@
 | `<numeric>`  | @USAGI_WRP, @sscrisk | 完了 |
 
 
-##入出力ライブラリ(Input/output library) 3/9
+## 入出力ライブラリ(Input/output library) 3/9
 
 | ヘッダ        | 担当 | 状況 |
 |---------------|--------|-----------------------------------------------------------|
@@ -106,21 +106,21 @@
 | `<fstream>`   | @egtra | 未着手 |
 
 
-##正規表現ライブラリ(Regular expressions library) 1/1
+## 正規表現ライブラリ(Regular expressions library) 1/1
 
 | ヘッダ                           | 担当 | 状況 |
 |----------------------------------|------------|--------------------------------------------------------|
 | `<regex>` | @uchan_nos, @sscrisk, @kariya_mitsuru | 完了 |
 
 
-##アトミック操作ライブラリ(Atomic operations library) 1/1
+## アトミック操作ライブラリ(Atomic operations library) 1/1
 
 | ヘッダ                             | 担当 | 状況 |
 |------------------------------------|------------|---------------------------------------------|
 | `<atomic>` | faithandbrave | 完了 |
 
 
-##スレッドサポートライブラリ(Thread support library) 4/4
+## スレッドサポートライブラリ(Thread support library) 4/4
 
 | ヘッダ | 担当 | 状況 |
 |--------|------|------|
@@ -134,7 +134,7 @@
 
 
 
-##C互換ライブラリ (C library facilities)
+## C互換ライブラリ (C library facilities)
 
 // ※便宜上C互換ライブラリの一覧を設けます。これらの優先順位は低めではありますが、可能ならば埋めたいと考えています。
 

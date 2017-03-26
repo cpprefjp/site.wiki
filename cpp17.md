@@ -1,6 +1,6 @@
-#C++17 (C++1z) の採択状況
+# C++17 (C++1z) の採択状況
 
-##参照記事
+## 参照記事
 - [C++17の新機能予定, 2014年11月](http://faithandbrave.hateblo.jp/entry/2014/11/25/145617)
 - [C++17 progress update! (Oct 2015)](https://gist.github.com/StephanTLavavej/996c41f7d3732c968ede)
     - MicrosoftのStephan T. Lavavejによる投稿
@@ -26,11 +26,11 @@
 - [N4619 Editors' Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4619.html)
 
 
-##言語機能で採択されたもの
+## 言語機能で採択されたもの
 [コンパイラの実装状況](http://cpprefjp.github.io/implementation-status.html#cpp1z)ページにまとめた
 
 
-##ライブラリで採択されたもの
+## ライブラリで採択されたもの
 
 - [N3911](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf) `void_t`
 - [N4089](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4089.pdf) Safe conversions in `unique_ptr<T[]>`, revision 2
@@ -128,7 +128,7 @@
 - [P0435R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0435r1.pdf) `common_type`の問題を修正
 
 
-##採択されたCore Issue
+## 採択されたCore Issue
 
 - [1274][cwg1274]. Common nonterminal for expression and braced-init-list
 - [1391][cwg1391]. Conversions to parameter types with non-deduced template arguments
@@ -338,7 +338,7 @@
 [cwg2271]: http://wg21.cmeerw.net/cwg/issue2271
 
 
-##採択されたLibrary Issue
+## 採択されたLibrary Issue
 
 - [1169][lwg1169]. `num_get` not fully compatible with `strto*`
 - [2072][lwg2072]. Unclear wording about capacity of temporary buffers

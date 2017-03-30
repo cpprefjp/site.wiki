@@ -281,11 +281,11 @@
 | [2272][cwg2272] | Implicit initialization of aggregate members of reference type | |
 | [2276][cwg2276] | Dependent noexcept and function type-dependence | |
 | [P0612R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0612r0.html) | NB comment CH 2: volatile | |
-| [P0613R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0613r0.html) NB comment GB15: Resolution of Core Issue 2011 | |
-| [P0615R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0615r0.html) Renaming for structured bindings | |
-| [P0620R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0620r0.html) Drafting for class template argument deduction issues | |
-| [P0270R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0270r3.html) Removing C dependencies from signal handler wording | |
-| [P0250R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0250r3.html) Wording improvements for initialization and thread ids | |
+| [P0613R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0613r0.html) | NB comment GB15: Resolution of Core Issue 2011 | |
+| [P0615R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0615r0.html) | Renaming for structured bindings | |
+| [P0620R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0620r0.html) | Drafting for class template argument deduction issues | |
+| [P0270R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0270r3.html) | Removing C dependencies from signal handler wording | |
+| [P0250R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0250r3.html) | Wording improvements for initialization and thread ids | |
 | | `__cplusplus`マクロの値を`201402L`から`201703L`に更新 | |
 | コミット[8baa18c](https://github.com/cplusplus/draft/commit/8baa18cbbf33a9b73711638b13a4960e15179c6d) | ECMAScript商標の謝辞を追加 | |
 | コミット[42c5a2c](https://github.com/cplusplus/draft/commit/42c5a2ce36d7403ca37cb8b038aa37065c353ba4) | 基準となるLIA-1とIEEE 754の参照を追加 | |

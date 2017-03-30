@@ -55,7 +55,6 @@
 - [P0006R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html) 値を返す型特性クラスの`constexpr`変数テンプレート版
 - [P0092R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0092r1.html) `<chrono>`の`duration`と`time_point`に対する丸め演算関数 `floor()`, `ceil()`, `round()`。および`duration`に対する絶対値関数 `abs()`
 - [P0007R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0007r1.html) オブジェクトを`const`にする`as_const()`関数
-- [P0156R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0156r0.html) `lock_guard`の可変引数版。複数のミューテックスオブジェクトをロックする
 - [P0074R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html) `owner_less`で任意の要素型を持つ`shared_ptr`同士を比較できるようにする
 - [P0013R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html) コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加
 - [P0024R2](http://isocpp.org/files/papers/P0024R2.html) Parallelism TS
@@ -94,7 +93,6 @@
 - [P0084R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0084r2.pdf) `emplace_front()`と`emplace_back()`の戻り値として追加した要素への参照を返す
 - [P0302R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0302r1.html) `std::function`のアロケータサポートを削除
 - [P0083R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0083r3.pdf) 連想コンテナのsplice
-- [P0181R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0181r1.html) `default_order`
 - [P0163R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0163r0.html) `shared_ptr::weak_type`
 - [P0209R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0209r2.pdf) タプルから`T`型オブジェクトを構築する`make_from_tuple()`関数
 - [P0295R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0295r0.pdf) `gcd()`と`lcm()`
@@ -130,6 +128,22 @@
 - [P0517R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0517r0.html) `future_error`のオブジェクトを作れるようにする
 - [P0435R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0435r1.pdf) `common_type`の問題を修正
 - [P0298R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0298r3.pdf) `std::byte`型を追加
+- [P0317R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0317r1.html) Directory entry caching for filesystem
+- [P0492R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0492r2.html) Proposed resolution of C++17 National Body comments for filesystems
+- [P0430R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0430r2.pdf) File system library on non-POSIX-like operating systems
+- [P0452R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0452r1.html) Unifying `<numeric>` parallel algorithms
+- [P0518R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0518r1.html) Allowing copies as arguments to function objects given to parallel algorithms
+- [P0523R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0523r1.html) Complexity of parallel algorithms
+- [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) Algorithm complexity constraints and parallel overloads
+- [P0467R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0467r2.html) Iterator concerns for parallel algorithms
+- [P0623R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0623r0.html) Final C++17 parallel algorithms fixes
+- [P0604R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0604r0.html) Resolving GB 55, US 84, US 85, US 86
+- [P0607R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0607r0.html) inline variables for the standard library
+- [P0618R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0618r0.html) Deprecating `<codecvt>`
+- [P0599R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0599r1.pdf) `noexcept` for `hash` functions
+- [P0433R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0433r2.html) Integrating template deduction for class templates into the standard library
+- [P0558R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0558r1.pdf) Resolving `atomic<T>` named base class inconsistencies
+- [P0548R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0548r1.pdf) `common_type` and `duration`
 
 
 ## 採択されたCore Issue
@@ -267,6 +281,9 @@
 - [P0620R0 Drafting for class template argument deduction issues](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0620r0.html)
 - [P0270R3 Removing C dependencies from signal handler wording](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0270r3.html)
 - [P0250R3 Wording improvements for initialization and thread ids](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0250r3.html)
+- `__cplusplus`マクロの値を`201402L`から`201703L`に更新
+- ECMAScript商標の謝辞を追加 (コミット[8baa18c](https://github.com/cplusplus/draft/commit/8baa18cbbf33a9b73711638b13a4960e15179c6d))
+- 基準となるLIA-1とIEEE 754の参照を追加 (コミット[42c5a2c](https://github.com/cplusplus/draft/commit/42c5a2ce36d7403ca37cb8b038aa37065c353ba4))
 
 [cwg212]: http://wg21.cmeerw.net/cwg/issue212
 [cwg238]: http://wg21.cmeerw.net/cwg/issue238
@@ -577,6 +594,56 @@
 - [2773][lwg2773] Making `std::ignore` `constexpr`
 - [2777][lwg2777] `basic_string_view::copy` should use `char_traits::copy`
 - [2778][lwg2778] `basic_string_view` is missing `constexpr`
+- [2260][lwg2260] Missing requirement for `Allocator::pointer`
+- [2768][lwg2268] `any_cast` and move semantics (no changes, resolved by 2769)
+- [2769][lwg2269] Redundant const in the return type of `any_cast(const any&)`
+- [2781][lwg2781] Contradictory requirements for `std::function` and `std::reference_wrapper`
+- [2782][lwg2782] `scoped_allocator_adaptor` constructors must be constrained
+- [2784][lwg2784] Resolution to LWG 2484 is missing "otherwise, no effects" and is hard to parse
+- [2785][lwg2785] `quoted` should work with `basic_string_view`
+- [2786][lwg2786] Annex C should mention `shared_ptr` changes for array support
+- [2787][lwg2787] [file_status.cons] doesn't match class definition
+- [2789][lwg2789] Equivalence of contained objects
+- [2794][lwg2794] Missing requirements for allocator pointers
+- [2795][lwg2795] [global.functions] provides incorrect example of ADL use
+- [2804][lwg2804] Unconditional constexpr default constructor for `istream_iterator`
+- [2824][lwg2824] `list::sort` should say that the order of elements is unspecified if an exception is thrown
+- [2826][lwg2826] `string_view` iterators use old wording
+- [2834][lwg2834] Resolution to LWG 2223 is missing wording about end iterators
+- [2835][lwg2836] Resolution to LWG 2536 seems to misspecify `<tgmath.h>`
+- [2837][lwg2837] `gcd` and `lcm` should support a wider range of input values
+- [2838][lwg2838] `is_literal_type` specification needs a little cleanup
+- [2842][lwg2842] `in_place_t` check for `optional::optional(U&&)` should decay `U`
+- [2850][lwg2850] `std::function` move constructor does unnecessary work
+- [2853][lwg2853] Possible inconsistency in specification of erase in [vector.modifiers]
+- [2855][lwg2855] `std::throw_with_nested("string_literal")`
+- [2676][lwg2676] Provide `filesystem::path` overloads for "File-based streams"
+- [2790][lwg2790] Missing specification of `istreambuf_iterator::operator->`
+- [2796][lwg2796] `tuple` should be a literal type
+- [2904][lwg2904] Make `variant` move-assignment more exception safe
+- [2866][lwg2866] Incorrect derived classes constraints
+- [2806][lwg2806] Base class of `bad_optional_access`
+- [2807][lwg2807] `std::invoke` should use `std::is_nothrow_callable`
+- [2868][lwg2868] Missing specification of `bad_any_cast::what()`
+- [2872][lwg2872] Add definition for "direct-non-list-initialization"
+- [2890][lwg2890] The definition of "object state" applies only to class types
+- [2900][lwg2900] The copy and move constructors of `optional` are not constexpr
+- [2903][lwg2903] The form of initialization for the emplace-constructors is not specified
+- [2801][lwg2801] Default-constructibility of `unique_ptr`
+- [2905][lwg2905] `is_constructible_v<unique_ptr<P | D> | P | D const &>` should be false when `D` is not copy constructible
+- [2873][lwg2873] Add `noexcept` to several `shared_ptr` related functions
+- [2874][lwg2874] Constructor `shared_ptr::shared_ptr(Y*)` should be constrained
+- [2875][lwg2875] `shared_ptr::shared_ptr(Y* | D | […])` constructors should be constrained
+- [2802][lwg2802] `shared_ptr` constructor requirements for a deleter
+- [2876][lwg2876] `shared_ptr::shared_ptr(const weak_ptr<Y>&)` constructor should be constrained
+- [2908][lwg2908] The less-than operator for shared pointers could do more
+- [2861][lwg2861] `basic_string` should require that charT match `traits::char_type`
+- [2878][lwg2878] Missing `DefaultConstructible` requirement for `istream_iterator` default constructor
+- [2921][lwg2921] `packaged_task` and type-erased allocators
+- [2788][lwg2788] `basic_string` range mutators unintentionally require a default constructible allocator
+- [2857][lwg2857] `{variant,optional,any}::emplace` should return the constructed value
+- [2934][lwg2934] `optional<const T>` doesn't compare with `T`
+- [2911][lwg2911]: An `is_aggregate_type` trait is needed
 
 [lwg1169]: http://wg21.cmeerw.net/lwg/issue1169
 [lwg2062]: http://wg21.cmeerw.net/lwg/issue2062
@@ -599,7 +666,10 @@
 [lwg2244]: http://wg21.cmeerw.net/lwg/issue2244
 [lwg2250]: http://wg21.cmeerw.net/lwg/issue2250
 [lwg2259]: http://wg21.cmeerw.net/lwg/issue2259
+[lwg2260]: http://wg21.cmeerw.net/lwg/issue2260
 [lwg2261]: http://wg21.cmeerw.net/lwg/issue2261
+[lwg2268]: http://wg21.cmeerw.net/lwg/issue2268
+[lwg2269]: http://wg21.cmeerw.net/lwg/issue2269
 [lwg2273]: http://wg21.cmeerw.net/lwg/issue2273
 [lwg2276]: http://wg21.cmeerw.net/lwg/issue2276
 [lwg2296]: http://wg21.cmeerw.net/lwg/issue2296
@@ -695,6 +765,7 @@
 [lwg2664]: http://wg21.cmeerw.net/lwg/issue2664
 [lwg2672]: http://wg21.cmeerw.net/lwg/issue2672
 [lwg2674]: http://wg21.cmeerw.net/lwg/issue2674
+[lwg2676]: http://wg21.cmeerw.net/lwg/issue2676
 [lwg2678]: http://wg21.cmeerw.net/lwg/issue2678
 [lwg2679]: http://wg21.cmeerw.net/lwg/issue2679
 [lwg2680]: http://wg21.cmeerw.net/lwg/issue2680
@@ -754,3 +825,49 @@
 [lwg2773]: http://wg21.cmeerw.net/lwg/issue2773
 [lwg2777]: http://wg21.cmeerw.net/lwg/issue2777
 [lwg2778]: http://wg21.cmeerw.net/lwg/issue2778
+[lwg2781]: http://wg21.cmeerw.net/lwg/issue2781
+[lwg2782]: http://wg21.cmeerw.net/lwg/issue2782
+[lwg2784]: http://wg21.cmeerw.net/lwg/issue2784
+[lwg2785]: http://wg21.cmeerw.net/lwg/issue2785
+[lwg2786]: http://wg21.cmeerw.net/lwg/issue2786
+[lwg2787]: http://wg21.cmeerw.net/lwg/issue2787
+[lwg2788]: http://wg21.cmeerw.net/lwg/issue2788
+[lwg2789]: http://wg21.cmeerw.net/lwg/issue2789
+[lwg2790]: http://wg21.cmeerw.net/lwg/issue2790
+[lwg2794]: http://wg21.cmeerw.net/lwg/issue2794
+[lwg2795]: http://wg21.cmeerw.net/lwg/issue2795
+[lwg2796]: http://wg21.cmeerw.net/lwg/issue2796
+[lwg2801]: http://wg21.cmeerw.net/lwg/issue2801
+[lwg2802]: http://wg21.cmeerw.net/lwg/issue2802
+[lwg2804]: http://wg21.cmeerw.net/lwg/issue2804
+[lwg2806]: http://wg21.cmeerw.net/lwg/issue2806
+[lwg2807]: http://wg21.cmeerw.net/lwg/issue2807
+[lwg2824]: http://wg21.cmeerw.net/lwg/issue2824
+[lwg2826]: http://wg21.cmeerw.net/lwg/issue2826
+[lwg2834]: http://wg21.cmeerw.net/lwg/issue2834
+[lwg2836]: http://wg21.cmeerw.net/lwg/issue2836
+[lwg2837]: http://wg21.cmeerw.net/lwg/issue2837
+[lwg2838]: http://wg21.cmeerw.net/lwg/issue2838
+[lwg2842]: http://wg21.cmeerw.net/lwg/issue2842
+[lwg2850]: http://wg21.cmeerw.net/lwg/issue2850
+[lwg2853]: http://wg21.cmeerw.net/lwg/issue2853
+[lwg2855]: http://wg21.cmeerw.net/lwg/issue2855
+[lwg2857]: http://wg21.cmeerw.net/lwg/issue2857
+[lwg2861]: http://wg21.cmeerw.net/lwg/issue2861
+[lwg2866]: http://wg21.cmeerw.net/lwg/issue2866
+[lwg2868]: http://wg21.cmeerw.net/lwg/issue2868
+[lwg2872]: http://wg21.cmeerw.net/lwg/issue2872
+[lwg2873]: http://wg21.cmeerw.net/lwg/issue2873
+[lwg2874]: http://wg21.cmeerw.net/lwg/issue2874
+[lwg2875]: http://wg21.cmeerw.net/lwg/issue2875
+[lwg2876]: http://wg21.cmeerw.net/lwg/issue2876
+[lwg2878]: http://wg21.cmeerw.net/lwg/issue2878
+[lwg2890]: http://wg21.cmeerw.net/lwg/issue2890
+[lwg2900]: http://wg21.cmeerw.net/lwg/issue2900
+[lwg2903]: http://wg21.cmeerw.net/lwg/issue2903
+[lwg2904]: http://wg21.cmeerw.net/lwg/issue2904
+[lwg2905]: http://wg21.cmeerw.net/lwg/issue2905
+[lwg2908]: http://wg21.cmeerw.net/lwg/issue2908
+[lwg2911]: http://wg21.cmeerw.net/lwg/issue2911
+[lwg2921]: http://wg21.cmeerw.net/lwg/issue2921
+[lwg2934]: http://wg21.cmeerw.net/lwg/issue2934

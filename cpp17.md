@@ -1,4 +1,4 @@
-# C++17 (C++1z) の採択状況
+# C++17の対応状況
 
 ## 参照記事
 - [C++17の新機能予定, 2014年11月](http://faithandbrave.hateblo.jp/entry/2014/11/25/145617)
@@ -151,142 +151,144 @@
 
 ## 採択されたCore Issue
 
-- [1274][cwg1274]. Common nonterminal for expression and braced-init-list
-- [1391][cwg1391]. Conversions to parameter types with non-deduced template arguments
-- [1722][cwg1722]. Should lambda to function pointer conversion function be `noexcept`?
-- [1847][cwg1847]. Clarifying compatibility during partial ordering
-- [1863][cwg1863]. Requirements on thrown object type to support `std::current_exception()`
-- [1949][cwg1949]. "sequenced after" instead of "sequenced before"
-- [1975][cwg1975]. Permissible declarations for exception-specifications
-- [1981][cwg1981]. Implicit contextual conversions and `explicit`
-- [1990][cwg1990]. Ambiguity due to optional decl-specifier-seq
-- [2000][cwg2000]. header-name outside `#include` directive
-- [2004][cwg2004]. Unions with mutable members in constant expressions
-- [2006][cwg2006]. Cv-qualified `void` types
-- [2015][cwg2015]. odr-use of deleted virtual functions
-- [2016][cwg2016]. Confusing wording in description of conversion function
-- [2019][cwg2019]. Member references omitted from description of storage duration
-- [2024][cwg2024]. Dependent types and unexpanded parameter packs
-- [2026][cwg2026]. Zero-initialization and `constexpr`
-- [2027][cwg2027]. Unclear requirements for multiple alignas specifiers
-- [2031][cwg2031]. Missing incompatibility for `&&`
-- [2052][cwg2052]. Template argument deduction vs overloaded operators
-- [2075][cwg2075]. Passing short initializer lists to array reference parameters
-- [2101][cwg2101]. Incorrect description of type- and value-dependence
-- [2120][cwg2120]. Array as first non-static data member in standard-layout class
-- [1734][cwg1734]. Nontrivial deleted copy functions
-- [1895][cwg1895]. Deleted conversions in conditional operator operands
-- [1930][cwg1930]. init-declarator-list vs member-declarator-list
-- [1932][cwg1932]. Bit-field results of conditional operators (no changes, resolved by 1895)
-- [1955][cwg1955]. `#elif` with invalid controlling expression
-- [2001][cwg2001]. non-directive is underspecified
-- [2008][cwg2008]. Default template-arguments underspecified
-- [2017][cwg2017]. Flowing off end is not equivalent to no-expression return (with normative correction, see below)
-- [2082][cwg2082]. Referring to parameters in unevaluated operands of default arguments
-- [2084][cwg2084]. NSDMIs and deleted union default constructors
-- [2093][cwg2093]. Qualification conversion for pointer-to-member handler matching
-- [2099][cwg2099]. Inferring the bound of an array static data member
-- [2124][cwg2124]. Signature of constructor template
-- [2130][cwg2130]. Over-aligned types in new-expressions
-- [2157][cwg2157]. Further disambiguation of enumeration elaborated-type-specifier
-- [212][cwg212]. Implicit instantiation is not described clearly enough
-- [238][cwg238]. Precision and accuracy constraints on floating point
-- [242][cwg242]. Interpretation of old-style casts
-- [1284][cwg1284]. Should the lifetime of an array be independent of that of its elements?
-- [1315][cwg1315]. Restrictions on non-type template arguments in partial specializations
-- [1496][cwg1496]. Triviality with deleted and missing default constructors
-- [1638][cwg1638]. Declaring an explicit specialization of a scoped enumeration
-- [1872][cwg1872]. Instantiations of constexpr templates that cannot appear in constant expressions
-- [1992][cwg1992]. `new (std::nothrow) int[N]` can throw
-- [2012][cwg2012]. Lifetime of references
-- [2032][cwg2032]. Default template-arguments of variable templates
-- [2033][cwg2033]. Redundant restriction on partial specialization argument
-- [2038][cwg2038]. Document C++14 incompatibility of new braced deduction rule
-- [2039][cwg2039]. Constant conversions to `bool`
-- [2040][cwg2040]. trailing-return-type no longer ambiguous
-- [2041][cwg2041]. Namespace for explicit class template specialization
-- [2044][cwg2044]. `decltype(auto)` and `void`
-- [2047][cwg2047]. Coordinating “throws anything” specifications
-- [2061][cwg2061]. Inline namespace after simplifications
-- [2063][cwg2063]. Type/nontype hiding in class scope
-- [2064][cwg2064]. Conflicting specifications for dependent decltype-specifiers
-- [2066][cwg2066]. Does type-dependent imply value-dependent? (no changes, resolved by 2109)
-- [2068][cwg2068]. When can/must a defaulted virtual destructor be defined?
-- [2069][cwg2069]. Do destructors have names?
-- [2071][cwg2071]. `typedef` with no declarator
-- [2079][cwg2079]. `[[` appearing in a balanced-token-seq
-- [2085][cwg2085]. Invalid example of adding special member function via default argument
-- [2095][cwg2095]. Capturing rvalue references to functions by copy
-- [2096][cwg2096]. Constraints on literal unions
-- [2098][cwg2098]. Is `uncaught_exceptions()` per-thread?
-- [2104][cwg2104]. Internal-linkage constexpr references and ODR requirements
-- [2106][cwg2106]. Unclear restrictions on use of function-type template arguments
-- [2107][cwg2107]. Lifetime of temporaries for default arguments in array copying
-- [2109][cwg2109]. Value dependence underspecified
-- [2113][cwg2113]. Incomplete specification of types for declarators
-- [2122][cwg2122]. Glvalues of `void` type
-- [2129][cwg2129]. Non-object prvalues and constant expressions
-- [2140][cwg2140]. Lvalue-to-rvalue conversion of `std::nullptr_t`
-- [2141][cwg2141]. Ambiguity in new-expression with elaborated-type-specifier
-- [2146][cwg2146]. Scalar object vs memory location in definition of “unsequenced”
-- [2147][cwg2147]. Initializer-list arguments and pack deduction
-- [2153][cwg2153]. pure-specifier in friend declaration
-- [2154][cwg2154]. Ambiguity of pure-specifier
-- [2156][cwg2156]. Definition of enumeration declared by using-declaration
-- [2163][cwg2163]. Labels in constexpr functions
-- [2167][cwg2167]. Non-member references with lifetimes within the current evaluation
-- [2175][cwg2175]. Ambiguity with attribute in conversion operator declaration
-- [2176][cwg2176]. Destroying the returned object when a destructor throws
-- [2180][cwg2180]. Virtual bases in destructors and defaulted assignment operators
-- [1861][cwg1861]. Values of a bit-field
-- [2022][cwg2022]. Copy elision in constant expressions (example updated to match P0135R1)
-- [2076][cwg2076]. List-initialization of arguments for constructor parameters
-- [2091][cwg2091]. Deducing reference non-type template arguments
-- [2137][cwg2137]. List-initialization from object of same type
-- [2145][cwg2145]. Parenthesized declarator in function definition
-- [2171][cwg2171]. Triviality of copy constructor with less-qualified parameter
-- [1395][cwg1395] Partial ordering of variadic templates reconsidered
-- [1825][cwg1825] Partial ordering between variadic and non-variadic function templates (no changes, resolved by 1395)
-- [1961][cwg1961] Potentially-concurrent actions within a signal handler
-- [2143][cwg2143] Value-dependency via injected-class-name
-- [2155][cwg2155] Defining classes and enumerations via using-declarations
-- [2271][cwg2271] Aliasing this
-- [2100][cwg2100] Value-dependent address of static data member of class template
-- [2094][cwg2094] Trivial copy/move constructor for class with volatile member
-- [1677][cwg1677] Constant initialization via aggregate initialization
-- [1860][cwg1866] What is a "direct member?"
-- [2174][cwg2174] Unclear rules for friend definitions in templates
-- [2205][cwg2205] Restrictions on use of alignas
-- [2218][cwg2218] Ambiguity and namespace aliases
-- [2201][cwg2201] Cv-qualification of array types
-- [2206][cwg2206] Composite type of object and function pointers
-- [2214][cwg2214] Missing requirement on representation of integer values
-- [2220][cwg2220] Hiding index variable in range-based for
-- [2224][cwg2224] Member subobjects and base-class casts
-- [2259][cwg2259] Unclear context describing ambiguity
-- [2262][cwg2262] Attributes for asm-definition
-- [426][cwg426] Identically-named variables, one internally and one externally linked, allowed?
-- [727][cwg727] In-class explicit specializations
-- [1622][cwg1622] Empty aggregate initializer for union (no changes, resolved by 2272)
-- [1710][cwg1710] Missing template keyword in class-or-decltype
-- [2196][cwg2196] Zero-initialization with virtual base classes
-- [2198][cwg2198] Linkage of enumerators
-- [2211][cwg2211] Hiding by lambda captures and parameters
-- [2247][cwg2247] Lambda capture and variable argument list
-- [2248][cwg2248] Problems with sized delete
-- [2251][cwg2251] Unreachable enumeration list-initialization
-- [2268][cwg2268] Unions with mutable members in constant expressions revisited
-- [2272][cwg2272] Implicit initialization of aggregate members of reference type
-- [2276][cwg2276] Dependent noexcept and function type-dependence
-- [P0612R0 NB comment CH 2: volatile](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0612r0.html)
-- [P0613R0 NB comment GB15: Resolution of Core Issue 2011](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0613r0.html)
-- [P0615R0 Renaming for structured bindings](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0615r0.html)
-- [P0620R0 Drafting for class template argument deduction issues](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0620r0.html)
-- [P0270R3 Removing C dependencies from signal handler wording](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0270r3.html)
-- [P0250R3 Wording improvements for initialization and thread ids](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0250r3.html)
-- `__cplusplus`マクロの値を`201402L`から`201703L`に更新
-- ECMAScript商標の謝辞を追加 (コミット[8baa18c](https://github.com/cplusplus/draft/commit/8baa18cbbf33a9b73711638b13a4960e15179c6d))
-- 基準となるLIA-1とIEEE 754の参照を追加 (コミット[42c5a2c](https://github.com/cplusplus/draft/commit/42c5a2ce36d7403ca37cb8b038aa37065c353ba4))
+| CWG DR | 説明 | 対応状況(空 or 完了 or 対応しない) |
+|--------|------|------------------------------------|
+| [1274][cwg1274] | Common nonterminal for expression and braced-init-list | |
+| [1391][cwg1391] | Conversions to parameter types with non-deduced template arguments | |
+| [1722][cwg1722] | Should lambda to function pointer conversion function be `noexcept`? | |
+| [1847][cwg1847] | Clarifying compatibility during partial ordering | |
+| [1863][cwg1863] | Requirements on thrown object type to support `std::current_exception()` | |
+| [1949][cwg1949] | "sequenced after" instead of "sequenced before" | |
+| [1975][cwg1975] | Permissible declarations for exception-specifications | |
+| [1981][cwg1981] | Implicit contextual conversions and `explicit` | |
+| [1990][cwg1990] | Ambiguity due to optional decl-specifier-seq | |
+| [2000][cwg2000] | header-name outside `#include` directive | |
+| [2004][cwg2004] | Unions with mutable members in constant expressions | |
+| [2006][cwg2006] | Cv-qualified `void` types | |
+| [2015][cwg2015] | odr-use of deleted virtual functions | |
+| [2016][cwg2016] | Confusing wording in description of conversion function | |
+| [2019][cwg2019] | Member references omitted from description of storage duration | |
+| [2024][cwg2024] | Dependent types and unexpanded parameter packs | |
+| [2026][cwg2026] | Zero-initialization and `constexpr` | |
+| [2027][cwg2027] | Unclear requirements for multiple alignas specifiers | |
+| [2031][cwg2031] | Missing incompatibility for `&&` | |
+| [2052][cwg2052] | Template argument deduction vs overloaded operators | |
+| [2075][cwg2075] | Passing short initializer lists to array reference parameters | |
+| [2101][cwg2101] | Incorrect description of type- and value-dependence | |
+| [2120][cwg2120] | Array as first non-static data member in standard-layout class | |
+| [1734][cwg1734] | Nontrivial deleted copy functions | |
+| [1895][cwg1895] | Deleted conversions in conditional operator operands | |
+| [1930][cwg1930] | init-declarator-list vs member-declarator-list | |
+| [1932][cwg1932] | Bit-field results of conditional operators (no changes, resolved by 1895) | |
+| [1955][cwg1955] | `#elif` with invalid controlling expression | |
+| [2001][cwg2001] | non-directive is underspecified | |
+| [2008][cwg2008] | Default template-arguments underspecified | |
+| [2017][cwg2017] | Flowing off end is not equivalent to no-expression return (with normative correction, see below) | |
+| [2082][cwg2082] | Referring to parameters in unevaluated operands of default arguments | |
+| [2084][cwg2084] | NSDMIs and deleted union default constructors | |
+| [2093][cwg2093] | Qualification conversion for pointer-to-member handler matching | |
+| [2099][cwg2099] | Inferring the bound of an array static data member | |
+| [2124][cwg2124] | Signature of constructor template | |
+| [2130][cwg2130] | Over-aligned types in new-expressions | |
+| [2157][cwg2157] | Further disambiguation of enumeration elaborated-type-specifier | |
+| [212][cwg212]   | Implicit instantiation is not described clearly enough | |
+| [238][cwg238]   | Precision and accuracy constraints on floating point | |
+| [242][cwg242]   | Interpretation of old-style casts | |
+| [1284][cwg1284] | Should the lifetime of an array be independent of that of its elements? | |
+| [1315][cwg1315] | Restrictions on non-type template arguments in partial specializations | |
+| [1496][cwg1496] | Triviality with deleted and missing default constructors | |
+| [1638][cwg1638] | Declaring an explicit specialization of a scoped enumeration | |
+| [1872][cwg1872] | Instantiations of constexpr templates that cannot appear in constant expressions | |
+| [1992][cwg1992] | `new (std::nothrow) int[N]` can throw | |
+| [2012][cwg2012] | Lifetime of references | |
+| [2032][cwg2032] | Default template-arguments of variable templates | |
+| [2033][cwg2033] | Redundant restriction on partial specialization argument | |
+| [2038][cwg2038] | Document C++14 incompatibility of new braced deduction rule | |
+| [2039][cwg2039] | Constant conversions to `bool` | |
+| [2040][cwg2040] | trailing-return-type no longer ambiguous | |
+| [2041][cwg2041] | Namespace for explicit class template specialization | |
+| [2044][cwg2044] | `decltype(auto)` and `void` | |
+| [2047][cwg2047] | Coordinating “throws anything” specifications | |
+| [2061][cwg2061] | Inline namespace after simplifications | |
+| [2063][cwg2063] | Type/nontype hiding in class scope | |
+| [2064][cwg2064] | Conflicting specifications for dependent decltype-specifiers | |
+| [2066][cwg2066] | Does type-dependent imply value-dependent? (no changes, resolved by 2109) | |
+| [2068][cwg2068] | When can/must a defaulted virtual destructor be defined? | |
+| [2069][cwg2069] | Do destructors have names? | |
+| [2071][cwg2071] | `typedef` with no declarator | |
+| [2079][cwg2079] | `[[` appearing in a balanced-token-seq | |
+| [2085][cwg2085] | Invalid example of adding special member function via default argument | |
+| [2095][cwg2095] | Capturing rvalue references to functions by copy | |
+| [2096][cwg2096] | Constraints on literal unions | |
+| [2098][cwg2098] | Is `uncaught_exceptions()` per-thread? | |
+| [2104][cwg2104] | Internal-linkage constexpr references and ODR requirements | |
+| [2106][cwg2106] | Unclear restrictions on use of function-type template arguments | |
+| [2107][cwg2107] | Lifetime of temporaries for default arguments in array copying | |
+| [2109][cwg2109] | Value dependence underspecified | |
+| [2113][cwg2113] | Incomplete specification of types for declarators | |
+| [2122][cwg2122] | Glvalues of `void` type | |
+| [2129][cwg2129] | Non-object prvalues and constant expressions | |
+| [2140][cwg2140] | Lvalue-to-rvalue conversion of `std::nullptr_t` | |
+| [2141][cwg2141] | Ambiguity in new-expression with elaborated-type-specifier | |
+| [2146][cwg2146] | Scalar object vs memory location in definition of “unsequenced” | |
+| [2147][cwg2147] | Initializer-list arguments and pack deduction | |
+| [2153][cwg2153] | pure-specifier in friend declaration | |
+| [2154][cwg2154] | Ambiguity of pure-specifier | |
+| [2156][cwg2156] | Definition of enumeration declared by using-declaration | |
+| [2163][cwg2163] | Labels in constexpr functions | |
+| [2167][cwg2167] | Non-member references with lifetimes within the current evaluation | |
+| [2175][cwg2175] | Ambiguity with attribute in conversion operator declaration | |
+| [2176][cwg2176] | Destroying the returned object when a destructor throws | |
+| [2180][cwg2180] | Virtual bases in destructors and defaulted assignment operators | |
+| [1861][cwg1861] | Values of a bit-field | |
+| [2022][cwg2022] | Copy elision in constant expressions (example updated to match P0135R1) | |
+| [2076][cwg2076] | List-initialization of arguments for constructor parameters | |
+| [2091][cwg2091] | Deducing reference non-type template arguments | |
+| [2137][cwg2137] | List-initialization from object of same type | |
+| [2145][cwg2145] | Parenthesized declarator in function definition | |
+| [2171][cwg2171] | Triviality of copy constructor with less-qualified parameter | |
+| [1395][cwg1395] | Partial ordering of variadic templates reconsidered | |
+| [1825][cwg1825] | Partial ordering between variadic and non-variadic function templates (no changes, resolved by 1395) | |
+| [1961][cwg1961] | Potentially-concurrent actions within a signal handler | |
+| [2143][cwg2143] | Value-dependency via injected-class-name | |
+| [2155][cwg2155] | Defining classes and enumerations via using-declarations | |
+| [2271][cwg2271] | Aliasing this | |
+| [2100][cwg2100] | Value-dependent address of static data member of class template | |
+| [2094][cwg2094] | Trivial copy/move constructor for class with volatile member | |
+| [1677][cwg1677] | Constant initialization via aggregate initialization | |
+| [1860][cwg1866] | What is a "direct member?" | |
+| [2174][cwg2174] | Unclear rules for friend definitions in templates | |
+| [2205][cwg2205] | Restrictions on use of alignas | |
+| [2218][cwg2218] | Ambiguity and namespace aliases | |
+| [2201][cwg2201] | Cv-qualification of array types | |
+| [2206][cwg2206] | Composite type of object and function pointers | |
+| [2214][cwg2214] | Missing requirement on representation of integer values | |
+| [2220][cwg2220] | Hiding index variable in range-based for | |
+| [2224][cwg2224] | Member subobjects and base-class casts | |
+| [2259][cwg2259] | Unclear context describing ambiguity | |
+| [2262][cwg2262] | Attributes for asm-definition | |
+| [426][cwg426]   | Identically-named variables, one internally and one externally linked, allowed? | |
+| [727][cwg727]   | In-class explicit specializations | |
+| [1622][cwg1622] | Empty aggregate initializer for union (no changes, resolved by 2272) | |
+| [1710][cwg1710] | Missing template keyword in class-or-decltype | |
+| [2196][cwg2196] | Zero-initialization with virtual base classes | |
+| [2198][cwg2198] | Linkage of enumerators | |
+| [2211][cwg2211] | Hiding by lambda captures and parameters | |
+| [2247][cwg2247] | Lambda capture and variable argument list | |
+| [2248][cwg2248] | Problems with sized delete | |
+| [2251][cwg2251] | Unreachable enumeration list-initialization | |
+| [2268][cwg2268] | Unions with mutable members in constant expressions revisited | |
+| [2272][cwg2272] | Implicit initialization of aggregate members of reference type | |
+| [2276][cwg2276] | Dependent noexcept and function type-dependence | |
+| [P0612R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0612r0.html) | NB comment CH 2: volatile | |
+| [P0613R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0613r0.html) NB comment GB15: Resolution of Core Issue 2011 | |
+| [P0615R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0615r0.html) Renaming for structured bindings | |
+| [P0620R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0620r0.html) Drafting for class template argument deduction issues | |
+| [P0270R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0270r3.html) Removing C dependencies from signal handler wording | |
+| [P0250R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0250r3.html) Wording improvements for initialization and thread ids | |
+| | `__cplusplus`マクロの値を`201402L`から`201703L`に更新 | |
+| コミット[8baa18c](https://github.com/cplusplus/draft/commit/8baa18cbbf33a9b73711638b13a4960e15179c6d) | ECMAScript商標の謝辞を追加 | |
+| コミット[42c5a2c](https://github.com/cplusplus/draft/commit/42c5a2ce36d7403ca37cb8b038aa37065c353ba4) | 基準となるLIA-1とIEEE 754の参照を追加 | |
 
 [cwg212]: http://wg21.cmeerw.net/cwg/issue212
 [cwg238]: http://wg21.cmeerw.net/cwg/issue238
@@ -421,232 +423,234 @@
 
 ## 採択されたLibrary Issue
 
-- [1169][lwg1169]. `num_get` not fully compatible with `strto*`
-- [2072][lwg2072]. Unclear wording about capacity of temporary buffers
-- [2101][lwg2101]. Some transformation types can produce impossible types
-- [2111][lwg2111]. Which unexpected/terminate handler is called from the exception handling runtime?
-- [2119][lwg2119]. Missing hash specializations for extended integer types
-- [2127][lwg2127]. Move-construction with `raw_storage_iterator`
-- [2133][lwg2133]. Attitude to overloaded comma for iterators
-- [2156][lwg2156]. Unordered containers' `reserve(n)` reserves for n-1 elements
-- [2218][lwg2218]. Unclear how containers use `allocator_traits::construct()`
-- [2219][lwg2219]. INVOKE-ing a pointer to member with a `reference_wrapper` as the object expression
-- [2224][lwg2224]. Ambiguous status of access to non-live objects
-- [2234][lwg2234]. `assert()` should allow usage in constant expressions
-- [2244][lwg2244]. Issue on `basic_istream::seekg`
-- [2250][lwg2250]. Follow-up On Library Issue 2207
-- [2259][lwg2259]. Issues in 17.6.5.5 rules for member functions
-- [2273][lwg2273]. `regex_match` ambiguity
-- [2336][lwg2336]. `is_trivially_constructible`/`is_trivially_assignable` traits are always `false`
-- [2353][lwg2353]. `std::next` is over-constrained
-- [2367][lwg2367]. `pair` and `tuple` are not correctly implemented for `is_constructible` with no args
-- [2380][lwg2380]. May `<cstdlib>` provide long `::abs(long)` and `long long` `::abs(long long)`?
-- [2384][lwg2384]. Allocator's deallocate function needs better specification
-- [2385][lwg2385]. `function::assign` allocator argument doesn't make sense
-- [2435][lwg2435]. `reference_wrapper::operator()`'s Remark should be deleted
-- [2447][lwg2447]. Allocators and volatile-qualified value types
-- [2462][lwg2462]. `std::ios_base::failure` is overspecified
-- [2466][lwg2466]. `allocator_traits::max_size()` default behavior is incorrect
-- [2469][lwg2469]. Wrong specification of Requires clause of `operator[]` for `map` and `unordered_map`
-- [2473][lwg2473]. `basic_filebuf`'s relation to C FILE semantics
-- [2476][lwg2476]. `scoped_allocator_adaptor` is not assignable
-- [2477][lwg2477]. Inconsistency of wordings in `std::vector::erase()` and `std::deque::erase()`
-- [2483][lwg2483]. `throw_with_nested()` should use `is_final`
-- [2484][lwg2484]. `rethrow_if_nested()` is doubly unimplementable
-- [2485][lwg2485]. `get()` should be overloaded for `const tuple&&`
-- [2486][lwg2486]. `mem_fn()` should be required to use perfect forwarding
-- [2487][lwg2487]. `bind()` should be const-overloaded, not cv-overloaded
-- [2489][lwg2489]. `mem_fn()` should be `noexcept`
-- [2492][lwg2492]. Clarify requirements for comp
-- [2495][lwg2495]. There is no such thing as an Exception Safety element
-- [2192][lwg2192]. Validity and return type of `std::abs(0u)` is unclear
-- [2276][lwg2276]. Missing requirement on `std::promise::set_exception`
-- [2296][lwg2296]. `std::addressof` should be `constexpr`
-- [2450][lwg2450]. (`greater`|`less`|`greater_equal`|`less_equal`)`<void>` do not yield a total order for pointers
-- [2520][lwg2520]. N4089 broke initializing `unique_ptr<T[]>` from a `nullptr`
-- [2522][lwg2522]. [fund.ts.v2] Contradiction in `set_default_resource` specification
-- [2523][lwg2523]. `std::promise` synopsis shows two `set_value_at_thread_exit()` for no apparent reason
-- [2537][lwg2537]. Constructors for `priority_queue` taking allocators should call `make_heap`
-- [2539][lwg2539] [fund.ts.v2] `invocation_trait` definition definition doesn't work for surrogate call functions
-- [2545][lwg2545]. Simplify wording for `bind` without explicitly specified return type
-- [2557][lwg2557]. Logical operator traits are broken in the zero-argument case
-- [2558][lwg2558]. [fund.ts.v2] Logical operator traits are broken in the zero-argument case
-- [2559][lwg2559]. Error in LWG 2234's resolution
-- [2560][lwg2560]. `is_constructible` underspecified when applied to a function type
-- [2565][lwg2565]. `std::function`'s move constructor should guarantee nothrow for reference_wrappers and function pointers
-- [2566][lwg2566]. Requirements on the first template parameter of container adaptors
-- [2571][lwg2571]. §[map.modifiers]/2 imposes nonsensical requirement on `insert(InputIterator, InputIterator)`
-- [2572][lwg2572]. The remarks for `shared_ptr::operator*` should apply to cv-qualified `void` as well
-- [2574][lwg2574]. [fund.ts.v2] `std::experimental::function::operator=(F&&)` should be constrained
-- [2575][lwg2575]. [fund.ts.v2] `experimental::function::assign` should be removed
-- [2576][lwg2576]. `istream_iterator` and `ostream_iterator` should use `std::addressof`
-- [2577][lwg2577]. {`shared`,`unique`}`_lock` should use `std::addressof`
-- [2579][lwg2579]. Inconsistency wrt Allocators in `basic_string` assignment vs. `basic_string::assign`
-- [2581][lwg2581]. Specialization of `<type_traits>` variable templates should be prohibited
-- [2582][lwg2582]. §[res.on.functions]/2's prohibition against incomplete types shouldn't apply to type traits
-- [2583][lwg2583]. There is no way to supply an allocator for `basic_string(str, pos)`
-- [2585][lwg2585]. `forward_list::resize(size_type, const value_type&)` effects incorrect
-- [2586][lwg2586]. Wrong value category used in `scoped_allocator_adaptor::construct()`
-- [2590][lwg2590]. Aggregate initialization for `std::array`
-- [2181][lwg2181] Exceptions from seed sequence operations
-- [2309][lwg2309] `mutex::lock()` should not throw `device_or_resource_busy`
-- [2310][lwg2310] Public exposition only member in `std::array`
-- [2328][lwg2328] Rvalue stream extraction should use perfect forwarding
-- [2393][lwg2393] `std::function`'s Callable definition is broken
-- [2426][lwg2426] Issue about `compare_exchange`
-- [2436][lwg2436] Comparators for associative containers should always be CopyConstructible
-- [2441][lwg2441] Exact-width atomic `typedef`s should be provided
-- [2542][lwg2542] Missing `const` requirements for associative containers
-- [2549][lwg2549] `tuple` EXPLICIT constructor templates that take tuple parameters end up taking references to temporaries and will create dangling references
-- [2550][lwg2550] Wording of unordered container's `clear()` method complexity
-- [2667][lwg2667] `path::root_directory()` description is confusing
-- [2669][lwg2669] `recursive_directory_iterator` effects refers to non-existent functions
-- [2670][lwg2670] `system_complete` refers to undefined variable base
-- [2671][lwg2671] Errors in `copy`
-- [2673][lwg2673] `status()` effects cannot be implemented as specified
-- [2596][lwg2596] `vector::data()` should use `addressof`
-- [2674][lwg2674] Bidirectional iterator requirement on `path::iterator` is very expensive
-- [2683][lwg2683] `filesystem::copy()` says "no effects" (see below)
-- [2684][lwg2684] `priority_queue` lacking comparator `typedef`
-- [2685][lwg2685] `shared_ptr` deleters must not throw on move construction
-- [2688][lwg2688] `clamp` misses preconditions and has extraneous condition on result
-- [2689][lwg2689] Parallel versions of `std::copy` and `std::move` shouldn't be in order
-- [2698][lwg2698] Effect of `assign()` on iterators/pointers/references
-- [2706][lwg2706] Error reporting for `recursive_directory_iterator::pop()` is under-specified
-- [2707][lwg2707] path construction and assignment should have `string_type&&` overloads
-- [2710][lwg2710] "Effects: Equivalent to ..." doesn't count "Synchronization:" as determined semantics
-- [2687][lwg2687] `{inclusive,exclusive}_scan` misspecified
-- [2704][lwg2704] `recursive_directory_iterator`'s members should require '`*this` is dereferenceable'
-- [2711][lwg2711] `path` is convertible from approximately everything under the sun
-- [2725][lwg2725] `filesystem::exists(const path&, error_code&)` error reporting
-- [2312][lwg2312] `tuple`'s constructor constraints need to be phrased more precisely
-- [2422][lwg2422] `std::numeric_limits<T>::is_modulo` description: "most machines" errata
-- [2709][lwg2709] `offsetof` is unnecessarily imprecise
-- [2716][lwg2716] Specification of `shuffle` and `sample` disallows lvalue URNGs
-- [2718][lwg2718] Parallelism bug in [algorithms.parallel.exec] p2
-- [2719][lwg2719] `permissions` function should not be `noexcept` due to narrow contract
-- [2720][lwg2720] `permissions` function incorrectly specified for symlinks
-- [2721][lwg2721] `remove_all` has incorrect post conditions
-- [2723][lwg2723] Do `directory_iterator` and `recursive_directory_iterator` become the end iterator upon error?
-- [2724][lwg2724] The `protected virtual` member functions of `memory_resource` should be `private`
-- [2726][lwg2726] `[recursive_]directory_iterator::increment(error_code&)` is underspecified
-- [2727][lwg2727] Parallel algorithms with `constexpr` specifier
-- [2728][lwg2728] `status(p).permissions()` and `symlink_status(p).permissions()` are not specified
-- [2770][lwg2770] `tuple_size<const T>` specialization breaks decomposition declarations
-- [2062][lwg2062] Effect contradictions w/o no-throw guarantee of `std::function` swaps
-- [2166][lwg2166] Heap property underspecified?
-- [2221][lwg2221] No formatted output operator for `nullptr`
-- [2223][lwg2223] `shrink_to_fit` effect on iterator validity
-- [2261][lwg2261] Are containers required to use their `pointer` type internally?
-- [2394][lwg2394] `locale::name` specification unclear — what is implementation-defined?
-- [2460][lwg2460] LWG issue 2408 and value categories
-- [2468][lwg2468] Self-move-assignment of library types
-- [2475][lwg2475] Allow overwriting of `std::basic_string` terminator with `charT()` to allow cleaner interoperation with legacy APIs
-- [2503][lwg2503] `multiline` option should be added to `syntax_option_type`
-- [2510][lwg2510] Tag types should not be `DefaultConstructible`
-- [2514][lwg2514] Type traits must not be `final`
-- [2519][lwg2519] Iterator `operator-=` has gratuitous undefined behaviour
-- [2531][lwg2531] `future::get` should explicitly state that the shared state is released
-- [2534][lwg2534] Constrain rvalue stream operators (with normative changes, see below)
-- [2536][lwg2536] What should <complex.h> do?
-- [2540][lwg2540] `unordered_multimap::insert` hint iterator
-- [2544][lwg2544] `istreambuf_iterator(basic_streambuf<charT, traits>* s)` effects unclear when `s` is `0`
-- [2556][lwg2556] Wide contract for `future::share()`
-- [2562][lwg2562] Consistent total ordering of pointers by comparison functors
-- [2567][lwg2567] Specification of logical operator traits uses `BaseCharacteristic`, which is defined only for `UnaryTypeTraits` and `BinaryTypeTraits`
-- [2569][lwg2569] `conjunction` and `disjunction` requirements are too strict
-- [2578][lwg2578] Iterator requirements should reference iterator traits
-- [2584][lwg2584] `<regex>` ECMAScript `IdentityEscape` is ambiguous
-- [2589][lwg2589] `match_results` can't satisfy the requirements of a container
-- [2591][lwg2591] `std::function`'s member template `target()` should not lead to undefined behaviour
-- [2598][lwg2598] `addressof` works on temporaries
-- [2664][lwg2664] `operator/` (and other append) semantics not useful if argument has root
-- [2672][lwg2672] Should `is_empty` use `error_code` in its specification?
-- [2678][lwg2678] `std::filesystem` `enum class`es overspecified
-- [2679][lwg2679] Inconsistent use of "Effects: Equivalent to"
-- [2680][lwg2680] Add "Equivalent to" to filesystem
-- [2681][lwg2681] `filesystem::copy()` cannot copy symlinks
-- [2686][lwg2686] Why is `std::hash` specialized for `error_code`, but not `error_condition`?
-- [2694][lwg2694] Application of LWG 436 accidentally deleted definition of "facet"
-- [2696][lwg2696] Interaction between `make_shared` and `enable_shared_from_this` is underspecified
-- [2699][lwg2699] Missing restriction in [numeric.requirements]
-- [2712][lwg2712] `copy_file(from, to, ...)` has a number of unspecified error conditions
-- [2722][lwg2722] `equivalent` incorrectly specifies throws clause
-- [2729][lwg2729] Missing SFINAE on `std::pair::operator=`
-- [2732][lwg2732] Questionable specification of `path::operator/=` and `path::append`
-- [2735][lwg2735] `std::abs(short)`, `std::abs(signed char)` and others should return `int` instead of `double` in order to be compatible with C++98 and C
-- [2736][lwg2736] `nullopt_t` insufficiently constrained
-- [2738][lwg2738] `is_constructible` with `void` types
-- [2739][lwg2739] Issue with `time_point` non-member subtraction with an `unsigned` duration
-- [2740][lwg2740] `constexpr optional<T>::operator->`
-- [2742][lwg2742] Inconsistent `string` interface taking `string_view`
-- [2744][lwg2744] `any`'s `in_place` constructors
-- [2747][lwg2747] Possibly redundant `std::move` in [alg.foreach]
-- [2748][lwg2748] swappable traits for `optional`s
-- [2749][lwg2749] swappable traits for `variant`s
-- [2752][lwg2752] Throws: clauses of `async` and `packaged_task` are unimplementable
-- [2754][lwg2754] The `in_place` constructors and `emplace` functions added by P0032R3 don't require `CopyConstructible`
-- [2755][lwg2755] [string.view.io] uses non-existent `basic_string_view::to_string` function
-- [2756][lwg2756] `optional<T>` should 'forward' `T`'s implicit conversions
-- [2758][lwg2578] `std::string{}.assign("ABCDE", 0, 1)` is ambiguous
-- [2759][lwg2759] `gcd` / `lcm` and `bool`
-- [2760][lwg2760] non-`const` `basic_string::data` should not invalidate iterators
-- [2765][lwg2765] Did LWG 1123 go too far?
-- [2767][lwg2767] `not_fn` `call_wrapper` can form invalid types
-- [2771][lwg2771] Broken Effects: of some `basic_string::compare` functions in terms of `basic_string_view`
-- [2773][lwg2773] Making `std::ignore` `constexpr`
-- [2777][lwg2777] `basic_string_view::copy` should use `char_traits::copy`
-- [2778][lwg2778] `basic_string_view` is missing `constexpr`
-- [2260][lwg2260] Missing requirement for `Allocator::pointer`
-- [2768][lwg2268] `any_cast` and move semantics (no changes, resolved by 2769)
-- [2769][lwg2269] Redundant const in the return type of `any_cast(const any&)`
-- [2781][lwg2781] Contradictory requirements for `std::function` and `std::reference_wrapper`
-- [2782][lwg2782] `scoped_allocator_adaptor` constructors must be constrained
-- [2784][lwg2784] Resolution to LWG 2484 is missing "otherwise, no effects" and is hard to parse
-- [2785][lwg2785] `quoted` should work with `basic_string_view`
-- [2786][lwg2786] Annex C should mention `shared_ptr` changes for array support
-- [2787][lwg2787] [file_status.cons] doesn't match class definition
-- [2789][lwg2789] Equivalence of contained objects
-- [2794][lwg2794] Missing requirements for allocator pointers
-- [2795][lwg2795] [global.functions] provides incorrect example of ADL use
-- [2804][lwg2804] Unconditional constexpr default constructor for `istream_iterator`
-- [2824][lwg2824] `list::sort` should say that the order of elements is unspecified if an exception is thrown
-- [2826][lwg2826] `string_view` iterators use old wording
-- [2834][lwg2834] Resolution to LWG 2223 is missing wording about end iterators
-- [2835][lwg2836] Resolution to LWG 2536 seems to misspecify `<tgmath.h>`
-- [2837][lwg2837] `gcd` and `lcm` should support a wider range of input values
-- [2838][lwg2838] `is_literal_type` specification needs a little cleanup
-- [2842][lwg2842] `in_place_t` check for `optional::optional(U&&)` should decay `U`
-- [2850][lwg2850] `std::function` move constructor does unnecessary work
-- [2853][lwg2853] Possible inconsistency in specification of erase in [vector.modifiers]
-- [2855][lwg2855] `std::throw_with_nested("string_literal")`
-- [2676][lwg2676] Provide `filesystem::path` overloads for "File-based streams"
-- [2790][lwg2790] Missing specification of `istreambuf_iterator::operator->`
-- [2796][lwg2796] `tuple` should be a literal type
-- [2904][lwg2904] Make `variant` move-assignment more exception safe
-- [2866][lwg2866] Incorrect derived classes constraints
-- [2806][lwg2806] Base class of `bad_optional_access`
-- [2807][lwg2807] `std::invoke` should use `std::is_nothrow_callable`
-- [2868][lwg2868] Missing specification of `bad_any_cast::what()`
-- [2872][lwg2872] Add definition for "direct-non-list-initialization"
-- [2890][lwg2890] The definition of "object state" applies only to class types
-- [2900][lwg2900] The copy and move constructors of `optional` are not constexpr
-- [2903][lwg2903] The form of initialization for the emplace-constructors is not specified
-- [2801][lwg2801] Default-constructibility of `unique_ptr`
-- [2905][lwg2905] `is_constructible_v<unique_ptr<P | D> | P | D const &>` should be false when `D` is not copy constructible
-- [2873][lwg2873] Add `noexcept` to several `shared_ptr` related functions
-- [2874][lwg2874] Constructor `shared_ptr::shared_ptr(Y*)` should be constrained
-- [2875][lwg2875] `shared_ptr::shared_ptr(Y* | D | […])` constructors should be constrained
-- [2802][lwg2802] `shared_ptr` constructor requirements for a deleter
-- [2876][lwg2876] `shared_ptr::shared_ptr(const weak_ptr<Y>&)` constructor should be constrained
-- [2908][lwg2908] The less-than operator for shared pointers could do more
-- [2861][lwg2861] `basic_string` should require that charT match `traits::char_type`
-- [2878][lwg2878] Missing `DefaultConstructible` requirement for `istream_iterator` default constructor
-- [2921][lwg2921] `packaged_task` and type-erased allocators
-- [2788][lwg2788] `basic_string` range mutators unintentionally require a default constructible allocator
-- [2857][lwg2857] `{variant,optional,any}::emplace` should return the constructed value
-- [2934][lwg2934] `optional<const T>` doesn't compare with `T`
-- [2911][lwg2911]: An `is_aggregate_type` trait is needed
+| LWG DR | 説明 | 対応状況(空 or 完了 or 対応しない) |
+|--------|------|------------------------------------|
+| [1169][lwg1169] | `num_get` not fully compatible with `strto*` | |
+| [2072][lwg2072] | Unclear wording about capacity of temporary buffers | |
+| [2101][lwg2101] | Some transformation types can produce impossible types | |
+| [2111][lwg2111] | Which unexpected/terminate handler is called from the exception handling runtime? | |
+| [2119][lwg2119] | Missing hash specializations for extended integer types | |
+| [2127][lwg2127] | Move-construction with `raw_storage_iterator` | |
+| [2133][lwg2133] | Attitude to overloaded comma for iterators | |
+| [2156][lwg2156] | Unordered containers' `reserve(n)` reserves for n-1 elements | |
+| [2218][lwg2218] | Unclear how containers use `allocator_traits::construct()` | |
+| [2219][lwg2219] | INVOKE-ing a pointer to member with a `reference_wrapper` as the object expression | |
+| [2224][lwg2224] | Ambiguous status of access to non-live objects | |
+| [2234][lwg2234] | `assert()` should allow usage in constant expressions | |
+| [2244][lwg2244] | Issue on `basic_istream::seekg` | |
+| [2250][lwg2250] | Follow-up On Library Issue 2207 | |
+| [2259][lwg2259] | Issues in 17.6.5.5 rules for member functions | |
+| [2273][lwg2273] | `regex_match` ambiguity | |
+| [2336][lwg2336] | `is_trivially_constructible`/`is_trivially_assignable` traits are always `false` | |
+| [2353][lwg2353] | `std::next` is over-constrained | |
+| [2367][lwg2367] | `pair` and `tuple` are not correctly implemented for `is_constructible` with no args | |
+| [2380][lwg2380] | May `<cstdlib>` provide long `::abs(long)` and `long long` `::abs(long long)`? | |
+| [2384][lwg2384] | Allocator's deallocate function needs better specification | |
+| [2385][lwg2385] | `function::assign` allocator argument doesn't make sense | |
+| [2435][lwg2435] | `reference_wrapper::operator()`'s Remark should be deleted | |
+| [2447][lwg2447] | Allocators and volatile-qualified value types | |
+| [2462][lwg2462] | `std::ios_base::failure` is overspecified | |
+| [2466][lwg2466] | `allocator_traits::max_size()` default behavior is incorrect | |
+| [2469][lwg2469] | Wrong specification of Requires clause of `operator[]` for `map` and `unordered_map` | |
+| [2473][lwg2473] | `basic_filebuf`'s relation to C FILE semantics | |
+| [2476][lwg2476] | `scoped_allocator_adaptor` is not assignable | |
+| [2477][lwg2477] | Inconsistency of wordings in `std::vector::erase()` and `std::deque::erase()` | |
+| [2483][lwg2483] | `throw_with_nested()` should use `is_final` | |
+| [2484][lwg2484] | `rethrow_if_nested()` is doubly unimplementable | |
+| [2485][lwg2485] | `get()` should be overloaded for `const tuple&&` | |
+| [2486][lwg2486] | `mem_fn()` should be required to use perfect forwarding | |
+| [2487][lwg2487] | `bind()` should be const-overloaded, not cv-overloaded | |
+| [2489][lwg2489] | `mem_fn()` should be `noexcept` | |
+| [2492][lwg2492] | Clarify requirements for comp | |
+| [2495][lwg2495] | There is no such thing as an Exception Safety element | |
+| [2192][lwg2192] | Validity and return type of `std::abs(0u)` is unclear | |
+| [2276][lwg2276] | Missing requirement on `std::promise::set_exception` | |
+| [2296][lwg2296] | `std::addressof` should be `constexpr` | |
+| [2450][lwg2450] | (`greater`|`less`|`greater_equal`|`less_equal`)`<void>` do not yield a total order for pointers | |
+| [2520][lwg2520] | N4089 broke initializing `unique_ptr<T[]>` from a `nullptr` | |
+| [2522][lwg2522] | [fund.ts.v2] Contradiction in `set_default_resource` specification | |
+| [2523][lwg2523] | `std::promise` synopsis shows two `set_value_at_thread_exit()` for no apparent reason | |
+| [2537][lwg2537] | Constructors for `priority_queue` taking allocators should call `make_heap` | |
+| [2539][lwg2539] | [fund.ts.v2] `invocation_trait` definition definition doesn't work for surrogate call functions | |
+| [2545][lwg2545] | Simplify wording for `bind` without explicitly specified return type | |
+| [2557][lwg2557] | Logical operator traits are broken in the zero-argument case | |
+| [2558][lwg2558] | [fund.ts.v2] Logical operator traits are broken in the zero-argument case | |
+| [2559][lwg2559] | Error in LWG 2234's resolution | |
+| [2560][lwg2560] | `is_constructible` underspecified when applied to a function type | |
+| [2565][lwg2565] | `std::function`'s move constructor should guarantee nothrow for reference_wrappers and function pointers | |
+| [2566][lwg2566] | Requirements on the first template parameter of container adaptors | |
+| [2571][lwg2571] | §[map.modifiers]/2 imposes nonsensical requirement on `insert(InputIterator, InputIterator)` | |
+| [2572][lwg2572] | The remarks for `shared_ptr::operator*` should apply to cv-qualified `void` as well | |
+| [2574][lwg2574] | [fund.ts.v2] `std::experimental::function::operator=(F&&)` should be constrained | |
+| [2575][lwg2575] | [fund.ts.v2] `experimental::function::assign` should be removed | |
+| [2576][lwg2576] | `istream_iterator` and `ostream_iterator` should use `std::addressof` | |
+| [2577][lwg2577] | {`shared`,`unique`}`_lock` should use `std::addressof` | |
+| [2579][lwg2579] | Inconsistency wrt Allocators in `basic_string` assignment vs. `basic_string::assign` | |
+| [2581][lwg2581] | Specialization of `<type_traits>` variable templates should be prohibited | |
+| [2582][lwg2582] | §[res.on.functions]/2's prohibition against incomplete types shouldn't apply to type traits | |
+| [2583][lwg2583] | There is no way to supply an allocator for `basic_string(str, pos)` | |
+| [2585][lwg2585] | `forward_list::resize(size_type, const value_type&)` effects incorrect | |
+| [2586][lwg2586] | Wrong value category used in `scoped_allocator_adaptor::construct()` | |
+| [2590][lwg2590] | Aggregate initialization for `std::array` | |
+| [2181][lwg2181] | Exceptions from seed sequence operations | |
+| [2309][lwg2309] | `mutex::lock()` should not throw `device_or_resource_busy` | |
+| [2310][lwg2310] | Public exposition only member in `std::array` | |
+| [2328][lwg2328] | Rvalue stream extraction should use perfect forwarding | |
+| [2393][lwg2393] | `std::function`'s Callable definition is broken | |
+| [2426][lwg2426] | Issue about `compare_exchange` | |
+| [2436][lwg2436] | Comparators for associative containers should always be CopyConstructible | |
+| [2441][lwg2441] | Exact-width atomic `typedef`s should be provided | |
+| [2542][lwg2542] | Missing `const` requirements for associative containers | |
+| [2549][lwg2549] | `tuple` EXPLICIT constructor templates that take tuple parameters end up taking references to temporaries and will create dangling references | |
+| [2550][lwg2550] | Wording of unordered container's `clear()` method complexity | |
+| [2667][lwg2667] | `path::root_directory()` description is confusing | |
+| [2669][lwg2669] | `recursive_directory_iterator` effects refers to non-existent functions | |
+| [2670][lwg2670] | `system_complete` refers to undefined variable base | |
+| [2671][lwg2671] | Errors in `copy` | |
+| [2673][lwg2673] | `status()` effects cannot be implemented as specified | |
+| [2596][lwg2596] | `vector::data()` should use `addressof` | |
+| [2674][lwg2674] | Bidirectional iterator requirement on `path::iterator` is very expensive | |
+| [2683][lwg2683] | `filesystem::copy()` says "no effects" (see below) | |
+| [2684][lwg2684] | `priority_queue` lacking comparator `typedef` | |
+| [2685][lwg2685] | `shared_ptr` deleters must not throw on move construction | |
+| [2688][lwg2688] | `clamp` misses preconditions and has extraneous condition on result | |
+| [2689][lwg2689] | Parallel versions of `std::copy` and `std::move` shouldn't be in order | |
+| [2698][lwg2698] | Effect of `assign()` on iterators/pointers/references | |
+| [2706][lwg2706] | Error reporting for `recursive_directory_iterator::pop()` is under-specified | |
+| [2707][lwg2707] | path construction and assignment should have `string_type&&` overloads | |
+| [2710][lwg2710] | "Effects: Equivalent to ..." doesn't count "Synchronization:" as determined semantics | |
+| [2687][lwg2687] | `{inclusive,exclusive}_scan` misspecified | |
+| [2704][lwg2704] | `recursive_directory_iterator`'s members should require '`*this` is dereferenceable' | |
+| [2711][lwg2711] | `path` is convertible from approximately everything under the sun | |
+| [2725][lwg2725] | `filesystem::exists(const path&, error_code&)` error reporting | |
+| [2312][lwg2312] | `tuple`'s constructor constraints need to be phrased more precisely | |
+| [2422][lwg2422] | `std::numeric_limits<T>::is_modulo` description: "most machines" errata | |
+| [2709][lwg2709] | `offsetof` is unnecessarily imprecise | |
+| [2716][lwg2716] | Specification of `shuffle` and `sample` disallows lvalue URNGs | |
+| [2718][lwg2718] | Parallelism bug in [algorithms.parallel.exec] p2 | |
+| [2719][lwg2719] | `permissions` function should not be `noexcept` due to narrow contract | |
+| [2720][lwg2720] | `permissions` function incorrectly specified for symlinks | |
+| [2721][lwg2721] | `remove_all` has incorrect post conditions | |
+| [2723][lwg2723] | Do `directory_iterator` and `recursive_directory_iterator` become the end iterator upon error? | |
+| [2724][lwg2724] | The `protected virtual` member functions of `memory_resource` should be `private` | |
+| [2726][lwg2726] | `[recursive_]directory_iterator::increment(error_code&)` is underspecified | |
+| [2727][lwg2727] | Parallel algorithms with `constexpr` specifier | |
+| [2728][lwg2728] | `status(p).permissions()` and `symlink_status(p).permissions()` are not specified | |
+| [2770][lwg2770] | `tuple_size<const T>` specialization breaks decomposition declarations | |
+| [2062][lwg2062] | Effect contradictions w/o no-throw guarantee of `std::function` swaps | |
+| [2166][lwg2166] | Heap property underspecified? | |
+| [2221][lwg2221] | No formatted output operator for `nullptr` | |
+| [2223][lwg2223] | `shrink_to_fit` effect on iterator validity | |
+| [2261][lwg2261] | Are containers required to use their `pointer` type internally? | |
+| [2394][lwg2394] | `locale::name` specification unclear — what is implementation-defined? | |
+| [2460][lwg2460] | LWG issue 2408 and value categories | |
+| [2468][lwg2468] | Self-move-assignment of library types | |
+| [2475][lwg2475] | Allow overwriting of `std::basic_string` terminator with `charT()` to allow cleaner interoperation with legacy APIs | |
+| [2503][lwg2503] | `multiline` option should be added to `syntax_option_type` | |
+| [2510][lwg2510] | Tag types should not be `DefaultConstructible` | |
+| [2514][lwg2514] | Type traits must not be `final` | |
+| [2519][lwg2519] | Iterator `operator-=` has gratuitous undefined behaviour | |
+| [2531][lwg2531] | `future::get` should explicitly state that the shared state is released | |
+| [2534][lwg2534] | Constrain rvalue stream operators (with normative changes, see below) | |
+| [2536][lwg2536] | What should <complex.h> do? | |
+| [2540][lwg2540] | `unordered_multimap::insert` hint iterator | |
+| [2544][lwg2544] | `istreambuf_iterator(basic_streambuf<charT, traits>* s)` effects unclear when `s` is `0` | |
+| [2556][lwg2556] | Wide contract for `future::share()` | |
+| [2562][lwg2562] | Consistent total ordering of pointers by comparison functors | |
+| [2567][lwg2567] | Specification of logical operator traits uses `BaseCharacteristic`, which is defined only for `UnaryTypeTraits` and `BinaryTypeTraits` | |
+| [2569][lwg2569] | `conjunction` and `disjunction` requirements are too strict | |
+| [2578][lwg2578] | Iterator requirements should reference iterator traits | |
+| [2584][lwg2584] | `<regex>` ECMAScript `IdentityEscape` is ambiguous | |
+| [2589][lwg2589] | `match_results` can't satisfy the requirements of a container | |
+| [2591][lwg2591] | `std::function`'s member template `target()` should not lead to undefined behaviour | |
+| [2598][lwg2598] | `addressof` works on temporaries | |
+| [2664][lwg2664] | `operator/` (and other append) semantics not useful if argument has root | |
+| [2672][lwg2672] | Should `is_empty` use `error_code` in its specification? | |
+| [2678][lwg2678] | `std::filesystem` `enum class`es overspecified | |
+| [2679][lwg2679] | Inconsistent use of "Effects: Equivalent to" | |
+| [2680][lwg2680] | Add "Equivalent to" to filesystem | |
+| [2681][lwg2681] | `filesystem::copy()` cannot copy symlinks | |
+| [2686][lwg2686] | Why is `std::hash` specialized for `error_code`, but not `error_condition`? | |
+| [2694][lwg2694] | Application of LWG 436 accidentally deleted definition of "facet" | |
+| [2696][lwg2696] | Interaction between `make_shared` and `enable_shared_from_this` is underspecified | |
+| [2699][lwg2699] | Missing restriction in [numeric.requirements] | |
+| [2712][lwg2712] | `copy_file(from, to, ...)` has a number of unspecified error conditions | |
+| [2722][lwg2722] | `equivalent` incorrectly specifies throws clause | |
+| [2729][lwg2729] | Missing SFINAE on `std::pair::operator=` | |
+| [2732][lwg2732] | Questionable specification of `path::operator/=` and `path::append` | |
+| [2735][lwg2735] | `std::abs(short)`, `std::abs(signed char)` and others should return `int` instead of `double` in order to be compatible with C++98 and C | |
+| [2736][lwg2736] | `nullopt_t` insufficiently constrained | |
+| [2738][lwg2738] | `is_constructible` with `void` types | |
+| [2739][lwg2739] | Issue with `time_point` non-member subtraction with an `unsigned` duration | |
+| [2740][lwg2740] | `constexpr optional<T>::operator->` | |
+| [2742][lwg2742] | Inconsistent `string` interface taking `string_view` | |
+| [2744][lwg2744] | `any`'s `in_place` constructors | |
+| [2747][lwg2747] | Possibly redundant `std::move` in [alg.foreach] | |
+| [2748][lwg2748] | swappable traits for `optional`s | |
+| [2749][lwg2749] | swappable traits for `variant`s | |
+| [2752][lwg2752] | Throws: clauses of `async` and `packaged_task` are unimplementable | |
+| [2754][lwg2754] | The `in_place` constructors and `emplace` functions added by P0032R3 don't require `CopyConstructible` | |
+| [2755][lwg2755] | [string.view.io] uses non-existent `basic_string_view::to_string` function | |
+| [2756][lwg2756] | `optional<T>` should 'forward' `T`'s implicit conversions | |
+| [2758][lwg2578] | `std::string{}.assign("ABCDE", 0, 1)` is ambiguous | |
+| [2759][lwg2759] | `gcd` / `lcm` and `bool` | |
+| [2760][lwg2760] | non-`const` `basic_string::data` should not invalidate iterators | |
+| [2765][lwg2765] | Did LWG 1123 go too far? | |
+| [2767][lwg2767] | `not_fn` `call_wrapper` can form invalid types | |
+| [2771][lwg2771] | Broken Effects: of some `basic_string::compare` functions in terms of `basic_string_view` | |
+| [2773][lwg2773] | Making `std::ignore` `constexpr` | |
+| [2777][lwg2777] | `basic_string_view::copy` should use `char_traits::copy` | |
+| [2778][lwg2778] | `basic_string_view` is missing `constexpr` | |
+| [2260][lwg2260] | Missing requirement for `Allocator::pointer` | |
+| [2768][lwg2268] | `any_cast` and move semantics (no changes, resolved by 2769) | |
+| [2769][lwg2269] | Redundant const in the return type of `any_cast(const any&)` | |
+| [2781][lwg2781] | Contradictory requirements for `std::function` and `std::reference_wrapper` | |
+| [2782][lwg2782] | `scoped_allocator_adaptor` constructors must be constrained | |
+| [2784][lwg2784] | Resolution to LWG 2484 is missing "otherwise, no effects" and is hard to parse | |
+| [2785][lwg2785] | `quoted` should work with `basic_string_view` | |
+| [2786][lwg2786] | Annex C should mention `shared_ptr` changes for array support | |
+| [2787][lwg2787] | [file_status.cons] doesn't match class definition | |
+| [2789][lwg2789] | Equivalence of contained objects | |
+| [2794][lwg2794] | Missing requirements for allocator pointers | |
+| [2795][lwg2795] | [global.functions] provides incorrect example of ADL use | |
+| [2804][lwg2804] | Unconditional constexpr default constructor for `istream_iterator` | |
+| [2824][lwg2824] | `list::sort` should say that the order of elements is unspecified if an exception is thrown | |
+| [2826][lwg2826] | `string_view` iterators use old wording | |
+| [2834][lwg2834] | Resolution to LWG 2223 is missing wording about end iterators | |
+| [2835][lwg2836] | Resolution to LWG 2536 seems to misspecify `<tgmath.h>` | |
+| [2837][lwg2837] | `gcd` and `lcm` should support a wider range of input values | |
+| [2838][lwg2838] | `is_literal_type` specification needs a little cleanup | |
+| [2842][lwg2842] | `in_place_t` check for `optional::optional(U&&)` should decay `U` | |
+| [2850][lwg2850] | `std::function` move constructor does unnecessary work | |
+| [2853][lwg2853] | Possible inconsistency in specification of erase in [vector.modifiers] | |
+| [2855][lwg2855] | `std::throw_with_nested("string_literal")` | |
+| [2676][lwg2676] | Provide `filesystem::path` overloads for "File-based streams" | |
+| [2790][lwg2790] | Missing specification of `istreambuf_iterator::operator->` | |
+| [2796][lwg2796] | `tuple` should be a literal type | |
+| [2904][lwg2904] | Make `variant` move-assignment more exception safe | |
+| [2866][lwg2866] | Incorrect derived classes constraints | |
+| [2806][lwg2806] | Base class of `bad_optional_access` | |
+| [2807][lwg2807] | `std::invoke` should use `std::is_nothrow_callable` | |
+| [2868][lwg2868] | Missing specification of `bad_any_cast::what()` | |
+| [2872][lwg2872] | Add definition for "direct-non-list-initialization" | |
+| [2890][lwg2890] | The definition of "object state" applies only to class types | |
+| [2900][lwg2900] | The copy and move constructors of `optional` are not constexpr | |
+| [2903][lwg2903] | The form of initialization for the emplace-constructors is not specified | |
+| [2801][lwg2801] | Default-constructibility of `unique_ptr` | |
+| [2905][lwg2905] | `is_constructible_v<unique_ptr<P | D> | P | D const &>` should be false when `D` is not copy constructible | |
+| [2873][lwg2873] | Add `noexcept` to several `shared_ptr` related functions | |
+| [2874][lwg2874] | Constructor `shared_ptr::shared_ptr(Y*)` should be constrained | |
+| [2875][lwg2875] | `shared_ptr::shared_ptr(Y* | D | […])` constructors should be constrained | |
+| [2802][lwg2802] | `shared_ptr` constructor requirements for a deleter | |
+| [2876][lwg2876] | `shared_ptr::shared_ptr(const weak_ptr<Y>&)` constructor should be constrained | |
+| [2908][lwg2908] | The less-than operator for shared pointers could do more | |
+| [2861][lwg2861] | `basic_string` should require that charT match `traits::char_type` | |
+| [2878][lwg2878] | Missing `DefaultConstructible` requirement for `istream_iterator` default constructor | |
+| [2921][lwg2921] | `packaged_task` and type-erased allocators | |
+| [2788][lwg2788] | `basic_string` range mutators unintentionally require a default constructible allocator | |
+| [2857][lwg2857] | `{variant,optional,any}::emplace` should return the constructed value | |
+| [2934][lwg2934] | `optional<const T>` doesn't compare with `T` | |
+| [2911][lwg2911] | An `is_aggregate_type` trait is needed | |
 
 [lwg1169]: http://wg21.cmeerw.net/lwg/issue1169
 [lwg2062]: http://wg21.cmeerw.net/lwg/issue2062

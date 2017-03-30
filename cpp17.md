@@ -11,6 +11,8 @@
 - [C++ Defect Report Support in Clang](http://clang.llvm.org/cxx_dr_status.html)
 - [libc++ C++1z Status](http://libcxx.llvm.org/cxx1z_status.html)
 - [cplusplus/draftリポジトリのコミットログ](https://github.com/cplusplus/draft)
+- [N4297 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4297.html)
+- [N4432 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4432.html)
 - [N4583 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4583.html)
 - [N4593 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4593.html)
 - [What the ISO C++ committee added to the C++17 working draft at the Oulu 2016 meeting](https://www.reddit.com/r/cpp/comments/4pmlpz/what_the_iso_c_committee_added_to_the_c17_working/?compact=true)
@@ -32,6 +34,7 @@
 ## 言語機能で採択されたもの
 [コンパイラの実装状況](http://cpprefjp.github.io/implementation-status.html#cpp1z)ページにまとめた
 
+- [N4262](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4262.pdf) Wording for Forwarding References
 
 ## ライブラリで採択されたもの
 

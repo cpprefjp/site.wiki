@@ -567,6 +567,7 @@
 | [2598][lwg2598] | `addressof` works on temporaries | |
 | [2664][lwg2664] | `operator/` (and other append) semantics not useful if argument has root | |
 | [2672][lwg2672] | Should `is_empty` use `error_code` in its specification? | |
+| [2676][lwg2676] | Provide `filesystem::path` overloads for "File-based streams" | |
 | [2678][lwg2678] | `std::filesystem` `enum class`es overspecified | |
 | [2679][lwg2679] | Inconsistent use of "Effects: Equivalent to" | |
 | [2680][lwg2680] | Add "Equivalent to" to filesystem | |
@@ -611,10 +612,15 @@
 | [2785][lwg2785] | `quoted` should work with `basic_string_view` | |
 | [2786][lwg2786] | Annex C should mention `shared_ptr` changes for array support | |
 | [2787][lwg2787] | [file_status.cons] doesn't match class definition | |
+| [2788][lwg2788] | `basic_string` range mutators unintentionally require a default constructible allocator | |
 | [2789][lwg2789] | Equivalence of contained objects | |
+| [2790][lwg2790] | Missing specification of `istreambuf
 | [2794][lwg2794] | Missing requirements for allocator pointers | |
-| [2795][lwg2795] | [global.functions] provides incorrect example of ADL use | |
+| [2795][lwg2795] | [global.functions] provides incorrect example of ADL use | |_iterator::operator->` | |
+| [2796][lwg2796] | `tuple` should be a literal type | |
 | [2804][lwg2804] | Unconditional constexpr default constructor for `istream_iterator` | |
+| [2806][lwg2806] | Base class of `bad_optional_access` | |
+| [2807][lwg2807] | `std::invoke` should use `std::is_nothrow_callable` | |
 | [2824][lwg2824] | `list::sort` should say that the order of elements is unspecified if an exception is thrown | |
 | [2826][lwg2826] | `string_view` iterators use old wording | |
 | [2834][lwg2834] | Resolution to LWG 2223 is missing wording about end iterators | |
@@ -625,33 +631,27 @@
 | [2850][lwg2850] | `std::function` move constructor does unnecessary work | |
 | [2853][lwg2853] | Possible inconsistency in specification of erase in [vector.modifiers] | |
 | [2855][lwg2855] | `std::throw_with_nested("string_literal")` | |
-| [2676][lwg2676] | Provide `filesystem::path` overloads for "File-based streams" | |
-| [2790][lwg2790] | Missing specification of `istreambuf_iterator::operator->` | |
-| [2796][lwg2796] | `tuple` should be a literal type | |
-| [2904][lwg2904] | Make `variant` move-assignment more exception safe | |
 | [2866][lwg2866] | Incorrect derived classes constraints | |
-| [2806][lwg2806] | Base class of `bad_optional_access` | |
-| [2807][lwg2807] | `std::invoke` should use `std::is_nothrow_callable` | |
+| [2857][lwg2857] | `{variant,optional,any}::emplace` should return the constructed value | |
 | [2868][lwg2868] | Missing specification of `bad_any_cast::what()` | |
 | [2872][lwg2872] | Add definition for "direct-non-list-initialization" | |
 | [2890][lwg2890] | The definition of "object state" applies only to class types | |
-| [2900][lwg2900] | The copy and move constructors of `optional` are not constexpr | |
-| [2903][lwg2903] | The form of initialization for the emplace-constructors is not specified | |
 | [2801][lwg2801] | Default-constructibility of `unique_ptr` | |
-| [2905][lwg2905] | `is_constructible_v<unique_ptr<P | D> | P | D const &>` should be false when `D` is not copy constructible | |
+| [2861][lwg2861] | `basic_string` should require that charT match `traits::char_type` | |
 | [2873][lwg2873] | Add `noexcept` to several `shared_ptr` related functions | |
 | [2874][lwg2874] | Constructor `shared_ptr::shared_ptr(Y*)` should be constrained | |
-| [2875][lwg2875] | `shared_ptr::shared_ptr(Y* | D | […])` constructors should be constrained | |
+| [2875][lwg2875] | <code>shared_ptr::shared_ptr(Y* &#x7C; D &#x7C; […])</code> constructors should be constrained | |
+| [2878][lwg2878] | Missing `DefaultConstructible` requirement for `istream_iterator` default constructor | |
 | [2802][lwg2802] | `shared_ptr` constructor requirements for a deleter | |
 | [2876][lwg2876] | `shared_ptr::shared_ptr(const weak_ptr<Y>&)` constructor should be constrained | |
+| [2900][lwg2900] | The copy and move constructors of `optional` are not constexpr | |
+| [2903][lwg2903] | The form of initialization for the emplace-constructors is not specified | |
+| [2904][lwg2904] | Make `variant` move-assignment more exception safe | |
+| [2905][lwg2905] | <code>is_constructible_v&lt;unique_ptr&lt;P &#x7C; D&gt; | P &#x7C; D const &&gt;</code> should be false when `D` is not copy constructible | |
 | [2908][lwg2908] | The less-than operator for shared pointers could do more | |
-| [2861][lwg2861] | `basic_string` should require that charT match `traits::char_type` | |
-| [2878][lwg2878] | Missing `DefaultConstructible` requirement for `istream_iterator` default constructor | |
-| [2921][lwg2921] | `packaged_task` and type-erased allocators | |
-| [2788][lwg2788] | `basic_string` range mutators unintentionally require a default constructible allocator | |
-| [2857][lwg2857] | `{variant,optional,any}::emplace` should return the constructed value | |
-| [2934][lwg2934] | `optional<const T>` doesn't compare with `T` | |
 | [2911][lwg2911] | An `is_aggregate_type` trait is needed | |
+| [2921][lwg2921] | `packaged_task` and type-erased allocators | |
+| [2934][lwg2934] | `optional<const T>` doesn't compare with `T` | |
 
 [lwg1169]: http://wg21.cmeerw.net/lwg/issue1169
 [lwg2062]: http://wg21.cmeerw.net/lwg/issue2062

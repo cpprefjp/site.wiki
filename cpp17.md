@@ -467,7 +467,7 @@
 | [2192][lwg2192] | Validity and return type of `std::abs(0u)` is unclear | |
 | [2276][lwg2276] | Missing requirement on `std::promise::set_exception` | |
 | [2296][lwg2296] | `std::addressof` should be `constexpr` | |
-| [2450][lwg2450] | (`greater`&#x7C`less`&#x7C`greater_equal`&#x7C`less_equal`)`<void>` do not yield a total order for pointers | |
+| [2450][lwg2450] | (`greater`&#x7C;`less`&#x7C;`greater_equal`&#x7C;`less_equal`)`<void>` do not yield a total order for pointers | |
 | [2520][lwg2520] | N4089 broke initializing `unique_ptr<T[]>` from a `nullptr` | |
 | [2522][lwg2522] | [fund.ts.v2] Contradiction in `set_default_resource` specification | |
 | [2523][lwg2523] | `std::promise` synopsis shows two `set_value_at_thread_exit()` for no apparent reason | |

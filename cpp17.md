@@ -647,7 +647,7 @@
 | [2900][lwg2900] | The copy and move constructors of `optional` are not constexpr | |
 | [2903][lwg2903] | The form of initialization for the emplace-constructors is not specified | |
 | [2904][lwg2904] | Make `variant` move-assignment more exception safe | |
-| [2905][lwg2905] | <code>is_constructible_v&lt;unique_ptr&lt;P &#x7C; D&gt; | P &#x7C; D const &&gt;</code> should be false when `D` is not copy constructible | |
+| [2905][lwg2905] | <code>is_constructible_v&lt;unique_ptr&lt;P &#x7C; D&gt; &#x7C; P &#x7C; D const &&gt;</code> should be false when `D` is not copy constructible | |
 | [2908][lwg2908] | The less-than operator for shared pointers could do more | |
 | [2911][lwg2911] | An `is_aggregate_type` trait is needed | |
 | [2921][lwg2921] | `packaged_task` and type-erased allocators | |

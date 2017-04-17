@@ -156,7 +156,7 @@
 |--------|------|------------------------------------|
 | [1274][cwg1274] | Common nonterminal for expression and braced-init-list | |
 | [1391][cwg1391] | Conversions to parameter types with non-deduced template arguments | |
-| [1722][cwg1722] | Should lambda to function pointer conversion function be `noexcept`? | |
+| [1722][cwg1722] | `noexcept`付きのラムダ式から変換する関数ポインタに`noexcept`を付加する | [完了](https://github.com/cpprefjp/site/commit/4f5907fe48a808306b0b4ffde6ab9c0436a7341e) |
 | [1847][cwg1847] | Clarifying compatibility during partial ordering | |
 | [1863][cwg1863] | Requirements on thrown object type to support `std::current_exception()` | |
 | [1949][cwg1949] | "sequenced after" instead of "sequenced before" | |

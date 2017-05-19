@@ -437,7 +437,7 @@
 | [2218][lwg2218] | Unclear how containers use `allocator_traits::construct()` | |
 | [2219][lwg2219] | INVOKE-ing a pointer to member with a `reference_wrapper` as the object expression | |
 | [2224][lwg2224] | Ambiguous status of access to non-live objects | |
-| [2234][lwg2234] | `assert()` should allow usage in constant expressions | |
+| [2234][lwg2234] | `assert()`は定数式内での使用を許可すべき | 完了 |
 | [2244][lwg2244] | Issue on `basic_istream::seekg` | |
 | [2250][lwg2250] | Follow-up On Library Issue 2207 | |
 | [2259][lwg2259] | Issues in 17.6.5.5 rules for member functions | |

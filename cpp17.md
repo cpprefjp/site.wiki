@@ -443,7 +443,7 @@
 | [2259][lwg2259] | Issues in 17.6.5.5 rules for member functions | |
 | [2273][lwg2273] | `regex_match` ambiguity | |
 | [2336][lwg2336] | `is_trivially_constructible`/`is_trivially_assignable` traits are always `false` | |
-| [2353][lwg2353] | `std::next` is over-constrained | |
+| [2353][lwg2353] | `std::next`が制限しすぎ | 完了 |
 | [2367][lwg2367] | `pair` and `tuple` are not correctly implemented for `is_constructible` with no args | |
 | [2380][lwg2380] | May `<cstdlib>` provide long `::abs(long)` and `long long` `::abs(long long)`? | |
 | [2384][lwg2384] | Allocator's deallocate function needs better specification | |

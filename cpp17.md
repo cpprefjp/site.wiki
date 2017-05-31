@@ -547,7 +547,7 @@
 | [2460][lwg2460] | LWG issue 2408 and value categories | |
 | [2468][lwg2468] | Self-move-assignment of library types | |
 | [2475][lwg2475] | Allow overwriting of `std::basic_string` terminator with `charT()` to allow cleaner interoperation with legacy APIs | |
-| [2503][lwg2503] | `multiline` option should be added to `syntax_option_type` | |
+| [2503][lwg2503] | `multiline` option should be added to `syntax_option_type` | 完了 |
 | [2510][lwg2510] | Tag types should not be `DefaultConstructible` | |
 | [2514][lwg2514] | Type traits must not be `final` | |
 | [2519][lwg2519] | Iterator `operator-=` has gratuitous undefined behaviour | |

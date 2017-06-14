@@ -202,7 +202,7 @@
 | [1872][cwg1872] | Instantiations of constexpr templates that cannot appear in constant expressions | |
 | [1992][cwg1992] | `new (std::nothrow) int[N]` can throw | |
 | [2012][cwg2012] | Lifetime of references | |
-| [2032][cwg2032] | Default template-arguments of variable templates | |
+| [2032][cwg2032] | 変数テンプレートのデフォルトテンプレート引数 | 完了 |
 | [2033][cwg2033] | Redundant restriction on partial specialization argument | |
 | [2038][cwg2038] | Document C++14 incompatibility of new braced deduction rule | |
 | [2039][cwg2039] | Constant conversions to `bool` | |

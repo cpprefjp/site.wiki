@@ -451,7 +451,7 @@
 | [2435][lwg2435] | `reference_wrapper::operator()`'s Remark should be deleted | |
 | [2447][lwg2447] | Allocators and volatile-qualified value types | |
 | [2462][lwg2462] | `std::ios_base::failure` is overspecified | |
-| [2466][lwg2466] | `allocator_traits::max_size()` default behavior is incorrect | |
+| [2466][lwg2466] | `allocator_traits::max_size()`のデフォルト挙動が間違っている | 完了 |
 | [2469][lwg2469] | Wrong specification of Requires clause of `operator[]` for `map` and `unordered_map` | |
 | [2473][lwg2473] | `basic_filebuf`'s relation to C FILE semantics | |
 | [2476][lwg2476] | `scoped_allocator_adaptor` is not assignable | |

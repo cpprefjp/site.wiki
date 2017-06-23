@@ -458,7 +458,7 @@
 | [2477][lwg2477] | Inconsistency of wordings in `std::vector::erase()` and `std::deque::erase()` | |
 | [2483][lwg2483] | `throw_with_nested()` should use `is_final` | |
 | [2484][lwg2484] | `rethrow_if_nested()` is doubly unimplementable | |
-| [2485][lwg2485] | `get()` should be overloaded for `const tuple&&` | |
+| [2485][lwg2485] | `get()`関数に`const tuple&&`のオーバーロードを追加 | 完了 |
 | [2486][lwg2486] | `mem_fn()` should be required to use perfect forwarding | |
 | [2487][lwg2487] | `bind()` should be const-overloaded, not cv-overloaded | |
 | [2489][lwg2489] | `mem_fn()` should be `noexcept` | |

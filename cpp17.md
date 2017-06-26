@@ -448,7 +448,7 @@
 | [2380][lwg2380] | May `<cstdlib>` provide long `::abs(long)` and `long long` `::abs(long long)`? | |
 | [2384][lwg2384] | Allocator's deallocate function needs better specification | |
 | [2385][lwg2385] | `function::assign` allocator argument doesn't make sense | |
-| [2435][lwg2435] | `reference_wrapper::operator()`'s Remark should be deleted | |
+| [2435][lwg2435] | `reference_wrapper::operator()`の備考は役に立たないので削除すべき | 対応しない |
 | [2447][lwg2447] | Allocators and volatile-qualified value types | |
 | [2462][lwg2462] | `std::ios_base::failure` is overspecified | |
 | [2466][lwg2466] | `allocator_traits::max_size()`のデフォルト挙動が間違っている | 完了 |

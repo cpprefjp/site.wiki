@@ -614,7 +614,7 @@
 | [2787][lwg2787] | [file_status.cons] doesn't match class definition | |
 | [2788][lwg2788] | `basic_string` range mutators unintentionally require a default constructible allocator | |
 | [2789][lwg2789] | Equivalence of contained objects | |
-| [2790][lwg2790] | Missing specification of `istreambuf
+| [2790][lwg2790] | Missing specification of `istreambuf` | |
 | [2794][lwg2794] | Missing requirements for allocator pointers | |
 | [2795][lwg2795] | [global.functions] provides incorrect example of ADL use | |_iterator::operator->` | |
 | [2796][lwg2796] | `tuple` should be a literal type | |

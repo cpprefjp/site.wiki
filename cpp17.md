@@ -494,7 +494,7 @@
 | [2586][lwg2586] | Wrong value category used in `scoped_allocator_adaptor::construct()` | |
 | [2590][lwg2590] | Aggregate initialization for `std::array` | |
 | [2181][lwg2181] | Exceptions from seed sequence operations | |
-| [2309][lwg2309] | `mutex::lock()` should not throw `device_or_resource_busy` | |
+| [2309][lwg2309] | `mutex::lock()`は`device_or_resource_busy`を送出すべきではない | 完了 |
 | [2310][lwg2310] | Public exposition only member in `std::array` | |
 | [2328][lwg2328] | Rvalue stream extraction should use perfect forwarding | |
 | [2393][lwg2393] | `std::function`'s Callable definition is broken | |

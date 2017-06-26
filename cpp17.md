@@ -509,7 +509,7 @@
 | [2670][lwg2670] | `system_complete` refers to undefined variable base | |
 | [2671][lwg2671] | Errors in `copy` | |
 | [2673][lwg2673] | `status()` effects cannot be implemented as specified | |
-| [2596][lwg2596] | `vector::data()` should use `addressof` | |
+| [2596][lwg2596] | `vector::data()`はポインタの取得に`addressof()`を使用するべき | 完了 |
 | [2674][lwg2674] | Bidirectional iterator requirement on `path::iterator` is very expensive | |
 | [2683][lwg2683] | `filesystem::copy()` says "no effects" (see below) | |
 | [2684][lwg2684] | `priority_queue` lacking comparator `typedef` | |

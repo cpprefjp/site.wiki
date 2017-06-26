@@ -433,7 +433,7 @@
 | [2119][lwg2119] | Missing hash specializations for extended integer types | |
 | [2127][lwg2127] | Move-construction with `raw_storage_iterator` | |
 | [2133][lwg2133] | Attitude to overloaded comma for iterators | |
-| [2156][lwg2156] | Unordered containers' `reserve(n)` reserves for n-1 elements | |
+| [2156][lwg2156] | 非順序連想コンテナの`reserve(n)`がn-1個の要素を予約してしまう | 完了 |
 | [2218][lwg2218] | Unclear how containers use `allocator_traits::construct()` | |
 | [2219][lwg2219] | INVOKE-ing a pointer to member with a `reference_wrapper` as the object expression | |
 | [2224][lwg2224] | Ambiguous status of access to non-live objects | |

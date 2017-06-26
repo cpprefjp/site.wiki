@@ -481,7 +481,7 @@
 | [2565][lwg2565] | `std::function`'s move constructor should guarantee nothrow for reference_wrappers and function pointers | |
 | [2566][lwg2566] | Requirements on the first template parameter of container adaptors | |
 | [2571][lwg2571] | §[map.modifiers]/2 imposes nonsensical requirement on `insert(InputIterator, InputIterator)` | |
-| [2572][lwg2572] | The remarks for `shared_ptr::operator*` should apply to cv-qualified `void` as well | |
+| [2572][lwg2572] | `shared_ptr::operator*`の備考で、CV修飾された`void`に対しても正しく適用できるようにした | 完了 |
 | [2574][lwg2574] | [fund.ts.v2] `std::experimental::function::operator=(F&&)` should be constrained | |
 | [2575][lwg2575] | [fund.ts.v2] `experimental::function::assign` should be removed | |
 | [2576][lwg2576] | `istream_iterator` and `ostream_iterator` should use `std::addressof` | |

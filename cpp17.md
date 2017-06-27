@@ -466,7 +466,7 @@
 | [2495][lwg2495] | There is no such thing as an Exception Safety element | |
 | [2192][lwg2192] | Validity and return type of `std::abs(0u)` is unclear | |
 | [2276][lwg2276] | Missing requirement on `std::promise::set_exception` | |
-| [2296][lwg2296] | `std::addressof` should be `constexpr` | |
+| [2296][lwg2296] | `std::addressof()`を`constexpr`にすべき | 完了 |
 | [2450][lwg2450] | (`greater`&#x7C;`less`&#x7C;`greater_equal`&#x7C;`less_equal`)`<void>` do not yield a total order for pointers | |
 | [2520][lwg2520] | N4089 broke initializing `unique_ptr<T[]>` from a `nullptr` | |
 | [2522][lwg2522] | [fund.ts.v2] Contradiction in `set_default_resource` specification | |

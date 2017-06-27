@@ -564,7 +564,7 @@
 | [2584][lwg2584] | `<regex>` ECMAScript `IdentityEscape` is ambiguous | |
 | [2589][lwg2589] | `match_results` can't satisfy the requirements of a container | |
 | [2591][lwg2591] | `std::function`'s member template `target()` should not lead to undefined behaviour | |
-| [2598][lwg2598] | `addressof` works on temporaries | |
+| [2598][lwg2598] | `addressof()`が一時オブジェクトに対して動作してしまう | 完了 |
 | [2664][lwg2664] | `operator/` (and other append) semantics not useful if argument has root | |
 | [2672][lwg2672] | Should `is_empty` use `error_code` in its specification? | |
 | [2676][lwg2676] | Provide `filesystem::path` overloads for "File-based streams" | |

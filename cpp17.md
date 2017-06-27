@@ -485,7 +485,7 @@
 | [2574][lwg2574] | [fund.ts.v2] `std::experimental::function::operator=(F&&)` should be constrained | |
 | [2575][lwg2575] | [fund.ts.v2] `experimental::function::assign` should be removed | |
 | [2576][lwg2576] | `istream_iterator` and `ostream_iterator` should use `std::addressof` | |
-| [2577][lwg2577] | {`shared`,`unique`}`_lock` should use `std::addressof` | |
+| [2577][lwg2577] | {`shared`,`unique`}`_lock`はポインタ取得に`std::addressof()`を使用すべき | 対応しない<br/> 説明用変数の事後条件は書いていなかった |
 | [2579][lwg2579] | Inconsistency wrt Allocators in `basic_string` assignment vs. `basic_string::assign` | |
 | [2581][lwg2581] | Specialization of `<type_traits>` variable templates should be prohibited | |
 | [2582][lwg2582] | §[res.on.functions]/2's prohibition against incomplete types shouldn't apply to type traits | |

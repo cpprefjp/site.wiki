@@ -500,7 +500,7 @@
 | [2393][lwg2393] | `std::function`'s Callable definition is broken | |
 | [2426][lwg2426] | Issue about `compare_exchange` | |
 | [2436][lwg2436] | Comparators for associative containers should always be CopyConstructible | |
-| [2441][lwg2441] | Exact-width atomic `typedef`s should be provided | |
+| [2441][lwg2441] | 固定幅整数の`atomic`クラスの別名を提供すべき | 完了 |
 | [2542][lwg2542] | Missing `const` requirements for associative containers | |
 | [2549][lwg2549] | `tuple` EXPLICIT constructor templates that take tuple parameters end up taking references to temporaries and will create dangling references | |
 | [2550][lwg2550] | Wording of unordered container's `clear()` method complexity | |

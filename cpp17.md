@@ -525,7 +525,7 @@
 | [2711][lwg2711] | `path` is convertible from approximately everything under the sun | |
 | [2725][lwg2725] | `filesystem::exists(const path&, error_code&)` error reporting | |
 | [2312][lwg2312] | `tuple`'s constructor constraints need to be phrased more precisely | |
-| [2422][lwg2422] | `std::numeric_limits<T>::is_modulo` description: "most machines" errata | |
+| [2422][lwg2422] | `std::numeric_limits<T>::is_modulo`の符号あり整数型に対する説明が間違っている | 完了 |
 | [2709][lwg2709] | `offsetof` is unnecessarily imprecise | |
 | [2716][lwg2716] | Specification of `shuffle` and `sample` disallows lvalue URNGs | |
 | [2718][lwg2718] | Parallelism bug in [algorithms.parallel.exec] p2 | |

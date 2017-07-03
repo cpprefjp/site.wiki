@@ -484,7 +484,7 @@
 | [2572][lwg2572] | `shared_ptr::operator*`の備考で、CV修飾された`void`に対しても正しく適用できるようにした | 完了 |
 | [2574][lwg2574] | [fund.ts.v2] `std::experimental::function::operator=(F&&)` should be constrained | |
 | [2575][lwg2575] | [fund.ts.v2] `experimental::function::assign` should be removed | |
-| [2576][lwg2576] | `istream_iterator` and `ostream_iterator` should use `std::addressof` | |
+| [2576][lwg2576] | `istream_iterator`と`ostream_iterator`は、ポインタの取得に`std::addressof()`を使用するべき | 対応しない |
 | [2577][lwg2577] | {`shared`,`unique`}`_lock`はポインタ取得に`std::addressof()`を使用すべき | 対応しない<br/> 説明用変数の事後条件は書いていなかった |
 | [2579][lwg2579] | Inconsistency wrt Allocators in `basic_string` assignment vs. `basic_string::assign` | |
 | [2581][lwg2581] | `<type_traits>`の変数テンプレートの特殊化を禁止すべき | 完了 |

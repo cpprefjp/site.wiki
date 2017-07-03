@@ -489,7 +489,7 @@
 | [2579][lwg2579] | Inconsistency wrt Allocators in `basic_string` assignment vs. `basic_string::assign` | |
 | [2581][lwg2581] | `<type_traits>`の変数テンプレートの特殊化を禁止すべき | 完了 |
 | [2582][lwg2582] | §[res.on.functions]/2's prohibition against incomplete types shouldn't apply to type traits | |
-| [2583][lwg2583] | There is no way to supply an allocator for `basic_string(str, pos)` | |
+| [2583][lwg2583] | `basic_string(str, pos)`のアロケータを渡す方法がない | 完了 |
 | [2585][lwg2585] | `forward_list::resize(size_type, const value_type&)` effects incorrect | |
 | [2586][lwg2586] | Wrong value category used in `scoped_allocator_adaptor::construct()` | |
 | [2590][lwg2590] | Aggregate initialization for `std::array` | |

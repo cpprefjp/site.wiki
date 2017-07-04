@@ -638,7 +638,7 @@
 | [2890][lwg2890] | The definition of "object state" applies only to class types | |
 | [2801][lwg2801] | Default-constructibility of `unique_ptr` | |
 | [2861][lwg2861] | `basic_string` should require that charT match `traits::char_type` | |
-| [2873][lwg2873] | Add `noexcept` to several `shared_ptr` related functions | |
+| [2873][lwg2873] | `shared_ptr`の所有権ベース比較の関数に`noexcept`を追加 | 完了 |
 | [2874][lwg2874] | Constructor `shared_ptr::shared_ptr(Y*)` should be constrained | |
 | [2875][lwg2875] | <code>shared_ptr::shared_ptr(Y* &#x7C; D &#x7C; […])</code> constructors should be constrained | |
 | [2878][lwg2878] | Missing `DefaultConstructible` requirement for `istream_iterator` default constructor | |

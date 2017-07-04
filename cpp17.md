@@ -503,7 +503,7 @@
 | [2441][lwg2441] | 固定幅整数の`atomic`クラスの別名を提供すべき | 完了 |
 | [2542][lwg2542] | Missing `const` requirements for associative containers | |
 | [2549][lwg2549] | `tuple` EXPLICIT constructor templates that take tuple parameters end up taking references to temporaries and will create dangling references | |
-| [2550][lwg2550] | Wording of unordered container's `clear()` method complexity | |
+| [2550][lwg2550] | 非順序連想コンテナの`clear()`メンバ関数の計算量が、なにに対して線形時間を明記する | 対応しない |
 | [2667][lwg2667] | `path::root_directory()` description is confusing | |
 | [2669][lwg2669] | `recursive_directory_iterator` effects refers to non-existent functions | |
 | [2670][lwg2670] | `system_complete` refers to undefined variable base | |

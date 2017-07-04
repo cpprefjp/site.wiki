@@ -477,7 +477,7 @@
 | [2557][lwg2557] | Logical operator traits are broken in the zero-argument case | |
 | [2558][lwg2558] | [fund.ts.v2] Logical operator traits are broken in the zero-argument case | |
 | [2559][lwg2559] | Error in LWG 2234's resolution | |
-| [2560][lwg2560] | `is_constructible` underspecified when applied to a function type | |
+| [2560][lwg2560] | `is_constructible`に関数型を適用した場合の仕様が未規定 | 完了 |
 | [2565][lwg2565] | `std::function`'s move constructor should guarantee nothrow for reference_wrappers and function pointers | |
 | [2566][lwg2566] | Requirements on the first template parameter of container adaptors | |
 | [2571][lwg2571] | §[map.modifiers]/2 imposes nonsensical requirement on `insert(InputIterator, InputIterator)` | |
@@ -582,7 +582,7 @@
 | [2732][lwg2732] | Questionable specification of `path::operator/=` and `path::append` | |
 | [2735][lwg2735] | `std::abs(short)`, `std::abs(signed char)` and others should return `int` instead of `double` in order to be compatible with C++98 and C | |
 | [2736][lwg2736] | `nullopt_t` insufficiently constrained | |
-| [2738][lwg2738] | `is_constructible` with `void` types | |
+| [2738][lwg2738] | `is_constructible`に`void`を適用した場合の仕様が未規定 | 完了 |
 | [2739][lwg2739] | Issue with `time_point` non-member subtraction with an `unsigned` duration | |
 | [2740][lwg2740] | `constexpr optional<T>::operator->` | |
 | [2742][lwg2742] | Inconsistent `string` interface taking `string_view` | |

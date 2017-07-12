@@ -594,7 +594,7 @@
 | [2754][lwg2754] | The `in_place` constructors and `emplace` functions added by P0032R3 don't require `CopyConstructible` | |
 | [2755][lwg2755] | [string.view.io] uses non-existent `basic_string_view::to_string` function | |
 | [2756][lwg2756] | `optional<T>` should 'forward' `T`'s implicit conversions | |
-| [2758][lwg2578] | `std::string{}.assign("ABCDE", 0, 1)` is ambiguous | |
+| [2758][lwg2758] | `std::string{}.assign("ABCDE", 0, 1)` is ambiguous | |
 | [2759][lwg2759] | `gcd` / `lcm` and `bool` | |
 | [2760][lwg2760] | non-`const` `basic_string::data` should not invalidate iterators | |
 | [2765][lwg2765] | Did LWG 1123 go too far? | |

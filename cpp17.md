@@ -540,7 +540,7 @@
 | [2770][lwg2770] | `tuple_size<const T>` specialization breaks decomposition declarations | |
 | [2062][lwg2062] | Effect contradictions w/o no-throw guarantee of `std::function` swaps | |
 | [2166][lwg2166] | Heap property underspecified? | |
-| [2221][lwg2221] | No formatted output operator for `nullptr` | |
+| [2221][lwg2221] | `nullptr`に対する出力ストリーム演算子を追加 | 完了 |
 | [2223][lwg2223] | `shrink_to_fit`の効果に、イテレータの有効性を記載する | 完了 |
 | [2261][lwg2261] | Are containers required to use their `pointer` type internally? | |
 | [2394][lwg2394] | `locale::name` specification unclear — what is implementation-defined? | |

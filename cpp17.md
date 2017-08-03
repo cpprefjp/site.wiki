@@ -204,7 +204,7 @@
 | [2012][cwg2012] | Lifetime of references | |
 | [2032][cwg2032] | 変数テンプレートのデフォルトテンプレート引数 | 完了 |
 | [2033][cwg2033] | Redundant restriction on partial specialization argument | |
-| [2038][cwg2038] | Document C++14 incompatibility of new braced deduction rule | |
+| [2038][cwg2038] | `auto`の波括弧初期化による型推論規則について、C++14との非互換をドキュメント化 | 完了 |
 | [2039][cwg2039] | Constant conversions to `bool` | |
 | [2040][cwg2040] | trailing-return-type no longer ambiguous | |
 | [2041][cwg2041] | Namespace for explicit class template specialization | |

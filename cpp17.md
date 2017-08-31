@@ -290,6 +290,16 @@
 | | `__cplusplus`マクロの値を`201402L`から`201703L`に更新 | 完了 |
 | コミット[8baa18c](https://github.com/cplusplus/draft/commit/8baa18cbbf33a9b73711638b13a4960e15179c6d) | ECMAScript商標の謝辞を追加 | |
 | コミット[42c5a2c](https://github.com/cplusplus/draft/commit/42c5a2ce36d7403ca37cb8b038aa37065c353ba4) | 基準となるLIA-1とIEEE 754の参照を追加 | |
+| [2253][cwg2253] | Unnamed bit-fields and zero-initialization | |
+| [1523][cwg1523] | Point of declaration in range-based for | |
+| [1704][cwg1704] | Type checking in explicit instantiation of variable templates | |
+| [1728][cwg1728] | Type of an explicit instantiation of a variable template (no changes, resolved by 1704) | |
+| [1836][cwg1836] | Use of class type being defined in trailing-return-type | |
+| [2273][cwg2273] | Inheriting constructors vs implicit default constructor | |
+| [2277][cwg2277] | Ambiguity inheriting constructors with default arguments (no changes, resolved by 2273) | |
+| [2287][cwg2287] | Pointer-interconvertibility in non-standard-layout unions | |
+| [2290][cwg2290] | Unclear specification for overload resolution and deleted special member functions | |
+| [P0727R0][http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0727r0.html] | Temporary objects vs temporary expressions | |
 
 [cwg212]: http://wg21.cmeerw.net/cwg/issue212
 [cwg238]: http://wg21.cmeerw.net/cwg/issue238
@@ -419,6 +429,15 @@
 [cwg2271]: http://wg21.cmeerw.net/cwg/issue2271
 [cwg2272]: http://wg21.cmeerw.net/cwg/issue2272
 [cwg2276]: http://wg21.cmeerw.net/cwg/issue2276
+[cwg2253]: http://wg21.cmeerw.net/cwg/issue2253
+[cwg1523]: http://wg21.cmeerw.net/cwg/issue1523
+[cwg1704]: http://wg21.cmeerw.net/cwg/issue1704
+[cwg1728]: http://wg21.cmeerw.net/cwg/issue1728
+[cwg1836]: http://wg21.cmeerw.net/cwg/issue1836
+[cwg2273]: http://wg21.cmeerw.net/cwg/issue2273
+[cwg2277]: http://wg21.cmeerw.net/cwg/issue2277
+[cwg2287]: http://wg21.cmeerw.net/cwg/issue2287
+[cwg2290]: http://wg21.cmeerw.net/cwg/issue2290
 
 
 
@@ -652,6 +671,18 @@
 | [2911][lwg2911] | An `is_aggregate_type` trait is needed | |
 | [2921][lwg2921] | `packaged_task` and type-erased allocators | |
 | [2934][lwg2934] | `optional<const T>` doesn't compare with `T` | |
+| [2444][lwg2444] | Inconsistent complexity for `std::sort_heap` | |
+| [2593][lwg2593] | Moved-from state of `Allocator`s | |
+| [2597][lwg2597] | `std::log` misspecified for complex numbers | |
+| [2783][lwg2783] | `stack::emplace()` and `queue::emplace()` should return `decltype(auto)` | |
+| [2932][lwg2932] | Constraints on parallel algorithm implementations are underspecified | |
+| [2937][lwg2937] | Is `equivalent("existing_thing", "not_existing_thing")` an error? | |
+| [2940][lwg2940] | `result_of` specification also needs a little cleanup | |
+| [2942][lwg2942] | [LWG 2873][lwg2873]'s resolution missed `weak_ptr::owner_before` | |
+| [2954][lwg2954] | Specialization of the convenience variable templates should be prohibited | |
+| [2961][lwg2961] | Bad postcondition for `set_default_resource` | |
+| [2966][lwg2966] | Incomplete resolution of US 74 | |
+| [2974][lwg2974] | Diagnose out of bounds `tuple_element` / `variant_alternative` | |
 
 [lwg1169]: http://wg21.cmeerw.net/lwg/issue1169
 [lwg2062]: http://wg21.cmeerw.net/lwg/issue2062
@@ -879,3 +910,15 @@
 [lwg2911]: http://wg21.cmeerw.net/lwg/issue2911
 [lwg2921]: http://wg21.cmeerw.net/lwg/issue2921
 [lwg2934]: http://wg21.cmeerw.net/lwg/issue2934
+[lwg2444]: http://wg21.cmeerw.net/lwg/issue2444
+[lwg2593]: http://wg21.cmeerw.net/lwg/issue2593
+[lwg2597]: http://wg21.cmeerw.net/lwg/issue2597
+[lwg2783]: http://wg21.cmeerw.net/lwg/issue2783
+[lwg2932]: http://wg21.cmeerw.net/lwg/issue2932
+[lwg2937]: http://wg21.cmeerw.net/lwg/issue2937
+[lwg2940]: http://wg21.cmeerw.net/lwg/issue2940
+[lwg2942]: http://wg21.cmeerw.net/lwg/issue2942
+[lwg2954]: http://wg21.cmeerw.net/lwg/issue2954
+[lwg2961]: http://wg21.cmeerw.net/lwg/issue2961
+[lwg2966]: http://wg21.cmeerw.net/lwg/issue2966
+[lwg2974]: http://wg21.cmeerw.net/lwg/issue2974

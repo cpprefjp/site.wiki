@@ -683,6 +683,10 @@
 | [2961][lwg2961] | Bad postcondition for `set_default_resource` | |
 | [2966][lwg2966] | Incomplete resolution of US 74 | |
 | [2974][lwg2974] | Diagnose out of bounds `tuple_element` / `variant_alternative` | |
+| [2901][lwg2901] | `variant`s cannot properly support allocators | |
+| [2956][lwg2956] | `filesystem::canonical()` still defined in terms of `absolute(p, base)` | |
+| [P0682R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0682r1.html) | Repairing elementary string conversions | |
+| [P0739R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0739r0.html) | Some improvements to class template argument deduction integration into the standard library | |
 
 [lwg1169]: http://wg21.cmeerw.net/lwg/issue1169
 [lwg2062]: http://wg21.cmeerw.net/lwg/issue2062
@@ -922,3 +926,5 @@
 [lwg2961]: http://wg21.cmeerw.net/lwg/issue2961
 [lwg2966]: http://wg21.cmeerw.net/lwg/issue2966
 [lwg2974]: http://wg21.cmeerw.net/lwg/issue2974
+[lwg2901]: http://wg21.cmeerw.net/lwg/issue2901
+[lwg2956]: http://wg21.cmeerw.net/lwg/issue2956

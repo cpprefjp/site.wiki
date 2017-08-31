@@ -299,7 +299,7 @@
 | [2277][cwg2277] | Ambiguity inheriting constructors with default arguments (no changes, resolved by 2273) | |
 | [2287][cwg2287] | Pointer-interconvertibility in non-standard-layout unions | |
 | [2290][cwg2290] | Unclear specification for overload resolution and deleted special member functions | |
-| [P0727R0][http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0727r0.html] | Temporary objects vs temporary expressions | |
+| [P0727R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0727r0.html) | Temporary objects vs temporary expressions | |
 
 [cwg212]: http://wg21.cmeerw.net/cwg/issue212
 [cwg238]: http://wg21.cmeerw.net/cwg/issue238

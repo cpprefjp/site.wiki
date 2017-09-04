@@ -17,6 +17,7 @@
 | [P0306R4][p0306] | Comma omission and comma deletion | |
 | [P0329R4][p0329] | Designated initialization | |
 | [P0428R2][p0428] | Familiar template syntax for generic lambdas | |
+| [P0734R0][p0734] | Wording Paper, C++ extensions for Concepts | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html
 [p0704]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0704r1.html
@@ -24,6 +25,7 @@
 [p0306]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0306r4.html
 [p0329]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0329r4.pdf
 [p0428]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0428r2.pdf
+[p0734]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0734r0.pdf
 
 ## ライブラリ機能の提案文書への対応
 

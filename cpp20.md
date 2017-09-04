@@ -29,7 +29,7 @@
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない) |
 |-------|----------|------------|
-| [P0463R1][p0463] | Endian, just endian | |
+| [P0463R1][p0463] | Endian, just endian | 完了 |
 | [P0674R1][p0674] | Extending `make_shared` to support arrays | |
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html

@@ -13,7 +13,7 @@
 |-------|----------|------------|
 | [P0683R1][p0683] | Default member initializers for bit-fields | |
 | [P0704R1][p0704] | Fixing const-qualified pointers to members | |
-| [P0409R2][p0409] | Allow lambda capture `[=, this]` | |
+| [P0409R2][p0409] | ラムダ式のキャプチャとして`[=, this]`を許可する | 完了 |
 | [P0306R4][p0306] | Comma omission and comma deletion | |
 | [P0329R4][p0329] | Designated initialization | |
 | [P0428R2][p0428] | Familiar template syntax for generic lambdas | |

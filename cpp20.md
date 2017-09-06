@@ -16,7 +16,7 @@
 | [P0409R2][p0409] | ラムダ式のキャプチャとして`[=, this]`を許可する | 完了 |
 | [P0306R4][p0306] | Comma omission and comma deletion | |
 | [P0329R4][p0329] | Designated initialization | |
-| [P0428R2][p0428] | Familiar template syntax for generic lambdas | |
+| [P0428R2][p0428] | ジェネリックラムダのテンプレート構文 | 完了 |
 | [P0734R0][p0734] | Wording Paper, C++ extensions for Concepts | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html

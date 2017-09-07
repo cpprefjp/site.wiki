@@ -12,7 +12,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない) |
 |-------|----------|------------|
 | [P0683R1][p0683] | ビットフィールドのメンバ変数初期化 | 完了 |
-| [P0704R1][p0704] | Fixing const-qualified pointers to members | |
+| [P0704R1][p0704] | `const`修飾されたメンバポインタの制限を修正 | 完了 |
 | [P0409R2][p0409] | ラムダ式のキャプチャとして`[=, this]`を許可する | 完了 |
 | [P0306R4][p0306] | Comma omission and comma deletion | |
 | [P0329R4][p0329] | Designated initialization | |

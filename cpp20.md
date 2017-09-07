@@ -9,12 +9,12 @@
 
 ## 言語機能の提案文書への対応
 
-| paper | タイトル | 対応状況(空 or 完了 or 対応しない) |
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
 | [P0683R1][p0683] | ビットフィールドのメンバ変数初期化 | 完了 |
 | [P0704R1][p0704] | `const`修飾されたメンバポインタの制限を修正 | 完了 |
 | [P0409R2][p0409] | ラムダ式のキャプチャとして`[=, this]`を許可する | 完了 |
-| [P0306R4][p0306] | Comma omission and comma deletion | |
+| [P0306R4][p0306] | Comma omission and comma deletion | faithandbrave |
 | [P0329R4][p0329] | Designated initialization | |
 | [P0428R2][p0428] | ジェネリックラムダのテンプレート構文 | 完了 |
 | [P0734R0][p0734] | Wording Paper, C++ extensions for Concepts | |
@@ -29,7 +29,7 @@
 
 ## ライブラリ機能の提案文書への対応
 
-| paper | タイトル | 対応状況(空 or 完了 or 対応しない) |
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
 | [P0463R1][p0463] | Endian, just endian | 完了 |
 | [P0674R1][p0674] | Extending `make_shared` to support arrays | |
@@ -39,12 +39,12 @@
 
 ## Core Issueへの対応
 
-| CWG DR | タイトル | 対応状況(空 or 完了 or 対応しない) |
+| CWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
 | | | |
 
 ## Library Issueへの対応
 
-| LWG DR | タイトル | 対応状況(空 or 完了 or 対応しない) |
+| LWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
 | | | |

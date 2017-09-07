@@ -14,8 +14,8 @@
 | [P0683R1][p0683] | ビットフィールドのメンバ変数初期化 | 完了 |
 | [P0704R1][p0704] | `const`修飾されたメンバポインタの制限を修正 | 完了 |
 | [P0409R2][p0409] | ラムダ式のキャプチャとして`[=, this]`を許可する | 完了 |
-| [P0306R4][p0306] | Comma omission and comma deletion | faithandbrave |
-| [P0329R4][p0329] | Designated initialization | |
+| [P0306R4][p0306] | 可変引数が空でない場合のトークン置換 | 完了 |
+| [P0329R4][p0329] | Designated initialization | faithandbrave |
 | [P0428R2][p0428] | ジェネリックラムダのテンプレート構文 | 完了 |
 | [P0734R0][p0734] | Wording Paper, C++ extensions for Concepts | |
 

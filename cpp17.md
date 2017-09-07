@@ -30,6 +30,8 @@
     - [Trip Report: C++ Standards Meeting in Kona, February 2017](https://botondballo.wordpress.com/2017/03/27/trip-report-c-standards-meeting-in-kona-february-2017/)
     - [Trip report: Winter ISO C++ standards meeting (Kona), C++17 is complete - Sutter's Mill](https://herbsutter.com/2017/03/24/trip-report-winter-iso-c-standards-meeting-kona-c17-is-complete/)
 - [C++1zの言語拡張まとめ - Faith and Brave - C++で遊ぼう](http://faithandbrave.hateblo.jp/entry/2017/02/02/121702)
+- [C++17 is formally approved - Sutter's Mill](https://herbsutter.com/2017/09/06/c17-is-formally-approved/)
+
 
 ## 言語機能で採択されたもの
 [コンパイラの実装状況](http://cpprefjp.github.io/implementation-status.html#cpp1z)ページにまとめた

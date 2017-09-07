@@ -30,6 +30,7 @@
     - [Trip Report: C++ Standards Meeting in Kona, February 2017](https://botondballo.wordpress.com/2017/03/27/trip-report-c-standards-meeting-in-kona-february-2017/)
     - [Trip report: Winter ISO C++ standards meeting (Kona), C++17 is complete - Sutter's Mill](https://herbsutter.com/2017/03/24/trip-report-winter-iso-c-standards-meeting-kona-c17-is-complete/)
 - [C++1zの言語拡張まとめ - Faith and Brave - C++で遊ぼう](http://faithandbrave.hateblo.jp/entry/2017/02/02/121702)
+- [N4688 Editor's Report](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4688.html)
 - [C++17 is formally approved - Sutter's Mill](https://herbsutter.com/2017/09/06/c17-is-formally-approved/)
 
 
@@ -292,6 +293,11 @@
 | | `__cplusplus`マクロの値を`201402L`から`201703L`に更新 | 完了 |
 | コミット[8baa18c](https://github.com/cplusplus/draft/commit/8baa18cbbf33a9b73711638b13a4960e15179c6d) | ECMAScript商標の謝辞を追加 | |
 | コミット[42c5a2c](https://github.com/cplusplus/draft/commit/42c5a2ce36d7403ca37cb8b038aa37065c353ba4) | 基準となるLIA-1とIEEE 754の参照を追加 | |
+
+C++17の規格書には入らないが、実際にはC++17に含まれる変更：
+
+| CWG DR | 説明 | 対応状況(空 or 完了 or 対応しない) |
+|--------|------|------------------------------------|
 | [2253][cwg2253] | Unnamed bit-fields and zero-initialization | |
 | [1523][cwg1523] | Point of declaration in range-based for | |
 | [1704][cwg1704] | Type checking in explicit instantiation of variable templates | |
@@ -674,6 +680,11 @@
 | [2911][lwg2911] | An `is_aggregate_type` trait is needed | |
 | [2921][lwg2921] | `packaged_task` and type-erased allocators | |
 | [2934][lwg2934] | `optional<const T>` doesn't compare with `T` | |
+
+C++17の規格書には入らないが、実際にはC++17に含まれる変更：
+
+| LWG DR | 説明 | 対応状況(空 or 完了 or 対応しない) |
+|--------|------|------------------------------------|
 | [2444][lwg2444] | Inconsistent complexity for `std::sort_heap` | |
 | [2593][lwg2593] | Moved-from state of `Allocator`s | |
 | [2597][lwg2597] | `std::log` misspecified for complex numbers | |

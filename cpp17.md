@@ -41,116 +41,115 @@
 
 ## ライブラリで採択されたもの
 
-- [N3911](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf) `void_t`
-- [N4089](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4089.pdf) Safe conversions in `unique_ptr<T[]>`, revision 2
-- [N4169](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4169) INVOKEコンセプトに従った関数呼び出しをする`invoke()`関数
-- [N4190](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4190.htm) 非推奨になっていた`auto_ptr`, `random_shuffle`, 古い`<functional>`の機能を削除
-- [N4258](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4258.pdf) 標準ライブラリの`noexcept`指定を整理
-- [N4259](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4259.pdf) `std::uncaught_exceptions()`
-- [N4277](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4277.html) TriviallyCopyable `reference_wrapper`
-- [N4279](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4279) unique-key mapのインタフェース改善
-- [N4280](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4280) コンテナの要素情報にアクセスする非メンバ関数版
-- [N4284](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4284) 連続イテレータ
-- [N4285](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4285) 例外仕様と送出式の仕様を整理
-- [N4387](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4387) `pair`と`tuple`を改善
-- [N4389](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4389) `bool_constant`
-- [N4508](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4508.html) `shared_mutex`
-- [N4366](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4366) `unique_ptr`のテンプレート代入演算子にSFINAEルールが不足していたので追加
-- [N4510](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4510) 標準コンテナに不完全型の最小サポートを追加
-- [P0004R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0004r1.html) 非推奨だったiostreamsのエイリアスを削除
-- [P0006R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html) 値を返す型特性クラスの`constexpr`変数テンプレート版
-- [P0092R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0092r1.html) `<chrono>`の`duration`と`time_point`に対する丸め演算関数 `floor()`, `ceil()`, `round()`。および`duration`に対する絶対値関数 `abs()`
-- [P0007R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0007r1.html) オブジェクトを`const`にする`as_const()`関数
-- [P0156R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0156r2.html) `lock_guard`の可変引数版として`scoped_lock`を新設
-- [P0074R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html) `owner_less`で任意の要素型を持つ`shared_ptr`同士を比較できるようにする
-- [P0013R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html) コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加
-- [P0024R2](http://isocpp.org/files/papers/P0024R2.html) Parallelism TS
-- [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) 数学の特殊関数
-- [P0220R1](http://isocpp.org/files/papers/p0220r1.html) Library Fundamentals TS 1のほとんど
-    - `any`
-    - `optional`
-    - `string_view`
-    - メモリプール
-    - 検索アルゴリズム
-    - サンプリングアルゴリズム
-    - タプルを展開して関数呼び出しする`apply`関数
-    - (採択されていないのは、`shared_ptr`の配列版, [N4583 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4583.html)を参照)
-- [P0218R1](http://isocpp.org/files/papers/P0218r1.html) Filesystem TS
-- [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) `shared_from_this`の指す先が書き換わらないことを規定
-- [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) `not_fn`
-- [P0152R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0152r1.html) `constexpr atomic<T>::is_always_lock_free`
-- [P0185R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html) swap可能かを判定する型特性クラス
-- [P0253R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0253r1.pdf) 検索アルゴリズムインタフェースの設計ミスを修正
-- [P0025R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0025r0.html) 値を範囲内に収める`clamp()`関数
-- [P0154R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0154r1.html) `constexpr std::hardware_{constructive,destructive}_interference_size`
-- [P0030R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0030r1.pdf) `std::hypot()`関数に3引数版のオーバーロードを追加
-- [P0031R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0031r0.html) `reverse_iterator`, `move_iterator`, `array`の変更操作とランダムアクセスに`constexpr`を追加
-- [P0272R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0272r1.html) `basic_string`の非`const`版`data()`メンバ関数
-- [P0077R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0077r2.html) `is_callable`と`is_nothrow_callable`
-- [P0063R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0063r3.html) Cの参照をC99からC11に変更
-- [P0175R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) C互換ライブラリの概要を記載する
-- [P0088R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0088r3.html) `variant`
-- [P0307R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0307r2.pdf) `optional`の`>=`比較
-- [P0393R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0393r3.html) `variant`の`>=`比較
-- [P0032R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0032r3.pdf) `variant`と`any`と`optional`を一様のインタフェースにする
-- [P0067R5](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0067r5.html) ロケール依存なし、フォーマット解析なしの高速な文字列・数値変換
-- [P0254R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0254r2.pdf) `basic_string`側に`basic_string_view`をパラメータとして受け取るオーバーロードを追加
-- [P0258R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0258r2.html) `has_unique_object_representations`型特性
-- [P0040R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0040r3.html) 未初期化メモリのアルゴリズムと、デストラクタ呼び出しの関数
-- [P0084R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0084r2.pdf) `emplace_front()`と`emplace_back()`の戻り値として追加した要素への参照を返す
-- [P0302R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0302r1.html) `std::function`のアロケータサポートを削除
-- [P0083R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0083r3.pdf) 連想コンテナのsplice
-- [P0163R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0163r0.html) `shared_ptr::weak_type`
-- [P0209R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0209r2.pdf) タプルから`T`型オブジェクトを構築する`make_from_tuple()`関数
-- [P0295R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0295r0.pdf) `gcd()`と`lcm()`
-- [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) 古くなった機能を非推奨化
-    - `std::iterator`
-    - `std::allocator<void>`特殊化
-    - `std::allocator`のメンバ`size_type`、`difference_type`、`pointer`、`const_pointer`、`reference`、`const_reference`、`rebind`、`address()`、`allocate()`メンバ関数の`hint`パラメータ、`max_size()`、`construct()`、`destroy()`
-    - `std::raw_storage_iterator`
-    - `get_temporary_buffer()`、`return_temporary_buffer()`
-    - `is_literal_type`
-- [P0337R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0337r0.html) `polymorphic_allocator`の代入演算子を`delete`定義
-- [P0358R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r1.html) `not_fn`の仕様整理
-- [P0219R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0219r1.html) パス同士の関係演算
-- [P0392R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0392r0.pdf) `path`クラスによる`string_view`のアダプト
-- [P0394R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0394r4.html) 並列アルゴリズムでの`terminate()`のハンドリング
-- [P0336R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0336r1.pdf) 並列アルゴリズムの実行ポリシーを名称変更
-- [P0371R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0371r1.html) `memory_order_consume`を一時的に非推奨化
-- [P0346R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0346r1.pdf) 乱数ライブラリの言葉づかいを変更。s/UniformRandomNumberGenerator/UniformRandomBitGenerator。s/URNG/URBG/
-- [P0180R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0180r2.html) `std[0-9]+`名前空間を将来のために予約
-- [P0426R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0426r0.html) `char_traits`の`constexpr`対応
-- [P0403R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0403r0.html) `basic_string_view`のリテラル
-- [P0505R0](http://wg21.link/p0505r0) Chronoライブラリ `duration`クラスと`time_point`クラスの変更操作を`constexpr`対応
-- [P0418R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0418r1.html) atomicメモリオーダーの調整
-- [P0508R0](http://wg21.link/p0508r0) `node_handle`の構造化束縛対応
-- [P0414R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0414r1.html), [P0497R0](http://wg21.link/p0497) `shared_ptr`の配列対応
-- [P0504R0](http://wg21.link/p0504r0) `in_place`タグの見直し
-- [P0510R0](http://wg21.link/p0510r0) `variant`のテンプレート引数に指定する型として、参照、不完全型、配列を許可しない。および空の`variant`を許可しない
-- [P0509R0](http://wg21.link/p0509) 例外ハンドリングの制限を更新
-- [P0502R0](http://wg21.link/p0502r0) 並列アルゴリズムからの例外脱出の処理を更新
-- [P0503R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0503r0.html) "literal type"の使い方を正す
-- [P0521R0](http://wg21.link/p0521r0) `shared_ptr::use_count()`の仕様を明確化。デバッグでしか使用しない`shared_ptr::unique()`メンバ関数を非推奨化
-- [P0513R0](http://wg21.link/p0513r0) `hash`の特殊化をやめて、文章仕様としてハッシュ化できる条件を記載
-- [P0517R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0517r0.html) `future_error`のオブジェクトを作れるようにする
-- [P0435R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0435r1.pdf) `common_type`の問題を修正
-- [P0298R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0298r3.pdf) `std::byte`型を追加
-- [P0317R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0317r1.html) Directory entry caching for filesystem
-- [P0492R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0492r2.html) Proposed resolution of C++17 National Body comments for filesystems
-- [P0430R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0430r2.pdf) File system library on non-POSIX-like operating systems
-- [P0452R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0452r1.html) Unifying `<numeric>` parallel algorithms
-- [P0518R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0518r1.html) Allowing copies as arguments to function objects given to parallel algorithms
-- [P0523R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0523r1.html) Complexity of parallel algorithms
-- [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) Algorithm complexity constraints and parallel overloads
-- [P0467R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0467r2.html) Iterator concerns for parallel algorithms
-- [P0623R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0623r0.html) Final C++17 parallel algorithms fixes
-- [P0604R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0604r0.html) Resolving GB 55, US 84, US 85, US 86
-- [P0607R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0607r0.html) inline variables for the standard library
-- [P0618R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0618r0.html) Deprecating `<codecvt>`
-- [P0599R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0599r1.pdf) `noexcept` for `hash` functions
-- [P0433R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0433r2.html) Integrating template deduction for class templates into the standard library
-- [P0558R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0558r1.pdf) Resolving `atomic<T>` named base class inconsistencies
-- [P0548R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0548r1.pdf) `common_type` and `duration`
+| paper | 説明 | 対応状況(空 or 完了 or 対応しない) |
+|-------|------|------|
+| [N3911](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf) | `void_t` | |
+| [N4089](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4089.pdf) | Safe conversions in `unique_ptr<T[]>`, revision 2 | |
+| [N4169](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4169) | INVOKEコンセプトに従った関数呼び出しをする`invoke()`関数 | |
+| [N4190](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4190.htm) | 非推奨になっていた`auto_ptr`, `random_shuffle`, 古い`<functional>`の機能を削除 | 完了 |
+| [N4258](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4258.pdf) | 標準ライブラリの`noexcept`指定を整理 | |
+| [N4259](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4259.pdf) | `std::uncaught_exceptions()` | |
+| [N4277](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4277.html) | TriviallyCopyable `reference_wrapper` | |
+| [N4279](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4279) | unique-key mapのインタフェース改善 | |
+| [N4280](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4280) | コンテナの要素情報にアクセスする非メンバ関数版 | |
+| [N4284](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4284) | 連続イテレータ | |
+| [N4285](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4285) | 例外仕様と送出式の仕様を整理 | |
+| [N4387](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4387) | `pair`と`tuple`を改善 | |
+| [N4389](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4389) | `bool_constant` | |
+| [N4508](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4508.html) | `shared_mutex` | 完了 |
+| [N4366](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4366) | `unique_ptr`のテンプレート代入演算子にSFINAEルールが不足していたので追加 | |
+| [N4510](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4510) | 標準コンテナに不完全型の最小サポートを追加 | |
+| [P0004R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0004r1.html) | 非推奨だったiostreamsのエイリアスを削除 | |
+| [P0006R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html) | 値を返す型特性クラスの`constexpr`変数テンプレート版 | |
+| [P0092R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0092r1.html) | `<chrono>`の`duration`と`time_point`に対する丸め演算関数 `floor()`, `ceil()`, `round()`。 および`duration`に対する絶対値関数 `abs()` | |
+| [P0007R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0007r1.html) | オブジェクトを`const`にする`as_const()`関数 | 完了 |
+| [P0156R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0156r2.html) | `lock_guard`の可変引数版として`scoped_lock`を新設 | |
+| [P0074R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html) | `owner_less`で任意の要素型を持つ`shared_ptr`同士を比較できるようにする | |
+| [P0013R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html) | コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加 | |
+| [P0024R2](http://isocpp.org/files/papers/P0024R2.html) | Parallelism TS | |
+| [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) | 数学の特殊関数 | |
+| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `any` | |
+| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `optional` | |
+| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `string_view` | |
+| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | メモリプール | |
+| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | 検索アルゴリズム | |
+| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | サンプリングアルゴリズム | |
+| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | タプルを展開して関数呼び出しする`apply`関数 | |
+| [P0218R1](http://isocpp.org/files/papers/P0218r1.html) | Filesystem TS | |
+| [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) | `shared_from_this`の指す先が書き換わらないことを規定 | |
+| [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | |
+| [P0152R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0152r1.html) | `constexpr atomic<T>::is_always_lock_free` | |
+| [P0185R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html) | swap可能かを判定する型特性クラス | |
+| [P0253R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0253r1.pdf) | 検索アルゴリズムインタフェースの設計ミスを修正 | |
+| [P0025R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0025r0.html) | 値を範囲内に収める`clamp()`関数 | |
+| [P0154R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0154r1.html) | `constexpr std::hardware_{constructive,destructive}_interference_size` | |
+| [P0030R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0030r1.pdf) | `std::hypot()`関数に3引数版のオーバーロードを追加 | |
+| [P0031R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0031r0.html) | `reverse_iterator`, `move_iterator`, `array`の変更操作とランダムアクセスに`constexpr`を追加 | |
+| [P0272R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0272r1.html) | `basic_string`の非`const`版`data()`メンバ関数 | |
+| [P0077R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0077r2.html) | `is_callable`と`is_nothrow_callable` | |
+| [P0063R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0063r3.html) | Cの参照をC99からC11に変更 | |
+| [P0175R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | C互換ライブラリの概要を記載する | |
+| [P0088R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0088r3.html) | `variant` | |
+| [P0307R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0307r2.pdf) | `optional`の`>=`比較 | |
+| [P0393R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0393r3.html) | `variant`の`>=`比較 | |
+| [P0032R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0032r3.pdf) | `variant`と`any`と`optional`を一様のインタフェースにする | |
+| [P0067R5](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0067r5.html) | ロケール依存なし、フォーマット解析なしの高速な文字列・数値変換 | |
+| [P0254R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0254r2.pdf) | `basic_string`側に`basic_string_view`をパラメータとして受け取るオーバーロードを追加 | |
+| [P0258R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0258r2.html) | `has_unique_object_representations`型特性 | |
+| [P0040R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0040r3.html) | 未初期化メモリのアルゴリズムと、デストラクタ呼び出しの関数 | |
+| [P0084R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0084r2.pdf) | `emplace_front()`と`emplace_back()`の戻り値として追加した要素への参照を返す | |
+| [P0302R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0302r1.html) | `std::function`のアロケータサポートを削除 | |
+| [P0083R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0083r3.pdf) | 連想コンテナのsplice | |
+| [P0163R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0163r0.html) | `shared_ptr::weak_type` | 完了 |
+| [P0209R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0209r2.pdf) | タプルから`T`型オブジェクトを構築する`make_from_tuple()`関数 | |
+| [P0295R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0295r0.pdf) | `gcd()`と`lcm()` | |
+| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::iterator`を非推奨化 | |
+| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::allocator<void>`の特殊化を非推奨化 | |
+| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::allocator`の以下のメンバを非推奨化。`size_type`, `difference_type`, `pointer`, `const_pointer`, `reference`, `const_reference`, `rebind`, `address()`, `allocate()`メンバ関数の`hint`パラメータ, `max_size()`, `construct()`, `destroy()` | |
+| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::raw_storage_iterator`を非推奨 | |
+| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `get_temporary_buffer()`、`return_temporary_buffer()`を非推奨化 | |
+| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `is_literal_type`を非推奨化 | |
+| [P0337R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0337r0.html) | `polymorphic_allocator`の代入演算子を`delete`定義 | |
+| [P0358R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r1.html) | `not_fn`の仕様整理 | |
+| [P0219R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0219r1.html) | パス同士の関係演算 | |
+| [P0392R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0392r0.pdf) | `path`クラスによる`string_view`のアダプト | |
+| [P0394R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0394r4.html) | 並列アルゴリズムでの`terminate()`のハンドリング | |
+| [P0336R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0336r1.pdf) | 並列アルゴリズムの実行ポリシーを名称変更 | |
+| [P0371R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0371r1.html) | `memory_order_consume`を一時的に非推奨化 | |
+| [P0346R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0346r1.pdf) | 乱数ライブラリの言葉づかいを変更。 s/UniformRandomNumberGenerator/UniformRandomBitGenerator。s/URNG/URBG/ | |
+| [P0180R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0180r2.html) | `std[0-9]+`名前空間を将来のために予約 | |
+| [P0426R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0426r0.html) | `char_traits`の`constexpr`対応 | |
+| [P0403R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0403r0.html) | `basic_string_view`のリテラル | |
+| [P0505R0](http://wg21.link/p0505r0) | Chronoライブラリ `duration`クラスと`time_point`クラスの変更操作を`constexpr`対応 | |
+| [P0418R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0418r1.html) | atomicメモリオーダーの調整 | |
+| [P0508R0](http://wg21.link/p0508r0) | `node_handle`の構造化束縛対応 | |
+| [P0414R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0414r1.html), [P0497R0](http://wg21.link/p0497) | `shared_ptr`の配列対応 | |
+| [P0504R0](http://wg21.link/p0504r0) | `in_place`タグの見直し | |
+| [P0510R0](http://wg21.link/p0510r0) | `variant`のテンプレート引数に指定する型として、参照、不完全型、配列を許可しない。および空の`variant`を許可しない | |
+| [P0509R0](http://wg21.link/p0509) | 例外ハンドリングの制限を更新 | |
+| [P0502R0](http://wg21.link/p0502r0) | 並列アルゴリズムからの例外脱出の処理を更新 | |
+| [P0503R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0503r0.html) | "literal type"の使い方を正す | |
+| [P0521R0](http://wg21.link/p0521r0) | `shared_ptr::use_count()`の仕様を明確化。デバッグでしか使用しない`shared_ptr::unique()`メンバ関数を非推奨化 | |
+| [P0513R0](http://wg21.link/p0513r0) | `hash`の特殊化をやめて、文章仕様としてハッシュ化できる条件を記載 | |
+| [P0517R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0517r0.html) | `future_error`のオブジェクトを作れるようにする | |
+| [P0435R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0435r1.pdf) | `common_type`の問題を修正 | |
+| [P0298R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0298r3.pdf) | `std::byte`型を追加 | |
+| [P0317R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0317r1.html) | Directory entry caching for filesystem | |
+| [P0492R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0492r2.html) | Proposed resolution of C++17 National Body comments for filesystems | |
+| [P0430R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0430r2.pdf) | File system library on non-POSIX-like operating systems | |
+| [P0452R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0452r1.html) | Unifying `<numeric>` parallel algorithms | |
+| [P0518R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0518r1.html) | Allowing copies as arguments to function objects given to parallel algorithms | |
+| [P0523R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0523r1.html) | Complexity of parallel algorithms | |
+| [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) | Algorithm complexity constraints and parallel overloads | |
+| [P0467R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0467r2.html) | Iterator concerns for parallel algorithms | |
+| [P0623R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0623r0.html) | Final C++17 parallel algorithms fixes | |
+| [P0604R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0604r0.html) | Resolving GB 55, US 84, US 85, US 86 | |
+| [P0607R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0607r0.html) | inline variables for the standard library | |
+| [P0618R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0618r0.html) | Deprecating `<codecvt>` | 完了 |
+| [P0599R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0599r1.pdf) | `noexcept` for `hash` functions | |
+| [P0433R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0433r2.html) | Integrating template deduction for class templates into the standard library | |
+| [P0558R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0558r1.pdf) | Resolving `atomic<T>` named base class inconsistencies | |
+| [P0548R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0548r1.pdf) | `common_type` and `duration` | |
 
 
 ## 採択されたCore Issue

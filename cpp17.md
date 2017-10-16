@@ -129,7 +129,7 @@
 | [P0509R0](http://wg21.link/p0509) | 例外ハンドリングの制限を更新 | |
 | [P0502R0](http://wg21.link/p0502r0) | 並列アルゴリズムからの例外脱出の処理を更新 | |
 | [P0503R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0503r0.html) | "literal type"の使い方を正す | |
-| [P0521R0](http://wg21.link/p0521r0) | `shared_ptr::use_count()`の仕様を明確化。デバッグでしか使用しない`shared_ptr::unique()`メンバ関数を非推奨化 | |
+| [P0521R0](http://wg21.link/p0521r0) | `shared_ptr::use_count()`の仕様を明確化。デバッグでしか使用しない`shared_ptr::unique()`メンバ関数を非推奨化 | 完了 |
 | [P0513R0](http://wg21.link/p0513r0) | `hash`の特殊化をやめて、文章仕様としてハッシュ化できる条件を記載 | |
 | [P0517R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0517r0.html) | `future_error`のオブジェクトを作れるようにする | |
 | [P0435R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0435r1.pdf) | `common_type`の問題を修正 | |

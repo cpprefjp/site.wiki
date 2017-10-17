@@ -78,7 +78,7 @@
 | [P0218R1](http://isocpp.org/files/papers/P0218r1.html) | Filesystem TS | |
 | [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) | `shared_from_this`の指す先が書き換わらないことを規定 | |
 | [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | |
-| [P0152R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0152r1.html) | `constexpr atomic<T>::is_always_lock_free` | |
+| [P0152R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0152r1.html) | `constexpr atomic<T>::is_always_lock_free` | 完了 |
 | [P0185R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html) | swap可能かを判定する型特性クラス | |
 | [P0253R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0253r1.pdf) | 検索アルゴリズムインタフェースの設計ミスを修正 | |
 | [P0025R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0025r0.html) | 値を範囲内に収める`clamp()`関数 | |

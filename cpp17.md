@@ -55,7 +55,7 @@
 | [N4284](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4284) | 連続イテレータ | |
 | [N4285](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4285) | 例外仕様と送出式の仕様を整理 | |
 | [N4387](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4387) | `pair`と`tuple`を改善 | |
-| [N4389](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4389) | `bool_constant` | |
+| [N4389](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4389) | `bool_constant` | 完了 |
 | [N4508](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4508.html) | `shared_mutex` | 完了 |
 | [N4366](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4366) | `unique_ptr`のテンプレート代入演算子にSFINAEルールが不足していたので追加 | |
 | [N4510](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4510) | 標準コンテナに不完全型の最小サポートを追加 | |

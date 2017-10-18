@@ -106,8 +106,8 @@
 | [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::iterator`を非推奨化 | |
 | [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::allocator<void>`の特殊化を非推奨化 | 完了 |
 | [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::allocator`の以下のメンバを非推奨化。`size_type`, `difference_type`, `pointer`, `const_pointer`, `reference`, `const_reference`, `rebind`, `address()`, `allocate()`メンバ関数の`hint`パラメータ, `max_size()`, `construct()`, `destroy()` | 完了 |
-| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::raw_storage_iterator`を非推奨 | |
-| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `get_temporary_buffer()`、`return_temporary_buffer()`を非推奨化 | |
+| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::raw_storage_iterator`を非推奨 | 完了 |
+| [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `get_temporary_buffer()`、`return_temporary_buffer()`を非推奨化 | 完了 |
 | [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `is_literal_type`を非推奨化 | |
 | [P0337R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0337r0.html) | `polymorphic_allocator`の代入演算子を`delete`定義 | |
 | [P0358R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r1.html) | `not_fn`の仕様整理 | |

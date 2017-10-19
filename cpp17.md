@@ -98,7 +98,7 @@
 | [P0258R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0258r2.html) | `has_unique_object_representations`型特性 | |
 | [P0040R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0040r3.html) | 未初期化メモリのアルゴリズムと、デストラクタ呼び出しの関数 | |
 | [P0084R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0084r2.pdf) | `emplace_front()`と`emplace_back()`の戻り値として追加した要素への参照を返す | |
-| [P0302R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0302r1.html) | `std::function`のアロケータサポートを削除 | |
+| [P0302R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0302r1.html) | `std::function`のアロケータサポートを削除 | 完了 |
 | [P0083R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0083r3.pdf) | 連想コンテナのsplice | |
 | [P0163R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0163r0.html) | `shared_ptr::weak_type` | 完了 |
 | [P0209R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0209r2.pdf) | タプルから`T`型オブジェクトを構築する`make_from_tuple()`関数 | |
@@ -474,7 +474,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2367][lwg2367] | `pair` and `tuple` are not correctly implemented for `is_constructible` with no args | |
 | [2380][lwg2380] | May `<cstdlib>` provide long `::abs(long)` and `long long` `::abs(long long)`? | |
 | [2384][lwg2384] | Allocator's deallocate function needs better specification | |
-| [2385][lwg2385] | `function::assign` allocator argument doesn't make sense | |
+| [2385][lwg2385] | `function::assign` allocator argument doesn't make sense | 完了 |
 | [2435][lwg2435] | `reference_wrapper::operator()`の備考は役に立たないので削除すべき | 対応しない |
 | [2447][lwg2447] | Allocators and volatile-qualified value types | |
 | [2462][lwg2462] | `std::ios_base::failure` is overspecified | |
@@ -510,7 +510,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2571][lwg2571] | §[map.modifiers]/2 imposes nonsensical requirement on `insert(InputIterator, InputIterator)` | |
 | [2572][lwg2572] | `shared_ptr::operator*`の備考で、CV修飾された`void`に対しても正しく適用できるようにした | 完了 |
 | [2574][lwg2574] | [fund.ts.v2] `std::experimental::function::operator=(F&&)` should be constrained | |
-| [2575][lwg2575] | [fund.ts.v2] `experimental::function::assign` should be removed | |
+| [2575][lwg2575] | [fund.ts.v2] `experimental::function::assign` should be removed | 完了 |
 | [2576][lwg2576] | `istream_iterator`と`ostream_iterator`は、ポインタの取得に`std::addressof()`を使用するべき | 対応しない |
 | [2577][lwg2577] | {`shared`,`unique`}`_lock`はポインタ取得に`std::addressof()`を使用すべき | 対応しない<br/> 説明用変数の事後条件は書いていなかった |
 | [2579][lwg2579] | Inconsistency wrt Allocators in `basic_string` assignment vs. `basic_string::assign` | |

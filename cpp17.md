@@ -77,7 +77,7 @@
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | タプルを展開して関数呼び出しする`apply`関数 | |
 | [P0218R1](http://isocpp.org/files/papers/P0218r1.html) | Filesystem TS | |
 | [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) | `shared_from_this`の指す先が書き換わらないことを規定 | |
-| [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | |
+| [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | 完了 |
 | [P0152R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0152r1.html) | `constexpr atomic<T>::is_always_lock_free` | 完了 |
 | [P0185R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html) | swap可能かを判定する型特性クラス | |
 | [P0253R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0253r1.pdf) | 検索アルゴリズムインタフェースの設計ミスを修正 | |
@@ -110,7 +110,7 @@
 | [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `get_temporary_buffer()`、`return_temporary_buffer()`を非推奨化 | 完了 |
 | [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `is_literal_type`を非推奨化 | 完了 |
 | [P0337R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0337r0.html) | `polymorphic_allocator`の代入演算子を`delete`定義 | |
-| [P0358R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r1.html) | `not_fn`の仕様整理 | |
+| [P0358R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r1.html) | `not_fn`の仕様整理 | 完了 |
 | [P0219R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0219r1.html) | パス同士の関係演算 | |
 | [P0392R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0392r0.pdf) | `path`クラスによる`string_view`のアダプト | |
 | [P0394R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0394r4.html) | 並列アルゴリズムでの`terminate()`のハンドリング | |
@@ -625,7 +625,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2759][lwg2759] | `gcd` / `lcm` and `bool` | |
 | [2760][lwg2760] | non-`const` `basic_string::data` should not invalidate iterators | |
 | [2765][lwg2765] | Did LWG 1123 go too far? | |
-| [2767][lwg2767] | `not_fn` `call_wrapper` can form invalid types | |
+| [2767][lwg2767] | `not_fn` `call_wrapper` can form invalid types | 完了 |
 | [2771][lwg2771] | Broken Effects: of some `basic_string::compare` functions in terms of `basic_string_view` | |
 | [2773][lwg2773] | Making `std::ignore` `constexpr` | |
 | [2777][lwg2777] | `basic_string_view::copy` should use `char_traits::copy` | |

@@ -676,7 +676,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2904][lwg2904] | Make `variant` move-assignment more exception safe | |
 | [2905][lwg2905] | <code>is_constructible_v&lt;unique_ptr&lt;P &#x7C; D&gt; &#x7C; P &#x7C; D const &&gt;</code> should be false when `D` is not copy constructible | |
 | [2908][lwg2908] | The less-than operator for shared pointers could do more | |
-| [2911][lwg2911] | An `is_aggregate_type` trait is needed | |
+| [2911][lwg2911] | An `is_aggregate_type` trait is needed | 完了 |
 | [2921][lwg2921] | `packaged_task` and type-erased allocators | |
 | [2934][lwg2934] | `optional<const T>` doesn't compare with `T` | |
 

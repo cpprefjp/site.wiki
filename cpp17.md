@@ -285,7 +285,7 @@
 | [2276][cwg2276] | Dependent noexcept and function type-dependence | |
 | [P0612R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0612r0.html) | NB comment CH 2: volatile | |
 | [P0613R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0613r0.html) | NB comment GB15: Resolution of Core Issue 2011 | |
-| [P0615R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0615r0.html) | Renaming for structured bindings | |
+| [P0615R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0615r0.html) | Renaming for structured bindings | 完了 |
 | [P0620R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0620r0.html) | Drafting for class template argument deduction issues | |
 | [P0270R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0270r3.html) | Removing C dependencies from signal handler wording | |
 | [P0250R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0250r3.html) | Wording improvements for initialization and thread ids | |

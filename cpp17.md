@@ -611,16 +611,16 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2736][lwg2736] | `nullopt_t` insufficiently constrained | |
 | [2738][lwg2738] | `is_constructible`に`void`を適用した場合の仕様が未規定 | 完了 |
 | [2739][lwg2739] | Issue with `time_point` non-member subtraction with an `unsigned` duration | |
-| [2740][lwg2740] | `constexpr optional<T>::operator->` | |
+| [2740][lwg2740] | `constexpr optional<T>::operator->` | 完了 |
 | [2742][lwg2742] | Inconsistent `string` interface taking `string_view` | |
 | [2744][lwg2744] | `any`'s `in_place` constructors | |
 | [2747][lwg2747] | Possibly redundant `std::move` in [alg.foreach] | |
-| [2748][lwg2748] | swappable traits for `optional`s | |
+| [2748][lwg2748] | swappable traits for `optional`s | 完了 |
 | [2749][lwg2749] | swappable traits for `variant`s | |
 | [2752][lwg2752] | Throws: clauses of `async` and `packaged_task` are unimplementable | |
 | [2754][lwg2754] | The `in_place` constructors and `emplace` functions added by P0032R3 don't require `CopyConstructible` | |
 | [2755][lwg2755] | [string.view.io] uses non-existent `basic_string_view::to_string` function | |
-| [2756][lwg2756] | `optional<T>` should 'forward' `T`'s implicit conversions | |
+| [2756][lwg2756] | `optional<T>` should 'forward' `T`'s implicit conversions | 完了 |
 | [2758][lwg2758] | `std::string{}.assign("ABCDE", 0, 1)` is ambiguous | |
 | [2759][lwg2759] | `gcd` / `lcm` and `bool` | |
 | [2760][lwg2760] | non-`const` `basic_string::data` should not invalidate iterators | |
@@ -646,7 +646,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2795][lwg2795] | [global.functions] provides incorrect example of ADL use | |_iterator::operator->` | |
 | [2796][lwg2796] | `tuple` should be a literal type | |
 | [2804][lwg2804] | Unconditional constexpr default constructor for `istream_iterator` | |
-| [2806][lwg2806] | Base class of `bad_optional_access` | |
+| [2806][lwg2806] | Base class of `bad_optional_access` | 完了 |
 | [2807][lwg2807] | `std::invoke` should use `std::is_nothrow_callable` | |
 | [2824][lwg2824] | `list::sort` should say that the order of elements is unspecified if an exception is thrown | |
 | [2826][lwg2826] | `string_view` iterators use old wording | |
@@ -654,12 +654,12 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2835][lwg2836] | Resolution to LWG 2536 seems to misspecify `<tgmath.h>` | |
 | [2837][lwg2837] | `gcd` and `lcm` should support a wider range of input values | |
 | [2838][lwg2838] | `is_literal_type` specification needs a little cleanup | |
-| [2842][lwg2842] | `in_place_t` check for `optional::optional(U&&)` should decay `U` | |
+| [2842][lwg2842] | `in_place_t` check for `optional::optional(U&&)` should decay `U` | 完了 |
 | [2850][lwg2850] | `std::function` move constructor does unnecessary work | |
 | [2853][lwg2853] | Possible inconsistency in specification of erase in [vector.modifiers] | |
 | [2855][lwg2855] | `std::throw_with_nested("string_literal")` | |
 | [2866][lwg2866] | Incorrect derived classes constraints | |
-| [2857][lwg2857] | `{variant,optional,any}::emplace` should return the constructed value | |
+| [2857][lwg2857] | `{variant,optional,any}::emplace` should return the constructed value | optional完了 |
 | [2868][lwg2868] | Missing specification of `bad_any_cast::what()` | |
 | [2872][lwg2872] | Add definition for "direct-non-list-initialization" | |
 | [2890][lwg2890] | The definition of "object state" applies only to class types | |
@@ -678,7 +678,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2908][lwg2908] | The less-than operator for shared pointers could do more | |
 | [2911][lwg2911] | An `is_aggregate_type` trait is needed | 完了 |
 | [2921][lwg2921] | `packaged_task` and type-erased allocators | |
-| [2934][lwg2934] | `optional<const T>` doesn't compare with `T` | |
+| [2934][lwg2934] | `optional<const T>` doesn't compare with `T` | 完了 |
 
 C++17の規格書には入らないが、実際にはC++17に含まれる変更：
 

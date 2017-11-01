@@ -69,7 +69,7 @@
 | [P0024R2](http://isocpp.org/files/papers/P0024R2.html) | Parallelism TS | |
 | [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) | 数学の特殊関数 | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `any` | |
-| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `optional` | faithandbrave |
+| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `optional` | 完了 |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `string_view` | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | メモリプール | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | 検索アルゴリズム | |
@@ -90,9 +90,9 @@
 | [P0063R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0063r3.html) | Cの参照をC99からC11に変更 | |
 | [P0175R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | C互換ライブラリの概要を記載する | |
 | [P0088R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0088r3.html) | `variant` | |
-| [P0307R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0307r2.pdf) | `optional`の`>=`比較 | faithandbrave |
+| [P0307R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0307r2.pdf) | `optional`の`>=`比較 | 完了 |
 | [P0393R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0393r3.html) | `variant`の`>=`比較 | |
-| [P0032R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0032r3.pdf) | `variant`と`any`と`optional`を一様のインタフェースにする | |
+| [P0032R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0032r3.pdf) | `variant`と`any`と`optional`を一様のインタフェースにする | optional完了 |
 | [P0067R5](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0067r5.html) | ロケール依存なし、フォーマット解析なしの高速な文字列・数値変換 | |
 | [P0254R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0254r2.pdf) | `basic_string`側に`basic_string_view`をパラメータとして受け取るオーバーロードを追加 | |
 | [P0258R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0258r2.html) | `has_unique_object_representations`型特性 | |

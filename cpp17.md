@@ -75,7 +75,7 @@
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | 検索アルゴリズム | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | サンプリングアルゴリズム | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | タプルを展開して関数呼び出しする`apply`関数 | |
-| [P0218R1](http://isocpp.org/files/papers/P0218r1.html) | Filesystem TS | |
+| [P0218R1](http://isocpp.org/files/papers/P0218r1.html) | Filesystem TS | faithandbrave |
 | [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) | `shared_from_this`の指す先が書き換わらないことを規定 | |
 | [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | 完了 |
 | [P0152R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0152r1.html) | `constexpr atomic<T>::is_always_lock_free` | 完了 |
@@ -111,7 +111,7 @@
 | [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `is_literal_type`を非推奨化 | 完了 |
 | [P0337R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0337r0.html) | `polymorphic_allocator`の代入演算子を`delete`定義 | |
 | [P0358R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r1.html) | `not_fn`の仕様整理 | 完了 |
-| [P0219R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0219r1.html) | パス同士の関係演算 | |
+| [P0219R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0219r1.html) | パス同士の関係演算 | faithandbrave |
 | [P0392R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0392r0.pdf) | `path`クラスによる`string_view`のアダプト | |
 | [P0394R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0394r4.html) | 並列アルゴリズムでの`terminate()`のハンドリング | |
 | [P0336R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0336r1.pdf) | 並列アルゴリズムの実行ポリシーを名称変更 | |

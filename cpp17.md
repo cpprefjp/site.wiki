@@ -622,7 +622,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2755][lwg2755] | [string.view.io] uses non-existent `basic_string_view::to_string` function | |
 | [2756][lwg2756] | `optional<T>` should 'forward' `T`'s implicit conversions | 完了 |
 | [2758][lwg2758] | `std::string{}.assign("ABCDE", 0, 1)` is ambiguous | |
-| [2759][lwg2759] | `gcd` / `lcm` and `bool` | |
+| [2759][lwg2759] | `gcd` / `lcm` and `bool` | 完了 |
 | [2760][lwg2760] | non-`const` `basic_string::data` should not invalidate iterators | |
 | [2765][lwg2765] | Did LWG 1123 go too far? | |
 | [2767][lwg2767] | `not_fn` `call_wrapper` can form invalid types | 完了 |
@@ -652,7 +652,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2826][lwg2826] | `string_view` iterators use old wording | |
 | [2834][lwg2834] | Resolution to LWG 2223 is missing wording about end iterators | |
 | [2835][lwg2836] | Resolution to LWG 2536 seems to misspecify `<tgmath.h>` | |
-| [2837][lwg2837] | `gcd` and `lcm` should support a wider range of input values | |
+| [2837][lwg2837] | `gcd` and `lcm` should support a wider range of input values | 完了 |
 | [2838][lwg2838] | `is_literal_type` specification needs a little cleanup | |
 | [2842][lwg2842] | `in_place_t` check for `optional::optional(U&&)` should decay `U` | 完了 |
 | [2850][lwg2850] | `std::function` move constructor does unnecessary work | |

@@ -51,7 +51,7 @@
 | [N4259](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4259.pdf) | `std::uncaught_exceptions()` | |
 | [N4277](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4277.html) | TriviallyCopyable `reference_wrapper` | |
 | [N4279](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4279) | unique-key mapのインタフェース改善 | |
-| [N4280](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4280) | コンテナの要素情報にアクセスする非メンバ関数版 | |
+| [N4280](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4280) | コンテナの要素情報にアクセスする非メンバ関数版 | 完了 |
 | [N4284](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4284) | 連続イテレータ | |
 | [N4285](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4285) | 例外仕様と送出式の仕様を整理 | |
 | [N4387](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4387) | `pair`と`tuple`を改善 | |

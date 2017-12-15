@@ -123,7 +123,6 @@
 | [2945][lwg2945] | Order of template parameters in optional comparisons | |
 | [2948][lwg2948] | `unique_ptr` does not define `operator<<` for stream output | |
 | [2950][lwg2950] | `std::byte` operations are misspecified | |
-| [2952][lwg2952] | `iterator_traits` should work for pointers to cv `T` | |
 | [2953][lwg2953] | LWG 2853 should apply to `deque::erase` too | |
 | [2964][lwg2964] | Apparently redundant requirement for `dynamic_pointer_cast` | |
 | [2965][lwg2965] | Non-existing `path::native_string()` in `filesystem_error::what()` specification | |

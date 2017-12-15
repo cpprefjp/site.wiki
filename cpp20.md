@@ -148,7 +148,6 @@
 [lwg2945]: http://wg21.cmeerw.net/lwg/issue2945
 [lwg2948]: http://wg21.cmeerw.net/lwg/issue2948
 [lwg2950]: http://wg21.cmeerw.net/lwg/issue2950
-[lwg2952]: http://wg21.cmeerw.net/lwg/issue2952
 [lwg2953]: http://wg21.cmeerw.net/lwg/issue2953
 [lwg2964]: http://wg21.cmeerw.net/lwg/issue2964
 [lwg2965]: http://wg21.cmeerw.net/lwg/issue2965

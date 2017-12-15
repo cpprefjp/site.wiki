@@ -11,10 +11,6 @@
 - [C++ Defect Report Support in Clang](http://clang.llvm.org/cxx_dr_status.html)
 - [libc++ C++1z Status](http://libcxx.llvm.org/cxx1z_status.html)
 - [cplusplus/draftリポジトリのコミットログ](https://github.com/cplusplus/draft)
-- [N4297 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4297.html)
-- [N4432 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4432.html)
-- [N4583 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4583.html)
-- [N4593 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4593.html)
 - [What the ISO C++ committee added to the C++17 working draft at the Oulu 2016 meeting](https://www.reddit.com/r/cpp/comments/4pmlpz/what_the_iso_c_committee_added_to_the_c17_working/?compact=true)
     - [C++17: will it be great or just ok?](https://codeplay.com/public/uploaded/filehost/0cbdaf_c++17post-oulu2016.pdf)
     - [Final features of C++17 - Meeting C++](https://meetingcpp.com/index.php/br/items/final-features-of-c17.html)
@@ -22,16 +18,23 @@
     - [Red Hat at the ISO C++ Standards Meeting (June 2016, Oulu): Core Language](http://developerblog.redhat.com/2016/07/13/red-hat-iso-c-standards-meeting-june-2016-core-language/)
     - [Red Hat at the ISO C++ Standards Meeting (June 2016, Oulu): Library](http://developerblog.redhat.com/2016/07/18/red-hat-at-the-iso-c-standards-meeting-june-2016-oulu-library/)
 - [What are the new features in C++17? - StackOverflow](https://stackoverflow.com/questions/38060436/what-are-the-new-features-in-c17)
-- [N4603 Editor's Report -- Committee Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4603.html)
 - [Trip Report: C++ Standards Meeting in Issaquah, November 2016 - There's Waldo!](https://botondballo.wordpress.com/2016/11/25/trip-report-c-standards-meeting-in-issaquah-november-2016/)
     - [The view from Nov 2016 C++ Standard Meeting Issaquah](https://www.codeplay.com/portal/12-09-16-the-view-from-nov-2016-cpp-standard-meeting-issaquah)
-- [N4619 Editors' Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4619.html)
-- [N4661 Editors' Report -- Programming Languages -- C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4661.html)
     - [Trip Report: C++ Standards Meeting in Kona, February 2017](https://botondballo.wordpress.com/2017/03/27/trip-report-c-standards-meeting-in-kona-february-2017/)
     - [Trip report: Winter ISO C++ standards meeting (Kona), C++17 is complete - Sutter's Mill](https://herbsutter.com/2017/03/24/trip-report-winter-iso-c-standards-meeting-kona-c17-is-complete/)
 - [C++1zの言語拡張まとめ - Faith and Brave - C++で遊ぼう](http://faithandbrave.hateblo.jp/entry/2017/02/02/121702)
-- [N4688 Editor's Report](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4688.html)
 - [C++17 is formally approved - Sutter's Mill](https://herbsutter.com/2017/09/06/c17-is-formally-approved/)
+
+
+## Editor's Report
+- [N4297 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4297.html)
+- [N4432 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4432.html)
+- [N4583 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4583.html)
+- [N4593 Editor's Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4593.html)
+- [N4603 Editor's Report -- Committee Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4603.html)
+- [N4619 Editors' Report -- Working Draft, Standard for Programming Language C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/n4619.html)
+- [N4661 Editors' Report -- Programming Languages -- C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4661.html)
+- [N4688 Editor's Report](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4688.html)
 
 
 ## 言語機能で採択されたもの
@@ -571,6 +574,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2223][lwg2223] | `shrink_to_fit`の効果に、イテレータの有効性を記載する | 完了 |
 | [2261][lwg2261] | Are containers required to use their `pointer` type internally? | |
 | [2394][lwg2394] | `locale::name` specification unclear — what is implementation-defined? | |
+| [2458][lwg2458] | N3778 and new library deallocation signatures | 完了 |
 | [2460][lwg2460] | LWG issue 2408 and value categories | |
 | [2468][lwg2468] | Self-move-assignment of library types | |
 | [2475][lwg2475] | Allow overwriting of `std::basic_string` terminator with `charT()` to allow cleaner interoperation with legacy APIs | |
@@ -749,6 +753,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 [lwg2542]: http://wg21.cmeerw.net/lwg/issue2542
 [lwg2447]: http://wg21.cmeerw.net/lwg/issue2447
 [lwg2450]: http://wg21.cmeerw.net/lwg/issue2450
+[lwg2458]: http://wg21.cmeerw.net/lwg/issue2458
 [lwg2460]: http://wg21.cmeerw.net/lwg/issue2460
 [lwg2462]: http://wg21.cmeerw.net/lwg/issue2462
 [lwg2466]: http://wg21.cmeerw.net/lwg/issue2466

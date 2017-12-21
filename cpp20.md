@@ -64,7 +64,7 @@
 | [P0600R1][p0600] | `[[nodiscard]]` in the Library | |
 | [P0439R0][p0439] | Make `std::memory_order` a scoped enumeration | |
 | [P0053R7][p0053] | Synchronized buffered `ostream` | |
-| [P0653R2][p0653] | Utility to convert a pointer to a raw pointer | |
+| [P0653R2][p0653] | Utility to convert a pointer to a raw pointer | 完了 |
 | [P0202R3][p0202] | Add `constexpr` modifiers to functions in `<algorithm>` and `<utility>` Headers | |
 | [P0415R1][p0415] | `constexpr` for `std::complex` | |
 | [P0718R2][p0718] | Atomic `shared_ptr` | |

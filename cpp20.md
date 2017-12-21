@@ -59,7 +59,7 @@
 | [P0463R1][p0463] | Endian, just endian | 完了 |
 | [P0674R1][p0674] | Extending `make_shared` to support arrays | |
 | [P0768R1][p0768] | 宇宙船演算子をライブラリサポート | |
-| [P0550R2][p0550] | Transformation trait `remove_cvref` | |
+| [P0550R2][p0550] | Transformation trait `remove_cvref` | 完了 |
 | [P0777R1][p0777] | Treating unnecessary `decay` | |
 | [P0600R1][p0600] | `[[nodiscard]]` in the Library | |
 | [P0439R0][p0439] | Make `std::memory_order` a scoped enumeration | |

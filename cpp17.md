@@ -70,7 +70,7 @@
 | [P0074R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html) | `owner_less`で任意の要素型を持つ`shared_ptr`同士を比較できるようにする | 完了 |
 | [P0013R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html) | コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加 | |
 | [P0024R2](http://isocpp.org/files/papers/P0024R2.html) | Parallelism TS | |
-| [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) | 数学の特殊関数 | e-kwsm |
+| [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) | 数学の特殊関数 | 完了 |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `any` | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `optional` | 完了 |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `string_view` | |

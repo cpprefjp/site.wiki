@@ -612,7 +612,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2729][lwg2729] | Missing SFINAE on `std::pair::operator=` | |
 | [2732][lwg2732] | Questionable specification of `path::operator/=` and `path::append` | |
 | [2735][lwg2735] | `std::abs(short)`, `std::abs(signed char)` and others should return `int` instead of `double` in order to be compatible with C++98 and C | |
-| [2736][lwg2736] | `nullopt_t` insufficiently constrained | |
+| [2736][lwg2736] | `nullopt_t` insufficiently constrained | 完了 |
 | [2738][lwg2738] | `is_constructible`に`void`を適用した場合の仕様が未規定 | 完了 |
 | [2739][lwg2739] | Issue with `time_point` non-member subtraction with an `unsigned` duration | |
 | [2740][lwg2740] | `constexpr optional<T>::operator->` | 完了 |

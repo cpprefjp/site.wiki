@@ -93,75 +93,8 @@
 
 | CWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
-| [2342][cwg2342] | Reference reinterpret_cast and pointer-interconvertibility | |
-| [1862][cwg1862] | Determining "corresponding members" for friendship | |
-| [2177][cwg2177] | Placement operator delete and parameter copies | |
-| [2305][cwg2305] | Explicit instantiation of constexpr or inline variable template | |
-| [2307][cwg2307] | Unclear definition of "equivalent to a nontype template parameter" | |
-| [2313][cwg2313] | Redeclaration of structured binding reference variables | |
-| [2315][cwg2315] | What is the "corresponding special member" of a variant member? | |
-| [2338][cwg2338] | Undefined behavior converting to short enums with fixed underlying types | |
-
-[cwg2342]: http://wg21.cmeerw.net/cwg/issue2342
-[cwg1862]: http://wg21.cmeerw.net/cwg/issue1862
-[cwg2177]: http://wg21.cmeerw.net/cwg/issue2177
-[cwg2305]: http://wg21.cmeerw.net/cwg/issue2305
-[cwg2307]: http://wg21.cmeerw.net/cwg/issue2307
-[cwg2313]: http://wg21.cmeerw.net/cwg/issue2313
-[cwg2315]: http://wg21.cmeerw.net/cwg/issue2315
-[cwg2338]: http://wg21.cmeerw.net/cwg/issue2338
-
 
 ## Library Issueへの対応
 
 | LWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
-| [2870][lwg2870] | Default value of parameter theta of polar should be dependent | |
-| [2935][lwg2935] | What should create_directories do when p already exists but is not a directory? | |
-| [2941][lwg2941] | [thread.req.timing] wording should apply to both member and namespace-level functions | |
-| [2944][lwg2944] | LWG 2905 accidentally removed requirement that construction of the deleter doesn't throw an exception | |
-| [2945][lwg2945] | Order of template parameters in optional comparisons | |
-| [2948][lwg2948] | `unique_ptr` does not define `operator<<` for stream output | |
-| [2950][lwg2950] | `std::byte` operations are misspecified | |
-| [2953][lwg2953] | LWG 2853 should apply to `deque::erase` too | |
-| [2964][lwg2964] | Apparently redundant requirement for `dynamic_pointer_cast` | |
-| [2965][lwg2965] | Non-existing `path::native_string()` in `filesystem_error::what()` specification | |
-| [2972][lwg2972] | What is `is_trivially_destructible_v<int>`? | |
-| [2976][lwg2976] | Dangling `uses_allocator` specialization for `packaged_task` | |
-| [2977][lwg2977] | `unordered_meow::merge()` has incorrect Throws: clause | |
-| [2978][lwg2978] | Hash support for `pmr::string` and friends | |
-| [2979][lwg2979] | `aligned_union` should require complete object types | |
-| [2980][lwg2980] | Cannot `compare_exchange` empty pointers | |
-| [2981][lwg2981] | Remove redundant deduction guides from standard library | |
-| [2982][lwg2982] | Making `size_type` consistent in associative container deduction guides | |
-| [2988][lwg2988] | Clause 32 cleanup missed one typename
-| [2993][lwg2993] | `reference_wrapper<T>` conversion from `T&&` | |
-| [2998][lwg2998] | Requirements on function objects passed to `{forward_,}list`-specific algorithms | |
-| [3001][lwg3001] | `weak_ptr::element_type` needs `remove_extent_t` | |
-| [3024][lwg3024] | variant's copies must be deleted instead of disabled via SFINAE | |
-| [2958][lwg2958] | Moves improperly defined as deleted | |
-
-[lwg2870]: http://wg21.cmeerw.net/lwg/issue2870
-[lwg2935]: http://wg21.cmeerw.net/lwg/issue2935
-[lwg2941]: http://wg21.cmeerw.net/lwg/issue2941
-[lwg2944]: http://wg21.cmeerw.net/lwg/issue2944
-[lwg2945]: http://wg21.cmeerw.net/lwg/issue2945
-[lwg2948]: http://wg21.cmeerw.net/lwg/issue2948
-[lwg2950]: http://wg21.cmeerw.net/lwg/issue2950
-[lwg2953]: http://wg21.cmeerw.net/lwg/issue2953
-[lwg2964]: http://wg21.cmeerw.net/lwg/issue2964
-[lwg2965]: http://wg21.cmeerw.net/lwg/issue2965
-[lwg2972]: http://wg21.cmeerw.net/lwg/issue2972
-[lwg2976]: http://wg21.cmeerw.net/lwg/issue2976
-[lwg2977]: http://wg21.cmeerw.net/lwg/issue2977
-[lwg2978]: http://wg21.cmeerw.net/lwg/issue2978
-[lwg2979]: http://wg21.cmeerw.net/lwg/issue2979
-[lwg2980]: http://wg21.cmeerw.net/lwg/issue2980
-[lwg2981]: http://wg21.cmeerw.net/lwg/issue2981
-[lwg2982]: http://wg21.cmeerw.net/lwg/issue2982
-[lwg2988]: http://wg21.cmeerw.net/lwg/issue2988
-[lwg2993]: http://wg21.cmeerw.net/lwg/issue2993
-[lwg2998]: http://wg21.cmeerw.net/lwg/issue2998
-[lwg3001]: http://wg21.cmeerw.net/lwg/issue3001
-[lwg3024]: http://wg21.cmeerw.net/lwg/issue3024
-[lwg2958]: http://wg21.cmeerw.net/lwg/issue2958

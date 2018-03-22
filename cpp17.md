@@ -656,7 +656,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2781][lwg2781] | Contradictory requirements for `std::function` and `std::reference_wrapper` | |
 | [2782][lwg2782] | `scoped_allocator_adaptor` constructors must be constrained | |
 | [2784][lwg2784] | Resolution to LWG 2484 is missing "otherwise, no effects" and is hard to parse | |
-| [2785][lwg2785] | `quoted` should work with `basic_string_view` | |
+| [2785][lwg2785] | `quoted` should work with `basic_string_view` | 完了 |
 | [2786][lwg2786] | Annex C should mention `shared_ptr` changes for array support | |
 | [2787][lwg2787] | [file_status.cons] doesn't match class definition | |
 | [2788][lwg2788] | `basic_string` range mutators unintentionally require a default constructible allocator | |

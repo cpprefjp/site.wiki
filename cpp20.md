@@ -3,10 +3,14 @@
 - [Trip report: Summer ISO C++ standards meeting (Toronto)](https://herbsutter.com/2017/07/15/trip-report-summer-iso-c-standards-meeting-toronto/)
 - [2017 Toronto ISO C++ Committee Discussion Thread (Concepts in C++20; Coroutines, Ranges and Networking TSes published)](https://www.reddit.com/r/cpp/comments/6ngkgc/2017_toronto_iso_c_committee_discussion_thread/)
 - [2017 Albuquerque ISO C++ Committee Reddit Trip Report](https://www.reddit.com/r/cpp/comments/7ca2sh/2017_albuquerque_iso_c_committee_reddit_trip/)
+- [2018 Jacksonville ISO C++ Committee Reddit Trip Report - Reddit](https://www.reddit.com/r/cpp/comments/854mu9/2018_jacksonville_iso_c_committee_reddit_trip/)
+- [Jacksonville’18 ISO C++ Report - Jornadas using std::cpp](https://usingstdcpp.org/2018/03/18/jacksonville18-iso-cpp-report/)
+
 
 ## Editor's Report
 - [N4688 2017年06月 Toronto会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4688.html)
 - [N4714 2017年12月 Albuquerque会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4714.html)
+- [N4740 2018年03月 Jacksonville会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/n4740.html)
 
 
 ## 言語機能の提案文書への対応
@@ -31,6 +35,14 @@
 | [P0624R2][p0624] | 状態を持たないラムダ式を、デフォルト構築可能、代入可能とする | |
 | [P0767R1][p0767] | PODを非推奨化 | |
 | [P0315R4][p0315] | 評価されない文脈でのラムダ式 | |
+| [P0840R2][p0840] | 空オブジェクトを言語サポート | |
+| [P0962R1][p0962] | 範囲for文がカスタマイゼーションポイントを見つけるルールを緩和 | |
+| [P0969R0][p0969] | friend指定された関数内から構造化束縛を使用して非公開メンバ変数にアクセスすることを許可 | |
+| [P0961R1][p0961] | 構造化束縛がカスタマイゼーションポイントを見つけるルールを緩和 | |
+| [P0634R3][p0634] | 型の文脈で`typename`の省略を許可 | |
+| [P0780R2][p0780] | ラムダ式の初期化キャプチャでのパック展開を許可 | |
+| [P0479R5][p0479] | 当たる確率が高い分岐と、当たる確率が低い分岐をコンパイラに伝える属性を追加 | |
+| [P0905R1][p0905] | 宇宙船演算子に対称性をもたせる (n4740でwording changeあり) | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html
 [p0704]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0704r1.html
@@ -50,6 +62,14 @@
 [p0624]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0624r2.pdf
 [p0767]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0767r1.html
 [p0315]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0315r4.pdf
+[p0840]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0840r2.html
+[p0962]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0962r1.html
+[p0969]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0969r0.pdf
+[p0961]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0961r1.html
+[p0634]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0634r3.html
+[p0780]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0780r2.html
+[p0479]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0479r5.html
+[p0905]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0905r1.html
 
 
 ## ライブラリ機能の提案文書への対応
@@ -71,6 +91,14 @@
 | [P0020R6][p0020] | Floating point atomic | |
 | [P0616R0][p0616] | De-pessimize legacy `<numeric>` algorithms with `std::move` | |
 | [P0457R2][p0457] | String prefix and suffix checking | |
+| [P0754R2][p0754] | `<version>` | |
+| [P0809R0][p0809] | Comparing unordered containers | |
+| [P0355R7][p0355] | Extending chrono to calendars and time zones (n4740でwording changeあり) | |
+| [P0966R1][p0966] | `string::reserve` should not shrink | |
+| [P0551R3][p0551] | Thou shalt not specialize std function templates! | 完了 (C++20の概要ページに記載) |
+| [P0753R2][p0753] | Manipulators for C++ synchronized buffered ostream | |
+| [P0122R7][p0122] | `<span>` (n4740でwording changeあり) | |
+| [P0858R0][p0858] | Constexpr iterator requirements | |
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html
 [p0674]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0674r1.html
@@ -87,14 +115,120 @@
 [p0020]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0020r6.html
 [p0616]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0616r0.pdf
 [p0457]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0457r2.html
+[p0754]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0754r2.pdf
+[p0809]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0809r0.pdf
+[p0355]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0355r7.html
+[p0966]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0966r1.html
+[p0551]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0551r3.pdf
+[p0753]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0753r2.pdf
+[p0122]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0122r7.pdf
+[p0858]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0858r0.html
 
 
 ## Core Issueへの対応
 
 | CWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
+| [1893][cwg1893] | Function-style cast with braced-init-lists and empty pack expansions | |
+| [1910][cwg1910] | "Shall" requirement applied to runtime behavior | |
+| [1983][cwg1983] | Inappropriate use of virt-specifier | |
+| [2059][cwg2059] | Linkage and deduced return types | |
+| [2081][cwg2081] | Deduced return type in redeclaration or specialization of function template | |
+| [2088][cwg2088] | Late tiebreakers in partial ordering | |
+| [2092][cwg2092] | Deduction failure and overload resolution | |
+| [2164][cwg2164] | Name hiding and using-directives | |
+| [2226][cwg2226] | Xvalues vs lvalues in conditional expressions | |
+| [2227][cwg2227] | Destructor access and default member initializers | |
+| [2229][cwg2229] | Volatile unnamed bit-fields | |
+| [2234][cwg2234] | Missing rules for simple-template-id as class-name | |
+| [2235][cwg2235] | Partial ordering and non-dependent types | |
+| [2237][cwg2237] | Can a template-id name a constructor? | |
+| [2255][cwg2255] | Instantiated static data member templates | |
+| [2260][cwg2260] | Explicit specializations of deleted member functions | |
+| [2299][cwg2299] | `constexpr` vararg functions | |
+
+[cwg1893]: https://wg21.cmeerw.net/cwg/issue1893
+[cwg1910]: https://wg21.cmeerw.net/cwg/issue1910
+[cwg1983]: https://wg21.cmeerw.net/cwg/issue1983
+[cwg2059]: https://wg21.cmeerw.net/cwg/issue2059
+[cwg2081]: https://wg21.cmeerw.net/cwg/issue2081
+[cwg2088]: https://wg21.cmeerw.net/cwg/issue2088
+[cwg2092]: https://wg21.cmeerw.net/cwg/issue2092
+[cwg2164]: https://wg21.cmeerw.net/cwg/issue2164
+[cwg2226]: https://wg21.cmeerw.net/cwg/issue2226
+[cwg2227]: https://wg21.cmeerw.net/cwg/issue2227
+[cwg2229]: https://wg21.cmeerw.net/cwg/issue2229
+[cwg2234]: https://wg21.cmeerw.net/cwg/issue2234
+[cwg2235]: https://wg21.cmeerw.net/cwg/issue2235
+[cwg2237]: https://wg21.cmeerw.net/cwg/issue2237
+[cwg2255]: https://wg21.cmeerw.net/cwg/issue2255
+[cwg2260]: https://wg21.cmeerw.net/cwg/issue2260
+[cwg2299]: https://wg21.cmeerw.net/cwg/issue2299
 
 ## Library Issueへの対応
 
 | LWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
+| [2164][lwg2164] | What are the semantics of `vector.emplace(vector.begin(), vector.back())`? | |
+| [2243][lwg2243] | `istream::putback` problem | |
+| [2816][lwg2816] | `resize_file` has impossible postcondition | |
+| [2843][lwg2843] | Unclear behavior of `std::pmr::memory_resource::do_allocate()` | |
+| [2849][lwg2849] | Why does `!is_regular_file(from)` cause `copy_file` to report a "file already exists" error? | |
+| [2851][lwg2851] | `std::filesystem` enum classes are now underspecified | |
+| [2969][lwg2969] | `polymorphic_allocator::construct()` shouldn't pass `resource()` | |
+| [2975][lwg2975] | Missing case for `pair` construction in scoped and polymorphic allocators | |
+| [2989][lwg2989] | `path`'s stream insertion operator lets you insert everything under the sun | |
+| [3000][lwg3000] | `monotonic_memory_resource::do_is_equal` uses `dynamic_cast` unnecessarily | |
+| [3004][lwg3004] | [string.capacity] and [vector.capacity] should specify time complexity for `capacity()` | |
+| [3005][lwg3005] | Destruction order of arrays by `make_shared`/`allocate_shared` only recommended? | |
+| [3007][lwg3007] | `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction | |
+| [3009][lwg3009] | Including `<string_view>` doesn't provide `std::size/empty/data` | |
+| [3013][lwg3013] | (`recursive_`)`directory_iterator` construction and traversal should not be `noexcept` | |
+| [3014][lwg3014] | More `noexcept` issues with filesystem operations | |
+| [3015][lwg3015] | `copy_options::unspecified` underspecified | |
+| [3017][lwg3017] | `list` `splice` functions should use `addressof` | |
+| [3026][lwg3026] | `filesystem::weakly_canonical` still defined in terms of `canonical(p, base)` | |
+| [3030][lwg3030] | Who shall meet the requirements of `try_lock`? | |
+| [3034][lwg3034] | [P0767R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0767r1.html) breaks previously-standard-layout types | |
+| [3035][lwg3035] | `std::allocator`'s constructors should be `constexpr` | |
+| [3039][lwg3039] | Unnecessary `decay` in `thread` and `packaged_task` | |
+| [3041][lwg3041] | Unnecessary `decay` in `reference_wrapper` | |
+| [3042][lwg3042] | `is_literal_type_v` should be `inline` | |
+| [3043][lwg3043] | Bogus postcondition for `filesystem_error` constructor | |
+| [3045][lwg3045] | `atomic<`floating-point`>` doesn't have `value_type` or `difference_type` | |
+| [3048][lwg3048] | `transform_reduce(exec, first1, last1, first2, init)` discards execution policy | |
+| [3051][lwg3051] | Floating point classifications were inadvertently changed in [P0175](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | |
+| [2946][lwg2946] | [LWG 2758](https://wg21.cmeerw.net/lwg/issue2758)'s resolution missed further corrections | |
+| [3075][lwg3075] | `basic_string` needs deduction guides from `basic_string_view` | |
+
+[lwg2164]: https://wg21.cmeerw.net/lwg/issue2164
+[lwg2243]: https://wg21.cmeerw.net/lwg/issue2243
+[lwg2816]: https://wg21.cmeerw.net/lwg/issue2816
+[lwg2843]: https://wg21.cmeerw.net/lwg/issue2843
+[lwg2849]: https://wg21.cmeerw.net/lwg/issue2849
+[lwg2851]: https://wg21.cmeerw.net/lwg/issue2851
+[lwg2869]: https://wg21.cmeerw.net/lwg/issue2869
+[lwg2875]: https://wg21.cmeerw.net/lwg/issue2875
+[lwg2989]: https://wg21.cmeerw.net/lwg/issue2989
+[lwg3000]: https://wg21.cmeerw.net/lwg/issue3000
+[lwg3004]: https://wg21.cmeerw.net/lwg/issue3004
+[lwg3005]: https://wg21.cmeerw.net/lwg/issue3005
+[lwg3007]: https://wg21.cmeerw.net/lwg/issue3007
+[lwg3009]: https://wg21.cmeerw.net/lwg/issue3009
+[lwg3013]: https://wg21.cmeerw.net/lwg/issue3013
+[lwg3014]: https://wg21.cmeerw.net/lwg/issue3014
+[lwg3015]: https://wg21.cmeerw.net/lwg/issue3015
+[lwg3017]: https://wg21.cmeerw.net/lwg/issue3017
+[lwg3026]: https://wg21.cmeerw.net/lwg/issue3026
+[lwg3030]: https://wg21.cmeerw.net/lwg/issue3030
+[lwg3034]: https://wg21.cmeerw.net/lwg/issue3034
+[lwg3035]: https://wg21.cmeerw.net/lwg/issue3035
+[lwg3039]: https://wg21.cmeerw.net/lwg/issue3039
+[lwg3041]: https://wg21.cmeerw.net/lwg/issue3041
+[lwg3042]: https://wg21.cmeerw.net/lwg/issue3042
+[lwg3043]: https://wg21.cmeerw.net/lwg/issue3043
+[lwg3045]: https://wg21.cmeerw.net/lwg/issue3045
+[lwg3048]: https://wg21.cmeerw.net/lwg/issue3048
+[lwg3051]: https://wg21.cmeerw.net/lwg/issue3051
+[lwg2946]: https://wg21.cmeerw.net/lwg/issue2946
+[lwg3075]: https://wg21.cmeerw.net/lwg/issue3075

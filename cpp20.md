@@ -207,8 +207,8 @@
 [lwg2843]: https://wg21.cmeerw.net/lwg/issue2843
 [lwg2849]: https://wg21.cmeerw.net/lwg/issue2849
 [lwg2851]: https://wg21.cmeerw.net/lwg/issue2851
-[lwg2869]: https://wg21.cmeerw.net/lwg/issue2869
-[lwg2875]: https://wg21.cmeerw.net/lwg/issue2875
+[lwg2969]: https://wg21.cmeerw.net/lwg/issue2969
+[lwg2975]: https://wg21.cmeerw.net/lwg/issue2975
 [lwg2989]: https://wg21.cmeerw.net/lwg/issue2989
 [lwg3000]: https://wg21.cmeerw.net/lwg/issue3000
 [lwg3004]: https://wg21.cmeerw.net/lwg/issue3004

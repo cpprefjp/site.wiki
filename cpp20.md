@@ -91,7 +91,7 @@
 | [P0020R6][p0020] | Floating point atomic | |
 | [P0616R0][p0616] | De-pessimize legacy `<numeric>` algorithms with `std::move` | |
 | [P0457R2][p0457] | String prefix and suffix checking | |
-| [P0754R2][p0754] | `<version>` | |
+| [P0754R2][p0754] | `<version>` | 完了 |
 | [P0809R0][p0809] | Comparing unordered containers | |
 | [P0355R7][p0355] | Extending chrono to calendars and time zones (n4740でwording changeあり) | |
 | [P0966R1][p0966] | `string::reserve` should not shrink | |

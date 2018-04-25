@@ -74,7 +74,7 @@
 | [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) | 数学の特殊関数 | 完了 |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `any` | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `optional` | 完了 |
-| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `string_view` | faithandbrave |
+| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `string_view` | 完了 |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | メモリプール | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | 検索アルゴリズム | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | サンプリングアルゴリズム | 完了 |
@@ -116,14 +116,14 @@
 | [P0337R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0337r0.html) | `polymorphic_allocator`の代入演算子を`delete`定義 | |
 | [P0358R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r1.html) | `not_fn`の仕様整理 | 完了 |
 | [P0219R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0219r1.html) | パス同士の関係演算 | faithandbrave |
-| [P0392R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0392r0.pdf) | `path`クラスによる`string_view`のアダプト | |
+| [P0392R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0392r0.pdf) | `path`クラスによる`string_view`のアダプト | 完了 |
 | [P0394R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0394r4.html) | 並列アルゴリズムでの`terminate()`のハンドリング | |
 | [P0336R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0336r1.pdf) | 並列アルゴリズムの実行ポリシーを名称変更 | |
 | [P0371R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0371r1.html) | `memory_order_consume`を一時的に非推奨化 | 完了 |
 | [P0346R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0346r1.pdf) | 乱数ライブラリの言葉づかいを変更。 s/UniformRandomNumberGenerator/UniformRandomBitGenerator。s/URNG/URBG/ | |
 | [P0180R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0180r2.html) | `std[0-9]+`名前空間を将来のために予約 | |
 | [P0426R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0426r0.html) | `char_traits`の`constexpr`対応 | 完了 |
-| [P0403R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0403r0.html) | `basic_string_view`のリテラル | |
+| [P0403R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0403r0.html) | `basic_string_view`のリテラル | 完了 |
 | [P0505R0](http://wg21.link/p0505r0) | Chronoライブラリ `duration`クラスと`time_point`クラスの変更操作を`constexpr`対応 | |
 | [P0418R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0418r1.html) | atomicメモリオーダーの調整 | |
 | [P0508R0](http://wg21.link/p0508r0) | `node_handle`の構造化束縛対応 | |
@@ -632,24 +632,24 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2738][lwg2738] | `is_constructible`に`void`を適用した場合の仕様が未規定 | 完了 |
 | [2739][lwg2739] | Issue with `time_point` non-member subtraction with an `unsigned` duration | |
 | [2740][lwg2740] | `constexpr optional<T>::operator->` | 完了 |
-| [2742][lwg2742] | Inconsistent `string` interface taking `string_view` | |
+| [2742][lwg2742] | Inconsistent `string` interface taking `string_view` | 完了 |
 | [2744][lwg2744] | `any`'s `in_place` constructors | |
 | [2747][lwg2747] | Possibly redundant `std::move` in [alg.foreach] | |
 | [2748][lwg2748] | swappable traits for `optional`s | 完了 |
 | [2749][lwg2749] | swappable traits for `variant`s | |
 | [2752][lwg2752] | Throws: clauses of `async` and `packaged_task` are unimplementable | |
 | [2754][lwg2754] | The `in_place` constructors and `emplace` functions added by P0032R3 don't require `CopyConstructible` | |
-| [2755][lwg2755] | [string.view.io] uses non-existent `basic_string_view::to_string` function | |
+| [2755][lwg2755] | [string.view.io] uses non-existent `basic_string_view::to_string` function | 完了 |
 | [2756][lwg2756] | `optional<T>` should 'forward' `T`'s implicit conversions | 完了 |
 | [2758][lwg2758] | `std::string{}.assign("ABCDE", 0, 1)` is ambiguous | |
 | [2759][lwg2759] | `gcd` / `lcm` and `bool` | 完了 |
 | [2760][lwg2760] | non-`const` `basic_string::data` should not invalidate iterators | |
 | [2765][lwg2765] | Did LWG 1123 go too far? | |
 | [2767][lwg2767] | `not_fn` `call_wrapper` can form invalid types | 完了 |
-| [2771][lwg2771] | Broken Effects: of some `basic_string::compare` functions in terms of `basic_string_view` | |
+| [2771][lwg2771] | Broken Effects: of some `basic_string::compare` functions in terms of `basic_string_view` | 完了 |
 | [2773][lwg2773] | Making `std::ignore` `constexpr` | |
-| [2777][lwg2777] | `basic_string_view::copy` should use `char_traits::copy` | |
-| [2778][lwg2778] | `basic_string_view` is missing `constexpr` | |
+| [2777][lwg2777] | `basic_string_view::copy` should use `char_traits::copy` | 完了 |
+| [2778][lwg2778] | `basic_string_view` is missing `constexpr` | 完了 |
 | [2260][lwg2260] | Missing requirement for `Allocator::pointer` | |
 | [2768][lwg2268] | `any_cast` and move semantics (no changes, resolved by 2769) | |
 | [2769][lwg2269] | Redundant const in the return type of `any_cast(const any&)` | |
@@ -669,7 +669,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2806][lwg2806] | Base class of `bad_optional_access` | 完了 |
 | [2807][lwg2807] | `std::invoke` should use `std::is_nothrow_callable` | |
 | [2824][lwg2824] | `list::sort` should say that the order of elements is unspecified if an exception is thrown | |
-| [2826][lwg2826] | `string_view` iterators use old wording | |
+| [2826][lwg2826] | `string_view` iterators use old wording | 完了 |
 | [2834][lwg2834] | Resolution to LWG 2223 is missing wording about end iterators | |
 | [2835][lwg2836] | Resolution to LWG 2536 seems to misspecify `<tgmath.h>` | |
 | [2837][lwg2837] | `gcd` and `lcm` should support a wider range of input values | 完了 |

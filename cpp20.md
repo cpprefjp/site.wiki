@@ -5,6 +5,7 @@
 - [2017 Albuquerque ISO C++ Committee Reddit Trip Report](https://www.reddit.com/r/cpp/comments/7ca2sh/2017_albuquerque_iso_c_committee_reddit_trip/)
 - [2018 Jacksonville ISO C++ Committee Reddit Trip Report - Reddit](https://www.reddit.com/r/cpp/comments/854mu9/2018_jacksonville_iso_c_committee_reddit_trip/)
 - [Jacksonville’18 ISO C++ Report - Jornadas using std::cpp](https://usingstdcpp.org/2018/03/18/jacksonville18-iso-cpp-report/)
+- [2018 Rapperswil ISO C++ Committee Trip Report (Contracts for C++20; Parallelism TS v2 published; Draft Reflection TS)](https://www.reddit.com/r/cpp/comments/8prqzm/2018_rapperswil_iso_c_committee_trip_report/)
 
 
 ## Editor's Report

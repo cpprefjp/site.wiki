@@ -175,7 +175,7 @@
 | [2816][lwg2816] | `resize_file` has impossible postcondition | |
 | [2843][lwg2843] | Unclear behavior of `std::pmr::memory_resource::do_allocate()` | |
 | [2849][lwg2849] | Why does `!is_regular_file(from)` cause `copy_file` to report a "file already exists" error? | |
-| [2851][lwg2851] | `std::filesystem` enum classes are now underspecified | |
+| [2851][lwg2851] | `std::filesystem` enum classes are now underspecified | 完了 |
 | [2969][lwg2969] | `polymorphic_allocator::construct()` shouldn't pass `resource()` | |
 | [2975][lwg2975] | Missing case for `pair` construction in scoped and polymorphic allocators | |
 | [2989][lwg2989] | `path`'s stream insertion operator lets you insert everything under the sun | |

@@ -722,7 +722,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [P0682R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0682r1.html) | Repairing elementary string conversions | |
 | [P0739R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0739r0.html) | Some improvements to class template argument deduction integration into the standard library | |
 | [2870][lwg2870] | Default value of parameter theta of polar should be dependent | |
-| [2935][lwg2935] | What should create_directories do when p already exists but is not a directory? | |
+| [2935][lwg2935] | What should `create_directories` do when `p` already exists but is not a directory? | |
 | [2941][lwg2941] | [thread.req.timing] wording should apply to both member and namespace-level functions | |
 | [2944][lwg2944] | LWG 2905 accidentally removed requirement that construction of the deleter doesn't throw an exception | |
 | [2945][lwg2945] | Order of template parameters in optional comparisons | |

@@ -186,7 +186,7 @@
 | [3009][lwg3009] | Including `<string_view>` doesn't provide `std::size/empty/data` | 完了 |
 | [3013][lwg3013] | (`recursive_`)`directory_iterator` construction and traversal should not be `noexcept` | |
 | [3014][lwg3014] | More `noexcept` issues with filesystem operations | 完了 |
-| [3015][lwg3015] | `copy_options::unspecified` underspecified | |
+| [3015][lwg3015] | `copy_options::unspecified` underspecified | 完了 |
 | [3017][lwg3017] | `list` `splice` functions should use `addressof` | |
 | [3026][lwg3026] | `filesystem::weakly_canonical` still defined in terms of `canonical(p, base)` | |
 | [3030][lwg3030] | Who shall meet the requirements of `try_lock`? | |

@@ -557,7 +557,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2673][lwg2673] | `status()` effects cannot be implemented as specified | |
 | [2596][lwg2596] | `vector::data()`はポインタの取得に`addressof()`を使用するべき | 完了 |
 | [2674][lwg2674] | Bidirectional iterator requirement on `path::iterator` is very expensive | |
-| [2683][lwg2683] | `filesystem::copy()` says "no effects" (see below) | |
+| [2683][lwg2683] | `filesystem::copy()` says "no effects" (see below) | 完了 |
 | [2684][lwg2684] | `priority_queue` lacking comparator `typedef` | |
 | [2685][lwg2685] | `shared_ptr` deleters must not throw on move construction | |
 | [2688][lwg2688] | `clamp` misses preconditions and has extraneous condition on result | |
@@ -618,7 +618,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2678][lwg2678] | `std::filesystem` `enum class`es overspecified | |
 | [2679][lwg2679] | Inconsistent use of "Effects: Equivalent to" | |
 | [2680][lwg2680] | Add "Equivalent to" to filesystem | |
-| [2681][lwg2681] | `filesystem::copy()` cannot copy symlinks | |
+| [2681][lwg2681] | `filesystem::copy()` cannot copy symlinks | 完了 |
 | [2686][lwg2686] | Why is `std::hash` specialized for `error_code`, but not `error_condition`? | |
 | [2694][lwg2694] | Application of LWG 436 accidentally deleted definition of "facet" | |
 | [2696][lwg2696] | Interaction between `make_shared` and `enable_shared_from_this` is underspecified | |

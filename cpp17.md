@@ -717,7 +717,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2966][lwg2966] | Incomplete resolution of US 74 | |
 | [2974][lwg2974] | Diagnose out of bounds `tuple_element` / `variant_alternative` | |
 | [2901][lwg2901] | `variant`s cannot properly support allocators | |
-| [2956][lwg2956] | `filesystem::canonical()` still defined in terms of `absolute(p, base)` | |
+| [2956][lwg2956] | `filesystem::canonical()` still defined in terms of `absolute(p, base)` | 完了 |
 | [2952][lwg2952] | `iterator_traits` should work for pointers to cv `T` | 完了 |
 | [P0682R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0682r1.html) | Repairing elementary string conversions | |
 | [P0739R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0739r0.html) | Some improvements to class template argument deduction integration into the standard library | |

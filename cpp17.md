@@ -138,7 +138,7 @@
 | [P0517R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0517r0.html) | `future_error`のオブジェクトを作れるようにする | |
 | [P0435R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0435r1.pdf) | `common_type`の問題を修正 | |
 | [P0298R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0298r3.pdf) | `std::byte`型を追加 | 完了 |
-| [P0317R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0317r1.html) | Directory entry caching for filesystem | |
+| [P0317R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0317r1.html) | Directory entry caching for filesystem | 完了 |
 | [P0492R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0492r2.html) | Proposed resolution of C++17 National Body comments for filesystems | |
 | [P0430R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0430r2.pdf) | File system library on non-POSIX-like operating systems | 完了 |
 | [P0452R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0452r1.html) | Unifying `<numeric>` parallel algorithms | |

@@ -79,7 +79,7 @@
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | 検索アルゴリズム | |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | サンプリングアルゴリズム | 完了 |
 | [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | タプルを展開して関数呼び出しする`apply`関数 | |
-| [P0218R1](http://isocpp.org/files/papers/P0218r1.html) | Filesystem TS | faithandbrave |
+| [P0218R1](http://isocpp.org/files/papers/P0218r1.html) | Filesystem TS | 完了 |
 | [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) | `shared_from_this`の指す先が書き換わらないことを規定 | |
 | [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | 完了 |
 | [P0152R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0152r1.html) | `constexpr atomic<T>::is_always_lock_free` | 完了 |
@@ -139,7 +139,7 @@
 | [P0435R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0435r1.pdf) | `common_type`の問題を修正 | |
 | [P0298R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0298r3.pdf) | `std::byte`型を追加 | 完了 |
 | [P0317R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0317r1.html) | Directory entry caching for filesystem | 完了 |
-| [P0492R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0492r2.html) | Proposed resolution of C++17 National Body comments for filesystems | |
+| [P0492R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0492r2.html) | Proposed resolution of C++17 National Body comments for filesystems | 完了 |
 | [P0430R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0430r2.pdf) | File system library on non-POSIX-like operating systems | 完了 |
 | [P0452R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0452r1.html) | Unifying `<numeric>` parallel algorithms | |
 | [P0518R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0518r1.html) | Allowing copies as arguments to function objects given to parallel algorithms | |
@@ -569,7 +569,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2687][lwg2687] | `{inclusive,exclusive}_scan` misspecified | |
 | [2704][lwg2704] | `recursive_directory_iterator`'s members should require '`*this` is dereferenceable' | |
 | [2711][lwg2711] | `path` is convertible from approximately everything under the sun | |
-| [2725][lwg2725] | `filesystem::exists(const path&, error_code&)` error reporting | |
+| [2725][lwg2725] | `filesystem::exists(const path&, error_code&)` error reporting | 完了 |
 | [2312][lwg2312] | `tuple`'s constructor constraints need to be phrased more precisely | |
 | [2422][lwg2422] | `std::numeric_limits<T>::is_modulo`の符号あり整数型に対する仕様が間違っている | 完了 |
 | [2709][lwg2709] | `offsetof` is unnecessarily imprecise | |
@@ -615,9 +615,9 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2664][lwg2664] | `operator/` (and other append) semantics not useful if argument has root | |
 | [2672][lwg2672] | Should `is_empty` use `error_code` in its specification? | |
 | [2676][lwg2676] | Provide `filesystem::path` overloads for "File-based streams" | |
-| [2678][lwg2678] | `std::filesystem` `enum class`es overspecified | |
+| [2678][lwg2678] | `std::filesystem` `enum class`es overspecified | 完了 |
 | [2679][lwg2679] | Inconsistent use of "Effects: Equivalent to" | |
-| [2680][lwg2680] | Add "Equivalent to" to filesystem | |
+| [2680][lwg2680] | Add "Equivalent to" to filesystem | 完了 |
 | [2681][lwg2681] | `filesystem::copy()` cannot copy symlinks | 完了 |
 | [2686][lwg2686] | Why is `std::hash` specialized for `error_code`, but not `error_condition`? | |
 | [2694][lwg2694] | Application of LWG 436 accidentally deleted definition of "facet" | |
@@ -730,7 +730,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2950][lwg2950] | `std::byte` operations are misspecified | 完了 |
 | [2953][lwg2953] | LWG 2853 should apply to `deque::erase` too | |
 | [2964][lwg2964] | Apparently redundant requirement for `dynamic_pointer_cast` | |
-| [2965][lwg2965] | Non-existing `path::native_string()` in `filesystem_error::what()` specification | |
+| [2965][lwg2965] | Non-existing `path::native_string()` in `filesystem_error::what()` specification | 完了 |
 | [2972][lwg2972] | What is `is_trivially_destructible_v<int>`? | |
 | [2976][lwg2976] | Dangling `uses_allocator` specialization for `packaged_task` | |
 | [2977][lwg2977] | `unordered_meow::merge()` has incorrect Throws: clause | |

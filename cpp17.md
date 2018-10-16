@@ -88,7 +88,7 @@
 | [P0025R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0025r0.html) | 値を範囲内に収める`clamp()`関数 | 完了 |
 | [P0154R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0154r1.html) | `constexpr std::hardware_{constructive,destructive}_interference_size` | |
 | [P0030R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0030r1.pdf) | `std::hypot()`関数に3引数版のオーバーロードを追加 | 完了 |
-| [P0031R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0031r0.html) | `reverse_iterator`, `move_iterator`, `array`の変更操作とランダムアクセスに`constexpr`を追加 | |
+| [P0031R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0031r0.html) | `reverse_iterator`, `move_iterator`, `array`の変更操作とランダムアクセスに`constexpr`を追加 | 完了 |
 | [P0272R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0272r1.html) | `basic_string`の非`const`版`data()`メンバ関数 | |
 | [P0077R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0077r2.html) | `is_callable`と`is_nothrow_callable` | |
 | [P0063R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0063r3.html) | Cの参照をC99からC11に変更 | |

@@ -67,7 +67,7 @@
 | [P0006R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html) | 値を返す型特性クラスの`constexpr`変数テンプレート版 | 完了 |
 | [P0092R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0092r1.html) | `<chrono>`の`duration`と`time_point`に対する丸め演算関数 `floor()`, `ceil()`, `round()`。 および`duration`に対する絶対値関数 `abs()` | 完了 |
 | [P0007R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0007r1.html) | オブジェクトを`const`にする`as_const()`関数 | 完了 |
-| [P0156R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0156r2.html) | `lock_guard`の可変引数版として`scoped_lock`を新設 | |
+| [P0156R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0156r2.html) | `lock_guard`の可変引数版として`scoped_lock`を新設 | 完了 |
 | [P0074R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0074r0.html) | `owner_less`で任意の要素型を持つ`shared_ptr`同士を比較できるようにする | 完了 |
 | [P0013R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html) | コンパイル時条件の論理演算を行う型特性 `conjuction`, `disjunction`, `negation`を追加 | |
 | [P0024R2](http://isocpp.org/files/papers/P0024R2.html) | Parallelism TS | |
@@ -720,7 +720,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2956][lwg2956] | `filesystem::canonical()` still defined in terms of `absolute(p, base)` | 完了 |
 | [2952][lwg2952] | `iterator_traits` should work for pointers to cv `T` | 完了 |
 | [P0682R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0682r1.html) | Repairing elementary string conversions | |
-| [P0739R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0739r0.html) | Some improvements to class template argument deduction integration into the standard library | |
+| [P0739R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0739r0.html) | Some improvements to class template argument deduction integration into the standard library | 完了 |
 | [2870][lwg2870] | Default value of parameter theta of polar should be dependent | |
 | [2935][lwg2935] | What should `create_directories` do when `p` already exists but is not a directory? | |
 | [2941][lwg2941] | [thread.req.timing] wording should apply to both member and namespace-level functions | |

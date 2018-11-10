@@ -680,7 +680,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2855][lwg2855] | `std::throw_with_nested("string_literal")` | |
 | [2866][lwg2866] | Incorrect derived classes constraints | |
 | [2857][lwg2857] | `{variant,optional,any}::emplace` should return the constructed value | optional完了 |
-| [2868][lwg2868] | Missing specification of `bad_any_cast::what()` | |
+| [2868][lwg2868] | Missing specification of `bad_any_cast::what()` | 完了 |
 | [2872][lwg2872] | Add definition for "direct-non-list-initialization" | |
 | [2890][lwg2890] | The definition of "object state" applies only to class types | |
 | [2801][lwg2801] | Default-constructibility of `unique_ptr` | |

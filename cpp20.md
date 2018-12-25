@@ -12,7 +12,7 @@
 - [N4688 2017年06月 Toronto会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4688.html)
 - [N4714 2017年12月 Albuquerque会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4714.html)
 - [N4740 2018年03月 Jacksonville会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/n4740.html)
-
+- [N4764 2018年07月 Rapperswil会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/n4764.html)
 
 ## 言語機能の提案文書への対応
 

@@ -44,6 +44,19 @@
 | [P0780R2][p0780] | ラムダ式の初期化キャプチャでのパック展開を許可 | |
 | [P0479R5][p0479] | 当たる確率が高い分岐と、当たる確率が低い分岐をコンパイラに伝える属性を追加 | |
 | [P0905R1][p0905] | 宇宙船演算子に対称性をもたせる (n4740でwording changeあり) | |
+| [P0806R2][p0806] | `[=]`による`this`の暗黙のキャプチャを非推奨化 | |
+| [P1042R1][p1042] | `__VA_OPT__`の仕様を明確化 | |
+| [P0929R2][p0929] | 抽象型のチェック | |
+| [P0732R2][p0732] | 非型テンプレートパラメータとしてクラス型を許可する | |
+| [P1025R1][p1025] | Unicode標準への参照を更新 | |
+| [P0528R3][p0528] | アトミックなcompare and exchangeでpadding bitが正しく動作するようにする | |
+| [P0722R3][p0722] | 可変長データを扱うクラスの効率的な`delete` | |
+| [P1064R0][p1064] | 定数式からの仮想関数の呼び出しを許可 | |
+| [P1008R1][p1008] | ユーザー宣言したコンストラクタを持つクラスの集成体初期化を禁止 | |
+| [P1120R0][p1120] | `<=>`演算子と他の比較演算子との一貫性を改善 | |
+| [P0542R5][p0542] | 契約に基づくプログラミング | |
+| [P0941R2][p0941] | 機能テストマクロ | |
+| [P0892R2][p0892] | コンストラクタを条件付きで`explicit`にする構文を追加 | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html
 [p0704]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0704r1.html
@@ -71,6 +84,19 @@
 [p0780]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0780r2.html
 [p0479]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0479r5.html
 [p0905]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0905r1.html
+[p0806]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0806r2.html
+[p1042]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1042r1.html
+[p0929]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0929r2.html
+[p0732]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0732r2.pdf
+[p1025]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1025r1.html
+[p0528]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0528r3.html
+[p0722]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0722r1.html
+[p1064]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1064r0.html
+[p1008]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1008r1.pdf
+[p1120]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1120r0.html
+[p0542]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0542r5.html
+[p0941]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0941r2.html
+[p0892]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0892r2.html
 
 
 ## ライブラリ機能の提案文書への対応
@@ -147,6 +173,18 @@
 | [2255][cwg2255] | Instantiated static data member templates | |
 | [2260][cwg2260] | Explicit specializations of deleted member functions | |
 | [2299][cwg2299] | `constexpr` vararg functions | |
+| [2254][cwg2254] | Standard-layout classes and bit-fields | |
+| [2293][cwg2293] | Requirements for simple-template-id used as a class-name | |
+| [2294][cwg2294] | Dependent auto static data members | |
+| [2321][cwg2321] | Conditional operator and cv-qualified class prvalues | |
+| [2322][cwg2322] | Substitution failure and lexical order | |
+| [2339][cwg2339] | Underspecified template arguments in structured bindings | |
+| [2233][cwg2233] | Function parameter packs following default arguments | |
+| [2249][cwg2249] | identifiers and id-expressions | |
+| [2285][cwg2285] | Issues with structured bindings | |
+| [2351][cwg2351] | void{} | |
+| [2356][cwg2356] | Base class copy and move constructors should not be inherited | |
+| [2359][cwg2359] | Unintended copy initialization with designated initializers (not a DR) | |
 
 [cwg1893]: https://wg21.cmeerw.net/cwg/issue1893
 [cwg1910]: https://wg21.cmeerw.net/cwg/issue1910
@@ -165,6 +203,18 @@
 [cwg2255]: https://wg21.cmeerw.net/cwg/issue2255
 [cwg2260]: https://wg21.cmeerw.net/cwg/issue2260
 [cwg2299]: https://wg21.cmeerw.net/cwg/issue2299
+[cwg2254]: https://wg21.cmeerw.net/cwg/issue2254
+[cwg2293]: https://wg21.cmeerw.net/cwg/issue2293
+[cwg2294]: https://wg21.cmeerw.net/cwg/issue2294
+[cwg2321]: https://wg21.cmeerw.net/cwg/issue2321
+[cwg2322]: https://wg21.cmeerw.net/cwg/issue2322
+[cwg2339]: https://wg21.cmeerw.net/cwg/issue2339
+[cwg2233]: https://wg21.cmeerw.net/cwg/issue2233
+[cwg2249]: https://wg21.cmeerw.net/cwg/issue2249
+[cwg2285]: https://wg21.cmeerw.net/cwg/issue2285
+[cwg2351]: https://wg21.cmeerw.net/cwg/issue2351
+[cwg2356]: https://wg21.cmeerw.net/cwg/issue2356
+[cwg2359]: https://wg21.cmeerw.net/cwg/issue2359
 
 ## Library Issueへの対応
 

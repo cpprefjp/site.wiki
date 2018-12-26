@@ -139,7 +139,7 @@
 | [P0019R8][p0019] | `atomic_ref` | |
 | [P0935R0][p0935] | Eradicating unnecessarily explicit default constructors from the standard library | |
 | [P0646R1][p0646] | Improving the return value of `erase`-like algorithms | |
-| [P0619R4][p0619] | Reviewing deprecated facilities of C++17 for C++20 | |
+| [P0619R4][p0619] | Reviewing deprecated facilities of C++17 for C++20 | 完了 |
 | [P0898R3][p0898] | Standard library concepts | |
 
 

@@ -126,6 +126,22 @@
 | [P0753R2][p0753] | Manipulators for C++ synchronized buffered ostream | |
 | [P0122R7][p0122] | `<span>` (n4740でwording changeあり) | |
 | [P0858R0][p0858] | Constexpr iterator requirements | |
+| [P0476R2][p0476] | Bit-casting object representations | |
+| [P0788R3][p0788] | Standard library specification in a concepts and contracts world | |
+| [P0458R2][p0458] | Checking for existence of an element in associative containers | |
+| [P0759R1][p0759] | `fpos` requirements | |
+| [P1023R0][p1023] | `constexpr` comparison operators for `std::array` | |
+| [P0769R2][p0769] | Add `shift` to `<algorithm>` | |
+| [P0887R1][p0887] | The identity metafunction | |
+| [P0879R0][p0879] | `constexpr` for `swap` and `swap`-related functions | |
+| [P0758R1][p0758] | Implicit conversion traits and utility functions | |
+| [P0556R3][p0556] | Integral power-of-2 operations | |
+| [P0019R8][p0019] | `atomic_ref` | |
+| [P0935R0][p0935] | Eradicating unnecessarily explicit default constructors from the standard library | |
+| [P0646R1][p0646] | Improving the return value of `erase`-like algorithms | |
+| [P0619R4][p0619] | Reviewing deprecated facilities of C++17 for C++20 | |
+| [P0898R3][p0898] | Standard library concepts | |
+
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html
 [p0674]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0674r1.html
@@ -150,6 +166,21 @@
 [p0753]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0753r2.pdf
 [p0122]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0122r7.pdf
 [p0858]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0858r0.html
+[p0476]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0476r2.html
+[p0788]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0788r3.pdf
+[p0458]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0458r2.html
+[p0759]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0759r1.html
+[p1023]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1023r0.pdf
+[p0769]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0769r2.pdf
+[p0887]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0887r1.pdf
+[p0879]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0879r0.html
+[p0758]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0758r1.html
+[p0556]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0556r3.html
+[p0019]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0019r8.html
+[p0935]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0935r0.html
+[p0646]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0646r1.pdf
+[p0619]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0619r4.html
+[p0898]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0898r3.pdf
 
 
 ## Core Issueへの対応
@@ -251,6 +282,21 @@
 | [3051][lwg3051] | Floating point classifications were inadvertently changed in [P0175](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | |
 | [2946][lwg2946] | [LWG 2758](https://wg21.cmeerw.net/lwg/issue2758)'s resolution missed further corrections | |
 | [3075][lwg3075] | `basic_string` needs deduction guides from `basic_string_view` | |
+| [2139][lwg2139] | What is a user-defined type? | |
+| [2970][lwg2970] | Return type of `std::visit` misspecified | |
+| [3058][lwg3058] | Parallel `adjacent_difference` shouldn't require creating temporaries | |
+| [3062][lwg3062] | Unnecessary decay_t in `is_execution_policy_v` should be `remove_cvref_t` | |
+| [3067][lwg3067] | `recursive_directory_iterator::pop` must invalidate | |
+| [3074][lwg3074] | Non-member functions for `valarray` should only deduce from the `valarray` | |
+| [3076][lwg3076] | `basic_string` CTAD ambiguity | |
+| [3079][lwg3079] | LWG 2935 forgot to fix the `existing_p` overloads of `create_directory` | |
+| [3080][lwg3080] | Floating point `from_chars` pattern specification breaks round-tripping | |
+| [3083][lwg3083] | What should `ios::iword(-1)` do? | |
+| [3094][lwg3094] | [time.duration.io] p4 makes surprising claims about encoding | |
+| [3100][lwg3100] | Unnecessary and confusing "empty span" wording | |
+| [3102][lwg3102] | Clarify span iterator and `const_iterator` behavior | |
+| [3104][lwg3104] | Fixing duration division | |
+| [2511][lwg2511] | Guaranteed copy elision for piecewise construction | |
 
 [lwg2164]: https://wg21.cmeerw.net/lwg/issue2164
 [lwg2243]: https://wg21.cmeerw.net/lwg/issue2243
@@ -283,3 +329,18 @@
 [lwg3051]: https://wg21.cmeerw.net/lwg/issue3051
 [lwg2946]: https://wg21.cmeerw.net/lwg/issue2946
 [lwg3075]: https://wg21.cmeerw.net/lwg/issue3075
+[lwg2139]: https://wg21.cmeerw.net/lwg/issue2139
+[lwg2970]: https://wg21.cmeerw.net/lwg/issue2970
+[lwg3058]: https://wg21.cmeerw.net/lwg/issue3058
+[lwg3062]: https://wg21.cmeerw.net/lwg/issue3062
+[lwg3067]: https://wg21.cmeerw.net/lwg/issue3067
+[lwg3074]: https://wg21.cmeerw.net/lwg/issue3074
+[lwg3076]: https://wg21.cmeerw.net/lwg/issue3076
+[lwg3079]: https://wg21.cmeerw.net/lwg/issue3079
+[lwg3080]: https://wg21.cmeerw.net/lwg/issue3080
+[lwg3083]: https://wg21.cmeerw.net/lwg/issue3083
+[lwg3094]: https://wg21.cmeerw.net/lwg/issue3094
+[lwg3100]: https://wg21.cmeerw.net/lwg/issue3100
+[lwg3102]: https://wg21.cmeerw.net/lwg/issue3102
+[lwg3104]: https://wg21.cmeerw.net/lwg/issue3104
+[lwg2511]: https://wg21.cmeerw.net/lwg/issue2511

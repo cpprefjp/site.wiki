@@ -126,7 +126,7 @@
 | [P0753R2][p0753] | Manipulators for C++ synchronized buffered ostream | |
 | [P0122R7][p0122] | `<span>` (n4740でwording changeあり) | |
 | [P0858R0][p0858] | Constexpr iterator requirements | |
-| [P0476R2][p0476] | Bit-casting object representations | |
+| [P0476R2][p0476] | オブジェクト表現のビットキャスト | 完了 |
 | [P0788R3][p0788] | Standard library specification in a concepts and contracts world | |
 | [P0458R2][p0458] | Checking for existence of an element in associative containers | |
 | [P0759R1][p0759] | `fpos` requirements | |

@@ -135,11 +135,11 @@
 | [P0887R1][p0887] | The identity metafunction | |
 | [P0879R0][p0879] | `constexpr` for `swap` and `swap`-related functions | |
 | [P0758R1][p0758] | Implicit conversion traits and utility functions | |
-| [P0556R3][p0556] | Integral power-of-2 operations | |
+| [P0556R3][p0556] | 2の乗数整数に対する操作 | 完了 |
 | [P0019R8][p0019] | `atomic_ref` | |
 | [P0935R0][p0935] | Eradicating unnecessarily explicit default constructors from the standard library | |
 | [P0646R1][p0646] | Improving the return value of `erase`-like algorithms | |
-| [P0619R4][p0619] | Reviewing deprecated facilities of C++17 for C++20 | 完了 |
+| [P0619R4][p0619] | C++17で非推奨となった機能を、C++20に向けてレビューする | 完了 |
 | [P0898R3][p0898] | Standard library concepts | |
 
 

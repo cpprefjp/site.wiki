@@ -13,6 +13,8 @@
 - [N4714 2017年12月 Albuquerque会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4714.html)
 - [N4740 2018年03月 Jacksonville会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/n4740.html)
 - [N4764 2018年07月 Rapperswil会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/n4764.html)
+- [N4792 2018年12月 San-Diego会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/n4792.html)
+
 
 ## 言語機能の提案文書への対応
 
@@ -57,6 +59,20 @@
 | [P0542R5][p0542] | 契約に基づくプログラミング | |
 | [P0941R2][p0941] | 機能テストマクロ | |
 | [P0892R2][p0892] | コンストラクタを条件付きで`explicit`にする構文を追加 | |
+| [P0668R5][p0668] | Revising the C++ memory model | |
+| [P0982R1][p0982] | Weaken release sequences | |
+| [P1084R2][p1084] | Today's return-type-requirements Are Insufficient | |
+| [P1289R1][p1289] | Access control in contract conditions | |
+| [P1002R1][p1002] | constexpr関数内でのtry-catchブロックを許可 | |
+| [P1327R1][p1327] | 定数式での`dynamic_cast`、多態的な`typeid`を許可 | |
+| [P1236R1][p1236] | 符号付き整数型が2の補数表現であることを規定 | |
+| [P0482R6][p0486] | UTF-8エンコーディングされた文字の型として`char8_t`を追加 | |
+| [P1353R0][p1353] | Missing feature test macros | |
+| [P1073R3][p1073] | 即時関数 | |
+| [P0595R2][p0595] | `std::is_constant_evaluated()` | |
+| [P1141R2][p1141] | Yet another approach for constrained declarations | |
+| [P1094R2][p1094] | 入れ子名前空間定義でのインライン名前空間 | |
+| [P1330R0][p1330] | 定数式内での共用体のアクティブメンバの変更を許可 | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html
 [p0704]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0704r1.html
@@ -97,6 +113,20 @@
 [p0542]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0542r5.html
 [p0941]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0941r2.html
 [p0892]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0892r2.html
+[p0668]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0668r5.html
+[p0982]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0982r1.html
+[p1084]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1084r2.pdf
+[p1289]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1289r1.pdf
+[p1002]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1002r1.pdf
+[p1327]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1327r1.html
+[p1236]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1236r1.html
+[p0486]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0482r6.html
+[p1353]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1353r0.html
+[p1073]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1073r3.html
+[p0595]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0595r2.html
+[p1141]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1141r2.html
+[p1094]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1094r2.html
+[p1330]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1330r0.pdf
 
 
 ## ライブラリ機能の提案文書への対応
@@ -216,6 +246,10 @@
 | [2351][cwg2351] | void{} | |
 | [2356][cwg2356] | Base class copy and move constructors should not be inherited | |
 | [2359][cwg2359] | Unintended copy initialization with designated initializers (not a DR) | |
+| [1636][cwg1636] | Bits required for negative enumerator values superseded by CWG Motion 10 | |
+| [1781][cwg1781] | Converting from `nullptr_t` to `bool` in overload resolution | |
+| [2133][cwg2133] | Converting `std::nullptr_t` to `bool` resolved by resolution to CWG1781 | |
+| [2373][cwg2373] | Incorrect handling of static member function templates in partial ordering | |
 
 [cwg1893]: https://wg21.cmeerw.net/cwg/issue1893
 [cwg1910]: https://wg21.cmeerw.net/cwg/issue1910
@@ -246,6 +280,10 @@
 [cwg2351]: https://wg21.cmeerw.net/cwg/issue2351
 [cwg2356]: https://wg21.cmeerw.net/cwg/issue2356
 [cwg2359]: https://wg21.cmeerw.net/cwg/issue2359
+[cwg1636]: https://wg21.cmeerw.net/cwg/issue1636
+[cwg1781]: https://wg21.cmeerw.net/cwg/issue1781
+[cwg2133]: https://wg21.cmeerw.net/cwg/issue2133
+[cwg2373]: https://wg21.cmeerw.net/cwg/issue2373
 
 ## Library Issueへの対応
 

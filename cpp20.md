@@ -171,6 +171,30 @@
 | [P0646R1][p0646] | Improving the return value of `erase`-like algorithms | |
 | [P0619R4][p0619] | C++17で非推奨となった機能を、C++20に向けてレビューする | 完了 |
 | [P0898R3][p0898] | Standard library concepts | |
+| [P1123R0][p1123] | Editorial guidance for merging [P0019R8](http://wg21.link/p0019r8) and [P0528R3](http://wg21.link/p0528r3) | |
+| [P0487R1][p0487] | Fixing `operator>>(basic_istream&, CharT*)` | |
+| [P0602R4][p0602] | `variant` and `optional` should propagate copy/move triviality | |
+| [P0655R1][p0655] | `visit<R>`: explicit return type for `visit` | |
+| [P0972R0][p0972] | `<chrono>` `zero()`, `min()`, and `max()` should be `noexcept` | |
+| [P1006R1][p1006] | `constexpr` in `std::pointer_traits` | |
+| [P1032R1][p1032] | Miscellaneous `constexpr` bits | |
+| [P1148R0][p1148] | Cleaning up clause 20 (strings) | |
+| [P0318R1][p0318] | `unwrap_ref_decay` and `unwrap_reference` | |
+| [P0357R3][p0357] | `reference_wrapper` for incomplete types | |
+| [P0608R3][p0608] | A sane `variant` converting constructor | |
+| [P0771R1][p0771] | `std::function` move constructor should be `noexcept` | |
+| [P1007R3][p1007] | `std::assume_aligned` | |
+| [P1020R1][p1020] | Smart pointer creation with default initialization | |
+| [P1285R0][p1285] | Improving completeness requirements for type traits | |
+| [P1248R1][p1248] | Remove `CommonReference` requirement from `StrictWeakOrdering` | |
+| [P0591R4][p0591] | Utility functions to implement uses-allocator construction | |
+| [P0899R1][p0899] | LWG 3016 is not a defect | |
+| [P1085R2][p1085] | Should `span` be regular? | |
+| [P1165R1][p1165] | Make stateful allocator propagation more consistent for `operator+(basic_string)` | |
+| [P0896R4][p0896] | The One Ranges proposal | |
+| [P0356R5][p0356] | Simplified partial function application | |
+| [P0919R3][p0919] | Heterogeneous lookup for unordered containers | |
+| [P1209R0][p1209] | Adopt consistent container erasure from Library Fundamentals 2 | |
 
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html
@@ -211,6 +235,30 @@
 [p0646]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0646r1.pdf
 [p0619]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0619r4.html
 [p0898]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0898r3.pdf
+[p1123]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1123r0.html
+[p0487]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0487r1.html
+[p0602]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0602r4.html
+[p0655]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0655r1.pdf
+[p0972]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0972r0.pdf
+[p1006]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1006r1.pdf
+[p1032]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1032r1.html
+[p1148]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1148r0.pdf
+[p0318]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0318r1.pdf
+[p0357]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0357r3.html
+[p0608]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0608r3.html
+[p0771]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0771r1.pdf
+[p1007]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1007r3.pdf
+[p1020]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1020r1.html
+[p1285]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1285r0.pdf
+[p1248]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1248r1.html
+[p0591]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0591r4.pdf
+[p0899]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0899r1.html
+[p1085]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1085r2.md
+[p1165]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1165r1.html
+[p0896]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0896r4.pdf
+[p0356]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0356r5.html
+[p0919]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0919r3.html
+[p1209]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1209r0.html
 
 
 ## Core Issueへの対応
@@ -250,6 +298,38 @@
 | [1781][cwg1781] | Converting from `nullptr_t` to `bool` in overload resolution | |
 | [2133][cwg2133] | Converting `std::nullptr_t` to `bool` resolved by resolution to CWG1781 | |
 | [2373][cwg2373] | Incorrect handling of static member function templates in partial ordering | |
+| [2183][cwg2183] | Muddled allocator requirements for `match_results` constructors | |
+| [2184][cwg2184] | Muddled allocator requirements for `match_results` assignments | |
+| [2412][cwg2412] | `promise::set_value()` and `promise::get_future()` should not race | |
+| [2682][cwg2682] | `filesystem::copy()` won't create a symlink to a directory | |
+| [2936][cwg2936] | Path comparison is defined in terms of the generic format | |
+| [2943][cwg2943] | Problematic specification of the wide version of `basic_filebuf::open` | |
+| [2995][cwg2995] | `basic_stringbuf` default constructor forbids it from using SSO capacity | |
+| [2996][cwg2996] | Missing rvalue overloads for `shared_ptr` operations | |
+| [3008][cwg3008] | `make_shared` (sub)object destruction semantics are not specified | |
+| [3025][cwg3025] | Map-like container deduction guides should use `pair<Key, T>`, not `pair<const Key, T>` | |
+| [3031][cwg3031] | Algorithms and predicates with non-const reference arguments | |
+| [3037][cwg3037] | `polymorphic_allocator` and incomplete types | |
+| [3038][cwg3038] | `polymorphic_allocator::allocate` should not allow integer overflow to create vulnerabilities | |
+| [3054][cwg3054] | `uninitialized_copy` appears to not be able to meet its exception-safety guarantee | |
+| [3065][cwg3065] | LWG 2989 missed that all path's other operators should be hidden friends as well | |
+| [3096][cwg3096] | `path::lexically_relative` is confused by trailing slashes | |
+| [3116][cwg3116] | OUTERMOST_ALLOC_TRAITS needs `remove_reference_t` | |
+| [3122][cwg3122] | `__cpp_lib_chrono_udls` was accidentally dropped | |
+| [3127][cwg3127] | `basic_osyncstream::rdbuf` needs a `const_cast` | |
+| [3128][cwg3128] | `strstream::rdbuf` needs a const_cast | |
+| [3129][cwg3129] | `regex_token_iterator` constructor uses wrong pointer arithmetic | |
+| [3130][cwg3130] | [input.output] needs many `addressof` | |
+| [3131][cwg3131] | `addressof` all the things | |
+| [3132][cwg3132] | Library needs to ban macros named expects or ensures | |
+| [3137][cwg3137] | Header for `__cpp_lib_to_chars` | |
+| [3140][cwg3140] | COMMON_REF is unimplementable as specified
+| [3145][cwg3145] | `file_clock` breaks ABI for C++17 implementations | |
+| [3147][cwg3147] | Definitions of likely and unlikely are likely to cause problems | |
+| [3148][cwg3148] | `<concepts>` should be freestanding | |
+| [3153][cwg3153] | `Common` and `common_type` have too little in common | |
+| [3154][cwg3154] | `Common` and `CommonReference` have a common defect | |
+| [3160][cwg3160] | `atomic_ref() = delete;` should be deleted | |
 
 [cwg1893]: https://wg21.cmeerw.net/cwg/issue1893
 [cwg1910]: https://wg21.cmeerw.net/cwg/issue1910
@@ -284,6 +364,39 @@
 [cwg1781]: https://wg21.cmeerw.net/cwg/issue1781
 [cwg2133]: https://wg21.cmeerw.net/cwg/issue2133
 [cwg2373]: https://wg21.cmeerw.net/cwg/issue2373
+[cwg2183]: https://wg21.cmeerw.net/cwg/issue2183
+[cwg2184]: https://wg21.cmeerw.net/cwg/issue2184
+[cwg2412]: https://wg21.cmeerw.net/cwg/issue2412
+[cwg2682]: https://wg21.cmeerw.net/cwg/issue2682
+[cwg2936]: https://wg21.cmeerw.net/cwg/issue2936
+[cwg2943]: https://wg21.cmeerw.net/cwg/issue2943
+[cwg2995]: https://wg21.cmeerw.net/cwg/issue2995
+[cwg2996]: https://wg21.cmeerw.net/cwg/issue2996
+[cwg3008]: https://wg21.cmeerw.net/cwg/issue3008
+[cwg3025]: https://wg21.cmeerw.net/cwg/issue3025
+[cwg3031]: https://wg21.cmeerw.net/cwg/issue3031
+[cwg3037]: https://wg21.cmeerw.net/cwg/issue3037
+[cwg3038]: https://wg21.cmeerw.net/cwg/issue3038
+[cwg3054]: https://wg21.cmeerw.net/cwg/issue3054
+[cwg3065]: https://wg21.cmeerw.net/cwg/issue3065
+[cwg3096]: https://wg21.cmeerw.net/cwg/issue3096
+[cwg3116]: https://wg21.cmeerw.net/cwg/issue3116
+[cwg3122]: https://wg21.cmeerw.net/cwg/issue3122
+[cwg3127]: https://wg21.cmeerw.net/cwg/issue3127
+[cwg3128]: https://wg21.cmeerw.net/cwg/issue3128
+[cwg3129]: https://wg21.cmeerw.net/cwg/issue3129
+[cwg3130]: https://wg21.cmeerw.net/cwg/issue3130
+[cwg3131]: https://wg21.cmeerw.net/cwg/issue3131
+[cwg3132]: https://wg21.cmeerw.net/cwg/issue3132
+[cwg3137]: https://wg21.cmeerw.net/cwg/issue3137
+[cwg3140]: https://wg21.cmeerw.net/cwg/issue3140
+[cwg3145]: https://wg21.cmeerw.net/cwg/issue3145
+[cwg3147]: https://wg21.cmeerw.net/cwg/issue3147
+[cwg3148]: https://wg21.cmeerw.net/cwg/issue3148
+[cwg3153]: https://wg21.cmeerw.net/cwg/issue3153
+[cwg3154]: https://wg21.cmeerw.net/cwg/issue3154
+[cwg3160]: https://wg21.cmeerw.net/cwg/issue3160
+
 
 ## Library Issueへの対応
 

@@ -160,7 +160,7 @@
 | [P0788R3][p0788] | Standard library specification in a concepts and contracts world | |
 | [P0458R2][p0458] | Checking for existence of an element in associative containers | |
 | [P0759R1][p0759] | `fpos` requirements | |
-| [P1023R0][p1023] | `constexpr` comparison operators for `std::array` | |
+| [P1023R0][p1023] | `constexpr` comparison operators for `std::array` | 完了 |
 | [P0769R2][p0769] | Add `shift` to `<algorithm>` | |
 | [P0887R1][p0887] | The identity metafunction | |
 | [P0879R0][p0879] | `constexpr` for `swap` and `swap`-related functions | |
@@ -177,7 +177,7 @@
 | [P0655R1][p0655] | `visit<R>`: explicit return type for `visit` | |
 | [P0972R0][p0972] | `<chrono>` `zero()`, `min()`, and `max()` should be `noexcept` | |
 | [P1006R1][p1006] | `constexpr` in `std::pointer_traits` | 完了 |
-| [P1032R1][p1032] | Miscellaneous `constexpr` bits | |
+| [P1032R1][p1032] | Miscellaneous `constexpr` bits | arrayは完了 |
 | [P1148R0][p1148] | Cleaning up clause 20 (strings) | |
 | [P0318R1][p0318] | `unwrap_ref_decay` and `unwrap_reference` | |
 | [P0357R3][p0357] | `reference_wrapper` for incomplete types | |

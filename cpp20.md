@@ -163,7 +163,7 @@
 | [P1023R0][p1023] | `constexpr` comparison operators for `std::array` | 完了 |
 | [P0769R2][p0769] | Add `shift` to `<algorithm>` | |
 | [P0887R1][p0887] | The identity metafunction | |
-| [P0879R0][p0879] | `constexpr` for `swap` and `swap`-related functions | |
+| [P0879R0][p0879] | `constexpr` for `swap` and `swap`-related functions | 完了 |
 | [P0758R1][p0758] | Implicit conversion traits and utility functions | |
 | [P0556R3][p0556] | 2の乗数整数に対する操作 | 完了 |
 | [P0019R8][p0019] | `atomic_ref` | |

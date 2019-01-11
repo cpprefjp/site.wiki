@@ -117,8 +117,8 @@
 | [P0358R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0358r1.html) | `not_fn`の仕様整理 | 完了 |
 | [P0219R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0219r1.html) | パス同士の関係演算 | 完了 |
 | [P0392R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0392r0.pdf) | `path`クラスによる`string_view`のアダプト | 完了 |
-| [P0394R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0394r4.html) | 並列アルゴリズムでの`terminate()`のハンドリング | |
-| [P0336R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0336r1.pdf) | 並列アルゴリズムの実行ポリシーを名称変更 | |
+| [P0394R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0394r4.html) | 並列アルゴリズムでの`terminate()`のハンドリング | 完了 |
+| [P0336R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0336r1.pdf) | 並列アルゴリズムの実行ポリシーを名称変更 | 完了 |
 | [P0371R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0371r1.html) | `memory_order_consume`を一時的に非推奨化 | 完了 |
 | [P0346R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0346r1.pdf) | 乱数ライブラリの言葉づかいを変更。 s/UniformRandomNumberGenerator/UniformRandomBitGenerator。s/URNG/URBG/ | 完了 |
 | [P0180R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0180r2.html) | `std[0-9]+`名前空間を将来のために予約 | 完了 |
@@ -131,7 +131,7 @@
 | [P0504R0](http://wg21.link/p0504r0) | `in_place`タグの見直し | |
 | [P0510R0](http://wg21.link/p0510r0) | `variant`のテンプレート引数に指定する型として、参照、不完全型、配列を許可しない。および空の`variant`を許可しない | |
 | [P0509R0](http://wg21.link/p0509) | 例外ハンドリングの制限を更新 | |
-| [P0502R0](http://wg21.link/p0502r0) | 並列アルゴリズムからの例外脱出の処理を更新 | |
+| [P0502R0](http://wg21.link/p0502r0) | 並列アルゴリズムからの例外脱出の処理を更新 | 完了 |
 | [P0503R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0503r0.html) | "literal type"の使い方を正す | |
 | [P0521R0](http://wg21.link/p0521r0) | `shared_ptr::use_count()`の仕様を明確化。デバッグでしか使用しない`shared_ptr::unique()`メンバ関数を非推奨化 | 完了 |
 | [P0513R0](http://wg21.link/p0513r0) | `hash`の特殊化をやめて、文章仕様としてハッシュ化できる条件を記載 | |

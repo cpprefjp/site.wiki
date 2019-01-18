@@ -142,7 +142,7 @@
 | [P0439R0][p0439] | Make `std::memory_order` a scoped enumeration | 完了 |
 | [P0053R7][p0053] | Synchronized buffered `ostream` | |
 | [P0653R2][p0653] | Utility to convert a pointer to a raw pointer | 完了 |
-| [P0202R3][p0202] | Add `constexpr` modifiers to functions in `<algorithm>` and `<utility>` Headers | for_each_nとsearch (Searcher版) 以外完了 |
+| [P0202R3][p0202] | Add `constexpr` modifiers to functions in `<algorithm>` and `<utility>` Headers | search (Searcher版) 以外完了 |
 | [P0415R1][p0415] | `constexpr` for `std::complex` | |
 | [P0718R2][p0718] | Atomic `shared_ptr` | |
 | [P0020R6][p0020] | Floating point atomic | |

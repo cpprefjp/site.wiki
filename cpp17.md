@@ -130,7 +130,7 @@
 | [P0414R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0414r1.html), [P0497R0](http://wg21.link/p0497) | `shared_ptr`の配列対応 | 完了 |
 | [P0504R0](http://wg21.link/p0504r0) | `in_place`タグの見直し | |
 | [P0510R0](http://wg21.link/p0510r0) | `variant`のテンプレート引数に指定する型として、参照、不完全型、配列を許可しない。および空の`variant`を許可しない | |
-| [P0509R0](http://wg21.link/p0509) | 例外ハンドリングの制限を更新 | |
+| [P0509R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0509r1.pdf) | 例外ハンドリングの制限を更新 | |
 | [P0502R0](http://wg21.link/p0502r0) | 並列アルゴリズムからの例外脱出の処理を更新 | 完了 |
 | [P0503R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0503r0.html) | "literal type"の使い方を正す | |
 | [P0521R0](http://wg21.link/p0521r0) | `shared_ptr::use_count()`の仕様を明確化。デバッグでしか使用しない`shared_ptr::unique()`メンバ関数を非推奨化 | 完了 |
@@ -141,12 +141,12 @@
 | [P0317R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0317r1.html) | Directory entry caching for filesystem | 完了 |
 | [P0492R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0492r2.html) | Proposed resolution of C++17 National Body comments for filesystems | 完了 |
 | [P0430R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0430r2.pdf) | File system library on non-POSIX-like operating systems | 完了 |
-| [P0452R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0452r1.html) | Unifying `<numeric>` parallel algorithms | |
-| [P0518R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0518r1.html) | Allowing copies as arguments to function objects given to parallel algorithms | |
-| [P0523R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0523r1.html) | Complexity of parallel algorithms | |
+| [P0452R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0452r1.html) | Unifying `<numeric>` parallel algorithms | faithandbrave |
+| [P0518R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0518r1.html) | Allowing copies as arguments to function objects given to parallel algorithms | faithandbrave |
+| [P0523R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0523r1.html) | Complexity of parallel algorithms | faithandbrave |
 | [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) | Algorithm complexity constraints and parallel overloads | faithandbrave<br/> `<algorithm>`の主要な関数は記載した |
-| [P0467R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0467r2.html) | Iterator concerns for parallel algorithms | |
-| [P0623R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0623r0.html) | Final C++17 parallel algorithms fixes | |
+| [P0467R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0467r2.html) | Iterator concerns for parallel algorithms | faithandbrave |
+| [P0623R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0623r0.html) | Final C++17 parallel algorithms fixes | faithandbrave |
 | [P0604R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0604r0.html) | Resolving GB 55, US 84, US 85, US 86 | |
 | [P0607R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0607r0.html) | inline variables for the standard library | |
 | [P0618R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0618r0.html) | Deprecating `<codecvt>` | 完了 |

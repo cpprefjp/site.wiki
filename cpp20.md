@@ -138,7 +138,7 @@
 | [P0768R1][p0768] | 宇宙船演算子をライブラリサポート | |
 | [P0550R2][p0550] | Transformation trait `remove_cvref` | 完了 |
 | [P0777R1][p0777] | Treating unnecessary `decay` | |
-| [P0600R1][p0600] | `[[nodiscard]]` in the Library | |
+| [P0600R1][p0600] | `[[nodiscard]]` in the Library | async完了 |
 | [P0439R0][p0439] | Make `std::memory_order` a scoped enumeration | 完了 |
 | [P0053R7][p0053] | Synchronized buffered `ostream` | |
 | [P0653R2][p0653] | Utility to convert a pointer to a raw pointer | 完了 |

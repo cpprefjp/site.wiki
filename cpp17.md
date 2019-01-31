@@ -141,9 +141,9 @@
 | [P0317R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0317r1.html) | Directory entry caching for filesystem | 完了 |
 | [P0492R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0492r2.html) | Proposed resolution of C++17 National Body comments for filesystems | 完了 |
 | [P0430R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0430r2.pdf) | File system library on non-POSIX-like operating systems | 完了 |
-| [P0452R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0452r1.html) | Unifying `<numeric>` parallel algorithms | faithandbrave |
+| [P0452R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0452r1.html) | Unifying `<numeric>` parallel algorithms | 完了 |
 | [P0518R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0518r1.html) | Allowing copies as arguments to function objects given to parallel algorithms | faithandbrave |
-| [P0523R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0523r1.html) | Complexity of parallel algorithms | faithandbrave |
+| [P0523R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0523r1.html) | Complexity of parallel algorithms | 完了 |
 | [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) | Algorithm complexity constraints and parallel overloads | faithandbrave<br/> `<algorithm>`の主要な関数は記載した |
 | [P0467R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0467r2.html) | Iterator concerns for parallel algorithms | faithandbrave |
 | [P0623R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0623r0.html) | Final C++17 parallel algorithms fixes | 完了 |

@@ -100,7 +100,7 @@
 | [P0067R5](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0067r5.html) | ロケール依存なし、フォーマット解析なしの高速な文字列・数値変換 | |
 | [P0254R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0254r2.pdf) | `basic_string`側に`basic_string_view`をパラメータとして受け取るオーバーロードを追加 | 完了 |
 | [P0258R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0258r2.html) | `has_unique_object_representations`型特性 | |
-| [P0040R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0040r3.html) | 未初期化メモリのアルゴリズムと、デストラクタ呼び出しの関数 | faithandbrave |
+| [P0040R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0040r3.html) | 未初期化メモリのアルゴリズムと、デストラクタ呼び出しの関数 | 完了 |
 | [P0084R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0084r2.pdf) | `emplace_front()`と`emplace_back()`の戻り値として追加した要素への参照を返す | 完了 |
 | [P0302R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0302r1.html) | `std::function`のアロケータサポートを削除 | 完了 |
 | [P0083R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0083r3.pdf) | 連想コンテナのsplice | |

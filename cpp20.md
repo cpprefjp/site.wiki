@@ -384,38 +384,38 @@
 | [3102][lwg3102] | Clarify span iterator and `const_iterator` behavior | |
 | [3104][lwg3104] | Fixing duration division | |
 | [2511][lwg2511] | Guaranteed copy elision for piecewise construction | |
-| [2183][cwg2183] | Muddled allocator requirements for `match_results` constructors | |
-| [2184][cwg2184] | Muddled allocator requirements for `match_results` assignments | |
-| [2412][cwg2412] | `promise::set_value()` and `promise::get_future()` should not race | |
-| [2682][cwg2682] | `filesystem::copy()` won't create a symlink to a directory | |
-| [2936][cwg2936] | Path comparison is defined in terms of the generic format | |
-| [2943][cwg2943] | Problematic specification of the wide version of `basic_filebuf::open` | |
-| [2995][cwg2995] | `basic_stringbuf` default constructor forbids it from using SSO capacity | |
-| [2996][cwg2996] | Missing rvalue overloads for `shared_ptr` operations | |
-| [3008][cwg3008] | `make_shared` (sub)object destruction semantics are not specified | |
-| [3025][cwg3025] | Map-like container deduction guides should use `pair<Key, T>`, not `pair<const Key, T>` | |
-| [3031][cwg3031] | Algorithms and predicates with non-const reference arguments | |
-| [3037][cwg3037] | `polymorphic_allocator` and incomplete types | |
-| [3038][cwg3038] | `polymorphic_allocator::allocate` should not allow integer overflow to create vulnerabilities | |
-| [3054][cwg3054] | `uninitialized_copy` appears to not be able to meet its exception-safety guarantee | |
-| [3065][cwg3065] | LWG 2989 missed that all path's other operators should be hidden friends as well | |
-| [3096][cwg3096] | `path::lexically_relative` is confused by trailing slashes | |
-| [3116][cwg3116] | OUTERMOST_ALLOC_TRAITS needs `remove_reference_t` | |
-| [3122][cwg3122] | `__cpp_lib_chrono_udls` was accidentally dropped | |
-| [3127][cwg3127] | `basic_osyncstream::rdbuf` needs a `const_cast` | |
-| [3128][cwg3128] | `strstream::rdbuf` needs a const_cast | |
-| [3129][cwg3129] | `regex_token_iterator` constructor uses wrong pointer arithmetic | |
-| [3130][cwg3130] | [input.output] needs many `addressof` | |
-| [3131][cwg3131] | `addressof` all the things | |
-| [3132][cwg3132] | Library needs to ban macros named expects or ensures | |
-| [3137][cwg3137] | Header for `__cpp_lib_to_chars` | |
-| [3140][cwg3140] | COMMON_REF is unimplementable as specified
-| [3145][cwg3145] | `file_clock` breaks ABI for C++17 implementations | |
-| [3147][cwg3147] | Definitions of likely and unlikely are likely to cause problems | |
-| [3148][cwg3148] | `<concepts>` should be freestanding | |
-| [3153][cwg3153] | `Common` and `common_type` have too little in common | |
-| [3154][cwg3154] | `Common` and `CommonReference` have a common defect | |
-| [3160][cwg3160] | `atomic_ref() = delete;` should be deleted | |
+| [2183][lwg2183] | Muddled allocator requirements for `match_results` constructors | |
+| [2184][lwg2184] | Muddled allocator requirements for `match_results` assignments | |
+| [2412][lwg2412] | `promise::set_value()` and `promise::get_future()` should not race | |
+| [2682][lwg2682] | `filesystem::copy()` won't create a symlink to a directory | |
+| [2936][lwg2936] | Path comparison is defined in terms of the generic format | |
+| [2943][lwg2943] | Problematic specification of the wide version of `basic_filebuf::open` | |
+| [2995][lwg2995] | `basic_stringbuf` default constructor forbids it from using SSO capacity | |
+| [2996][lwg2996] | Missing rvalue overloads for `shared_ptr` operations | |
+| [3008][lwg3008] | `make_shared` (sub)object destruction semantics are not specified | |
+| [3025][lwg3025] | Map-like container deduction guides should use `pair<Key, T>`, not `pair<const Key, T>` | |
+| [3031][lwg3031] | Algorithms and predicates with non-const reference arguments | |
+| [3037][lwg3037] | `polymorphic_allocator` and incomplete types | |
+| [3038][lwg3038] | `polymorphic_allocator::allocate` should not allow integer overflow to create vulnerabilities | |
+| [3054][lwg3054] | `uninitialized_copy` appears to not be able to meet its exception-safety guarantee | |
+| [3065][lwg3065] | LWG 2989 missed that all path's other operators should be hidden friends as well | |
+| [3096][lwg3096] | `path::lexically_relative` is confused by trailing slashes | |
+| [3116][lwg3116] | OUTERMOST_ALLOC_TRAITS needs `remove_reference_t` | |
+| [3122][lwg3122] | `__cpp_lib_chrono_udls` was accidentally dropped | |
+| [3127][lwg3127] | `basic_osyncstream::rdbuf` needs a `const_cast` | |
+| [3128][lwg3128] | `strstream::rdbuf` needs a const_cast | |
+| [3129][lwg3129] | `regex_token_iterator` constructor uses wrong pointer arithmetic | |
+| [3130][lwg3130] | [input.output] needs many `addressof` | |
+| [3131][lwg3131] | `addressof` all the things | |
+| [3132][lwg3132] | Library needs to ban macros named expects or ensures | |
+| [3137][lwg3137] | Header for `__cpp_lib_to_chars` | |
+| [3140][lwg3140] | COMMON_REF is unimplementable as specified
+| [3145][lwg3145] | `file_clock` breaks ABI for C++17 implementations | |
+| [3147][lwg3147] | Definitions of likely and unlikely are likely to cause problems | |
+| [3148][lwg3148] | `<concepts>` should be freestanding | |
+| [3153][lwg3153] | `Common` and `common_type` have too little in common | |
+| [3154][lwg3154] | `Common` and `CommonReference` have a common defect | |
+| [3160][lwg3160] | `atomic_ref() = delete;` should be deleted | |
 
 [lwg2164]: https://wg21.cmeerw.net/lwg/issue2164
 [lwg2243]: https://wg21.cmeerw.net/lwg/issue2243

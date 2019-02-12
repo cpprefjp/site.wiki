@@ -83,7 +83,7 @@
 | [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) | `shared_from_this`の指す先が書き換わらないことを規定 | |
 | [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | 完了 |
 | [P0152R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0152r1.html) | `constexpr atomic<T>::is_always_lock_free` | 完了 |
-| [P0185R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html) | swap可能かを判定する型特性クラス | |
+| [P0185R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html) | swap可能かを判定する型特性クラス | 完了 |
 | [P0253R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0253r1.pdf) | 検索アルゴリズムインタフェースの設計ミスを修正 | faithandbrave |
 | [P0025R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0025r0.html) | 値を範囲内に収める`clamp()`関数 | 完了 |
 | [P0154R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0154r1.html) | `constexpr std::hardware_{constructive,destructive}_interference_size` | 完了 |
@@ -99,7 +99,7 @@
 | [P0032R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0032r3.pdf) | `variant`と`any`と`optional`を一様のインタフェースにする | optionalとany完了 |
 | [P0067R5](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0067r5.html) | ロケール依存なし、フォーマット解析なしの高速な文字列・数値変換 | |
 | [P0254R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0254r2.pdf) | `basic_string`側に`basic_string_view`をパラメータとして受け取るオーバーロードを追加 | 完了 |
-| [P0258R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0258r2.html) | `has_unique_object_representations`型特性 | |
+| [P0258R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0258r2.html) | `has_unique_object_representations`型特性 | 完了 |
 | [P0040R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0040r3.html) | 未初期化メモリのアルゴリズムと、デストラクタ呼び出しの関数 | 完了 |
 | [P0084R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0084r2.pdf) | `emplace_front()`と`emplace_back()`の戻り値として追加した要素への参照を返す | 完了 |
 | [P0302R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0302r1.html) | `std::function`のアロケータサポートを削除 | 完了 |

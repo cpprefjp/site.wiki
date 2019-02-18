@@ -49,7 +49,7 @@
 |-------|------|------|
 | [N3911](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf) | `void_t` | 完了 |
 | [N4089](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4089.pdf) | Safe conversions in `unique_ptr<T[]>`, revision 2 | |
-| [N4169](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4169) | INVOKEコンセプトに従った関数呼び出しをする`invoke()`関数 | |
+| [N4169](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4169) | INVOKEコンセプトに従った関数呼び出しをする`invoke()`関数 | 完了 |
 | [N4190](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4190.htm) | 非推奨になっていた`auto_ptr`, `random_shuffle`, 古い`<functional>`の機能を削除 | 完了 |
 | [N4258](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4258.pdf) | 標準ライブラリの`noexcept`指定を整理 | |
 | [N4259](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4259.pdf) | `std::uncaught_exceptions()` | 完了 |

@@ -72,13 +72,13 @@
 | [P0013R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0013r1.html) | コンパイル時条件の論理演算を行う型特性 `conjunction`, `disjunction`, `negation`を追加 | 完了 |
 | [P0024R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0024r2.html) | Parallelism TS | 完了<br/> サンプルコードはコンパイラが実装したら適時足す |
 | [P0226R1](http://isocpp.org/files/papers/P0226R1.pdf) | 数学の特殊関数 | 完了 |
-| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `any` | 完了 |
-| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `optional` | 完了 |
-| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | `string_view` | 完了 |
-| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | メモリプール | |
-| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | 検索アルゴリズム | faithandbrave |
-| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | サンプリングアルゴリズム | 完了 |
-| [P0220R1](http://isocpp.org/files/papers/p0220r1.html) | タプルを展開して関数呼び出しする`apply`関数 | |
+| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | `any` | 完了 |
+| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | `optional` | 完了 |
+| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | `string_view` | 完了 |
+| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | メモリプール | |
+| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | 検索アルゴリズム | faithandbrave |
+| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | サンプリングアルゴリズム | 完了 |
+| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | タプルを展開して関数呼び出しする`apply`関数 | |
 | [P0218R1](http://isocpp.org/files/papers/P0218r1.html) | Filesystem TS | 完了 |
 | [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) | `shared_from_this`の指す先が書き換わらないことを規定 | |
 | [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | 完了 |

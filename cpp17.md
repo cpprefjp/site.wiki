@@ -84,7 +84,7 @@
 | [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | 完了 |
 | [P0152R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0152r1.html) | `constexpr atomic<T>::is_always_lock_free` | 完了 |
 | [P0185R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0185r1.html) | swap可能かを判定する型特性クラス | 完了 |
-| [P0253R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0253r1.pdf) | 検索アルゴリズムインタフェースの設計ミスを修正 | faithandbrave |
+| [P0253R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0253r1.pdf) | 検索アルゴリズムインタフェースの設計ミスを修正 | 完了 |
 | [P0025R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0025r0.html) | 値を範囲内に収める`clamp()`関数 | 完了 |
 | [P0154R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0154r1.html) | false sharingとtrue sharingを制御する定数 | 完了 |
 | [P0030R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0030r1.pdf) | `std::hypot()`関数に3引数版のオーバーロードを追加 | 完了 |

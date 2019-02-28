@@ -78,7 +78,7 @@
 | [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | メモリプール | |
 | [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | 検索アルゴリズム | 完了 |
 | [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | サンプリングアルゴリズム | 完了 |
-| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | タプルを展開して関数呼び出しする`apply`関数 | |
+| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | タプルを展開して関数呼び出しする`apply`関数 | 完了 |
 | [P0218R1](http://isocpp.org/files/papers/P0218r1.html) | Filesystem TS | 完了 |
 | [P0033R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0033r1.html) | `shared_from_this`の指す先が書き換わらないことを規定 | |
 | [P0005R4](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0005r4.html) | `not_fn` | 完了 |

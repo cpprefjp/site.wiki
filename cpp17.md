@@ -105,7 +105,7 @@
 | [P0302R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0302r1.html) | `std::function`のアロケータサポートを削除 | 完了 |
 | [P0083R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0083r3.pdf) | 連想コンテナのsplice | |
 | [P0163R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0163r0.html) | `shared_ptr::weak_type` | 完了 |
-| [P0209R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0209r2.pdf) | タプルから`T`型オブジェクトを構築する`make_from_tuple()`関数 | |
+| [P0209R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0209r2.pdf) | タプルから`T`型オブジェクトを構築する`make_from_tuple()`関数 | 完了 |
 | [P0295R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0295r0.pdf) | `gcd()`と`lcm()` | 完了 |
 | [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::iterator`を非推奨化 | 完了 |
 | [P0174R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0174r2.html) | `std::allocator<void>`の特殊化を非推奨化 | 完了 |

@@ -74,6 +74,17 @@
 | [P1141R2][p1141] | Yet another approach for constrained declarations | |
 | [P1094R2][p1094] | 入れ子名前空間定義でのインライン名前空間 | |
 | [P1330R0][p1330] | 定数式内での共用体のアクティブメンバの変更を許可 | |
+| [P1286R2][p1286] | Contra CWG DR1778 | |
+| [P1091R3][p1091] | 構造化束縛を拡張して通常の変数宣言のように使用できるようにする | |
+| [P1381R1][p1381] | 構造化束縛したビットフィールドの参照キャプチャ | |
+| [P1041R4][p1041] | `char16_t`と`char32_t`の文字・文字列リテラルを、文字コードUTF-16/32に規定 | |
+| [P1139R2][p1139] | ISO 10646 (Unicode) 関係の文言を編集レベルで修正 | 対応なし |
+| [P1323R2][p1323] | 事後条件の契約は、戻り値の型を推論する関数宣言には付けられないことを規定 | |
+| [P0960R3][p0960] | 丸カッコの値リストからの集成体初期化を許可 | |
+| [P1009R2][p1009] | `new`式での配列要素数の推論 | |
+| [P1103R3][p1103] | モジュール | |
+| [P1185R2][p1185] | `<=> != ==` | |
+| [P0912R5][p0912] | コルーチン | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html
 [p0704]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0704r1.html
@@ -128,6 +139,17 @@
 [p1141]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1141r2.html
 [p1094]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1094r2.html
 [p1330]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1330r0.pdf
+[p1286]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1286r2.html
+[p1091]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1091r3.html
+[p1381]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1381r1.html
+[p1041]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1041r4.html
+[p1139]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1139r2.html
+[p1323]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1323r2.html
+[p0960]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0960r3.html
+[p1009]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1009r2.pdf
+[p1103]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1103r3.pdf
+[p1185]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1185r2.html
+[p0912]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0912r5.html
 
 
 ## ライブラリ機能の提案文書への対応

@@ -15,6 +15,7 @@
 - [N4764 2018年07月 Rapperswil会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/n4764.html)
 - [N4792 2018年12月 San-Diego会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/n4792.html)
 - [N4799 2019年01月 Pre-Kona会議](http://open-std.org/JTC1/SC22/WG21/docs/papers/2019/n4799.html)
+- [N4811 2019年04月 Post-Kona会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4811.html)
 
 ## 言語機能の提案文書への対応
 
@@ -298,6 +299,45 @@
 | [1781][cwg1781] | Converting from `nullptr_t` to `bool` in overload resolution | |
 | [2133][cwg2133] | Converting `std::nullptr_t` to `bool` resolved by resolution to CWG1781 | |
 | [2373][cwg2373] | Incorrect handling of static member function templates in partial ordering | |
+| [2256][cwg2256] | Lifetime of trivially-destructible objects | |
+| [2267][cwg2267] | Copy-initialization of temporary in reference direct-initialization | |
+| [2278][cwg2278] | Copy elision in constant expressions reconsidered | |
+| [2303][cwg2303] | Partial ordering and recursive variadic inheritance | |
+| [2309][cwg2309] | Restrictions on nested statements within `constexpr` functions | |
+| [2310][cwg2310] | Type completeness and derived-to-base pointer conversions | |
+| [2317][cwg2317] | Self-referential default member initializers | |
+| [2318][cwg2318] | Nondeduced contexts in deduction from a braced-init-list | |
+| [2330][cwg2330] | Missing references to variable templates | |
+| [2331][cwg2331] | Redundancy in description of class scope not applied | |
+| [2332][cwg2332] | template-name as simple-type-name vs injected-class-name | |
+| [2336][cwg2336] | Destructor characteristics vs potentially-constructed subobjects | |
+| [2352][cwg2352] | Similar types and reference binding | |
+| [2358][cwg2358] | Explicit capture of value | |
+| [2360][cwg2360] | `[[maybe_unused]]` and structured bindings | |
+| [581][cwg581]   | Can a templated constructor be explicitly instantiated or specialized? | |
+| [1937][cwg1937] | Incomplete specification of function pointer from lambda | |
+| [1938][cwg1938] | Should hosted/freestanding be implementation-defined? | |
+| [2020][cwg2020] | Inadequate description of odr-use of implicitly-invoked functions | |
+| [2051][cwg2051] | Simplifying alias rules | |
+| [2083][cwg2083] | Incorrect cases of odr-use | |
+| [2103][cwg2103] | Lvalue-to-rvalue conversion is irrelevant in odr-use of a reference resolved by 2083 | |
+| [2170][cwg2170] | Unclear definition of odr-use for arrays resolved by 2083 | |
+| [2257][cwg2257] | Lifetime extension of references vs exceptions | |
+| [2266][cwg2266] | Has dependent type vs is type-dependent | |
+| [2289][cwg2289] | Uniqueness of structured binding names | |
+| [2353][cwg2353] | Potential results of a member access expression for a static data member | |
+| [2354][cwg2354] | Extended alignment and object representation | |
+| [2365][cwg2365] | Confusing specification for `dynamic_cast` | |
+| [2368][cwg2368] | Differences in relational and three-way constant comparisons | |
+| [2372][cwg2372] | Incorrect matching rules for block-scope extern declarations | |
+| [2379][cwg2379] | Missing prohibition against `constexpr` in friend declaration | |
+| [2380][cwg2380] | capture-default makes too many references odr-usable | |
+| [2381][cwg2381] | Composite pointer type of pointers to plain and noexcept member functions | |
+| [2384][cwg2384] | Conversion function templates and qualification conversions | |
+| [2385][cwg2385] | Lookup for conversion-function-ids | |
+| [2386][cwg2386] | `tuple_size` requirements for structured binding | |
+| [2387][cwg2387] | Linkage of const-qualified variable template | |
+| [2394][cwg2394] | Const-default-constructible for members | |
 
 [cwg1893]: https://wg21.cmeerw.net/cwg/issue1893
 [cwg1910]: https://wg21.cmeerw.net/cwg/issue1910
@@ -332,7 +372,44 @@
 [cwg1781]: https://wg21.cmeerw.net/cwg/issue1781
 [cwg2133]: https://wg21.cmeerw.net/cwg/issue2133
 [cwg2373]: https://wg21.cmeerw.net/cwg/issue2373
-
+[cwg2267]: https://wg21.cmeerw.net/cwg/issue2267
+[cwg2278]: https://wg21.cmeerw.net/cwg/issue2278
+[cwg2303]: https://wg21.cmeerw.net/cwg/issue2303
+[cwg2309]: https://wg21.cmeerw.net/cwg/issue2309
+[cwg2310]: https://wg21.cmeerw.net/cwg/issue2310
+[cwg2317]: https://wg21.cmeerw.net/cwg/issue2317
+[cwg2318]: https://wg21.cmeerw.net/cwg/issue2318
+[cwg2330]: https://wg21.cmeerw.net/cwg/issue2330
+[cwg2331]: https://wg21.cmeerw.net/cwg/issue2331
+[cwg2332]: https://wg21.cmeerw.net/cwg/issue2332
+[cwg2336]: https://wg21.cmeerw.net/cwg/issue2336
+[cwg2352]: https://wg21.cmeerw.net/cwg/issue2352
+[cwg2358]: https://wg21.cmeerw.net/cwg/issue2358
+[cwg2360]: https://wg21.cmeerw.net/cwg/issue2360
+[cwg581]: https://wg21.cmeerw.net/cwg/issue581
+[cwg1937]: https://wg21.cmeerw.net/cwg/issue1937
+[cwg1938]: https://wg21.cmeerw.net/cwg/issue1938
+[cwg2020]: https://wg21.cmeerw.net/cwg/issue2020
+[cwg2051]: https://wg21.cmeerw.net/cwg/issue2051
+[cwg2083]: https://wg21.cmeerw.net/cwg/issue2083
+[cwg2103]: https://wg21.cmeerw.net/cwg/issue2103
+[cwg2170]: https://wg21.cmeerw.net/cwg/issue2170
+[cwg2257]: https://wg21.cmeerw.net/cwg/issue2257
+[cwg2266]: https://wg21.cmeerw.net/cwg/issue2266
+[cwg2289]: https://wg21.cmeerw.net/cwg/issue2289
+[cwg2353]: https://wg21.cmeerw.net/cwg/issue2353
+[cwg2354]: https://wg21.cmeerw.net/cwg/issue2354
+[cwg2365]: https://wg21.cmeerw.net/cwg/issue2365
+[cwg2368]: https://wg21.cmeerw.net/cwg/issue2368
+[cwg2372]: https://wg21.cmeerw.net/cwg/issue2372
+[cwg2379]: https://wg21.cmeerw.net/cwg/issue2379
+[cwg2380]: https://wg21.cmeerw.net/cwg/issue2380
+[cwg2381]: https://wg21.cmeerw.net/cwg/issue2381
+[cwg2384]: https://wg21.cmeerw.net/cwg/issue2384
+[cwg2385]: https://wg21.cmeerw.net/cwg/issue2385
+[cwg2386]: https://wg21.cmeerw.net/cwg/issue2386
+[cwg2387]: https://wg21.cmeerw.net/cwg/issue2387
+[cwg2394]: https://wg21.cmeerw.net/cwg/issue2394
 
 ## Library Issueへの対応
 

@@ -516,6 +516,19 @@
 | [3153][lwg3153] | `Common` and `common_type` have too little in common | |
 | [3154][lwg3154] | `Common` and `CommonReference` have a common defect | |
 | [3160][lwg3160] | `atomic_ref() = delete;` should be deleted | |
+| [3012][lwg3012] | `atomic` is unimplementable for non-`is_trivially_copy_constructible` `T` | |
+| [3040][lwg3040] | `basic_string_view::starts_with` Effects are incorrect | |
+| [3077][lwg3077] | (`push`|`emplace`)`_back` should invalidate the end iterator | |
+| [3087][lwg3087] | One final `&x` in [list.ops] | |
+| [3101][lwg3101] | `span`'s Container constructors need another constraint | |
+| [3112][lwg3112] | `system_error` and `filesystem_error` constructors taking a `string` may not be able to meet their postconditions | |
+| [3119][lwg3119] | Program-definedness of closure types | |
+| [3133][lwg3133] | Modernizing numeric type requirements | |
+| [3144][lwg3144] | `span` does not have a `const_pointer` typedef | |
+| [3173][lwg3173] | Enable CTAD for ref-view | |
+| [3179][lwg3179] | `subrange` should always model `Range` | |
+| [3180][lwg3180] | Inconsistently named return type for `ranges::minmax_element` | |
+| [3182][lwg3182] | Specification of Same could be clearer | |
 
 [lwg2164]: https://wg21.cmeerw.net/lwg/issue2164
 [lwg2243]: https://wg21.cmeerw.net/lwg/issue2243
@@ -595,3 +608,16 @@
 [lwg3153]: https://wg21.cmeerw.net/lwg/issue3153
 [lwg3154]: https://wg21.cmeerw.net/lwg/issue3154
 [lwg3160]: https://wg21.cmeerw.net/lwg/issue3160
+[lwg3012]: https://wg21.cmeerw.net/lwg/issue3012
+[lwg3040]: https://wg21.cmeerw.net/lwg/issue3040
+[lwg3077]: https://wg21.cmeerw.net/lwg/issue3077
+[lwg3087]: https://wg21.cmeerw.net/lwg/issue3087
+[lwg3101]: https://wg21.cmeerw.net/lwg/issue3101
+[lwg3112]: https://wg21.cmeerw.net/lwg/issue3112
+[lwg3119]: https://wg21.cmeerw.net/lwg/issue3119
+[lwg3133]: https://wg21.cmeerw.net/lwg/issue3133
+[lwg3144]: https://wg21.cmeerw.net/lwg/issue3144
+[lwg3173]: https://wg21.cmeerw.net/lwg/issue3173
+[lwg3179]: https://wg21.cmeerw.net/lwg/issue3179
+[lwg3180]: https://wg21.cmeerw.net/lwg/issue3180
+[lwg3182]: https://wg21.cmeerw.net/lwg/issue3182

@@ -219,7 +219,22 @@
 | [P0356R5][p0356] | Simplified partial function application | |
 | [P0919R3][p0919] | Heterogeneous lookup for unordered containers | |
 | [P1209R0][p1209] | Adopt consistent container erasure from Library Fundamentals 2 | |
-
+| [P0339R6][p0339] | `polymorphic_allocator<>` as a vocabulary type | |
+| [P0340R3][p0340] | Making `std::underlying_type` SFINAE-friendly | |
+| [P0738R2][p0738] | I Stream, You Stream, We All Stream for `istream_iterator` | |
+| [P1458R1][p1458] | 契約とコンセプトの導入にともなってライブラリ仕様の書き方を変更: clause 16 - language support library | |
+| [P1459R1][p1459] | 契約とコンセプトの導入にともなってライブラリ仕様の書き方を変更: clause 18 - diagnostics library | |
+| [P1462R1][p1462] | 契約とコンセプトの導入にともなってライブラリ仕様の書き方を変更: clause 20 - strings library | |
+| [P1463R1][p1463] | 契約とコンセプトの導入にともなってライブラリ仕様の書き方を変更: clause 21 - containers library | |
+| [P1464R1][p1464] | 契約とコンセプトの導入にともなってライブラリ仕様の書き方を変更: clause 22 - iterators library | |
+| [P1164R1][p1164] | Make `create_directory()` intuitive | |
+| [P0811R3][p0811] | Well-behaved interpolation for numbers and pointers | faithandbrave |
+| [P1001R2][p1001] | Target vectorization policies from Parallelism V2 TS | |
+| [P1227R2][p1227] | Signed `ssize()` functions, unsigned `size()` functions | |
+| [P1252R2][p1252] | Ranges design cleanup | |
+| [P1024R3][p1024] | Usability enhancements for `std::span` | |
+| [P0920R2][p0920] | Precalculated hash values in lookup | |
+| [P1357R1][p1357] | Traits for [un]bounded arrays | |
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html
 [p0674]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0674r1.html
@@ -283,6 +298,21 @@
 [p0356]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0356r5.html
 [p0919]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0919r3.html
 [p1209]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1209r0.html
+[p0339]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0339r6.pdf
+[p0340]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0340r3.html
+[p0738]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0738r2.html
+[p1458]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1458r1.pdf
+[p1459]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1459r1.pdf
+[p1462]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1462r1.html
+[p1463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1463r1.pdf
+[p1464]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1464r1.pdf
+[p0811]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0811r3.html
+[p1001]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1001r2.html
+[p1227]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1227r2.html
+[p1252]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1252r2.pdf
+[p1024]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1024r3.pdf
+[p0920]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0920r2.html
+[p1357]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1357r1.pdf
 
 
 ## Core Issueへの対応

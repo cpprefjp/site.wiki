@@ -426,6 +426,7 @@
 [cwg1781]: https://wg21.cmeerw.net/cwg/issue1781
 [cwg2133]: https://wg21.cmeerw.net/cwg/issue2133
 [cwg2373]: https://wg21.cmeerw.net/cwg/issue2373
+[cwg2256]: https://wg21.cmeerw.net/cwg/issue2256
 [cwg2267]: https://wg21.cmeerw.net/cwg/issue2267
 [cwg2278]: https://wg21.cmeerw.net/cwg/issue2278
 [cwg2303]: https://wg21.cmeerw.net/cwg/issue2303

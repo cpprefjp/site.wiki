@@ -560,7 +560,7 @@
 | [3173][lwg3173] | Enable CTAD for ref-view | |
 | [3179][lwg3179] | `subrange` should always model `Range` | |
 | [3180][lwg3180] | Inconsistently named return type for `ranges::minmax_element` | |
-| [3182][lwg3182] | Specification of Same could be clearer | |
+| [3182][lwg3182] | Specification of `Same` could be clearer | |
 
 [lwg2164]: https://wg21.cmeerw.net/lwg/issue2164
 [lwg2243]: https://wg21.cmeerw.net/lwg/issue2243

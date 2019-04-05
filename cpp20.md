@@ -185,7 +185,7 @@
 | [P0458R2][p0458] | Checking for existence of an element in associative containers | |
 | [P0759R1][p0759] | `fpos` requirements | |
 | [P1023R0][p1023] | `constexpr` comparison operators for `std::array` | 完了 |
-| [P0769R2][p0769] | Add `shift` to `<algorithm>` | faithandbrave |
+| [P0769R2][p0769] | Add `shift` to `<algorithm>` | 完了 |
 | [P0887R1][p0887] | The identity metafunction | |
 | [P0879R0][p0879] | `constexpr` for `swap` and `swap`-related functions | 完了 |
 | [P0758R1][p0758] | Implicit conversion traits and utility functions | |

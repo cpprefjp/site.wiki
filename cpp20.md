@@ -199,7 +199,7 @@
 | [P0487R1][p0487] | Fixing `operator>>(basic_istream&, CharT*)` | |
 | [P0602R4][p0602] | `variant` and `optional` should propagate copy/move triviality | |
 | [P0655R1][p0655] | `visit<R>`: explicit return type for `visit` | |
-| [P0972R0][p0972] | `<chrono>` `zero()`, `min()`, and `max()` should be `noexcept` | |
+| [P0972R0][p0972] | `<chrono>` `zero()`, `min()`, and `max()` should be `noexcept` | 完了 |
 | [P1006R1][p1006] | `constexpr` in `std::pointer_traits` | 完了 |
 | [P1032R1][p1032] | Miscellaneous `constexpr` bits | arrayは完了 |
 | [P1148R0][p1148] | Cleaning up clause 20 (strings) | |

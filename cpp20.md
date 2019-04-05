@@ -228,7 +228,7 @@
 | [P1463R1][p1463] | 契約とコンセプトの導入にともなってライブラリ仕様の書き方を変更: clause 21 - containers library | |
 | [P1464R1][p1464] | 契約とコンセプトの導入にともなってライブラリ仕様の書き方を変更: clause 22 - iterators library | |
 | [P1164R1][p1164] | Make `create_directory()` intuitive | |
-| [P0811R3][p0811] | 整数とポインタで正しく動作する補完 | 完了 |
+| [P0811R3][p0811] | 整数とポインタで正しく動作する補間 | 完了 |
 | [P1001R2][p1001] | Target vectorization policies from Parallelism V2 TS | |
 | [P1227R2][p1227] | Signed `ssize()` functions, unsigned `size()` functions | `ssize()`関数は完了。`span`側はまだ |
 | [P1252R2][p1252] | Ranges design cleanup | |

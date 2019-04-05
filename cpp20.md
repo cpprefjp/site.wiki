@@ -234,7 +234,7 @@
 | [P1252R2][p1252] | Ranges design cleanup | |
 | [P1024R3][p1024] | Usability enhancements for `std::span` | |
 | [P0920R2][p0920] | Precalculated hash values in lookup | |
-| [P1357R1][p1357] | Traits for [un]bounded arrays | |
+| [P1357R1][p1357] | Traits for [un]bounded arrays | 完了 |
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html
 [p0674]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0674r1.html

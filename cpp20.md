@@ -67,7 +67,7 @@
 | [P1289R1][p1289] | Access control in contract conditions | |
 | [P1002R1][p1002] | constexpr関数内でのtry-catchブロックを許可 | |
 | [P1327R1][p1327] | 定数式での`dynamic_cast`、多態的な`typeid`を許可 | |
-| [P1236R1][p1236] | 符号付き整数型が2の補数表現であることを規定 | |
+| [P1236R1][p1236] | 符号付き整数型が2の補数表現であることを規定 | 完了 |
 | [P0482R6][p0486] | UTF-8エンコーディングされた文字の型として`char8_t`を追加 | |
 | [P1353R0][p1353] | Missing feature test macros | |
 | [P1073R3][p1073] | 即時関数 | |
@@ -185,7 +185,7 @@
 | [P0458R2][p0458] | Checking for existence of an element in associative containers | |
 | [P0759R1][p0759] | `fpos` requirements | |
 | [P1023R0][p1023] | `constexpr` comparison operators for `std::array` | 完了 |
-| [P0769R2][p0769] | Add `shift` to `<algorithm>` | |
+| [P0769R2][p0769] | Add `shift` to `<algorithm>` | faithandbrave |
 | [P0887R1][p0887] | The identity metafunction | |
 | [P0879R0][p0879] | `constexpr` for `swap` and `swap`-related functions | 完了 |
 | [P0758R1][p0758] | Implicit conversion traits and utility functions | |

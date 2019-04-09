@@ -169,7 +169,7 @@
 | [P0202R3][p0202] | Add `constexpr` modifiers to functions in `<algorithm>` and `<utility>` Headers | 完了 |
 | [P0415R1][p0415] | `constexpr` for `std::complex` | 完了 |
 | [P0718R2][p0718] | Atomic `shared_ptr` | |
-| [P0020R6][p0020] | Floating point atomic | |
+| [P0020R6][p0020] | Floating point atomic | 完了 |
 | [P0616R0][p0616] | De-pessimize legacy `<numeric>` algorithms with `std::move` | |
 | [P0457R2][p0457] | String prefix and suffix checking | 完了 |
 | [P0754R2][p0754] | `<version>` | 完了 |

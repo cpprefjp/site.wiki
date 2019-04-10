@@ -496,7 +496,7 @@
 | [3041][lwg3041] | Unnecessary `decay` in `reference_wrapper` | |
 | [3042][lwg3042] | `is_literal_type_v` should be `inline` | |
 | [3043][lwg3043] | Bogus postcondition for `filesystem_error` constructor | |
-| [3045][lwg3045] | `atomic<`floating-point`>` doesn't have `value_type` or `difference_type` | |
+| [3045][lwg3045] | `atomic<`floating-point`>` doesn't have `value_type` or `difference_type` | 完了 |
 | [3048][lwg3048] | `transform_reduce(exec, first1, last1, first2, init)` discards execution policy | |
 | [3051][lwg3051] | Floating point classifications were inadvertently changed in [P0175](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | |
 | [2946][lwg2946] | [LWG 2758](https://wg21.cmeerw.net/lwg/issue2758)'s resolution missed further corrections | |

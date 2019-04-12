@@ -192,7 +192,7 @@
 | [P0556R3][p0556] | 2の乗数整数に対する操作 | 完了 |
 | [P0019R8][p0019] | `atomic_ref` | |
 | [P0935R0][p0935] | Eradicating unnecessarily explicit default constructors from the standard library | |
-| [P0646R1][p0646] | Improving the return value of `erase`-like algorithms | faithandbrave |
+| [P0646R1][p0646] | Improving the return value of `erase`-like algorithms | 完了 |
 | [P0619R4][p0619] | C++17で非推奨となった機能を、C++20に向けてレビューする | 完了 |
 | [P0898R3][p0898] | Standard library concepts | |
 | [P1123R0][p1123] | Editorial guidance for merging [P0019R8](http://wg21.link/p0019r8) and [P0528R3](http://wg21.link/p0528r3) | |

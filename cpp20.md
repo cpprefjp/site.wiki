@@ -196,7 +196,7 @@
 | [P0619R4][p0619] | C++17で非推奨となった機能を、C++20に向けてレビューする | 完了 |
 | [P0898R3][p0898] | Standard library concepts | |
 | [P1123R0][p1123] | Editorial guidance for merging [P0019R8](http://wg21.link/p0019r8) and [P0528R3](http://wg21.link/p0528r3) | |
-| [P0487R1][p0487] | Fixing `operator>>(basic_istream&, CharT*)` | |
+| [P0487R1][p0487] | Fixing `operator>>(basic_istream&, CharT*)` | 完了 |
 | [P0602R4][p0602] | `variant` and `optional` should propagate copy/move triviality | |
 | [P0655R1][p0655] | `visit<R>`: explicit return type for `visit` | |
 | [P0972R0][p0972] | `<chrono>` `zero()`, `min()`, and `max()` should be `noexcept` | 完了 |

@@ -218,7 +218,7 @@
 | [P0896R4][p0896] | The One Ranges proposal | |
 | [P0356R5][p0356] | Simplified partial function application | |
 | [P0919R3][p0919] | Heterogeneous lookup for unordered containers | |
-| [P1209R0][p1209] | Adopt consistent container erasure from Library Fundamentals 2 | |
+| [P1209R0][p1209] | Adopt consistent container erasure from Library Fundamentals 2 | faithandbrave |
 | [P0339R6][p0339] | `polymorphic_allocator<>` as a vocabulary type | |
 | [P0340R3][p0340] | Making `std::underlying_type` SFINAE-friendly | |
 | [P0738R2][p0738] | I Stream, You Stream, We All Stream for `istream_iterator` | |

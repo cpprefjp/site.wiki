@@ -168,7 +168,7 @@
 | [P0653R2][p0653] | Utility to convert a pointer to a raw pointer | 完了 |
 | [P0202R3][p0202] | Add `constexpr` modifiers to functions in `<algorithm>` and `<utility>` Headers | 完了 |
 | [P0415R1][p0415] | `constexpr` for `std::complex` | 完了 |
-| [P0718R2][p0718] | Atomic `shared_ptr` | faithandbrave |
+| [P0718R2][p0718] | Atomic `shared_ptr` | 完了 |
 | [P0020R6][p0020] | Floating point atomic | 完了 |
 | [P0616R0][p0616] | De-pessimize legacy `<numeric>` algorithms with `std::move` | |
 | [P0457R2][p0457] | String prefix and suffix checking | 完了 |

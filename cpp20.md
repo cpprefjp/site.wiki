@@ -217,7 +217,7 @@
 | [P1165R1][p1165] | Make stateful allocator propagation more consistent for `operator+(basic_string)` | |
 | [P0896R4][p0896] | The One Ranges proposal | |
 | [P0356R5][p0356] | Simplified partial function application | |
-| [P0919R3][p0919] | Heterogeneous lookup for unordered containers | |
+| [P0919R3][p0919] | Heterogeneous lookup for unordered containers | faithandbrave |
 | [P1209R0][p1209] | Adopt consistent container erasure from Library Fundamentals 2 | 完了 |
 | [P0339R6][p0339] | `polymorphic_allocator<>` as a vocabulary type | |
 | [P0340R3][p0340] | Making `std::underlying_type` SFINAE-friendly | |

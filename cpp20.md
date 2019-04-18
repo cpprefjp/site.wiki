@@ -523,7 +523,7 @@
 | [2936][lwg2936] | Path comparison is defined in terms of the generic format | |
 | [2943][lwg2943] | Problematic specification of the wide version of `basic_filebuf::open` | |
 | [2995][lwg2995] | `basic_stringbuf` default constructor forbids it from using SSO capacity | |
-| [2996][lwg2996] | Missing rvalue overloads for `shared_ptr` operations | |
+| [2996][lwg2996] | Missing rvalue overloads for `shared_ptr` operations | 完了 |
 | [3008][lwg3008] | `make_shared` (sub)object destruction semantics are not specified | |
 | [3025][lwg3025] | Map-like container deduction guides should use `pair<Key, T>`, not `pair<const Key, T>` | 完了 |
 | [3031][lwg3031] | Algorithms and predicates with non-const reference arguments | |

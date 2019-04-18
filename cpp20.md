@@ -173,7 +173,7 @@
 | [P0616R0][p0616] | De-pessimize legacy `<numeric>` algorithms with `std::move` | 完了 |
 | [P0457R2][p0457] | String prefix and suffix checking | 完了 |
 | [P0754R2][p0754] | `<version>` | 完了 |
-| [P0809R0][p0809] | Comparing unordered containers | |
+| [P0809R0][p0809] | Comparing unordered containers | 完了 |
 | [P0355R7][p0355] | Extending chrono to calendars and time zones (n4740でwording changeあり) | |
 | [P0966R1][p0966] | `string::reserve` should not shrink | |
 | [P0551R3][p0551] | Thou shalt not specialize std function templates! | 完了 (C++20の概要ページに記載) |

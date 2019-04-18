@@ -504,7 +504,7 @@
 | [2139][lwg2139] | What is a user-defined type? | |
 | [2970][lwg2970] | Return type of `std::visit` misspecified | |
 | [3058][lwg3058] | Parallel `adjacent_difference` shouldn't require creating temporaries | |
-| [3062][lwg3062] | Unnecessary decay_t in `is_execution_policy_v` should be `remove_cvref_t` | |
+| [3062][lwg3062] | Unnecessary `decay_t` in `is_execution_policy_v` should be `remove_cvref_t` | |
 | [3067][lwg3067] | `recursive_directory_iterator::pop` must invalidate | |
 | [3074][lwg3074] | Non-member functions for `valarray` should only deduce from the `valarray` | |
 | [3076][lwg3076] | `basic_string` CTAD ambiguity | |

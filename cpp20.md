@@ -548,7 +548,7 @@
 | [3153][lwg3153] | `Common` and `common_type` have too little in common | |
 | [3154][lwg3154] | `Common` and `CommonReference` have a common defect | |
 | [3160][lwg3160] | `atomic_ref() = delete;` should be deleted | |
-| [3012][lwg3012] | `atomic` is unimplementable for non-`is_trivially_copy_constructible` `T` | |
+| [3012][lwg3012] | `atomic` is unimplementable for non-`is_trivially_copy_constructible` `T` | 完了 |
 | [3040][lwg3040] | `basic_string_view::starts_with` Effects are incorrect | |
 | [3077][lwg3077] | (`push`&#x7C;`emplace`)`_back` should invalidate the end iterator | |
 | [3087][lwg3087] | One final `&x` in [list.ops] | |

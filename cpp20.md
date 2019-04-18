@@ -217,7 +217,7 @@
 | [P1165R1][p1165] | Make stateful allocator propagation more consistent for `operator+(basic_string)` | |
 | [P0896R4][p0896] | The One Ranges proposal | |
 | [P0356R5][p0356] | Simplified partial function application | |
-| [P0919R3][p0919] | Heterogeneous lookup for unordered containers | faithandbrave |
+| [P0919R3][p0919] | Heterogeneous lookup for unordered containers | 完了 |
 | [P1209R0][p1209] | Adopt consistent container erasure from Library Fundamentals 2 | 完了 |
 | [P0339R6][p0339] | `polymorphic_allocator<>` as a vocabulary type | |
 | [P0340R3][p0340] | Making `std::underlying_type` SFINAE-friendly | |
@@ -233,7 +233,7 @@
 | [P1227R2][p1227] | Signed `ssize()` functions, unsigned `size()` functions | `ssize()`関数は完了。`span`側はまだ |
 | [P1252R2][p1252] | Ranges design cleanup | |
 | [P1024R3][p1024] | Usability enhancements for `std::span` | |
-| [P0920R2][p0920] | Precalculated hash values in lookup | |
+| [P0920R2][p0920] | Precalculated hash values in lookup | faithandbrave |
 | [P1357R1][p1357] | Traits for [un]bounded arrays | 完了 |
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html

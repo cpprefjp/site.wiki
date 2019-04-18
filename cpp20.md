@@ -170,7 +170,7 @@
 | [P0415R1][p0415] | `constexpr` for `std::complex` | 完了 |
 | [P0718R2][p0718] | Atomic `shared_ptr` | 完了 |
 | [P0020R6][p0020] | Floating point atomic | 完了 |
-| [P0616R0][p0616] | De-pessimize legacy `<numeric>` algorithms with `std::move` | |
+| [P0616R0][p0616] | De-pessimize legacy `<numeric>` algorithms with `std::move` | 完了 |
 | [P0457R2][p0457] | String prefix and suffix checking | 完了 |
 | [P0754R2][p0754] | `<version>` | 完了 |
 | [P0809R0][p0809] | Comparing unordered containers | |

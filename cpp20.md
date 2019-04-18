@@ -500,7 +500,7 @@
 | [3048][lwg3048] | `transform_reduce(exec, first1, last1, first2, init)` discards execution policy | |
 | [3051][lwg3051] | Floating point classifications were inadvertently changed in [P0175](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | |
 | [2946][lwg2946] | [LWG 2758](https://wg21.cmeerw.net/lwg/issue2758)'s resolution missed further corrections | |
-| [3075][lwg3075] | `basic_string` needs deduction guides from `basic_string_view` | |
+| [3075][lwg3075] | `basic_string` needs deduction guides from `basic_string_view` | 完了 |
 | [2139][lwg2139] | What is a user-defined type? | |
 | [2970][lwg2970] | Return type of `std::visit` misspecified | |
 | [3058][lwg3058] | Parallel `adjacent_difference` shouldn't require creating temporaries | |

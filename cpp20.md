@@ -525,7 +525,7 @@
 | [2995][lwg2995] | `basic_stringbuf` default constructor forbids it from using SSO capacity | |
 | [2996][lwg2996] | Missing rvalue overloads for `shared_ptr` operations | |
 | [3008][lwg3008] | `make_shared` (sub)object destruction semantics are not specified | |
-| [3025][lwg3025] | Map-like container deduction guides should use `pair<Key, T>`, not `pair<const Key, T>` | |
+| [3025][lwg3025] | Map-like container deduction guides should use `pair<Key, T>`, not `pair<const Key, T>` | 完了 |
 | [3031][lwg3031] | Algorithms and predicates with non-const reference arguments | |
 | [3037][lwg3037] | `polymorphic_allocator` and incomplete types | |
 | [3038][lwg3038] | `polymorphic_allocator::allocate` should not allow integer overflow to create vulnerabilities | |

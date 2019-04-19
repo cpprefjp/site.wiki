@@ -233,7 +233,7 @@
 | [P1227R2][p1227] | Signed `ssize()` functions, unsigned `size()` functions | `ssize()`関数は完了。`span`側はまだ |
 | [P1252R2][p1252] | Ranges design cleanup | |
 | [P1024R3][p1024] | Usability enhancements for `std::span` | |
-| [P0920R2][p0920] | Precalculated hash values in lookup | faithandbrave |
+| [P0920R2][p0920] | Precalculated hash values in lookup | 完了 |
 | [P1357R1][p1357] | Traits for [un]bounded arrays | 完了 |
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html

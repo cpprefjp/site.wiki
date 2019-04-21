@@ -126,7 +126,7 @@
 | [P0403R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0403r0.html) | `basic_string_view`のリテラル | 完了 |
 | [P0505R0](http://wg21.link/p0505r0) | Chronoライブラリ `duration`クラスと`time_point`クラスの変更操作を`constexpr`対応 | 完了 |
 | [P0418R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0418r1.html) | atomicメモリオーダーの調整 | |
-| [P0508R0](http://wg21.link/p0508r0) | `node_handle`の構造化束縛対応 | |
+| [P0508R0](http://wg21.link/p0508r0) | `node_handle`の構造化束縛対応 | 完了 |
 | [P0414R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0414r1.html), [P0497R0](http://wg21.link/p0497) | `shared_ptr`の配列対応 | 完了 |
 | [P0504R0](http://wg21.link/p0504r0) | `in_place`タグの見直し | 完了 |
 | [P0510R0](http://wg21.link/p0510r0) | `variant`のテンプレート引数に指定する型として、参照、不完全型、配列を許可しない。および空の`variant`を許可しない | |

@@ -188,7 +188,7 @@
 | [P0769R2][p0769] | Add `shift` to `<algorithm>` | 完了 |
 | [P0887R1][p0887] | The identity metafunction | 完了 |
 | [P0879R0][p0879] | `constexpr` for `swap` and `swap`-related functions | 完了 |
-| [P0758R1][p0758] | Implicit conversion traits and utility functions | faithandbrave |
+| [P0758R1][p0758] | Implicit conversion traits and utility functions | 完了 |
 | [P0556R3][p0556] | 2の乗数整数に対する操作 | 完了 |
 | [P0019R8][p0019] | `atomic_ref` | |
 | [P0935R0][p0935] | Eradicating unnecessarily explicit default constructors from the standard library | |

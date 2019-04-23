@@ -207,16 +207,16 @@
 | [P0357R3][p0357] | `reference_wrapper` for incomplete types | |
 | [P0608R3][p0608] | A sane `variant` converting constructor | |
 | [P0771R1][p0771] | `std::function` move constructor should be `noexcept` | |
-| [P1007R3][p1007] | `std::assume_aligned` | |
+| [P1007R3][p1007] | `std::assume_aligned` | usagi |
 | [P1020R1][p1020] | Smart pointer creation with default initialization | |
 | [P1285R0][p1285] | Improving completeness requirements for type traits | |
 | [P1248R1][p1248] | Remove `CommonReference` requirement from `StrictWeakOrdering` | |
-| [P0591R4][p0591] | Utility functions to implement uses-allocator construction | |
+| [P0591R4][p0591] | Utility functions to implement uses-allocator construction | kariya-mitsuru |
 | [P0899R1][p0899] | LWG 3016 is not a defect | |
 | [P1085R2][p1085] | Should `span` be regular? | |
 | [P1165R1][p1165] | Make stateful allocator propagation more consistent for `operator+(basic_string)` | |
 | [P0896R4][p0896] | The One Ranges proposal | |
-| [P0356R5][p0356] | Simplified partial function application | |
+| [P0356R5][p0356] | Simplified partial function application | faithandbrave |
 | [P0919R3][p0919] | Heterogeneous lookup for unordered containers | 完了 |
 | [P1209R0][p1209] | Adopt consistent container erasure from Library Fundamentals 2 | 完了 |
 | [P0339R6][p0339] | `polymorphic_allocator<>` as a vocabulary type | |

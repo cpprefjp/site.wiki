@@ -181,7 +181,7 @@
 | [P0122R7][p0122] | `<span>` (n4740でwording changeあり) | |
 | [P0858R0][p0858] | Constexpr iterator requirements | |
 | [P0476R2][p0476] | オブジェクト表現のビットキャスト | 完了 |
-| [P0788R3][p0788] | Standard library specification in a concepts and contracts world | PR中 |
+| [P0788R3][p0788] | Standard library specification in a concepts and contracts world | 完了 |
 | [P0458R2][p0458] | Checking for existence of an element in associative containers | 完了 |
 | [P0759R1][p0759] | `fpos` requirements | |
 | [P1023R0][p1023] | `constexpr` comparison operators for `std::array` | 完了 |

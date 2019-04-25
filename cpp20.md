@@ -203,7 +203,7 @@
 | [P1006R1][p1006] | `constexpr` in `std::pointer_traits` | 完了 |
 | [P1032R1][p1032] | Miscellaneous `constexpr` bits | 残りはtupleとpair |
 | [P1148R0][p1148] | Cleaning up clause 20 (strings) | |
-| [P0318R1][p0318] | `unwrap_ref_decay` and `unwrap_reference` | |
+| [P0318R1][p0318] | `unwrap_ref_decay` and `unwrap_reference` | faithandbrave |
 | [P0357R3][p0357] | `reference_wrapper` for incomplete types | |
 | [P0608R3][p0608] | A sane `variant` converting constructor | |
 | [P0771R1][p0771] | `std::function` move constructor should be `noexcept` | |
@@ -216,7 +216,7 @@
 | [P1085R2][p1085] | Should `span` be regular? | |
 | [P1165R1][p1165] | Make stateful allocator propagation more consistent for `operator+(basic_string)` | |
 | [P0896R4][p0896] | The One Ranges proposal | |
-| [P0356R5][p0356] | Simplified partial function application | faithandbrave |
+| [P0356R5][p0356] | Simplified partial function application | 完了 |
 | [P0919R3][p0919] | Heterogeneous lookup for unordered containers | 完了 |
 | [P1209R0][p1209] | Adopt consistent container erasure from Library Fundamentals 2 | 完了 |
 | [P0339R6][p0339] | `polymorphic_allocator<>` as a vocabulary type | |

@@ -178,7 +178,7 @@
 | [P0966R1][p0966] | `string::reserve` should not shrink | 完了 |
 | [P0551R3][p0551] | Thou shalt not specialize std function templates! | 完了 (C++20の概要ページに記載) |
 | [P0753R2][p0753] | Manipulators for C++ synchronized buffered ostream | |
-| [P0122R7][p0122] | `<span>` (n4740でwording changeあり) | |
+| [P0122R7][p0122] | `<span>` (n4740でwording changeあり) | faithandbrave |
 | [P0858R0][p0858] | Constexpr iterator requirements | |
 | [P0476R2][p0476] | オブジェクト表現のビットキャスト | 完了 |
 | [P0788R3][p0788] | Standard library specification in a concepts and contracts world | 完了 |
@@ -203,7 +203,7 @@
 | [P1006R1][p1006] | `constexpr` in `std::pointer_traits` | 完了 |
 | [P1032R1][p1032] | Miscellaneous `constexpr` bits | 残りはtupleとpair |
 | [P1148R0][p1148] | Cleaning up clause 20 (strings) | |
-| [P0318R1][p0318] | `unwrap_ref_decay` and `unwrap_reference` | faithandbrave |
+| [P0318R1][p0318] | `unwrap_ref_decay` and `unwrap_reference` | 完了 |
 | [P0357R3][p0357] | `reference_wrapper` for incomplete types | |
 | [P0608R3][p0608] | A sane `variant` converting constructor | |
 | [P0771R1][p0771] | `std::function` move constructor should be `noexcept` | |
@@ -232,7 +232,7 @@
 | [P1001R2][p1001] | Target vectorization policies from Parallelism V2 TS | 完了 |
 | [P1227R2][p1227] | Signed `ssize()` functions, unsigned `size()` functions | `ssize()`関数は完了。`span`側はまだ |
 | [P1252R2][p1252] | Ranges design cleanup | |
-| [P1024R3][p1024] | Usability enhancements for `std::span` | |
+| [P1024R3][p1024] | Usability enhancements for `std::span` | faithandbrave |
 | [P0920R2][p0920] | Precalculated hash values in lookup | 完了 |
 | [P1357R1][p1357] | Traits for [un]bounded arrays | 完了 |
 

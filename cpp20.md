@@ -207,7 +207,7 @@
 | [P0357R3][p0357] | `reference_wrapper` for incomplete types | |
 | [P0608R3][p0608] | A sane `variant` converting constructor | |
 | [P0771R1][p0771] | `std::function` move constructor should be `noexcept` | |
-| [P1007R3][p1007] | `std::assume_aligned` | usagi |
+| [P1007R3][p1007] | `std::assume_aligned` | 完了 |
 | [P1020R1][p1020] | Smart pointer creation with default initialization | |
 | [P1285R0][p1285] | Improving completeness requirements for type traits | |
 | [P1248R1][p1248] | Remove `CommonReference` requirement from `StrictWeakOrdering` | |

@@ -479,7 +479,7 @@
 | [2969][lwg2969] | `polymorphic_allocator::construct()` shouldn't pass `resource()` | |
 | [2975][lwg2975] | Missing case for `pair` construction in scoped and polymorphic allocators | |
 | [2989][lwg2989] | `path`'s stream insertion operator lets you insert everything under the sun | |
-| [3000][lwg3000] | `monotonic_memory_resource::do_is_equal` uses `dynamic_cast` unnecessarily | |
+| [3000][lwg3000] | `monotonic_memory_resource::do_is_equal` uses `dynamic_cast` unnecessarily | 完了 |
 | [3004][lwg3004] | [string.capacity] and [vector.capacity] should specify time complexity for `capacity()` | 完了 |
 | [3005][lwg3005] | Destruction order of arrays by `make_shared`/`allocate_shared` only recommended? | |
 | [3007][lwg3007] | `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction | |

@@ -473,7 +473,7 @@
 | [2164][lwg2164] | What are the semantics of `vector.emplace(vector.begin(), vector.back())`? | |
 | [2243][lwg2243] | `istream::putback` problem | |
 | [2816][lwg2816] | `resize_file` has impossible postcondition | 完了 |
-| [2843][lwg2843] | Unclear behavior of `std::pmr::memory_resource::do_allocate()` | |
+| [2843][lwg2843] | Unclear behavior of `std::pmr::memory_resource::do_allocate()` | 完了 |
 | [2849][lwg2849] | Why does `!is_regular_file(from)` cause `copy_file` to report a "file already exists" error? | 完了 |
 | [2851][lwg2851] | `std::filesystem` enum classes are now underspecified | 完了 |
 | [2969][lwg2969] | `polymorphic_allocator::construct()` shouldn't pass `resource()` | |

@@ -528,7 +528,7 @@
 | [3025][lwg3025] | Map-like container deduction guides should use `pair<Key, T>`, not `pair<const Key, T>` | 完了 |
 | [3031][lwg3031] | Algorithms and predicates with non-const reference arguments | |
 | [3037][lwg3037] | `polymorphic_allocator` and incomplete types | |
-| [3038][lwg3038] | `polymorphic_allocator::allocate` should not allow integer overflow to create vulnerabilities | |
+| [3038][lwg3038] | `polymorphic_allocator::allocate` should not allow integer overflow to create vulnerabilities | 完了 |
 | [3054][lwg3054] | `uninitialized_copy` appears to not be able to meet its exception-safety guarantee | |
 | [3065][lwg3065] | LWG 2989 missed that all path's other operators should be hidden friends as well | |
 | [3096][lwg3096] | `path::lexically_relative` is confused by trailing slashes | |

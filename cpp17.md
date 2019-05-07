@@ -51,7 +51,7 @@
 | [N4089](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4089.pdf) | Safe conversions in `unique_ptr<T[]>`, revision 2 | |
 | [N4169](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4169) | INVOKEコンセプトに従った関数呼び出しをする`invoke()`関数 | 完了 |
 | [N4190](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4190.htm) | 非推奨になっていた`auto_ptr`, `random_shuffle`, 古い`<functional>`の機能を削除 | 完了 |
-| [N4258](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4258.pdf) | 標準ライブラリの`noexcept`指定を整理 | |
+| [N4258](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4258.pdf) | 標準ライブラリの`noexcept`指定を整理 | 完了 |
 | [N4259](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4259.pdf) | `std::uncaught_exceptions()` | 完了 |
 | [N4277](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4277.html) | TriviallyCopyable `reference_wrapper` | 完了 |
 | [N4279](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4279) | unique-key mapのインタフェース改善 | 完了 |
@@ -61,7 +61,7 @@
 | [N4387](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4387) | `pair`と`tuple`を改善 | |
 | [N4389](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4389) | `bool_constant` | 完了 |
 | [N4508](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4508.html) | `shared_mutex` | 完了 |
-| [N4366](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4366) | `unique_ptr`のテンプレート代入演算子にSFINAEルールが不足していたので追加 | |
+| [N4366](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4366) | `unique_ptr`のテンプレート代入演算子にSFINAEルールが不足していたので追加 | 完了 |
 | [N4510](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4510) | 標準コンテナに不完全型の最小サポートを追加 | |
 | [P0004R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0004r1.html) | 非推奨だったiostreamsのエイリアスを削除 | |
 | [P0006R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/p0006r0.html) | 値を返す型特性クラスの`constexpr`変数テンプレート版 | 完了 |
@@ -75,7 +75,7 @@
 | [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | `any` | 完了 |
 | [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | `optional` | 完了 |
 | [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | `string_view` | 完了 |
-| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | メモリプール | |
+| [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | メモリプール | 完了 |
 | [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | 検索アルゴリズム | 完了 |
 | [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | サンプリングアルゴリズム | 完了 |
 | [P0220R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0220r1.html) | タプルを展開して関数呼び出しする`apply`関数 | 完了 |

@@ -230,7 +230,7 @@
 | [P1164R1][p1164] | Make `create_directory()` intuitive | |
 | [P0811R3][p0811] | 整数とポインタで正しく動作する補間 | 完了 |
 | [P1001R2][p1001] | Target vectorization policies from Parallelism V2 TS | 完了 |
-| [P1227R2][p1227] | Signed `ssize()` functions, unsigned `size()` functions | `完了 |
+| [P1227R2][p1227] | Signed `ssize()` functions, unsigned `size()` functions | 完了 |
 | [P1252R2][p1252] | Ranges design cleanup | |
 | [P1024R3][p1024] | Usability enhancements for `std::span` | 完了 |
 | [P0920R2][p0920] | Precalculated hash values in lookup | 完了 |

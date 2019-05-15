@@ -178,7 +178,7 @@
 | [P0966R1][p0966] | `string::reserve` should not shrink | 完了 |
 | [P0551R3][p0551] | Thou shalt not specialize std function templates! | 完了 (C++20の概要ページに記載) |
 | [P0753R2][p0753] | Manipulators for C++ synchronized buffered ostream | |
-| [P0122R7][p0122] | `<span>` (n4740でwording changeあり) | faithandbrave |
+| [P0122R7][p0122] | `<span>` (n4740でwording changeあり) | 完了 |
 | [P0858R0][p0858] | Constexpr iterator requirements | |
 | [P0476R2][p0476] | オブジェクト表現のビットキャスト | 完了 |
 | [P0788R3][p0788] | Standard library specification in a concepts and contracts world | 完了 |
@@ -213,7 +213,7 @@
 | [P1248R1][p1248] | Remove `CommonReference` requirement from `StrictWeakOrdering` | |
 | [P0591R4][p0591] | Utility functions to implement uses-allocator construction | kariya-mitsuru |
 | [P0899R1][p0899] | LWG 3016 is not a defect | |
-| [P1085R2][p1085] | Should `span` be regular? | |
+| [P1085R2][p1085] | Should `span` be regular? | 完了 |
 | [P1165R1][p1165] | Make stateful allocator propagation more consistent for `operator+(basic_string)` | |
 | [P0896R4][p0896] | The One Ranges proposal | |
 | [P0356R5][p0356] | Simplified partial function application | 完了 |
@@ -230,9 +230,9 @@
 | [P1164R1][p1164] | Make `create_directory()` intuitive | |
 | [P0811R3][p0811] | 整数とポインタで正しく動作する補間 | 完了 |
 | [P1001R2][p1001] | Target vectorization policies from Parallelism V2 TS | 完了 |
-| [P1227R2][p1227] | Signed `ssize()` functions, unsigned `size()` functions | `ssize()`関数は完了。`span`側はまだ |
+| [P1227R2][p1227] | Signed `ssize()` functions, unsigned `size()` functions | `完了 |
 | [P1252R2][p1252] | Ranges design cleanup | |
-| [P1024R3][p1024] | Usability enhancements for `std::span` | faithandbrave |
+| [P1024R3][p1024] | Usability enhancements for `std::span` | 完了 |
 | [P0920R2][p0920] | Precalculated hash values in lookup | 完了 |
 | [P1357R1][p1357] | Traits for [un]bounded arrays | 完了 |
 

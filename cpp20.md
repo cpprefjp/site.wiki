@@ -68,7 +68,7 @@
 | [P1002R1][p1002] | constexpr関数内でのtry-catchブロックを許可 | |
 | [P1327R1][p1327] | 定数式での`dynamic_cast`、多態的な`typeid`を許可 | |
 | [P1236R1][p1236] | 符号付き整数型が2の補数表現であることを規定 | 完了 |
-| [P0482R6][p0486] | UTF-8エンコーディングされた文字の型として`char8_t`を追加 | |
+| [P0482R6][p0486] | UTF-8エンコーディングされた文字の型として`char8_t`を追加 | 完了 |
 | [P1353R0][p1353] | Missing feature test macros | |
 | [P1073R3][p1073] | 即時関数 | |
 | [P0595R2][p0595] | `std::is_constant_evaluated()` | |

@@ -95,7 +95,7 @@
 | [P0175R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | C互換ライブラリの概要を記載する | 完了 |
 | [P0088R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0088r3.html) | `variant` | |
 | [P0307R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0307r2.pdf) | `optional`の`>=`比較 | 完了 |
-| [P0393R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0393r3.html) | `variant`の`>=`比較 | |
+| [P0393R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0393r3.html) | `variant`の`>=`比較 | 完了 |
 | [P0032R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0032r3.pdf) | `variant`と`any`と`optional`を一様のインタフェースにする | optionalとany完了 |
 | [P0067R5](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0067r5.html) | ロケール依存なし、フォーマット解析なしの高速な文字列・数値変換 | 完了 |
 | [P0254R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0254r2.pdf) | `basic_string`側に`basic_string_view`をパラメータとして受け取るオーバーロードを追加 | 完了 |

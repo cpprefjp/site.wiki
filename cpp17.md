@@ -129,7 +129,7 @@
 | [P0508R0](http://wg21.link/p0508r0) | `node_handle`の構造化束縛対応 | 完了 |
 | [P0414R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0414r1.html), [P0497R0](http://wg21.link/p0497) | `shared_ptr`の配列対応 | 完了 |
 | [P0504R0](http://wg21.link/p0504r0) | `in_place`タグの見直し | 完了 |
-| [P0510R0](http://wg21.link/p0510r0) | `variant`のテンプレート引数に指定する型として、参照、不完全型、配列を許可しない。および空の`variant`を許可しない | |
+| [P0510R0](http://wg21.link/p0510r0) | `variant`のテンプレート引数に指定する型として、参照、不完全型、配列を許可しない。および空の`variant`を許可しない | 完了 |
 | [P0509R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0509r1.pdf) | 例外ハンドリングの制限を更新 | |
 | [P0502R0](http://wg21.link/p0502r0) | 並列アルゴリズムからの例外脱出の処理を更新 | 完了 |
 | [P0503R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0503r0.html) | "literal type"の使い方を正す | |

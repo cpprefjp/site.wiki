@@ -63,7 +63,7 @@
 | [P0892R2][p0892] | コンストラクタを条件付きで`explicit`にする構文を追加 | 残りは言語側 |
 | [P0668R5][p0668] | Revising the C++ memory model | |
 | [P0982R1][p0982] | Weaken release sequences | |
-| [P1084R2][p1084] | Today's return-type-requirements Are Insufficient | |
+| [P1084R2][p1084] | Today's return-type-requirements Are Insufficient | 完了 |
 | [P1289R1][p1289] | Access control in contract conditions | |
 | [P1002R1][p1002] | constexpr関数内でのtry-catchブロックを許可 | |
 | [P1327R1][p1327] | 定数式での`dynamic_cast`、多態的な`typeid`を許可 | |

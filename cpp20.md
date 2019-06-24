@@ -17,6 +17,8 @@
 - [N4799 2019年01月 Pre-Kona会議](http://open-std.org/JTC1/SC22/WG21/docs/papers/2019/n4799.html)
 - [N4811 2019年04月 Post-Kona会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4811.html)
     - [P1018R3 Evolution status after Kona 2019](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1018r3.html)
+- [N4821 2019年06月 Pre-Cologne会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4821.html)
+
 
 ## 言語機能の提案文書への対応
 

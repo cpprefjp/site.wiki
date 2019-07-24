@@ -7,6 +7,8 @@
 - [Jacksonville’18 ISO C++ Report - Jornadas using std::cpp](https://usingstdcpp.org/2018/03/18/jacksonville18-iso-cpp-report/)
 - [2018 Rapperswil ISO C++ Committee Trip Report (Contracts for C++20; Parallelism TS v2 published; Draft Reflection TS)](https://www.reddit.com/r/cpp/comments/8prqzm/2018_rapperswil_iso_c_committee_trip_report/)
 - [Trip report: Winter ISO C++ standards meeting (Kona) - Sutter's Mill](https://herbsutter.com/2019/02/23/trip-report-winter-iso-c-standards-meeting-kona/)
+- [2019-07 Cologne ISO C++ Committee Trip Report — 🚀 The C++20 Eagle has Landed 🚀 (C++20 Committee Draft shipped; Contracts Moved From C++20 to a Study Group; `std::format` in C++20; C++20 Synchronization Library)](https://www.reddit.com/r/cpp/comments/cfk9de/201907_cologne_iso_c_committee_trip_report_the/)
+- [Trip report: Summer ISO C++ standards meeting (Cologne) - Sutter’s Mill](https://herbsutter.com/2019/07/20/trip-report-summer-iso-c-standards-meeting-cologne/)
 
 ## Editor's Report
 - [N4688 2017年06月 Toronto会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4688.html)

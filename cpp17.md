@@ -227,7 +227,7 @@
 | [2085][cwg2085] | Invalid example of adding special member function via default argument | |
 | [2095][cwg2095] | Capturing rvalue references to functions by copy | |
 | [2096][cwg2096] | Constraints on literal unions | |
-| [2098][cwg2098] | Is `uncaught_exceptions()` per-thread? | |
+| [2098][cwg2098] | Is `uncaught_exceptions()` per-thread? | 完了 |
 | [2104][cwg2104] | Internal-linkage constexpr references and ODR requirements | |
 | [2106][cwg2106] | Unclear restrictions on use of function-type template arguments | |
 | [2107][cwg2107] | Lifetime of temporaries for default arguments in array copying | |

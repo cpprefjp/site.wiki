@@ -153,7 +153,7 @@
 | [P0599R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0599r1.pdf) | `noexcept` for `hash` functions | |
 | [P0433R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0433r2.html) | Integrating template deduction for class templates into the standard library | |
 | [P0558R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0558r1.pdf) | Resolving `atomic<T>` named base class inconsistencies | 完了 |
-| [P0548R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0548r1.pdf) | `common_type` and `duration` | |
+| [P0548R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0548r1.pdf) | `common_type` and `duration` | 完了 |
 
 
 ## 採択されたCore Issue

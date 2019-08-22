@@ -102,7 +102,7 @@
 | [P1616R1][p1616] | Using unconstrained template template parameters with constrained templates | |
 | [P1816R0][p1816] | Class template argument deduction for aggregates | |
 | [P1668R1][p1668] | Enabling `constexpr` intrinsics by permitting unevaluated inline assembly in `constexpr` functions | |
-| [P1766R1][p1766] | Mitigating minor modules maladies (DR) | |
+| [P1766R1][p1766] | Mitigating minor modules maladies (DR) | 完了 |
 | [P1811R0][p1811] | Relaxing redefinition restrictions for re-exportation robustness | |
 | [P0388R4][p0388] | Permit conversions to arrays of unknown bound | |
 | [P1823R0][p1823] | Remove contracts | |

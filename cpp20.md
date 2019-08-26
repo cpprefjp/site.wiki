@@ -286,7 +286,7 @@
 | [P1024R3][p1024] | Usability enhancements for `std::span` | 完了 |
 | [P0920R2][p0920] | Precalculated hash values in lookup | 完了 |
 | [P1357R1][p1357] | Traits for [un]bounded arrays | 完了 |
-| [P1355R2][p1355] | Exposing a narrow contract for `ceil2` | |
+| [P1355R2][p1355] | Exposing a narrow contract for `ceil2` | 完了 |
 | [P0553R4][p0553] | Bit operations | 完了 |
 | [P1424R1][p1424] | `constexpr` feature macro concerns | |
 | [P0645R10][p0645] | Text formatting | |

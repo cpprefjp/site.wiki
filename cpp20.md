@@ -103,7 +103,7 @@
 | [P1816R0][p1816] | Class template argument deduction for aggregates | |
 | [P1668R1][p1668] | Enabling `constexpr` intrinsics by permitting unevaluated inline assembly in `constexpr` functions | |
 | [P1766R1][p1766] | Mitigating minor modules maladies (DR) | 完了 |
-| [P1811R0][p1811] | Relaxing redefinition restrictions for re-exportation robustness | |
+| [P1811R0][p1811] | Relaxing redefinition restrictions for re-exportation robustness | 完了 |
 | [P0388R4][p0388] | Permit conversions to arrays of unknown bound | |
 | [P1823R0][p1823] | Remove contracts | |
 | [P1143R2][p1143] | Adding the `constinit` keyword | |
@@ -112,7 +112,7 @@
 | [P1771R1][p1711] | `[[nodiscard]]` for constructors (DR) | |
 | [P1814R0][p1814] | Class template argument deduction for alias templates | |
 | [P1825R0][p1825] | Merged wording for P0527R1 and P1155R3 (DR) (more implicit move) | |
-| [P1703R1][p1703] | Recognizing header unit imports requires full preprocessing | |
+| [P1703R1][p1703] | Recognizing header unit imports requires full preprocessing | 完了 |
 | [P0784R7][p0784] | More `constexpr` containers | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html

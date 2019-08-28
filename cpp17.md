@@ -740,7 +740,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2981][lwg2981] | Remove redundant deduction guides from standard library | |
 | [2982][lwg2982] | Making `size_type` consistent in associative container deduction guides | |
 | [2988][lwg2988] | Clause 32 cleanup missed one typename
-| [2993][lwg2993] | `reference_wrapper<T>` conversion from `T&&` | |
+| [2993][lwg2993] | `reference_wrapper<T>` conversion from `T&&` | 完了 |
 | [2998][lwg2998] | Requirements on function objects passed to `{forward_,}list`-specific algorithms | |
 | [3001][lwg3001] | `weak_ptr::element_type` needs `remove_extent_t` | |
 | [3024][lwg3024] | variant's copies must be deleted instead of disabled via SFINAE | |

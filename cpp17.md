@@ -507,7 +507,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2485][lwg2485] | `get()`関数に`const tuple&&`のオーバーロードを追加 | 完了 |
 | [2486][lwg2486] | `mem_fn()` should be required to use perfect forwarding | |
 | [2487][lwg2487] | `bind()` should be const-overloaded, not cv-overloaded | |
-| [2489][lwg2489] | `mem_fn()` should be `noexcept` | |
+| [2489][lwg2489] | `mem_fn()` should be `noexcept` | 完了 |
 | [2492][lwg2492] | Clarify requirements for comp | |
 | [2495][lwg2495] | There is no such thing as an Exception Safety element | |
 | [2192][lwg2192] | Validity and return type of `std::abs(0u)` is unclear | |

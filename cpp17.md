@@ -713,7 +713,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2940][lwg2940] | `result_of` specification also needs a little cleanup | |
 | [2942][lwg2942] | [LWG 2873][lwg2873]'s resolution missed `weak_ptr::owner_before` | |
 | [2954][lwg2954] | Specialization of the convenience variable templates should be prohibited | |
-| [2961][lwg2961] | Bad postcondition for `set_default_resource` | |
+| [2961][lwg2961] | Bad postcondition for `set_default_resource` | 完了 |
 | [2966][lwg2966] | Incomplete resolution of US 74 | |
 | [2974][lwg2974] | Diagnose out of bounds `tuple_element` / `variant_alternative` | |
 | [2901][lwg2901] | `variant`s cannot properly support allocators | |

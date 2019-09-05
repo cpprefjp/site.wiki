@@ -107,7 +107,7 @@
 | [P0388R4][p0388] | Permit conversions to arrays of unknown bound | |
 | [P1823R0][p1823] | Remove contracts | 完了 |
 | [P1143R2][p1143] | Adding the `constinit` keyword | |
-| [P1452R2][p1452] | On the non-uniform semantics of return-type-requirements | |
+| [P1452R2][p1452] | On the non-uniform semantics of return-type-requirements | 完了 |
 | [P1152R4][p1152] | Deprecating `volatile` | |
 | [P1771R1][p1711] | `[[nodiscard]]` for constructors (DR) | |
 | [P1814R0][p1814] | Class template argument deduction for alias templates | |

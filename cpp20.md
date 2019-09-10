@@ -98,7 +98,7 @@
 | [P1186R3][p1186] | When do you actually use `<=>`? | |
 | [P1301R4][p1301] | `[[nodiscard("should have a reason")]]` | |
 | [P1099R5][p1099] | `using enum` | |
-| [P1630R1][p1630] | Spaceship needs a tune-up | |
+| [P1630R1][p1630] | Spaceship needs a tune-up | 完了 |
 | [P1616R1][p1616] | Using unconstrained template template parameters with constrained templates | |
 | [P1816R0][p1816] | Class template argument deduction for aggregates | |
 | [P1668R1][p1668] | Enabling `constexpr` intrinsics by permitting unevaluated inline assembly in `constexpr` functions | |

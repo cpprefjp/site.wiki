@@ -95,7 +95,7 @@
 | [P1331R2][p1131] | Permitting trivial default initialization in constexpr contexts | |
 | [P0735R1][p0735] | Interaction of `memory_order_consume` with release sequences | |
 | [P0848R3][p0848] | Conditionally trivial special member functions | |
-| [P1186R3][p1186] | When do you actually use `<=>`? | |
+| [P1186R3][p1186] | When do you actually use `<=>`? | 完了 |
 | [P1301R4][p1301] | `[[nodiscard("should have a reason")]]` | |
 | [P1099R5][p1099] | `using enum` | |
 | [P1630R1][p1630] | Spaceship needs a tune-up | 完了 |

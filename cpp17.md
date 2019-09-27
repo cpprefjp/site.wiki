@@ -48,7 +48,7 @@
 | paper | 説明 | 対応状況(空 or 完了 or 対応しない) |
 |-------|------|------|
 | [N3911](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3911.pdf) | `void_t` | 完了 |
-| [N4089](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4089.pdf) | Safe conversions in `unique_ptr<T[]>`, revision 2 | |
+| [N4089](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4089.pdf) | Safe conversions in `unique_ptr<T[]>`, revision 2 | 完了 |
 | [N4169](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4169) | INVOKEコンセプトに従った関数呼び出しをする`invoke()`関数 | 完了 |
 | [N4190](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4190.htm) | 非推奨になっていた`auto_ptr`, `random_shuffle`, 古い`<functional>`の機能を削除 | 完了 |
 | [N4258](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4258.pdf) | 標準ライブラリの`noexcept`指定を整理 | 完了 |
@@ -514,7 +514,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2276][lwg2276] | Missing requirement on `std::promise::set_exception` | |
 | [2296][lwg2296] | `std::addressof()`を`constexpr`にすべき | 完了 |
 | [2450][lwg2450] | (`greater`&#x7C;`less`&#x7C;`greater_equal`&#x7C;`less_equal`)`<void>` do not yield a total order for pointers | |
-| [2520][lwg2520] | N4089 broke initializing `unique_ptr<T[]>` from a `nullptr` | |
+| [2520][lwg2520] | N4089 broke initializing `unique_ptr<T[]>` from a `nullptr` | 完了 |
 | [2522][lwg2522] | [fund.ts.v2] Contradiction in `set_default_resource` specification | |
 | [2523][lwg2523] | `std::promise` synopsis shows two `set_value_at_thread_exit()` for no apparent reason | |
 | [2537][lwg2537] | Constructors for `priority_queue` taking allocators should call `make_heap` | |
@@ -683,7 +683,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2868][lwg2868] | Missing specification of `bad_any_cast::what()` | 完了 |
 | [2872][lwg2872] | Add definition for "direct-non-list-initialization" | |
 | [2890][lwg2890] | The definition of "object state" applies only to class types | |
-| [2801][lwg2801] | Default-constructibility of `unique_ptr` | |
+| [2801][lwg2801] | Default-constructibility of `unique_ptr` | 完了 |
 | [2861][lwg2861] | `basic_string` should require that charT match `traits::char_type` | |
 | [2873][lwg2873] | `shared_ptr`の所有権ベース比較の関数に`noexcept`を追加 | 完了 |
 | [2874][lwg2874] | Constructor `shared_ptr::shared_ptr(Y*)` should be constrained | |
@@ -694,7 +694,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2900][lwg2900] | The copy and move constructors of `optional` are not constexpr | |
 | [2903][lwg2903] | The form of initialization for the emplace-constructors is not specified | |
 | [2904][lwg2904] | Make `variant` move-assignment more exception safe | |
-| [2905][lwg2905] | <code>is_constructible_v&lt;unique_ptr&lt;P &#x7C; D&gt; &#x7C; P &#x7C; D const &&gt;</code> should be false when `D` is not copy constructible | |
+| [2905][lwg2905] | <code>is_constructible_v&lt;unique_ptr&lt;P &#x7C; D&gt; &#x7C; P &#x7C; D const &&gt;</code> should be false when `D` is not copy constructible | 完了 |
 | [2908][lwg2908] | The less-than operator for shared pointers could do more | |
 | [2911][lwg2911] | An `is_aggregate_type` trait is needed | 完了 |
 | [2921][lwg2921] | `packaged_task` and type-erased allocators | |

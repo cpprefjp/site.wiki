@@ -697,7 +697,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2905][lwg2905] | <code>is_constructible_v&lt;unique_ptr&lt;P &#x7C; D&gt; &#x7C; P &#x7C; D const &&gt;</code> should be false when `D` is not copy constructible | 完了 |
 | [2908][lwg2908] | The less-than operator for shared pointers could do more | |
 | [2911][lwg2911] | An `is_aggregate_type` trait is needed | 完了 |
-| [2921][lwg2921] | `packaged_task` and type-erased allocators | |
+| [2921][lwg2921] | `packaged_task` and type-erased allocators | 完了 |
 | [2934][lwg2934] | `optional<const T>` doesn't compare with `T` | 完了 |
 
 C++17の規格書には入らないが、実際にはC++17に含まれる変更：
@@ -735,7 +735,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2976][lwg2976] | Dangling `uses_allocator` specialization for `packaged_task` | |
 | [2977][lwg2977] | `unordered_meow::merge()` has incorrect Throws: clause | |
 | [2978][lwg2978] | Hash support for `pmr::string` and friends | |
-| [2979][lwg2979] | `aligned_union` should require complete object types | |
+| [2979][lwg2979] | `aligned_union` should require complete object types | 完了 |
 | [2980][lwg2980] | Cannot `compare_exchange` empty pointers | |
 | [2981][lwg2981] | Remove redundant deduction guides from standard library | |
 | [2982][lwg2982] | Making `size_type` consistent in associative container deduction guides | |

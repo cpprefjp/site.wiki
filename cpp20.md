@@ -209,7 +209,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
 | [P0463R1][p0463] | Endian, just endian | 完了 |
-| [P0674R1][p0674] | Extending `make_shared` to support arrays | |
+| [P0674R1][p0674] | Extending `make_shared` to support arrays | 完了 |
 | [P0768R1][p0768] | 宇宙船演算子をライブラリサポート | |
 | [P0550R2][p0550] | Transformation trait `remove_cvref` | 完了 |
 | [P0777R1][p0777] | Treating unnecessary `decay` | |
@@ -259,7 +259,7 @@
 | [P0608R3][p0608] | A sane `variant` converting constructor | 完了 |
 | [P0771R1][p0771] | `std::function` move constructor should be `noexcept` | |
 | [P1007R3][p1007] | `std::assume_aligned` | 完了 |
-| [P1020R1][p1020] | Smart pointer creation with default initialization | |
+| [P1020R1][p1020] | Smart pointer creation with default initialization | 完了 |
 | [P1285R0][p1285] | Improving completeness requirements for type traits | |
 | [P1248R1][p1248] | Remove `CommonReference` requirement from `StrictWeakOrdering` | |
 | [P0591R4][p0591] | Utility functions to implement uses-allocator construction | kariya-mitsuru |

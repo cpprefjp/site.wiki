@@ -76,7 +76,7 @@
 | [P0482R6][p0486] | UTF-8エンコーディングされた文字の型として`char8_t`を追加 | 完了 |
 | [P1353R0][p1353] | Missing feature test macros | |
 | [P1073R3][p1073] | 即時関数 | |
-| [P0595R2][p0595] | `std::is_constant_evaluated()` | |
+| [P0595R2][p0595] | `std::is_constant_evaluated()` | 完了 |
 | [P1141R2][p1141] | Yet another approach for constrained declarations | 完了 |
 | [P1094R2][p1094] | 入れ子名前空間定義でのインライン名前空間 | |
 | [P1330R0][p1330] | 定数式内での共用体のアクティブメンバの変更を許可 | |
@@ -292,10 +292,10 @@
 | [P0645R10][p0645] | Text formatting | |
 | [P1361R2][p1361] | Integration of chrono with text formatting | |
 | [P1652R1][p1652] | Printf corner cases in `std::format` | |
-| [P0631R8][p0631] | Math constants | |
-| [P1135R6][p1135] | The C++20 synchronization library | |
-| [P1643R1][p1643] | Add wait/notify to `atomic_ref` | |
-| [P1644R0][p1644] | Add wait/notify to `atomic<shared_ptr>` | |
+| [P0631R8][p0631] | Math constants | 完了 |
+| [P1135R6][p1135] | The C++20 synchronization library | faithandbrave |
+| [P1643R1][p1643] | Add wait/notify to `atomic_ref` | 完了 |
+| [P1644R0][p1644] | Add wait/notify to `atomic<shared_ptr>` | 完了 |
 | [P1466R3][p1466] | Miscellaneous minor fixes for chrono | |
 | [P1754R1][p1754] | Rename concepts to `standard_case` for C++20, while we still can | |
 | [P1614R2][p1614] | The mothership has landed | |

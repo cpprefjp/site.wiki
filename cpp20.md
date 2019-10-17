@@ -614,8 +614,8 @@
 | [2843][lwg2843] | Unclear behavior of `std::pmr::memory_resource::do_allocate()` | 完了 |
 | [2849][lwg2849] | Why does `!is_regular_file(from)` cause `copy_file` to report a "file already exists" error? | 完了 |
 | [2851][lwg2851] | `std::filesystem` enum classes are now underspecified | 完了 |
-| [2969][lwg2969] | `polymorphic_allocator::construct()` shouldn't pass `resource()` | |
-| [2975][lwg2975] | Missing case for `pair` construction in scoped and polymorphic allocators | |
+| [2969][lwg2969] | `polymorphic_allocator::construct()` shouldn't pass `resource()` | 完了 |
+| [2975][lwg2975] | Missing case for `pair` construction in scoped and polymorphic allocators | 完了 |
 | [2989][lwg2989] | `path`'s stream insertion operator lets you insert everything under the sun | 完了 |
 | [3000][lwg3000] | `monotonic_memory_resource::do_is_equal` uses `dynamic_cast` unnecessarily | 完了 |
 | [3004][lwg3004] | [string.capacity] and [vector.capacity] should specify time complexity for `capacity()` | 完了 |
@@ -665,7 +665,7 @@
 | [3008][lwg3008] | `make_shared` (sub)object destruction semantics are not specified | |
 | [3025][lwg3025] | Map-like container deduction guides should use `pair<Key, T>`, not `pair<const Key, T>` | 完了 |
 | [3031][lwg3031] | Algorithms and predicates with non-const reference arguments | |
-| [3037][lwg3037] | `polymorphic_allocator` and incomplete types | |
+| [3037][lwg3037] | `polymorphic_allocator` and incomplete types | 完了 |
 | [3038][lwg3038] | `polymorphic_allocator::allocate` should not allow integer overflow to create vulnerabilities | 完了 |
 | [3054][lwg3054] | `uninitialized_copy` appears to not be able to meet its exception-safety guarantee | |
 | [3065][lwg3065] | LWG 2989 missed that all path's other operators should be hidden friends as well | |

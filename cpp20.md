@@ -113,7 +113,7 @@
 | [P1814R0][p1814] | Class template argument deduction for alias templates | |
 | [P1825R0][p1825] | Merged wording for P0527R1 and P1155R3 (DR) (more implicit move) | |
 | [P1703R1][p1703] | Recognizing header unit imports requires full preprocessing | 完了 |
-| [P0784R7][p0784] | More `constexpr` containers | |
+| [P0784R7][p0784] | More `constexpr` containers | allocator, allocator_traitsは完了 |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html
 [p0704]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0704r1.html

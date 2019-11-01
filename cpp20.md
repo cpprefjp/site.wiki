@@ -647,7 +647,7 @@
 | [3074][lwg3074] | Non-member functions for `valarray` should only deduce from the `valarray` | 完了 |
 | [3076][lwg3076] | `basic_string` CTAD ambiguity | |
 | [3079][lwg3079] | LWG 2935 forgot to fix the `existing_p` overloads of `create_directory` | |
-| [3080][lwg3080] | Floating point `from_chars` pattern specification breaks round-tripping | |
+| [3080][lwg3080] | Floating point `from_chars` pattern specification breaks round-tripping | 完了 |
 | [3083][lwg3083] | What should `ios::iword(-1)` do? | |
 | [3094][lwg3094] | [time.duration.io] p4 makes surprising claims about encoding | |
 | [3100][lwg3100] | Unnecessary and confusing "empty span" wording | |

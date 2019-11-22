@@ -241,7 +241,7 @@
 | [P0879R0][p0879] | `constexpr` for `swap` and `swap`-related functions | 完了 |
 | [P0758R1][p0758] | Implicit conversion traits and utility functions | 完了 |
 | [P0556R3][p0556] | 2の乗数整数に対する操作 | 完了 |
-| [P0019R8][p0019] | `atomic_ref` | |
+| [P0019R8][p0019] | `atomic_ref` | 完了 |
 | [P0935R0][p0935] | Eradicating unnecessarily explicit default constructors from the standard library | |
 | [P0646R1][p0646] | Improving the return value of `erase`-like algorithms | 完了 |
 | [P0619R4][p0619] | C++17で非推奨となった機能を、C++20に向けてレビューする | 完了 |
@@ -262,7 +262,7 @@
 | [P1020R1][p1020] | Smart pointer creation with default initialization | 完了 |
 | [P1285R0][p1285] | Improving completeness requirements for type traits | |
 | [P1248R1][p1248] | Remove `CommonReference` requirement from `StrictWeakOrdering` | |
-| [P0591R4][p0591] | Utility functions to implement uses-allocator construction | kariya-mitsuru |
+| [P0591R4][p0591] | Utility functions to implement uses-allocator construction | 完了 |
 | [P0899R1][p0899] | LWG 3016 is not a defect | |
 | [P1085R2][p1085] | Should `span` be regular? | 完了 |
 | [P1165R1][p1165] | Make stateful allocator propagation more consistent for `operator+(basic_string)` | |
@@ -289,9 +289,9 @@
 | [P1355R2][p1355] | Exposing a narrow contract for `ceil2` | 完了 |
 | [P0553R4][p0553] | Bit operations | 完了 |
 | [P1424R1][p1424] | `constexpr` feature macro concerns | |
-| [P0645R10][p0645] | Text formatting | |
+| [P0645R10][p0645] | Text formatting | 完了 |
 | [P1361R2][p1361] | Integration of chrono with text formatting | |
-| [P1652R1][p1652] | Printf corner cases in `std::format` | |
+| [P1652R1][p1652] | Printf corner cases in `std::format` | 完了 |
 | [P0631R8][p0631] | Math constants | 完了 |
 | [P1135R6][p1135] | The C++20 synchronization library | faithandbrave |
 | [P1643R1][p1643] | Add wait/notify to `atomic_ref` | 完了 |

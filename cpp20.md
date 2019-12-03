@@ -21,7 +21,9 @@
     - [P1018R3 Evolution status after Kona 2019](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1018r3.html)
 - [N4821 2019年06月 Pre-Cologne会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4821.html)
 - [N4829 2019年08月 Post-Cologne会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4829.html)
-- [N4836 2019年10月 pre-Belfast会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4836.html)
+- [N4836 2019年10月 Pre-Belfast会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4836.html)
+- [N4843 2019年12月 Post-Belfast会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4843.html)
+
 
 ## 言語機能の提案文書への対応
 
@@ -114,6 +116,14 @@
 | [P1825R0][p1825] | Merged wording for P0527R1 and P1155R3 (DR) (more implicit move) | |
 | [P1703R1][p1703] | Recognizing header unit imports requires full preprocessing | 完了 |
 | [P0784R7][p0784] | More `constexpr` containers | allocator, allocator_traitsは完了 |
+| [P1971R0][p1971] | Core Language Changes for NB Comments at the November, 2019 (Belfast) meeting | |
+| [P1972R0][p1972] | US105 Check satisfaction of constraints for non-templates when forming pointer to function | |
+| [P1975R0][p1975] | Fixing the wording of parenthesized aggregate-initialization | |
+| [P1874R1][p1874] | Dynamic initialization order of non-local variables in modules | |
+| [P1946R0][p1946] | Allow defaulting comparisons by value | |
+| [P1907R1][p1907] | Inconsistencies with non-type template parameters | |
+| [P1979R0][p1979] | Resolution to US086 | |
+| [P1980R0][p1980] | Declaration matching for non-dependent requires-clauses | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html
 [p0704]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0704r1.html
@@ -202,6 +212,14 @@
 [p1825]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1825r0.html
 [p1703]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1703r1.html
 [p0784]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0784r7.html
+[p1971]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1971r0.html
+[p1972]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1972r0.html
+[p1975]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1975r0.html
+[p1874]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1874r1.html
+[p1946]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1946r0.html
+[p1907]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1907r1.html
+[p1979]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1979r0.html
+[p1980]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1980r0.html
 
 
 ## ライブラリ機能の提案文書への対応
@@ -319,7 +337,35 @@
 | [P1523R1][p1523] | Views and size types | |
 | [P0466R5][p0466] | Layout-compatibility and pointer-interconvertibility traits | |
 | [P1208R6][p1208] | `source_location` | |
-
+| [P1855R0][p1855] | Make `<compare>` freestanding | |
+| [P1690R1][p1690] | Refinement proposal for P0919 heterogeneous lookup for unordered containers | |
+| [P1872R0][p1872] | `span` should have `size_type`, not `index_type` | |
+| [P1965R0][p1965] | Hidden friends | |
+| [P1716R3][p1716] | `ranges` comparison algorithms are over-constrained | |
+| [P1869R1][p1869] | Rename `condition_variable_any` interruptible wait methods | |
+| [P1961R0][p1961] | Harmonizing the definitions of total order for pointers | |
+| [P1878R1][p1878] | Constraining `readable` types | |
+| [P1871R1][p1871] | Concept traits should be named after concepts | |
+| [P1456R1][p1456] | Move-only views | |
+| [P1391R4][p1391] | Range constructor for `std::string_view` | |
+| [P1394R4][p1394] | Range constructor for `std::span` | |
+| [P1862R1][p1862] | Ranges adaptors for non-copyable iterators | |
+| [P1870R1][p1870] | `forwarding-range<T>` is too subtle" | |
+| [P1865R1][p1865] | Add `max()` to `latch` and `barrier` | |
+| [P1960R0][p1960] | NB comment changes reviewed by SG1 | |
+| [P1902R1][p1902] | Missing feature-test macros 2017-2019 | |
+| [P0883R2][p0883] | Fixing atomic initialization | |
+| [P1959R0][p1959] | Remove `std::weak_equality` and `std::strong_equality` | |
+| [P1892R1][p1892] | Extended locale-specific presentation specifiers for `std::format` | |
+| [P1645R1][p1645] | `constexpr` for `<numeric>` algorithms | |
+| [P1718R2][p1718] | Mandating the standard library: Clause 25 - Algorithms library | |
+| [P1719R2][p1719] | Mandating the standard library: Clause 26 - Numerics library | |
+| [P1686R2][p1686] | Mandating the standard library: Clause 27 - Time library | |
+| [P1720R2][p1720] | Mandating the standard library: Clause 28 - Localization library | |
+| [P1721R2][p1721] | Mandating the standard library: Clause 29 - Input/Output library | |
+| [P1722R2][p1722] | Mandating the standard library: Clause 30 - Regular Expression library | |
+| [P1723R2][p1723] | Mandating the standard library: Clause 31 - Atomics library | |
+| [P1622R3][p1622] | Mandating the standard library: Clause 32 - Thread support library | |
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html
 [p0674]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0674r1.html
@@ -432,6 +478,35 @@
 [p1523]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1523r1.pdf
 [p0466]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0466r5.pdf
 [p1208]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1208r6.pdf
+[p1855]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1855r0.html
+[p1690]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1690r1.html
+[p1872]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1872r0.pdf
+[p1965]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1965r0.pdf
+[p1716]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1716r3.html
+[p1869]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1869r1.html
+[p1961]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1961r0.pdf
+[p1878]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1878r1.pdf
+[p1871]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1871r1.html
+[p1456]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1456r1.pdf
+[p1391]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1391r4.pdf
+[p1394]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1394r4.pdf
+[p1862]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1862r1.pdf
+[p1870]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1870r1.html
+[p1865]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1865r1.html
+[p1960]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1960r0.html
+[p1902]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1902r1.html
+[p0883]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0883r2.pdf
+[p1959]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1959r0.html
+[p1892]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1892r1.pdf
+[p1645]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1645r1.html
+[p1718]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1718r2.pdf
+[p1719]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1719r2.pdf
+[p1686]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1686r2.pdf
+[p1720]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1720r2.pdf
+[p1721]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1721r2.pdf
+[p1722]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1722r2.pdf
+[p1723]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1723r2.pdf
+[p1622]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1622r3.pdf
 
 
 ## Core Issueへの対応
@@ -520,6 +595,30 @@
 | [2404][cwg2404] | `[[no_unique_address]]` and allocation order | |
 | [2406][cwg2406] | `[[fallthrough]]` attribute and iteration statements | |
 | [2418][cwg2418] | Missing cases in definition of "usable in constant expressions" | |
+| [2280][cwg2280] | Matching a usual deallocation function with placement `new` | |
+| [2382][cwg2382] | Array allocation overhead for non-allocating placement `new` | |
+| [2416][cwg2416] | Explicit specializations vs `constexpr` and `consteval` | |
+| [2441][cwg2441] | Inline function parameters | |
+| [1621][cwg1621] | Member initializers in anonymous unions | |
+| [2126][cwg2126] | Lifetime-extended temporaries in constant expressions | |
+| [2282][cwg2282] | Consistency with mismatched aligned/non-over-aligned allocation/deallocation functions | |
+| [2347][cwg2347] | Passing short scoped enumerations to ellipsis | |
+| [2374][cwg2374] | Overly permissive specification of `enum` direct-list-initialization | |
+| [2399][cwg2399] | Unclear referent of “expression” in assignment-expression | |
+| [2419][cwg2419] | Loss of generality treating pointers to objects as one-element arrays | |
+| [2422][cwg2422] | Incorrect grammar for deduction-guide | |
+| [2424][cwg2424] | `constexpr` initialization requirements for variant members | |
+| [2426][cwg2426] | Reference to destructor that cannot be invoked | |
+| [2427][cwg2427] | Deprecation of volatile operands and unevaluated contexts | |
+| [2429][cwg2429] | Initialization of `thread_local` variables referenced by lambdas | |
+| [2430][cwg2430] | Completeness of return and parameter types of member functions | |
+| [2431][cwg2431] | Full-expressions and temporaries bound to references | |
+| [2432][cwg2432] | Return types for defaulted `<=>` | |
+| [2433][cwg2433] | Variable templates in the ODR | |
+| [2437][cwg2437] | Conversion of `std::strong_ordering` in a defaulted `operator<=>` | |
+| [2439][cwg2439] | Undefined term in definition of "usable in constant expressions" resolved by CWG 2126 | |
+| [2442][cwg2442] | Incorrect requirement for default arguments | |
+
 
 [cwg1893]: https://wg21.cmeerw.net/cwg/issue1893
 [cwg1910]: https://wg21.cmeerw.net/cwg/issue1910
@@ -603,6 +702,30 @@
 [cwg2404]: https://wg21.cmeerw.net/cwg/issue2404
 [cwg2406]: https://wg21.cmeerw.net/cwg/issue2406
 [cwg2418]: https://wg21.cmeerw.net/cwg/issue2418
+[cwg2280]: https://wg21.cmeerw.net/cwg/issue2280
+[cwg2382]: https://wg21.cmeerw.net/cwg/issue2382
+[cwg2416]: https://wg21.cmeerw.net/cwg/issue2416
+[cwg2441]: https://wg21.cmeerw.net/cwg/issue2441
+[cwg1621]: https://wg21.cmeerw.net/cwg/issue1621
+[cwg2126]: https://wg21.cmeerw.net/cwg/issue2126
+[cwg2282]: https://wg21.cmeerw.net/cwg/issue2282
+[cwg2347]: https://wg21.cmeerw.net/cwg/issue2347
+[cwg2374]: https://wg21.cmeerw.net/cwg/issue2374
+[cwg2399]: https://wg21.cmeerw.net/cwg/issue2399
+[cwg2419]: https://wg21.cmeerw.net/cwg/issue2419
+[cwg2422]: https://wg21.cmeerw.net/cwg/issue2422
+[cwg2424]: https://wg21.cmeerw.net/cwg/issue2424
+[cwg2426]: https://wg21.cmeerw.net/cwg/issue2426
+[cwg2427]: https://wg21.cmeerw.net/cwg/issue2427
+[cwg2429]: https://wg21.cmeerw.net/cwg/issue2429
+[cwg2430]: https://wg21.cmeerw.net/cwg/issue2430
+[cwg2431]: https://wg21.cmeerw.net/cwg/issue2431
+[cwg2432]: https://wg21.cmeerw.net/cwg/issue2432
+[cwg2433]: https://wg21.cmeerw.net/cwg/issue2433
+[cwg2437]: https://wg21.cmeerw.net/cwg/issue2437
+[cwg2439]: https://wg21.cmeerw.net/cwg/issue2439
+[cwg2442]: https://wg21.cmeerw.net/cwg/issue2442
+
 
 ## Library Issueへの対応
 
@@ -716,6 +839,34 @@
 | [3158][lwg3158] | `tuple(allocator_arg_t, const Alloc&)` should be conditionally `explicit` | |
 | [3055][lwg3055] | `path::operator+=(single-character)` misspecified | |
 | [2899][lwg2899] | `is_(nothrow_)move_constructible` and `tuple`, `optional` and `unique_ptr` | |
+| [3070][lwg3070] | `path::lexically_relative` causes surprising results if a filename can also be a root-name | |
+| [3103][lwg3103] | Errors in taking subview of `span` should be ill-formed where possible | |
+| [3149][lwg3149] | `default_constructible` should require default initialization | |
+| [3190][lwg3190] | `std::allocator::allocate` sometimes returns too little storage | |
+| [3218][lwg3218] | Modifier for `%d` parse flag does not match POSIX and format specification | |
+| [3221][lwg3221] | Result of `year_month` arithmetic with `months` is ambiguous | |
+| [3222][lwg3222] | [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) introduced preconditions on non-existent parameters | |
+| [3224][lwg3224] | `zoned_time` constructor from `TimeZonePtr` does not specify initialization of `tp_` | |
+| [3225][lwg3225] | `zoned_time` converting constructor shall not be `noexcept` | |
+| [3230][lwg3230] | Format specifier `%y`/`%Y` is missing locale alternative versions | |
+| [3231][lwg3231] | `year_month_day_last::day` specification does not cover `!ok()` values | |
+| [3232][lwg3232] | Inconsistency in `zoned_time` deduction guides | |
+| [3235][lwg3235] | `parse` manipulator without abbreviation is not callable | |
+| [3241][lwg3241] | chrono-spec grammar ambiguity in [time.format] | |
+| [3244][lwg3244] | Constraints for `Source` in [fs.path.req] insufficiently constrainty | |
+| [3245][lwg3245] | Unnecessary restriction on `%p` parse specifier | |
+| [3246][lwg3246] | What are the constraints on the template parameter of `basic_format_arg`? | |
+| [3253][lwg3253] | `basic_syncbuf::basic_syncbuf()` should not be `explicit` | |
+| [3256][lwg3256] | Feature testing macro for `constexpr` algorithms | |
+| [3257][lwg3257] | Missing feature testing macro update from [P0858](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0858r0.html) | |
+| [3259][lwg3259] | The definition of constexpr iterators should be adjusted | |
+| [3266][lwg3266] | `to_chars(bool)` should be deleted | |
+| [3272][lwg3272] | `%I%p` should parse/format duration since midnight | |
+| [3273][lwg3273] | Specify `weekday_indexed` to range of `[0, 7]` | |
+| [3274][lwg3274] | Missing feature test macro for `<span>` | |
+| [3276][lwg3276] | Class `split_view::outer_iterator::value_type` should inherit from `view_interface` | |
+| [3277][lwg3277] | Pre-increment on prvalues is not a requirement of `weakly_incrementable` | |
+
 
 [lwg2164]: https://wg21.cmeerw.net/lwg/issue2164
 [lwg2243]: https://wg21.cmeerw.net/lwg/issue2243
@@ -825,3 +976,30 @@
 [lwg3158]: https://wg21.cmeerw.net/lwg/issue3158
 [lwg3055]: https://wg21.cmeerw.net/lwg/issue3055
 [lwg2899]: https://wg21.cmeerw.net/lwg/issue2899
+[lwg3070]: https://wg21.cmeerw.net/lwg/issue3070
+[lwg3103]: https://wg21.cmeerw.net/lwg/issue3103
+[lwg3149]: https://wg21.cmeerw.net/lwg/issue3149
+[lwg3190]: https://wg21.cmeerw.net/lwg/issue3190
+[lwg3218]: https://wg21.cmeerw.net/lwg/issue3218
+[lwg3221]: https://wg21.cmeerw.net/lwg/issue3221
+[lwg3222]: https://wg21.cmeerw.net/lwg/issue3222
+[lwg3224]: https://wg21.cmeerw.net/lwg/issue3224
+[lwg3225]: https://wg21.cmeerw.net/lwg/issue3225
+[lwg3230]: https://wg21.cmeerw.net/lwg/issue3230
+[lwg3231]: https://wg21.cmeerw.net/lwg/issue3231
+[lwg3232]: https://wg21.cmeerw.net/lwg/issue3232
+[lwg3235]: https://wg21.cmeerw.net/lwg/issue3235
+[lwg3241]: https://wg21.cmeerw.net/lwg/issue3241
+[lwg3244]: https://wg21.cmeerw.net/lwg/issue3244
+[lwg3245]: https://wg21.cmeerw.net/lwg/issue3245
+[lwg3246]: https://wg21.cmeerw.net/lwg/issue3246
+[lwg3253]: https://wg21.cmeerw.net/lwg/issue3253
+[lwg3256]: https://wg21.cmeerw.net/lwg/issue3256
+[lwg3257]: https://wg21.cmeerw.net/lwg/issue3257
+[lwg3259]: https://wg21.cmeerw.net/lwg/issue3259
+[lwg3266]: https://wg21.cmeerw.net/lwg/issue3266
+[lwg3272]: https://wg21.cmeerw.net/lwg/issue3272
+[lwg3273]: https://wg21.cmeerw.net/lwg/issue3273
+[lwg3274]: https://wg21.cmeerw.net/lwg/issue3274
+[lwg3276]: https://wg21.cmeerw.net/lwg/issue3276
+[lwg3277]: https://wg21.cmeerw.net/lwg/issue3277

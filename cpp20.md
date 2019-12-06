@@ -860,7 +860,7 @@
 | [3256][lwg3256] | Feature testing macro for `constexpr` algorithms | |
 | [3257][lwg3257] | Missing feature testing macro update from [P0858](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0858r0.html) | |
 | [3259][lwg3259] | The definition of constexpr iterators should be adjusted | |
-| [3266][lwg3266] | `to_chars(bool)` should be deleted | |
+| [3266][lwg3266] | `to_chars(bool)` should be deleted | 完了 |
 | [3272][lwg3272] | `%I%p` should parse/format duration since midnight | |
 | [3273][lwg3273] | Specify `weekday_indexed` to range of `[0, 7]` | |
 | [3274][lwg3274] | Missing feature test macro for `<span>` | |

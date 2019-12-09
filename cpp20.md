@@ -336,7 +336,7 @@
 | [P1474R1][p1474] | Helpful pointers for `ContiguousIterator` | |
 | [P1523R1][p1523] | Views and size types | |
 | [P0466R5][p0466] | Layout-compatibility and pointer-interconvertibility traits | |
-| [P1208R6][p1208] | `source_location` | |
+| [P1208R6][p1208] | `source_location` | 完了 |
 | [P1855R0][p1855] | Make `<compare>` freestanding | |
 | [P1690R1][p1690] | Refinement proposal for P0919 heterogeneous lookup for unordered containers | |
 | [P1872R0][p1872] | `span` should have `size_type`, not `index_type` | |

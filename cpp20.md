@@ -357,7 +357,7 @@
 | [P0883R2][p0883] | Fixing atomic initialization | |
 | [P1959R0][p1959] | Remove `std::weak_equality` and `std::strong_equality` | |
 | [P1892R1][p1892] | Extended locale-specific presentation specifiers for `std::format` | |
-| [P1645R1][p1645] | `constexpr` for `<numeric>` algorithms | |
+| [P1645R1][p1645] | `constexpr` for `<numeric>` algorithms | 完了 |
 | [P1718R2][p1718] | Mandating the standard library: Clause 25 - Algorithms library | |
 | [P1719R2][p1719] | Mandating the standard library: Clause 26 - Numerics library | |
 | [P1686R2][p1686] | Mandating the standard library: Clause 27 - Time library | |

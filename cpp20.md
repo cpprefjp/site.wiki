@@ -246,7 +246,7 @@
 | [P0355R7][p0355] | Extending chrono to calendars and time zones (n4740でwording changeあり) | |
 | [P0966R1][p0966] | `string::reserve` should not shrink | 完了 |
 | [P0551R3][p0551] | Thou shalt not specialize std function templates! | 完了 (C++20の概要ページに記載) |
-| [P0753R2][p0753] | Manipulators for C++ synchronized buffered ostream | |
+| [P0753R2][p0753] | Manipulators for C++ synchronized buffered ostream | 完了 |
 | [P0122R7][p0122] | `<span>` (n4740でwording changeあり) | 完了 |
 | [P0858R0][p0858] | Constexpr iterator requirements | |
 | [P0476R2][p0476] | オブジェクト表現のビットキャスト | 完了 |

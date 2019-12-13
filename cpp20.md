@@ -228,7 +228,7 @@
 |-------|----------|------------|
 | [P0463R1][p0463] | Endian, just endian | 完了 |
 | [P0674R1][p0674] | Extending `make_shared` to support arrays | 完了 |
-| [P0768R1][p0768] | 宇宙船演算子をライブラリサポート | |
+| [P0768R1][p0768] | 宇宙船演算子をライブラリサポート | 完了 |
 | [P0550R2][p0550] | Transformation trait `remove_cvref` | 完了 |
 | [P0777R1][p0777] | Treating unnecessary `decay` | |
 | [P0600R1][p0600] | `[[nodiscard]]` in the Library | 完了 |
@@ -316,7 +316,7 @@
 | [P1644R0][p1644] | Add wait/notify to `atomic<shared_ptr>` | 完了 |
 | [P1466R3][p1466] | Miscellaneous minor fixes for chrono | |
 | [P1754R1][p1754] | Rename concepts to `standard_case` for C++20, while we still can | |
-| [P1614R2][p1614] | The mothership has landed | |
+| [P1614R2][p1614] | The mothership has landed | 完了 |
 | [P0325R4][p0325] | `to_array` from LFTS with updates | 完了 |
 | [P0408R7][p0408] | Efficient access to `basic_stringbuf`'s buffer | |
 | [P1423R3][p1423] | `char8_t` backward compatibility remediation | |

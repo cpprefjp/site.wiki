@@ -354,7 +354,7 @@
 | [P1865R1][p1865] | Add `max()` to `latch` and `barrier` | |
 | [P1960R0][p1960] | NB comment changes reviewed by SG1 | |
 | [P1902R1][p1902] | Missing feature-test macros 2017-2019 | |
-| [P0883R2][p0883] | Fixing atomic initialization | |
+| [P0883R2][p0883] | Fixing atomic initialization | 完了 |
 | [P1959R0][p1959] | Remove `std::weak_equality` and `std::strong_equality` | 完了 |
 | [P1892R1][p1892] | Extended locale-specific presentation specifiers for `std::format` | |
 | [P1645R1][p1645] | `constexpr` for `<numeric>` algorithms | 完了 |

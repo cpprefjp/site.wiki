@@ -339,7 +339,7 @@
 | [P1208R6][p1208] | `source_location` | 完了 |
 | [P1855R0][p1855] | Make `<compare>` freestanding | |
 | [P1690R1][p1690] | Refinement proposal for P0919 heterogeneous lookup for unordered containers | |
-| [P1872R0][p1872] | `span` should have `size_type`, not `index_type` | |
+| [P1872R0][p1872] | `span` should have `size_type`, not `index_type` | 完了 |
 | [P1965R0][p1965] | Hidden friends | |
 | [P1716R3][p1716] | `ranges` comparison algorithms are over-constrained | |
 | [P1869R1][p1869] | Rename `condition_variable_any` interruptible wait methods | |

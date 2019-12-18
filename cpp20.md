@@ -813,11 +813,11 @@
 | [3040][lwg3040] | `basic_string_view::starts_with` Effects are incorrect | 完了 |
 | [3077][lwg3077] | (`push`&#x7C;`emplace`)`_back` should invalidate the end iterator | |
 | [3087][lwg3087] | One final `&x` in [list.ops] | |
-| [3101][lwg3101] | `span`'s Container constructors need another constraint | |
+| [3101][lwg3101] | `span`'s Container constructors need another constraint | 完了 |
 | [3112][lwg3112] | `system_error` and `filesystem_error` constructors taking a `string` may not be able to meet their postconditions | |
 | [3119][lwg3119] | Program-definedness of closure types | |
 | [3133][lwg3133] | Modernizing numeric type requirements | |
-| [3144][lwg3144] | `span` does not have a `const_pointer` typedef | |
+| [3144][lwg3144] | `span` does not have a `const_pointer` typedef | 完了 |
 | [3173][lwg3173] | Enable CTAD for ref-view | |
 | [3179][lwg3179] | `subrange` should always model `Range` | |
 | [3180][lwg3180] | Inconsistently named return type for `ranges::minmax_element` | |

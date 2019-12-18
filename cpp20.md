@@ -840,7 +840,7 @@
 | [3055][lwg3055] | `path::operator+=(single-character)` misspecified | |
 | [2899][lwg2899] | `is_(nothrow_)move_constructible` and `tuple`, `optional` and `unique_ptr` | |
 | [3070][lwg3070] | `path::lexically_relative` causes surprising results if a filename can also be a root-name | |
-| [3103][lwg3103] | Errors in taking subview of `span` should be ill-formed where possible | |
+| [3103][lwg3103] | Errors in taking subview of `span` should be ill-formed where possible | 完了 |
 | [3149][lwg3149] | `default_constructible` should require default initialization | |
 | [3190][lwg3190] | `std::allocator::allocate` sometimes returns too little storage | |
 | [3218][lwg3218] | Modifier for `%d` parse flag does not match POSIX and format specification | |

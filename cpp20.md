@@ -822,9 +822,9 @@
 | [3179][lwg3179] | `subrange` should always model `Range` | |
 | [3180][lwg3180] | Inconsistently named return type for `ranges::minmax_element` | |
 | [3182][lwg3182] | Specification of `Same` could be clearer | |
-| [3209][lwg3209] | Expression in `year::ok()` returns clause is ill-formed | |
+| [3209][lwg3209] | Expression in `year::ok()` returns clause is ill-formed | 完了 |
 | [3208][lwg3208] | `Boolean`'s expression requirements are ordered inconsistently | |
-| [3206][lwg3206] | `year_month_day` conversion to `sys_days` uses not-existing member function | |
+| [3206][lwg3206] | `year_month_day` conversion to `sys_days` uses not-existing member function | 完了 |
 | [3202][lwg3202] | P0318R1 was supposed to be revised | |
 | [3199][lwg3199] | `istream >> bitset<0>` fails | |
 | [3198][lwg3198] | Bad constraint on `std::span::span()` | 完了 |

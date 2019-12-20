@@ -120,7 +120,7 @@
 | [P1972R0][p1972] | US105 Check satisfaction of constraints for non-templates when forming pointer to function | |
 | [P1975R0][p1975] | Fixing the wording of parenthesized aggregate-initialization | |
 | [P1874R1][p1874] | Dynamic initialization order of non-local variables in modules | |
-| [P1946R0][p1946] | Allow defaulting comparisons by value | |
+| [P1946R0][p1946] | Allow defaulting comparisons by value | 完了 |
 | [P1907R1][p1907] | Inconsistencies with non-type template parameters | |
 | [P1979R0][p1979] | Resolution to US086 | |
 | [P1980R0][p1980] | Declaration matching for non-dependent requires-clauses | |

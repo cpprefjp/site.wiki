@@ -808,7 +808,7 @@
 | [3148][lwg3148] | `<concepts>` should be freestanding | |
 | [3153][lwg3153] | `Common` and `common_type` have too little in common | |
 | [3154][lwg3154] | `Common` and `CommonReference` have a common defect | |
-| [3160][lwg3160] | `atomic_ref() = delete;` should be deleted | |
+| [3160][lwg3160] | `atomic_ref() = delete;` should be deleted | 完了 |
 | [3012][lwg3012] | `atomic` is unimplementable for non-`is_trivially_copy_constructible` `T` | 完了 |
 | [3040][lwg3040] | `basic_string_view::starts_with` Effects are incorrect | 完了 |
 | [3077][lwg3077] | (`push`&#x7C;`emplace`)`_back` should invalidate the end iterator | |

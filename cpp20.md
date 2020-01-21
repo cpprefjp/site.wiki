@@ -23,6 +23,7 @@
 - [N4829 2019年08月 Post-Cologne会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4829.html)
 - [N4836 2019年10月 Pre-Belfast会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4836.html)
 - [N4843 2019年12月 Post-Belfast会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4843.html)
+- [N4850 2020年01月 Pre-Prague会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4850.html)
 
 
 ## 言語機能の提案文書への対応

@@ -641,7 +641,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2754][lwg2754] | The `in_place` constructors and `emplace` functions added by P0032R3 don't require `CopyConstructible` | |
 | [2755][lwg2755] | [string.view.io] uses non-existent `basic_string_view::to_string` function | 完了 |
 | [2756][lwg2756] | `optional<T>` should 'forward' `T`'s implicit conversions | 完了 |
-| [2758][lwg2758] | `std::string{}.assign("ABCDE", 0, 1)` is ambiguous | |
+| [2758][lwg2758] | `std::string{}.assign("ABCDE", 0, 1)` is ambiguous | 完了 |
 | [2759][lwg2759] | `gcd` / `lcm` and `bool` | 完了 |
 | [2760][lwg2760] | non-`const` `basic_string::data` should not invalidate iterators | |
 | [2765][lwg2765] | Did LWG 1123 go too far? | |

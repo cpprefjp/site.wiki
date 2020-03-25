@@ -280,7 +280,7 @@
 | [P1007R3][p1007] | `std::assume_aligned` | 完了 |
 | [P1020R1][p1020] | Smart pointer creation with default initialization | 完了 |
 | [P1285R0][p1285] | Improving completeness requirements for type traits | |
-| [P1248R1][p1248] | Remove `CommonReference` requirement from `StrictWeakOrdering` | |
+| [P1248R1][p1248] | Remove `CommonReference` requirement from `StrictWeakOrdering` | 完了 |
 | [P0591R4][p0591] | Utility functions to implement uses-allocator construction | 完了 |
 | [P0899R1][p0899] | LWG 3016 is not a defect | |
 | [P1085R2][p1085] | Should `span` be regular? | 完了 |
@@ -807,8 +807,8 @@
 | [3145][lwg3145] | `file_clock` breaks ABI for C++17 implementations | |
 | [3147][lwg3147] | Definitions of likely and unlikely are likely to cause problems | |
 | [3148][lwg3148] | `<concepts>` should be freestanding | |
-| [3153][lwg3153] | `Common` and `common_type` have too little in common | |
-| [3154][lwg3154] | `Common` and `CommonReference` have a common defect | |
+| [3153][lwg3153] | `Common` and `common_type` have too little in common | 完了 |
+| [3154][lwg3154] | `Common` and `CommonReference` have a common defect | 完了 |
 | [3160][lwg3160] | `atomic_ref() = delete;` should be deleted | 完了 |
 | [3012][lwg3012] | `atomic` is unimplementable for non-`is_trivially_copy_constructible` `T` | 完了 |
 | [3040][lwg3040] | `basic_string_view::starts_with` Effects are incorrect | 完了 |
@@ -822,9 +822,9 @@
 | [3173][lwg3173] | Enable CTAD for ref-view | |
 | [3179][lwg3179] | `subrange` should always model `Range` | |
 | [3180][lwg3180] | Inconsistently named return type for `ranges::minmax_element` | |
-| [3182][lwg3182] | Specification of `Same` could be clearer | |
+| [3182][lwg3182] | Specification of `Same` could be clearer | 完了 |
 | [3209][lwg3209] | Expression in `year::ok()` returns clause is ill-formed | 完了 |
-| [3208][lwg3208] | `Boolean`'s expression requirements are ordered inconsistently | |
+| [3208][lwg3208] | `Boolean`'s expression requirements are ordered inconsistently | 完了 |
 | [3206][lwg3206] | `year_month_day` conversion to `sys_days` uses not-existing member function | 完了 |
 | [3202][lwg3202] | P0318R1 was supposed to be revised | |
 | [3199][lwg3199] | `istream >> bitset<0>` fails | |

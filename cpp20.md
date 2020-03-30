@@ -804,7 +804,7 @@
 | [3132][lwg3132] | Library needs to ban macros named expects or ensures | |
 | [3137][lwg3137] | Header for `__cpp_lib_to_chars` | |
 | [3140][lwg3140] | COMMON_REF is unimplementable as specified
-| [3145][lwg3145] | `file_clock` breaks ABI for C++17 implementations | |
+| [3145][lwg3145] | `file_clock` breaks ABI for C++17 implementations | 完了 |
 | [3147][lwg3147] | Definitions of likely and unlikely are likely to cause problems | |
 | [3148][lwg3148] | `<concepts>` should be freestanding | |
 | [3153][lwg3153] | `Common` and `common_type` have too little in common | 完了 |

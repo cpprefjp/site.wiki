@@ -781,7 +781,7 @@
 | [2183][lwg2183] | Muddled allocator requirements for `match_results` constructors | |
 | [2184][lwg2184] | Muddled allocator requirements for `match_results` assignments | |
 | [2412][lwg2412] | `promise::set_value()` and `promise::get_future()` should not race | |
-| [2682][lwg2682] | `filesystem::copy()` won't create a symlink to a directory | |
+| [2682][lwg2682] | `filesystem::copy()` won't create a symlink to a directory | 完了 |
 | [2936][lwg2936] | Path comparison is defined in terms of the generic format | |
 | [2943][lwg2943] | Problematic specification of the wide version of `basic_filebuf::open` | |
 | [2995][lwg2995] | `basic_stringbuf` default constructor forbids it from using SSO capacity | |

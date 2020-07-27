@@ -52,7 +52,7 @@
 | [P0962R1][p0962] | 範囲for文がカスタマイゼーションポイントを見つけるルールを緩和 | 完了 |
 | [P0969R0][p0969] | friend指定された関数内から構造化束縛を使用して非公開メンバ変数にアクセスすることを許可 | 完了 |
 | [P0961R1][p0961] | 構造化束縛がカスタマイゼーションポイントを見つけるルールを緩和 | 完了 |
-| [P0634R3][p0634] | 型の文脈で`typename`の省略を許可 | |
+| [P0634R3][p0634] | 型の文脈で`typename`の省略を許可 | 完了 |
 | [P0780R2][p0780] | ラムダ式の初期化キャプチャでのパック展開を許可 | 完了 |
 | [P0479R5][p0479] | 確率が高い分岐と低い分岐を伝える属性 `[[likely]]`, `[[unlikely]]` | 完了 |
 | [P0905R1][p0905] | 宇宙船演算子に対称性をもたせる (n4740でwording changeあり) | 完了 |
@@ -89,7 +89,7 @@
 | [P1041R4][p1041] | `char16_t`と`char32_t`の文字・文字列リテラルを、文字コードUTF-16/32に規定 | |
 | [P1139R2][p1139] | ISO 10646 (Unicode) 関係の文言を編集レベルで修正 | 対応なし |
 | [P1323R2][p1323] | 事後条件の契約は、戻り値の型を推論する関数宣言には付けられないことを規定 | |
-| [P0960R3][p0960] | 丸カッコの値リストからの集成体初期化を許可 | |
+| [P0960R3][p0960] | 丸カッコの値リストからの集成体初期化を許可 | 完了 |
 | [P1009R2][p1009] | `new`式での配列要素数の推論 | |
 | [P1103R3][p1103] | モジュール | 完了 |
 | [P1185R2][p1185] | `<=> != ==` | |
@@ -100,7 +100,7 @@
 | [P0848R3][p0848] | Conditionally trivial special member functions | |
 | [P1186R3][p1186] | When do you actually use `<=>`? | 完了 |
 | [P1301R4][p1301] | `[[nodiscard("should have a reason")]]` | |
-| [P1099R5][p1099] | `using enum` | |
+| [P1099R5][p1099] | `using enum` | 完了 |
 | [P1630R1][p1630] | Spaceship needs a tune-up | 完了 |
 | [P1616R1][p1616] | Using unconstrained template template parameters with constrained templates | |
 | [P1816R0][p1816] | Class template argument deduction for aggregates | |

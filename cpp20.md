@@ -421,7 +421,7 @@
 | [P2091R0][p2091] | Issues with range access customization point objects | |
 | [P0586R2][p0586] | Safe integral comparisons (NB DE 208からword changeあり) | |
 | [P1831R1][p1831] | Deprecating `volatile`: library (NB CZ 004, NB CA 210, NB US 211からword changeあり) | |
-| [P1973R1][p1973] | Rename `_default_init` functions (NB DE 002からword changeあり) | |
+| [P1973R1][p1973] | Rename `_default_init` functions (NB DE 002からword changeあり) | 完了 |
 | [P1243R4][p1243] | Rangify new algorithms | |
 | [P2106R0][p2106] | Alternative wording for GB315 and GB316 | |
 | [P1739R4][p1739] | Avoid template bloat for `safe_ranges` in combination with "subrange-y" view adaptors | |

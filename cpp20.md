@@ -140,7 +140,7 @@
 | [P2113R0][p2113] | Proposed resolution for 2019 comment CA 112 | |
 | [P2115R0][p2115] | US069: Merging of multiple definitions for unnamed unscoped enumerations | |
 | [P1815R2][p1815] | Translation-unit-local entities | |
-| [P2095R0][p2095] | Resolve lambda init-capture pack grammar ([CWG2378](http://wg21.link/cwg2378)でword changeあり) | |
+| [P2095R0][p2095] | Resolve lambda init-capture pack grammar ([CWG2378](http://wg21.link/cwg2378)からword changeあり) | |
 | [P2002R1][p2002] | Defaulted comparison specification cleanups | |
 | [P2085R0][p2085] | Consistent defaulted comparisons | |
 | [P1908R1][p1908] | Reserving attribute namespaces for future use | |
@@ -419,7 +419,7 @@
 | [P1976R2][p1976] | Fixed-size `span` construction from dynamic range | |
 | [P1964R2][p1964] | Wording for boolean-testable | |
 | [P2091R0][p2091] | Issues with range access customization point objects | |
-| [P0586R2][p0586] | Safe integral comparisons (NB DE 208でword changeあり) | |
+| [P0586R2][p0586] | Safe integral comparisons (NB DE 208からword changeあり) | |
 | [P1831R1][p1831] | Deprecating `volatile`: library (NB CZ 004, NB CA 210, NB US 211からword changeあり) | |
 | [P1973R1][p1973] | Rename `_default_init` functions (NB DE 002からword changeあり) | |
 | [P1243R4][p1243] | Rangify new algorithms | |

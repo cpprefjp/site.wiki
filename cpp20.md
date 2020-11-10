@@ -24,6 +24,7 @@
 - [N4836 2019年10月 Pre-Belfast会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4836.html)
 - [N4843 2019年12月 Post-Belfast会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4843.html)
 - [N4850 2020年01月 Pre-Prague会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4850.html)
+- [N4859 2020年04月 Post-Prague会議](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4859.html)
 
 
 ## 言語機能の提案文書への対応
@@ -125,6 +126,25 @@
 | [P1907R1][p1907] | Inconsistencies with non-type template parameters | |
 | [P1979R0][p1979] | Resolution to US086 | |
 | [P1980R0][p1980] | Declaration matching for non-dependent requires-clauses | |
+| [P2103R0][p2103] | Core Language Changes for NB Comments at the February, 2020 (Prague) meeting | |
+| [P1779R3][p1779] | ABI isolation for member functions | |
+| [P1857R3][p1857] | Modules Dependency Discovery | |
+| [P0593R6][p0593] | Implicit creation of objects for low-level object manipulation | |
+| [P1957R2][p1957] | Converting from `T*` to `bool` should be considered narrowing (re: US 212) | |
+| [P2104R0][p2104] | Disallow changing concept values | |
+| [P2107R0][p2107] | Core Issue 2436: US064 Copy semantics of coroutine parameters | |
+| [P2092R0][p2092] | Disambiguating Nested-Requirements | |
+| [P2108R0][p2108] | Core Language Working Group "ready" Issues for the February, 2020 (Prague) meeting | |
+| [P2109R0][p2109] | Disallow `export import foo` outside of module interface | |
+| [P2082R1][p2082] | Fixing CTAD for aggregates | |
+| [P2113R0][p2113] | Proposed resolution for 2019 comment CA 112 | |
+| [P2115R0][p2115] | US069: Merging of multiple definitions for unnamed unscoped enumerations | |
+| [P1815R2][p1815] | Translation-unit-local entities | |
+| [P2095R0][p2095] | Resolve lambda init-capture pack grammar ([CWG2378](http://wg21.link/cwg2378)でword changeあり) | |
+| [P2002R1][p2002] | Defaulted comparison specification cleanups | |
+| [P2085R0][p2085] | Consistent defaulted comparisons | |
+| [P1908R1][p1908] | Reserving attribute namespaces for future use | |
+| [P1937R2][p1937] | Fixing inconsistencies between `constexpr` and `consteval` functions | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html
 [p0704]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0704r1.html
@@ -221,6 +241,25 @@
 [p1907]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1907r1.html
 [p1979]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1979r0.html
 [p1980]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1980r0.html
+[p2103]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2103r0.html
+[p1779]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1779r3.html
+[p1857]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1857r3.html
+[p0593]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p0593r6.html
+[p1957]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1957r2.html
+[p2104]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2104r0.html
+[p2107]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2107r0.html
+[p2092]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2092r0.pdf
+[p2108]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2108r0.html
+[p2109]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2109r0.html
+[p2082]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2082r1.pdf
+[p2113]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2113r0.html
+[p2115]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2115r0.html
+[p1815]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1815r2.html
+[p2095]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2095r0.html
+[p2002]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2002r1.html
+[p2085]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2085r0.html
+[p1908]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1908r1.pdf
+[p1937]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1937r2.html
 
 
 ## ライブラリ機能の提案文書への対応
@@ -367,6 +406,27 @@
 | [P1722R2][p1722] | Mandating the standard library: Clause 30 - Regular Expression library | |
 | [P1723R2][p1723] | Mandating the standard library: Clause 31 - Atomics library | |
 | [P1622R3][p1622] | Mandating the standard library: Clause 32 - Thread support library | |
+| [P2051R0][p2051] | C++ Standard Library Issues to be moved in Prague | |
+| [P2117R0][p2117] | C++ Standard Library Issues Resolved Directly In Prague | |
+| [P1981R0][p1981] | Rename `leap` to `leap_second` | 完了 |
+| [P1982R0][p1982] | Rename `link` to `time_zone_link` | 完了 |
+| [P2101R0][p2101] | "Models" subsumes "satisfies" (Wording for US298 and US300) | |
+| [R1115R3][p1115] | Improving the Return Value of Erase-Like Algorithms II: Free `erase`/`erase_if` | |
+| [P2102R0][p2102] | Make "implicit expression variations" more explicit (Wording for US185) | |
+| [P1994R1][p1994] | `elements_view` needs its own `sentinel` | |
+| [P1868R2][p1868] | 🦄 width: clarifying units of width and precision in `std::format` | |
+| [P1956R1][p1956] | On the names of low-level bit manipulation functions | |
+| [P1976R2][p1976] | Fixed-size `span` construction from dynamic range | |
+| [P1964R2][p1964] | Wording for boolean-testable | |
+| [P2091R0][p2091] | Issues with range access customization point objects | |
+| [P0586R2][p0586] | Safe integral comparisons (NB DE 208でword changeあり) | |
+| [P1831R1][p1831] | Deprecating `volatile`: library (NB CZ 004, NB CA 210, NB US 211からword changeあり) | |
+| [P1973R1][p1973] | Rename `_default_init` functions (NB DE 002からword changeあり) | |
+| [P1243R4][p1243] | Rangify new algorithms | |
+| [P2106R0][p2106] | Alternative wording for GB315 and GB316 | |
+| [P1739R4][p1739] | Avoid template bloat for `safe_ranges` in combination with "subrange-y" view adaptors | |
+| [P2116R0][p2116] | Remove tuple-like protocol support from fixed-extent `span` | |
+| [P1970R2][p1970] | Consistency for `size` functions: add `ranges::ssize` | |
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html
 [p0674]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0674r1.html
@@ -508,6 +568,27 @@
 [p1722]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1722r2.pdf
 [p1723]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1723r2.pdf
 [p1622]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1622r3.pdf
+[p2051]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2051r0.html
+[p2117]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2117r0.html
+[p1981]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1981r0.html
+[p1982]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1982r0.html
+[p2101]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2101r0.html
+[p1115]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1115r3.pdf
+[p2102]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2102r0.html
+[p1994]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1994r1.html
+[p1868]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1868r2.html
+[p1956]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1956r1.pdf
+[p1976]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1976r2.html
+[p1964]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1964r2.html
+[p2091]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2091r0.pdf
+[p0586]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p0586r2.html
+[p1831]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1831r1.html
+[p1973]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1973r1.pdf
+[p1243]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1243r4.pdf
+[p2106]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2106r0.html
+[p1739]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1739r4.html
+[p2116]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p2116r0.html
+[p1970]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1970r2.html
 
 
 ## Core Issueへの対応

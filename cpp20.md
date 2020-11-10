@@ -354,7 +354,7 @@
 | [P1135R6][p1135] | The C++20 synchronization library | faithandbrave |
 | [P1643R1][p1643] | Add wait/notify to `atomic_ref` | 完了 |
 | [P1644R0][p1644] | Add wait/notify to `atomic<shared_ptr>` | 完了 |
-| [P1466R3][p1466] | Miscellaneous minor fixes for chrono | |
+| [P1466R3][p1466] | Miscellaneous minor fixes for chrono | 完了 |
 | [P1754R1][p1754] | Rename concepts to `standard_case` for C++20, while we still can | |
 | [P1614R2][p1614] | The mothership has landed | `<compare>`ヘッダのみ完了 |
 | [P0325R4][p0325] | `to_array` from LFTS with updates | 完了 |

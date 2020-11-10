@@ -348,7 +348,7 @@
 | [P0553R4][p0553] | Bit operations | 完了 |
 | [P1424R1][p1424] | `constexpr` feature macro concerns | |
 | [P0645R10][p0645] | Text formatting | 完了 |
-| [P1361R2][p1361] | Integration of chrono with text formatting | |
+| [P1361R2][p1361] | Integration of chrono with text formatting | 完了 |
 | [P1652R1][p1652] | Printf corner cases in `std::format` | 完了 |
 | [P0631R8][p0631] | Math constants | 完了 |
 | [P1135R6][p1135] | The C++20 synchronization library | faithandbrave |

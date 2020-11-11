@@ -387,7 +387,7 @@
 | [P1878R1][p1878] | Constraining `readable` types | |
 | [P1871R1][p1871] | Concept traits should be named after concepts | |
 | [P1456R1][p1456] | Move-only views | |
-| [P1391R4][p1391] | Range constructor for `std::string_view` | |
+| [P1391R4][p1391] | Range constructor for `std::string_view` | 完了 |
 | [P1394R4][p1394] | Range constructor for `std::span` | 完了 |
 | [P1862R1][p1862] | Ranges adaptors for non-copyable iterators | |
 | [P1870R1][p1870] | `forwarding-range<T>` is too subtle" | |

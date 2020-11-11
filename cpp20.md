@@ -411,7 +411,7 @@
 | [P1981R0][p1981] | Rename `leap` to `leap_second` | 完了 |
 | [P1982R0][p1982] | Rename `link` to `time_zone_link` | 完了 |
 | [P2101R0][p2101] | "Models" subsumes "satisfies" (Wording for US298 and US300) | |
-| [R1115R3][p1115] | Improving the Return Value of Erase-Like Algorithms II: Free `erase`/`erase_if` | |
+| [R1115R3][p1115] | Improving the Return Value of Erase-Like Algorithms II: Free `erase`/`erase_if` | 完了 |
 | [P2102R0][p2102] | Make "implicit expression variations" more explicit (Wording for US185) | |
 | [P1994R1][p1994] | `elements_view` needs its own `sentinel` | |
 | [P1868R2][p1868] | 🦄 width: clarifying units of width and precision in `std::format` | |

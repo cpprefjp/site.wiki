@@ -143,7 +143,7 @@
 | [P2095R0][p2095] | Resolve lambda init-capture pack grammar ([CWG2378](http://wg21.link/cwg2378)からword changeあり) | |
 | [P2002R1][p2002] | Defaulted comparison specification cleanups | |
 | [P2085R0][p2085] | Consistent defaulted comparisons | |
-| [P1908R1][p1908] | Reserving attribute namespaces for future use | |
+| [P1908R1][p1908] | Reserving attribute namespaces for future use | 完了 |
 | [P1937R2][p1937] | Fixing inconsistencies between `constexpr` and `consteval` functions | |
 
 [p0683]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0683r1.html

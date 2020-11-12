@@ -855,9 +855,9 @@
 | [3080][lwg3080] | Floating point `from_chars` pattern specification breaks round-tripping | 完了 |
 | [3083][lwg3083] | What should `ios::iword(-1)` do? | |
 | [3094][lwg3094] | [time.duration.io] p4 makes surprising claims about encoding | 完了 |
-| [3100][lwg3100] | Unnecessary and confusing "empty span" wording | |
+| [3100][lwg3100] | Unnecessary and confusing "empty span" wording | 完了 |
 | [3102][lwg3102] | Clarify span iterator and `const_iterator` behavior | 完了 |
-| [3104][lwg3104] | Fixing `duration` division | 完了 |
+| [3104][lwg3104] | Fixing `duration` division | |
 | [2511][lwg2511] | Guaranteed copy elision for piecewise construction | |
 | [2183][lwg2183] | Muddled allocator requirements for `match_results` constructors | |
 | [2184][lwg2184] | Muddled allocator requirements for `match_results` assignments | |

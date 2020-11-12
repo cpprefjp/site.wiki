@@ -425,7 +425,7 @@
 | [P1243R4][p1243] | Rangify new algorithms | |
 | [P2106R0][p2106] | Alternative wording for GB315 and GB316 | |
 | [P1739R4][p1739] | Avoid template bloat for `safe_ranges` in combination with "subrange-y" view adaptors | |
-| [P2116R0][p2116] | Remove tuple-like protocol support from fixed-extent `span` | |
+| [P2116R0][p2116] | Remove tuple-like protocol support from fixed-extent `span` | 完了 |
 | [P1970R2][p1970] | Consistency for `size` functions: add `ranges::ssize` | |
 
 [p0463]: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0463r1.html

@@ -415,7 +415,7 @@
 | [P2102R0][p2102] | Make "implicit expression variations" more explicit (Wording for US185) | |
 | [P1994R1][p1994] | `elements_view` needs its own `sentinel` | |
 | [P1868R2][p1868] | 🦄 width: clarifying units of width and precision in `std::format` | |
-| [P1956R1][p1956] | On the names of low-level bit manipulation functions | |
+| [P1956R1][p1956] | On the names of low-level bit manipulation functions | 完了 |
 | [P1976R2][p1976] | Fixed-size `span` construction from dynamic range | 完了 |
 | [P1964R2][p1964] | Wording for boolean-testable | `<concepts>`部分のみ完了 |
 | [P2091R0][p2091] | Issues with range access customization point objects | |

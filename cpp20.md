@@ -406,7 +406,7 @@
 | [P1722R2][p1722] | Mandating the standard library: Clause 30 - Regular Expression library | |
 | [P1723R2][p1723] | Mandating the standard library: Clause 31 - Atomics library | |
 | [P1622R3][p1622] | Mandating the standard library: Clause 32 - Thread support library | |
-| [P2051R0][p2051] | C++ Standard Library Issues to be moved in Prague | `span`, `chrono`は完了 |
+| [P2051R0][p2051] | C++ Standard Library Issues to be moved in Prague | `span`, `chrono`, `lexicographical_compare_three_way`は完了 |
 | [P2117R0][p2117] | C++ Standard Library Issues Resolved Directly In Prague | `span`は完了 |
 | [P1981R0][p1981] | Rename `leap` to `leap_second` | 完了 |
 | [P1982R0][p1982] | Rename `link` to `time_zone_link` | 完了 |

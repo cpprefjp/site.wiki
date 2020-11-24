@@ -837,7 +837,7 @@
 | [3035][lwg3035] | `std::allocator`'s constructors should be `constexpr` | |
 | [3039][lwg3039] | Unnecessary `decay` in `thread` and `packaged_task` | |
 | [3041][lwg3041] | Unnecessary `decay` in `reference_wrapper` | |
-| [3042][lwg3042] | `is_literal_type_v` should be `inline` | |
+| [3042][lwg3042] | `is_literal_type_v` should be `inline` | 完了 |
 | [3043][lwg3043] | Bogus postcondition for `filesystem_error` constructor | |
 | [3045][lwg3045] | `atomic<`floating-point`>` doesn't have `value_type` or `difference_type` | 完了 |
 | [3048][lwg3048] | `transform_reduce(exec, first1, last1, first2, init)` discards execution policy | |

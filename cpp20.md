@@ -827,7 +827,7 @@
 | [3005][lwg3005] | Destruction order of arrays by `make_shared`/`allocate_shared` only recommended? | |
 | [3007][lwg3007] | `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction | |
 | [3009][lwg3009] | Including `<string_view>` doesn't provide `std::size/empty/data` | 完了 |
-| [3013][lwg3013] | (`recursive_`)`directory_iterator` construction and traversal should not be `noexcept` | |
+| [3013][lwg3013] | (`recursive_`)`directory_iterator` construction and traversal should not be `noexcept` | 完了 |
 | [3014][lwg3014] | More `noexcept` issues with filesystem operations | 完了 |
 | [3015][lwg3015] | `copy_options::unspecified` underspecified | 完了 |
 | [3017][lwg3017] | `list` `splice` functions should use `addressof` | |

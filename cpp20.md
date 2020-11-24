@@ -932,7 +932,7 @@
 | [3225][lwg3225] | `zoned_time` converting constructor shall not be `noexcept` | |
 | [3230][lwg3230] | Format specifier `%y`/`%Y` is missing locale alternative versions | |
 | [3231][lwg3231] | `year_month_day_last::day` specification does not cover `!ok()` values | |
-| [3232][lwg3232] | Inconsistency in `zoned_time` deduction guides | |
+| [3232][lwg3232] | Inconsistency in `zoned_time` deduction guides | 完了 |
 | [3235][lwg3235] | `parse` manipulator without abbreviation is not callable | 完了 |
 | [3241][lwg3241] | chrono-spec grammar ambiguity in [time.format] | 対応なし |
 | [3244][lwg3244] | Constraints for `Source` in [fs.path.req] insufficiently constrainty | |

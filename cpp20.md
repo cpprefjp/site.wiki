@@ -934,7 +934,7 @@
 | [3231][lwg3231] | `year_month_day_last::day` specification does not cover `!ok()` values | |
 | [3232][lwg3232] | Inconsistency in `zoned_time` deduction guides | |
 | [3235][lwg3235] | `parse` manipulator without abbreviation is not callable | |
-| [3241][lwg3241] | chrono-spec grammar ambiguity in [time.format] | |
+| [3241][lwg3241] | chrono-spec grammar ambiguity in [time.format] | 対応なし |
 | [3244][lwg3244] | Constraints for `Source` in [fs.path.req] insufficiently constrainty | |
 | [3245][lwg3245] | Unnecessary restriction on `%p` parse specifier | 完了 |
 | [3246][lwg3246] | What are the constraints on the template parameter of `basic_format_arg`? | |

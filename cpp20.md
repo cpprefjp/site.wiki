@@ -925,7 +925,7 @@
 | [3103][lwg3103] | Errors in taking subview of `span` should be ill-formed where possible | 完了 |
 | [3149][lwg3149] | `default_constructible` should require default initialization | 完了 |
 | [3190][lwg3190] | `std::allocator::allocate` sometimes returns too little storage | |
-| [3218][lwg3218] | Modifier for `%d` parse flag does not match POSIX and format specification | |
+| [3218][lwg3218] | Modifier for `%d` parse flag does not match POSIX and format specification | 完了 |
 | [3221][lwg3221] | Result of `year_month` arithmetic with `months` is ambiguous | 完了 |
 | [3222][lwg3222] | [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) introduced preconditions on non-existent parameters | |
 | [3224][lwg3224] | `zoned_time` constructor from `TimeZonePtr` does not specify initialization of `tp_` | |

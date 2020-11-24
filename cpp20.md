@@ -845,7 +845,7 @@
 | [2946][lwg2946] | [LWG 2758](https://wg21.cmeerw.net/lwg/issue2758)'s resolution missed further corrections | 完了 |
 | [3075][lwg3075] | `basic_string` needs deduction guides from `basic_string_view` | 完了 |
 | [2139][lwg2139] | What is a user-defined type? | |
-| [2970][lwg2970] | Return type of `std::visit` misspecified | |
+| [2970][lwg2970] | Return type of `std::visit` misspecified | 完了 |
 | [3058][lwg3058] | Parallel `adjacent_difference` shouldn't require creating temporaries | |
 | [3062][lwg3062] | Unnecessary `decay_t` in `is_execution_policy_v` should be `remove_cvref_t` | |
 | [3067][lwg3067] | `recursive_directory_iterator::pop` must invalidate | |

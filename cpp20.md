@@ -929,7 +929,7 @@
 | [3221][lwg3221] | Result of `year_month` arithmetic with `months` is ambiguous | 完了 |
 | [3222][lwg3222] | [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) introduced preconditions on non-existent parameters | |
 | [3224][lwg3224] | `zoned_time` constructor from `TimeZonePtr` does not specify initialization of `tp_` | |
-| [3225][lwg3225] | `zoned_time` converting constructor shall not be `noexcept` | |
+| [3225][lwg3225] | `zoned_time` converting constructor shall not be `noexcept` | 完了 |
 | [3230][lwg3230] | Format specifier `%y`/`%Y` is missing locale alternative versions | 完了 |
 | [3231][lwg3231] | `year_month_day_last::day` specification does not cover `!ok()` values | 完了 |
 | [3232][lwg3232] | Inconsistency in `zoned_time` deduction guides | 完了 |

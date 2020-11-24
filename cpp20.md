@@ -944,7 +944,7 @@
 | [3259][lwg3259] | The definition of constexpr iterators should be adjusted | |
 | [3266][lwg3266] | `to_chars(bool)` should be deleted | 完了 |
 | [3272][lwg3272] | `%I%p` should parse/format duration since midnight | |
-| [3273][lwg3273] | Specify `weekday_indexed` to range of `[0, 7]` | |
+| [3273][lwg3273] | Specify `weekday_indexed` to range of `[0, 7]` | 完了 |
 | [3274][lwg3274] | Missing feature test macro for `<span>` | |
 | [3276][lwg3276] | Class `split_view::outer_iterator::value_type` should inherit from `view_interface` | |
 | [3277][lwg3277] | Pre-increment on prvalues is not a requirement of `weakly_incrementable` | |

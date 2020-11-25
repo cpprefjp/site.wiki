@@ -915,7 +915,7 @@
 | [3187][lwg3187] | P0591R4 reverted DR 2586 fixes to `scoped_allocator_adaptor::construct()` | |
 | [3186][lwg3186] | Ranges `remove`, `partition`, and `partial_sort_copy` algorithms discard useful information | |
 | [3185][lwg3185] | Uses-allocator construction functions missing `constexpr` and `noexcept` | |
-| [3184][lwg3184] | Inconsistencies in `bind_front` wording | |
+| [3184][lwg3184] | Inconsistencies in `bind_front` wording | 対応なし |
 | [3183][lwg3183] | Normative permission to specialize ranges variable templates | |
 | [3169][lwg3169] | Ranges permutation generators discard useful information | |
 | [3158][lwg3158] | `tuple(allocator_arg_t, const Alloc&)` should be conditionally `explicit` | |

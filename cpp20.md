@@ -323,7 +323,7 @@
 | [P0591R4][p0591] | Utility functions to implement uses-allocator construction | 完了 |
 | [P0899R1][p0899] | LWG 3016 is not a defect | |
 | [P1085R2][p1085] | Should `span` be regular? | 完了 |
-| [P1165R1][p1165] | Make stateful allocator propagation more consistent for `operator+(basic_string)` | |
+| [P1165R1][p1165] | Make stateful allocator propagation more consistent for `operator+(basic_string)` | 完了 |
 | [P0896R4][p0896] | The One Ranges proposal | |
 | [P0356R5][p0356] | Simplified partial function application | 完了 |
 | [P0919R3][p0919] | Heterogeneous lookup for unordered containers | 完了 |

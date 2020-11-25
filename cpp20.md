@@ -835,7 +835,7 @@
 | [3030][lwg3030] | Who shall meet the requirements of `try_lock`? | |
 | [3034][lwg3034] | [P0767R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0767r1.html) breaks previously-standard-layout types | |
 | [3035][lwg3035] | `std::allocator`'s constructors should be `constexpr` | |
-| [3039][lwg3039] | Unnecessary `decay` in `thread` and `packaged_task` | |
+| [3039][lwg3039] | Unnecessary `decay` in `thread` and `packaged_task` | 完了 |
 | [3041][lwg3041] | Unnecessary `decay` in `reference_wrapper` | |
 | [3042][lwg3042] | `is_literal_type_v` should be `inline` | 完了 |
 | [3043][lwg3043] | Bogus postcondition for `filesystem_error` constructor | 完了 |

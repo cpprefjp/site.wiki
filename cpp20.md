@@ -880,8 +880,8 @@
 | [3127][lwg3127] | `basic_osyncstream::rdbuf` needs a `const_cast` | |
 | [3128][lwg3128] | `strstream::rdbuf` needs a const_cast | |
 | [3129][lwg3129] | `regex_token_iterator` constructor uses wrong pointer arithmetic | |
-| [3130][lwg3130] | [input.output] needs many `addressof` | |
-| [3131][lwg3131] | `addressof` all the things | |
+| [3130][lwg3130] | [input.output] needs many `addressof` | stringstream以外完了 |
+| [3131][lwg3131] | `addressof` all the things | 完了 |
 | [3132][lwg3132] | Library needs to ban macros named expects or ensures | |
 | [3137][lwg3137] | Header for `__cpp_lib_to_chars` | |
 | [3140][lwg3140] | COMMON_REF is unimplementable as specified

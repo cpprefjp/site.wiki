@@ -896,7 +896,7 @@
 | [3077][lwg3077] | (`push`&#x7C;`emplace`)`_back` should invalidate the end iterator | |
 | [3087][lwg3087] | One final `&x` in [list.ops] | 完了 |
 | [3101][lwg3101] | `span`'s Container constructors need another constraint | 完了 |
-| [3112][lwg3112] | `system_error` and `filesystem_error` constructors taking a `string` may not be able to meet their postconditions | |
+| [3112][lwg3112] | `system_error` and `filesystem_error` constructors taking a `string` may not be able to meet their postconditions | `system_error`以外は完了 |
 | [3119][lwg3119] | Program-definedness of closure types | |
 | [3133][lwg3133] | Modernizing numeric type requirements | |
 | [3144][lwg3144] | `span` does not have a `const_pointer` typedef | 完了 |

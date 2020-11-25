@@ -364,7 +364,7 @@
 | [P1612R1][p1612] | Relocate `endian`'s specification | 完了 |
 | [P1661R1][p1661] | Remove dedicated precalculated hash lookup interface | 完了 |
 | [P1650R0][p1650] | Output `std::chrono::days` with `d` suffix | 完了 |
-| [P1651R0][p1651] | `bind_front` should not unwrap `reference_wrapper` | |
+| [P1651R0][p1651] | `bind_front` should not unwrap `reference_wrapper` | 完了 |
 | [P1065R2][p1065] | Constexpr `invoke` | 完了 |
 | [P1207R4][p1207] | Movability of single-pass iterators | |
 | [P1035R7][p1035] | Input range adaptors | |

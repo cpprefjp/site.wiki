@@ -382,7 +382,7 @@
 | [P1872R0][p1872] | `span` should have `size_type`, not `index_type` | 完了 |
 | [P1965R0][p1965] | Hidden friends | |
 | [P1716R3][p1716] | `ranges` comparison algorithms are over-constrained | |
-| [P1869R1][p1869] | Rename `condition_variable_any` interruptible wait methods | |
+| [P1869R1][p1869] | Rename `condition_variable_any` interruptible wait methods | 完了 |
 | [P1961R0][p1961] | Harmonizing the definitions of total order for pointers | |
 | [P1878R1][p1878] | Constraining `readable` types | |
 | [P1871R1][p1871] | Concept traits should be named after concepts | |

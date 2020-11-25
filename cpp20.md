@@ -830,7 +830,7 @@
 | [3013][lwg3013] | (`recursive_`)`directory_iterator` construction and traversal should not be `noexcept` | 完了 |
 | [3014][lwg3014] | More `noexcept` issues with filesystem operations | 完了 |
 | [3015][lwg3015] | `copy_options::unspecified` underspecified | 完了 |
-| [3017][lwg3017] | `list` `splice` functions should use `addressof` | |
+| [3017][lwg3017] | `list` `splice` functions should use `addressof` | 完了 |
 | [3026][lwg3026] | `filesystem::weakly_canonical` still defined in terms of `canonical(p, base)` | 完了 |
 | [3030][lwg3030] | Who shall meet the requirements of `try_lock`? | |
 | [3034][lwg3034] | [P0767R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0767r1.html) breaks previously-standard-layout types | |

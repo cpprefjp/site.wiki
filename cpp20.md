@@ -910,7 +910,7 @@
 | [3202][lwg3202] | P0318R1 was supposed to be revised | |
 | [3199][lwg3199] | `istream >> bitset<0>` fails | |
 | [3198][lwg3198] | Bad constraint on `std::span::span()` | 完了 |
-| [3196][lwg3196] | `std::optional<T>` is ill-formed if `T` is an array | |
+| [3196][lwg3196] | `std::optional<T>` is ill-formed if `T` is an array | 完了 |
 | [3191][lwg3191] | `std::ranges::shuffle` synopsis does not match algorithm definition | |
 | [3187][lwg3187] | P0591R4 reverted DR 2586 fixes to `scoped_allocator_adaptor::construct()` | |
 | [3186][lwg3186] | Ranges `remove`, `partition`, and `partial_sort_copy` algorithms discard useful information | |

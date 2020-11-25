@@ -894,7 +894,7 @@
 | [3012][lwg3012] | `atomic` is unimplementable for non-`is_trivially_copy_constructible` `T` | 完了 |
 | [3040][lwg3040] | `basic_string_view::starts_with` Effects are incorrect | 完了 |
 | [3077][lwg3077] | (`push`&#x7C;`emplace`)`_back` should invalidate the end iterator | |
-| [3087][lwg3087] | One final `&x` in [list.ops] | |
+| [3087][lwg3087] | One final `&x` in [list.ops] | 完了 |
 | [3101][lwg3101] | `span`'s Container constructors need another constraint | 完了 |
 | [3112][lwg3112] | `system_error` and `filesystem_error` constructors taking a `string` may not be able to meet their postconditions | |
 | [3119][lwg3119] | Program-definedness of closure types | |

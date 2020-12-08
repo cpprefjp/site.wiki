@@ -273,7 +273,7 @@
 | [P0777R1][p0777] | Treating unnecessary `decay` | |
 | [P0600R1][p0600] | `[[nodiscard]]` in the Library | 完了 |
 | [P0439R0][p0439] | Make `std::memory_order` a scoped enumeration | 完了 |
-| [P0053R7][p0053] | Synchronized buffered `ostream` | |
+| [P0053R7][p0053] | Synchronized buffered `ostream` | 完了 |
 | [P0653R2][p0653] | Utility to convert a pointer to a raw pointer | 完了 |
 | [P0202R3][p0202] | Add `constexpr` modifiers to functions in `<algorithm>` and `<utility>` Headers | 完了 |
 | [P0415R1][p0415] | `constexpr` for `std::complex` | 完了 |
@@ -351,7 +351,7 @@
 | [P1361R2][p1361] | Integration of chrono with text formatting | 完了 |
 | [P1652R1][p1652] | Printf corner cases in `std::format` | 完了 |
 | [P0631R8][p0631] | Math constants | 完了 |
-| [P1135R6][p1135] | The C++20 synchronization library | faithandbrave |
+| [P1135R6][p1135] | The C++20 synchronization library | hot |
 | [P1643R1][p1643] | Add wait/notify to `atomic_ref` | 完了 |
 | [P1644R0][p1644] | Add wait/notify to `atomic<shared_ptr>` | 完了 |
 | [P1466R3][p1466] | Miscellaneous minor fixes for chrono | 完了 |
@@ -375,7 +375,7 @@
 | [P0660R10][p0660] | Stop token and joining thread | |
 | [P1474R1][p1474] | Helpful pointers for `ContiguousIterator` | |
 | [P1523R1][p1523] | Views and size types | |
-| [P0466R5][p0466] | Layout-compatibility and pointer-interconvertibility traits | |
+| [P0466R5][p0466] | Layout-compatibility and pointer-interconvertibility traits | 完了 |
 | [P1208R6][p1208] | `source_location` | 完了 |
 | [P1855R0][p1855] | Make `<compare>` freestanding | |
 | [P1690R1][p1690] | Refinement proposal for P0919 heterogeneous lookup for unordered containers | |

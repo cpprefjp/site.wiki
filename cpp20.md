@@ -100,7 +100,7 @@
 | [P0735R1][p0735] | Interaction of `memory_order_consume` with release sequences | |
 | [P0848R3][p0848] | Conditionally trivial special member functions | |
 | [P1186R3][p1186] | When do you actually use `<=>`? | 完了 |
-| [P1301R4][p1301] | `[[nodiscard("should have a reason")]]` | |
+| [P1301R4][p1301] | `[[nodiscard("should have a reason")]]` | 完了 |
 | [P1099R5][p1099] | `using enum` | 完了 |
 | [P1630R1][p1630] | Spaceship needs a tune-up | 完了 |
 | [P1616R1][p1616] | Using unconstrained template template parameters with constrained templates | |

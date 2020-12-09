@@ -329,7 +329,7 @@
 | [P0919R3][p0919] | Heterogeneous lookup for unordered containers | 完了 |
 | [P1209R0][p1209] | Adopt consistent container erasure from Library Fundamentals 2 | 完了 |
 | [P0339R6][p0339] | `polymorphic_allocator<>` as a vocabulary type | 完了 |
-| [P0340R3][p0340] | Making `std::underlying_type` SFINAE-friendly | |
+| [P0340R3][p0340] | Making `std::underlying_type` SFINAE-friendly | 完了 |
 | [P0738R2][p0738] | I Stream, You Stream, We All Stream for `istream_iterator` | |
 | [P1458R1][p1458] | 契約とコンセプトの導入にともなってライブラリ仕様の書き方を変更: clause 16 - language support library | |
 | [P1459R1][p1459] | 契約とコンセプトの導入にともなってライブラリ仕様の書き方を変更: clause 18 - diagnostics library | |

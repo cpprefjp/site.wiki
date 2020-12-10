@@ -69,7 +69,7 @@
 | [P1120R0][p1120] | `<=>`演算子と他の比較演算子との一貫性を改善 | 完了 |
 | [P0542R5][p0542] | 契約に基づくプログラミング | 完了 |
 | [P0941R2][p0941] | 機能テストマクロ | |
-| [P0892R2][p0892] | コンストラクタを条件付きで`explicit`にする構文を追加 | 残りは言語側 |
+| [P0892R2][p0892] | コンストラクタを条件付きで`explicit`にする構文を追加 | 完了 |
 | [P0668R5][p0668] | Revising the C++ memory model | |
 | [P0982R1][p0982] | Weaken release sequences | |
 | [P1084R2][p1084] | Today's return-type-requirements Are Insufficient | 完了 |

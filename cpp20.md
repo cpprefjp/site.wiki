@@ -95,7 +95,7 @@
 | [P1103R3][p1103] | モジュール | 完了 |
 | [P1185R2][p1185] | `<=> != ==` | |
 | [P0912R5][p0912] | コルーチン | 完了 |
-| [P1161R3][p1161] | Deprecate uses of the comma operator in subscripting expressions | |
+| [P1161R3][p1161] | Deprecate uses of the comma operator in subscripting expressions | 完了 |
 | [P1331R2][p1131] | Permitting trivial default initialization in constexpr contexts | |
 | [P0735R1][p0735] | Interaction of `memory_order_consume` with release sequences | |
 | [P0848R3][p0848] | Conditionally trivial special member functions | |

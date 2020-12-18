@@ -60,7 +60,7 @@
 | [P0806R2][p0806] | `[=]`による`this`の暗黙のキャプチャを非推奨化 | 完了 |
 | [P1042R1][p1042] | `__VA_OPT__`の仕様を明確化 | |
 | [P0929R2][p0929] | 抽象型のチェック | |
-| [P0732R2][p0732] | 非型テンプレートパラメータとしてクラス型を許可する | |
+| [P0732R2][p0732] | 非型テンプレートパラメータとしてクラス型を許可する | 完了 |
 | [P1025R1][p1025] | Unicode標準への参照を更新 | |
 | [P0528R3][p0528] | アトミックなcompare and exchangeでpadding bitが正しく動作するようにする | |
 | [P0722R3][p0722] | 可変長データを扱うクラスの効率的な`delete` | |
@@ -123,7 +123,7 @@
 | [P1975R0][p1975] | Fixing the wording of parenthesized aggregate-initialization | |
 | [P1874R1][p1874] | Dynamic initialization order of non-local variables in modules | |
 | [P1946R0][p1946] | Allow defaulting comparisons by value | 完了 |
-| [P1907R1][p1907] | Inconsistencies with non-type template parameters | |
+| [P1907R1][p1907] | Inconsistencies with non-type template parameters | 完了 |
 | [P1979R0][p1979] | Resolution to US086 | |
 | [P1980R0][p1980] | Declaration matching for non-dependent requires-clauses | |
 | [P2103R0][p2103] | Core Language Changes for NB Comments at the February, 2020 (Prague) meeting | |

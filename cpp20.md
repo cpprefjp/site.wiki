@@ -108,7 +108,7 @@
 | [P1668R1][p1668] | Enabling `constexpr` intrinsics by permitting unevaluated inline assembly in `constexpr` functions | |
 | [P1766R1][p1766] | Mitigating minor modules maladies (DR) | 完了 |
 | [P1811R0][p1811] | Relaxing redefinition restrictions for re-exportation robustness | 完了 |
-| [P0388R4][p0388] | Permit conversions to arrays of unknown bound | |
+| [P0388R4][p0388] | Permit conversions to arrays of unknown bound | 完了 |
 | [P1823R0][p1823] | Remove contracts | 完了 |
 | [P1143R2][p1143] | Adding the `constinit` keyword | |
 | [P1452R2][p1452] | On the non-uniform semantics of return-type-requirements | 完了 |

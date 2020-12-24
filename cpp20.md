@@ -315,7 +315,7 @@
 | [P0318R1][p0318] | `unwrap_ref_decay` and `unwrap_reference` | 完了 |
 | [P0357R3][p0357] | `reference_wrapper` for incomplete types | 完了 |
 | [P0608R3][p0608] | A sane `variant` converting constructor | 完了 |
-| [P0771R1][p0771] | `std::function` move constructor should be `noexcept` | |
+| [P0771R1][p0771] | `std::function` move constructor should be `noexcept` | 完了 |
 | [P1007R3][p1007] | `std::assume_aligned` | 完了 |
 | [P1020R1][p1020] | Smart pointer creation with default initialization | 完了 |
 | [P1285R0][p1285] | Improving completeness requirements for type traits | |

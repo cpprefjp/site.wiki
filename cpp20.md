@@ -79,7 +79,7 @@
 | [P1236R1][p1236] | 符号付き整数型が2の補数表現であることを規定 | 完了 |
 | [P0482R6][p0486] | UTF-8エンコーディングされた文字の型として`char8_t`を追加 | 完了 |
 | [P1353R0][p1353] | Missing feature test macros | |
-| [P1073R3][p1073] | 即時関数 | |
+| [P1073R3][p1073] | 即時関数 | 完了 |
 | [P0595R2][p0595] | `std::is_constant_evaluated()` | 完了 |
 | [P1141R2][p1141] | Yet another approach for constrained declarations | 完了 |
 | [P1094R2][p1094] | 入れ子名前空間定義でのインライン名前空間 | 完了 |

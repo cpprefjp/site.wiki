@@ -74,7 +74,7 @@
 | [P0982R1][p0982] | Weaken release sequences | |
 | [P1084R2][p1084] | Today's return-type-requirements Are Insufficient | 完了 |
 | [P1289R1][p1289] | Access control in contract conditions | |
-| [P1002R1][p1002] | constexpr関数内でのtry-catchブロックを許可 | |
+| [P1002R1][p1002] | constexpr関数内でのtry-catchブロックを許可 | 完了 |
 | [P1327R1][p1327] | 定数式での`dynamic_cast`、多態的な`typeid`を許可 | |
 | [P1236R1][p1236] | 符号付き整数型が2の補数表現であることを規定 | 完了 |
 | [P0482R6][p0486] | UTF-8エンコーディングされた文字の型として`char8_t`を追加 | 完了 |

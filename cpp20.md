@@ -81,7 +81,7 @@
 | [P1353R0][p1353] | Missing feature test macros | |
 | [P1073R3][p1073] | 即時関数 | 完了 |
 | [P0595R2][p0595] | `std::is_constant_evaluated()` | 完了 |
-| [P1141R2][p1141] | Yet another approach for constrained declarations | 完了 |
+| [P1141R2][p1141] | Yet another approach for constrained declarations | 途中かもしれないので要確認 |
 | [P1094R2][p1094] | 入れ子名前空間定義でのインライン名前空間 | 完了 |
 | [P1330R0][p1330] | 定数式内での共用体のアクティブメンバの変更を許可 | |
 | [P1286R2][p1286] | Contra CWG DR1778 | |

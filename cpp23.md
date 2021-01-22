@@ -5,7 +5,25 @@
 ## Editor's Report
 
 ## 言語機能の提案文書への対応
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P2238R0](https://wg21.link/p2238r0) | Core Language Working Group "tentatively ready" Issues for the November, 2020 virtual meeting | |
+| [P0330R8](https://wg21.link/p0330r8) | Literal Suffix for (signed) `size_t`. | |
+| [P2096R2](https://wg21.link/p2096r2) | Generalized wording for partial specializations. | |
+| [P2029R4](https://wg21.link/p2029r4) | Numeric and universal character escapes in character and string literals. | |
+| [P1787R6](https://wg21.link/p1787r6) | Declarations and where to find them. | |
+
 ## ライブラリ機能の提案文書への対応
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P1679R3](https://wg21.link/p1679r3) | string contains function. | |
+| [P0881R7](https://wg21.link/p0881r7) | A proposal to add stacktrace library. | |
+| [P2227R0](https://wg21.link/p2227r0) | Update normative reference to POSIX. | |
+| [P1048R1](https://wg21.link/p1048r1) | A proposal for a type trait to detect scoped enumerations. | |
+| [P0943R6](https://wg21.link/p0943r6) | Support C atomics in C++ | |
+
+まだ入っていなかった：
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|

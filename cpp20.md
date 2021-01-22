@@ -949,6 +949,60 @@
 | [3276][lwg3276] | Class `split_view::outer_iterator::value_type` should inherit from `view_interface` | |
 | [3277][lwg3277] | Pre-increment on prvalues is not a requirement of `weakly_incrementable` | |
 
+C++20の規格書には入らずC++23扱いだが、実際にはC++20に含まれる変更：
+
+| LWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|----------|------------|
+| [3483][lwg3483] | `transform_view::iterator`'s difference is overconstrained | |
+| [3482][lwg3482] | `drop_view`'s const begin should additionally require `sized_range` | |
+| [3477][lwg3477] | Simplify constraints for semiregular-box | |
+| [3476][lwg3476] | `thread` and `jthread` constructors require that the parameters be move-constructible but never move construct the parameters | |
+| [3474][lwg3474] | Nesting `join_views` is broken because of CTAD | |
+| [3473][lwg3473] | Normative encouragement in non-normative note | |
+| [3472][lwg3472] | `counted_iterator` is missing preconditions | |
+| [3467][lwg3467] | `bool` can't be an integer-like type | |
+| [3466][lwg3466] | Specify the requirements for `promise`/`future`/`shared_future` consistently | |
+| [3465][lwg3465] | `compare_partial_order_fallback` requires `F < E` | |
+| [3461][lwg3461] | `convertible_to`'s description mishandles cv-qualified `void` | |
+| [3460][lwg3460] | Unimplementable `noop_coroutine_handle` guarantees | |
+| [3455][lwg3455] | Incorrect Postconditions on `unique_ptr` move assignment | |
+| [3453][lwg3453] | Generic code cannot call `ranges::advance(i, s)` | |
+| [3449][lwg3449] | `take_view` and `take_while_view`'s `sentinel<false>` not comparable with their `const iterator` | |
+| [3448][lwg3448] | `transform_view`'s `sentinel<false>` not comparable with `iterator<true>` | |
+| [3446][lwg3446] | `indirectly_readable_traits` ambiguity for types with both `value_type` and `element_type` | |
+| [3437][lwg3437] | `__cpp_lib_polymorphic_allocator` is in the wrong header | |
+| [3434][lwg3434] | `ios_base` never reclaims memory for `iarray` and `parray` | |
+| [3428][lwg3428] | `single_view`'s in place constructor should be explicit | |
+| [3427][lwg3427] | `operator<=>(const shared_ptr<T>&, nullptr_t)` definition ill-formed | |
+| [3426][lwg3426] | `operator<=>(const unique_ptr<T, D>&, nullptr_t)` can't get no satisfaction | |
+| [3425][lwg3425] | `condition_variable_any` fails to constrain its `Lock` parameters | |
+| [3421][lwg3421] | Imperfect ADL emulation for boolean-testable | |
+| [3420][lwg3420] | cpp17-iterator should check that the type looks like an iterator first | |
+| [3419][lwg3419] | [algorithms.requirements]/15 doesn't reserve as many rights as it intends to | |
+| [3406][lwg3406] | `elements_view::begin()` and `elements_view::end()` have incompatible constraints | |
+| [3405][lwg3405] | `common_view`'s converting constructor is bad, too | |
+| [3404][lwg3404] | Finish removing `subrange`'s conversions from `pair`-like | |
+| [3403][lwg3403] | Domain of `ranges::ssize(E)` doesn't match `ranges::size(E)` | |
+| [3306][lwg3306] | `ranges::advance` violates its preconditions | |
+| [3171][lwg3171] | LWG2989 breaks `directory_entry` stream insertion | |
+| [3036][lwg3036] | `polymorphic_allocator::destroy` is extraneous | |
+| [3170][lwg3170] | `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal | |
+| [3120][lwg3120] | Unclear behavior of `monotonic_buffer_resource::release()` | |
+| [2820][lwg2820] | Clarify `<cstdint>` macros | |
+| [2743][lwg2743] | P0083R3 `node_handle` private members missing "exposition only" comment | |
+| [2731][lwg2731] | Existence of `lock_guard<MutexTypes...>::mutex_type` typedef unclear | |
+| [3464][lwg3464] | `istream::gcount()` can overflow | |
+| [3450][lwg3450] | The const overloads of `take_while_view::begin`/`end` are underconstrained | |
+| [3447][lwg3447] | Deduction guides for `take_view` and `drop_view` have different constraints | |
+| [3432][lwg3432] | Missing requirement for `comparison_category` | |
+| [3435][lwg3435] | `three_way_comparable_with<reverse_iterator<int*>, reverse_iterator<const int*>>` | |
+| [3249][lwg3249] | There are no 'pointers' in [atomics.lockfree] | |
+| [3236][lwg3236] | Random access iterator requirements lack limiting relational operators domain to comparing those from the same range | |
+| [3211][lwg3211] | `std::tuple<>` should be trivially constructible | |
+| [3195][lwg3195] | What is the stored pointer value of an empty `weak_ptr`? | |
+| [3143][lwg3143] | `monotonic_buffer_resource` growth policy is unclear | |
+| [3117][lwg3117] | Missing `packaged_task` deduction guides | |
+| [2839][lwg2839] | Self-move-assignment of library types, again | |
 
 [lwg2164]: https://wg21.cmeerw.net/lwg/issue2164
 [lwg2243]: https://wg21.cmeerw.net/lwg/issue2243
@@ -1085,3 +1139,53 @@
 [lwg3274]: https://wg21.cmeerw.net/lwg/issue3274
 [lwg3276]: https://wg21.cmeerw.net/lwg/issue3276
 [lwg3277]: https://wg21.cmeerw.net/lwg/issue3277
+[lwg3483]: https://wg21.cmeerw.net.lwg/issue3483
+[lwg3482]: https://wg21.cmeerw.net.lwg/issue3482
+[lwg3477]: https://wg21.cmeerw.net.lwg/issue3477
+[lwg3476]: https://wg21.cmeerw.net.lwg/issue3476
+[lwg3474]: https://wg21.cmeerw.net.lwg/issue3474
+[lwg3473]: https://wg21.cmeerw.net.lwg/issue3473
+[lwg3472]: https://wg21.cmeerw.net.lwg/issue3472
+[lwg3467]: https://wg21.cmeerw.net.lwg/issue3467
+[lwg3466]: https://wg21.cmeerw.net.lwg/issue3466
+[lwg3465]: https://wg21.cmeerw.net.lwg/issue3465
+[lwg3461]: https://wg21.cmeerw.net.lwg/issue3461
+[lwg3460]: https://wg21.cmeerw.net.lwg/issue3460
+[lwg3455]: https://wg21.cmeerw.net.lwg/issue3455
+[lwg3453]: https://wg21.cmeerw.net.lwg/issue3453
+[lwg3449]: https://wg21.cmeerw.net.lwg/issue3449
+[lwg3448]: https://wg21.cmeerw.net.lwg/issue3448
+[lwg3446]: https://wg21.cmeerw.net.lwg/issue3446
+[lwg3437]: https://wg21.cmeerw.net.lwg/issue3437
+[lwg3434]: https://wg21.cmeerw.net.lwg/issue3434
+[lwg3428]: https://wg21.cmeerw.net.lwg/issue3428
+[lwg3427]: https://wg21.cmeerw.net.lwg/issue3427
+[lwg3426]: https://wg21.cmeerw.net.lwg/issue3426
+[lwg3425]: https://wg21.cmeerw.net.lwg/issue3425
+[lwg3421]: https://wg21.cmeerw.net.lwg/issue3421
+[lwg3420]: https://wg21.cmeerw.net.lwg/issue3420
+[lwg3419]: https://wg21.cmeerw.net.lwg/issue3419
+[lwg3406]: https://wg21.cmeerw.net.lwg/issue3406
+[lwg3405]: https://wg21.cmeerw.net.lwg/issue3405
+[lwg3404]: https://wg21.cmeerw.net.lwg/issue3404
+[lwg3403]: https://wg21.cmeerw.net.lwg/issue3403
+[lwg3306]: https://wg21.cmeerw.net.lwg/issue3306
+[lwg3171]: https://wg21.cmeerw.net.lwg/issue3171
+[lwg3036]: https://wg21.cmeerw.net.lwg/issue3036
+[lwg3170]: https://wg21.cmeerw.net.lwg/issue3170
+[lwg3120]: https://wg21.cmeerw.net.lwg/issue3120
+[lwg2820]: https://wg21.cmeerw.net.lwg/issue2820
+[lwg2743]: https://wg21.cmeerw.net.lwg/issue2743
+[lwg2731]: https://wg21.cmeerw.net.lwg/issue2731
+[lwg3464]: https://wg21.cmeerw.net.lwg/issue3464
+[lwg3450]: https://wg21.cmeerw.net.lwg/issue3450
+[lwg3447]: https://wg21.cmeerw.net.lwg/issue3447
+[lwg3432]: https://wg21.cmeerw.net.lwg/issue3432
+[lwg3435]: https://wg21.cmeerw.net.lwg/issue3435
+[lwg3249]: https://wg21.cmeerw.net.lwg/issue3249
+[lwg3236]: https://wg21.cmeerw.net.lwg/issue3236
+[lwg3211]: https://wg21.cmeerw.net.lwg/issue3211
+[lwg3195]: https://wg21.cmeerw.net.lwg/issue3195
+[lwg3143]: https://wg21.cmeerw.net.lwg/issue3143
+[lwg3117]: https://wg21.cmeerw.net.lwg/issue3117
+[lwg2839]: https://wg21.cmeerw.net.lwg/issue2839

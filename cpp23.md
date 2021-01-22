@@ -3,6 +3,8 @@
 - [N4852 Prague 2020 LEWG Summary](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4852.pdf)
 
 ## Editor's Report
+- [N4879 Editors’ Report: Programming Languages — C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4879.html)
+
 
 ## 言語機能の提案文書への対応
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |

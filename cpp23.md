@@ -19,7 +19,7 @@
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
-| [P1679R3](https://wg21.link/p1679r3) | string contains function. | |
+| [P1679R3](https://wg21.link/p1679r3) | string contains function. | 完了 |
 | [P0881R7](https://wg21.link/p0881r7) | A proposal to add stacktrace library. | |
 | [P2227R0](https://wg21.link/p2227r0) | Update normative reference to POSIX. | |
 | [P1048R1](https://wg21.link/p1048r1) | A proposal for a type trait to detect scoped enumerations. | |

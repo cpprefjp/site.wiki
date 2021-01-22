@@ -23,7 +23,7 @@
 | [P0881R7](https://wg21.link/p0881r7) | A proposal to add stacktrace library. | |
 | [P2227R0](https://wg21.link/p2227r0) | Update normative reference to POSIX. | 完了 |
 | [P1048R1](https://wg21.link/p1048r1) | A proposal for a type trait to detect scoped enumerations. | 完了 |
-| [P0943R6](https://wg21.link/p0943r6) | Support C atomics in C++ | |
+| [P0943R6](https://wg21.link/p0943r6) | Support C atomics in C++ | 完了 |
 
 まだ入っていなかった：
 

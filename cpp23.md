@@ -10,7 +10,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
 | [P2238R0](https://wg21.link/p2238r0) | Core Language Working Group "tentatively ready" Issues for the November, 2020 virtual meeting | |
-| [P0330R8](https://wg21.link/p0330r8) | Literal Suffix for (signed) `size_t`. | |
+| [P0330R8](https://wg21.link/p0330r8) | Literal Suffix for (signed) `size_t`. | 完了 |
 | [P2096R2](https://wg21.link/p2096r2) | Generalized wording for partial specializations. | |
 | [P2029R4](https://wg21.link/p2029r4) | Numeric and universal character escapes in character and string literals. | |
 | [P1787R6](https://wg21.link/p1787r6) | Declarations and where to find them. | |

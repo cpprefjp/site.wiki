@@ -960,7 +960,7 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3474][lwg3474] | Nesting `join_views` is broken because of CTAD | |
 | [3473][lwg3473] | Normative encouragement in non-normative note | |
 | [3472][lwg3472] | `counted_iterator` is missing preconditions | |
-| [3467][lwg3467] | `bool` can't be an integer-like type | |
+| [3467][lwg3467] | `bool` can't be an integer-like type | 完了 |
 | [3466][lwg3466] | Specify the requirements for `promise`/`future`/`shared_future` consistently | |
 | [3465][lwg3465] | `compare_partial_order_fallback` requires `F < E` | |
 | [3461][lwg3461] | `convertible_to`'s description mishandles cv-qualified `void` | |

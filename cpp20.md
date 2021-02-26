@@ -962,14 +962,14 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3472][lwg3472] | `counted_iterator` is missing preconditions | 完了 |
 | [3467][lwg3467] | `bool` can't be an integer-like type | 完了 |
 | [3466][lwg3466] | Specify the requirements for `promise`/`future`/`shared_future` consistently | |
-| [3465][lwg3465] | `compare_partial_order_fallback` requires `F < E` | |
-| [3461][lwg3461] | `convertible_to`'s description mishandles cv-qualified `void` | |
+| [3465][lwg3465] | `compare_partial_order_fallback` requires `F < E` | 完了 |
+| [3461][lwg3461] | `convertible_to`'s description mishandles cv-qualified `void` | 完了 |
 | [3460][lwg3460] | Unimplementable `noop_coroutine_handle` guarantees | |
 | [3455][lwg3455] | Incorrect Postconditions on `unique_ptr` move assignment | |
 | [3453][lwg3453] | Generic code cannot call `ranges::advance(i, s)` | |
 | [3449][lwg3449] | `take_view` and `take_while_view`'s `sentinel<false>` not comparable with their `const iterator` | |
 | [3448][lwg3448] | `transform_view`'s `sentinel<false>` not comparable with `iterator<true>` | |
-| [3446][lwg3446] | `indirectly_readable_traits` ambiguity for types with both `value_type` and `element_type` | |
+| [3446][lwg3446] | `indirectly_readable_traits` ambiguity for types with both `value_type` and `element_type` | 完了 |
 | [3437][lwg3437] | `__cpp_lib_polymorphic_allocator` is in the wrong header | |
 | [3434][lwg3434] | `ios_base` never reclaims memory for `iarray` and `parray` | |
 | [3428][lwg3428] | `single_view`'s in place constructor should be explicit | |

@@ -966,7 +966,7 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3461][lwg3461] | `convertible_to`'s description mishandles cv-qualified `void` | 完了 |
 | [3460][lwg3460] | Unimplementable `noop_coroutine_handle` guarantees | |
 | [3455][lwg3455] | Incorrect Postconditions on `unique_ptr` move assignment | |
-| [3453][lwg3453] | Generic code cannot call `ranges::advance(i, s)` | |
+| [3453][lwg3453] | Generic code cannot call `ranges::advance(i, s)` | 完了 |
 | [3449][lwg3449] | `take_view` and `take_while_view`'s `sentinel<false>` not comparable with their `const iterator` | |
 | [3448][lwg3448] | `transform_view`'s `sentinel<false>` not comparable with `iterator<true>` | |
 | [3446][lwg3446] | `indirectly_readable_traits` ambiguity for types with both `value_type` and `element_type` | 完了 |

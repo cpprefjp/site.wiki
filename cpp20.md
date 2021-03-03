@@ -303,7 +303,7 @@
 | [P0935R0][p0935] | Eradicating unnecessarily explicit default constructors from the standard library | |
 | [P0646R1][p0646] | Improving the return value of `erase`-like algorithms | 完了 |
 | [P0619R4][p0619] | C++17で非推奨となった機能を、C++20に向けてレビューする | 完了 |
-| [P0898R3][p0898] | Standard library concepts | |
+| [P0898R3][p0898] | Standard library concepts | 完了 |
 | [P1123R0][p1123] | Editorial guidance for merging [P0019R8](http://wg21.link/p0019r8) and [P0528R3](http://wg21.link/p0528r3) | |
 | [P0487R1][p0487] | Fixing `operator>>(basic_istream&, CharT*)` | 完了 |
 | [P0602R4][p0602] | `variant` and `optional` should propagate copy/move triviality | |
@@ -355,7 +355,7 @@
 | [P1643R1][p1643] | Add wait/notify to `atomic_ref` | 完了 |
 | [P1644R0][p1644] | Add wait/notify to `atomic<shared_ptr>` | 完了 |
 | [P1466R3][p1466] | Miscellaneous minor fixes for chrono | 完了 |
-| [P1754R1][p1754] | Rename concepts to `standard_case` for C++20, while we still can | |
+| [P1754R1][p1754] | Rename concepts to `standard_case` for C++20, while we still can | 完了 |
 | [P1614R2][p1614] | The mothership has landed | `<compare>`ヘッダのみ完了 |
 | [P0325R4][p0325] | `to_array` from LFTS with updates | 完了 |
 | [P0408R7][p0408] | Efficient access to `basic_stringbuf`'s buffer | |
@@ -366,26 +366,26 @@
 | [P1650R0][p1650] | Output `std::chrono::days` with `d` suffix | 完了 |
 | [P1651R0][p1651] | `bind_front` should not unwrap `reference_wrapper` | 完了 |
 | [P1065R2][p1065] | Constexpr `invoke` | 完了 |
-| [P1207R4][p1207] | Movability of single-pass iterators | |
+| [P1207R4][p1207] | Movability of single-pass iterators | 完了 |
 | [P1035R7][p1035] | Input range adaptors | |
 | [P1638R1][p1638] | `basic_istream_view::iterator` should not be copyable | |
-| [P1522R1][p1522] | Iterator difference type and integer overflow | |
+| [P1522R1][p1522] | Iterator difference type and integer overflow | `<iterator>`の部分は完了 |
 | [P1004R2][p1004] | Making `std::vector` constexpr | |
 | [P0980R1][p0980] | Making `std::string` constexpr | |
 | [P0660R10][p0660] | Stop token and joining thread | |
-| [P1474R1][p1474] | Helpful pointers for `ContiguousIterator` | |
+| [P1474R1][p1474] | Helpful pointers for `ContiguousIterator` | `<iterator>`の部分は完了 |
 | [P1523R1][p1523] | Views and size types | |
 | [P0466R5][p0466] | Layout-compatibility and pointer-interconvertibility traits | 完了 |
 | [P1208R6][p1208] | `source_location` | 完了 |
 | [P1855R0][p1855] | Make `<compare>` freestanding | |
 | [P1690R1][p1690] | Refinement proposal for P0919 heterogeneous lookup for unordered containers | |
 | [P1872R0][p1872] | `span` should have `size_type`, not `index_type` | 完了 |
-| [P1965R0][p1965] | Hidden friends | |
+| [P1965R0][p1965] | Hidden friends | 完了 |
 | [P1716R3][p1716] | `ranges` comparison algorithms are over-constrained | |
 | [P1869R1][p1869] | Rename `condition_variable_any` interruptible wait methods | 完了 |
 | [P1961R0][p1961] | Harmonizing the definitions of total order for pointers | |
 | [P1878R1][p1878] | Constraining `readable` types | |
-| [P1871R1][p1871] | Concept traits should be named after concepts | |
+| [P1871R1][p1871] | Concept traits should be named after concepts | 完了 |
 | [P1456R1][p1456] | Move-only views | |
 | [P1391R4][p1391] | Range constructor for `std::string_view` | 完了 |
 | [P1394R4][p1394] | Range constructor for `std::span` | 完了 |
@@ -410,7 +410,7 @@
 | [P2117R0][p2117] | C++ Standard Library Issues Resolved Directly In Prague | `span`, `chrono`, `to_address`は完了 |
 | [P1981R0][p1981] | Rename `leap` to `leap_second` | 完了 |
 | [P1982R0][p1982] | Rename `link` to `time_zone_link` | 完了 |
-| [P2101R0][p2101] | "Models" subsumes "satisfies" (Wording for US298 and US300) | |
+| [P2101R0][p2101] | "Models" subsumes "satisfies" (Wording for US298 and US300) | 完了 |
 | [R1115R3][p1115] | Improving the Return Value of Erase-Like Algorithms II: Free `erase`/`erase_if` | 完了 |
 | [P2102R0][p2102] | Make "implicit expression variations" more explicit (Wording for US185) | |
 | [P1994R1][p1994] | `elements_view` needs its own `sentinel` | |
@@ -947,7 +947,7 @@
 | [3273][lwg3273] | Specify `weekday_indexed` to range of `[0, 7]` | 完了 |
 | [3274][lwg3274] | Missing feature test macro for `<span>` | |
 | [3276][lwg3276] | Class `split_view::outer_iterator::value_type` should inherit from `view_interface` | |
-| [3277][lwg3277] | Pre-increment on prvalues is not a requirement of `weakly_incrementable` | |
+| [3277][lwg3277] | Pre-increment on prvalues is not a requirement of `weakly_incrementable` | 完了 |
 
 C++20の規格書には入らずC++23扱いだが、実際にはC++20に含まれる変更：
 
@@ -995,7 +995,7 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3450][lwg3450] | The const overloads of `take_while_view::begin`/`end` are underconstrained | |
 | [3447][lwg3447] | Deduction guides for `take_view` and `drop_view` have different constraints | |
 | [3432][lwg3432] | Missing requirement for `comparison_category` | |
-| [3435][lwg3435] | `three_way_comparable_with<reverse_iterator<int*>, reverse_iterator<const int*>>` | |
+| [3435][lwg3435] | `three_way_comparable_with<reverse_iterator<int*>, reverse_iterator<const int*>>` | 完了 |
 | [3249][lwg3249] | There are no 'pointers' in [atomics.lockfree] | |
 | [3236][lwg3236] | Random access iterator requirements lack limiting relational operators domain to comparing those from the same range | |
 | [3211][lwg3211] | `std::tuple<>` should be trivially constructible | |

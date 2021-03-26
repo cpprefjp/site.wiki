@@ -701,6 +701,11 @@
 | [2439][cwg2439] | Undefined term in definition of "usable in constant expressions" resolved by CWG 2126 | |
 | [2442][cwg2442] | Incorrect requirement for default arguments | |
 
+C++20の規格書には入らずC++23扱いだが、実際にはC++20に含まれる変更：
+
+| CWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|----------|------------|
+| [P1787R6](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1787r6.html) | Declarations and where to find them | |
 
 [cwg1893]: https://wg21.cmeerw.net/cwg/issue1893
 [cwg1910]: https://wg21.cmeerw.net/cwg/issue1910
@@ -1003,6 +1008,7 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3143][lwg3143] | `monotonic_buffer_resource` growth policy is unclear | |
 | [3117][lwg3117] | Missing `packaged_task` deduction guides | |
 | [2839][lwg2839] | Self-move-assignment of library types, again | |
+| [P2315R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2021/p2315r0.html) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2021 | |
 
 [lwg2164]: https://wg21.cmeerw.net/lwg/issue2164
 [lwg2243]: https://wg21.cmeerw.net/lwg/issue2243

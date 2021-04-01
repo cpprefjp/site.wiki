@@ -30,7 +30,7 @@
 | [P2162R2](https://wg21.link/p2162r2) | Inheriting from `std::variant` | |
 | [P2160R1](https://wg21.link/p2160r1) | Locks lock lockables | |
 | [P2017R1](https://wg21.link/p2017r1) | Conditionally borrowed ranges | |
-| [P1682R2](https://wg21.link/p1682r2) | `std::to_underlying` for enumerations | |
+| [P1682R2](https://wg21.link/p1682r2) | `std::to_underlying` for enumerations | 完了 |
 
 まだ入っていなかった：
 

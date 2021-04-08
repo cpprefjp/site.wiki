@@ -110,7 +110,7 @@
 | [P1811R0][p1811] | Relaxing redefinition restrictions for re-exportation robustness | 完了 |
 | [P0388R4][p0388] | Permit conversions to arrays of unknown bound | 完了 |
 | [P1823R0][p1823] | Remove contracts | 完了 |
-| [P1143R2][p1143] | Adding the `constinit` keyword | |
+| [P1143R2][p1143] | Adding the `constinit` keyword | 完了 |
 | [P1452R2][p1452] | On the non-uniform semantics of return-type-requirements | 完了 |
 | [P1152R4][p1152] | Deprecating `volatile` | |
 | [P1771R1][p1711] | `[[nodiscard]]` for constructors (DR) | 完了 |

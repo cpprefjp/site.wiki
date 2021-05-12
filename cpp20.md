@@ -140,7 +140,7 @@
 | [P2113R0][p2113] | Proposed resolution for 2019 comment CA 112 | |
 | [P2115R0][p2115] | US069: Merging of multiple definitions for unnamed unscoped enumerations | |
 | [P1815R2][p1815] | Translation-unit-local entities | |
-| [P2095R0][p2095] | Resolve lambda init-capture pack grammar ([CWG2378](http://wg21.link/cwg2378)からword changeあり) | |
+| [P2095R0][p2095] | Resolve lambda init-capture pack grammar ([CWG2378](http://wg21.link/cwg2378)からword changeあり) | 完了 |
 | [P2002R1][p2002] | Defaulted comparison specification cleanups | |
 | [P2085R0][p2085] | Consistent defaulted comparisons | |
 | [P1908R1][p1908] | Reserving attribute namespaces for future use | 完了 |

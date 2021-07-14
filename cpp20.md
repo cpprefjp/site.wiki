@@ -1009,6 +1009,14 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3117][lwg3117] | Missing `packaged_task` deduction guides | |
 | [2839][lwg2839] | Self-move-assignment of library types, again | |
 | [P2315R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2021/p2315r0.html) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2021 | |
+| [P2231R1](https://wg21.link/p2231r1) | Missing `constexpr` in `std::optional` and `std::variant` | |
+| [P2216R3](https://wg21.link/p2216r3) | `std::format` improvements | |
+| [P2281R1](https://wg21.link/p2281r1) | Clarifying range adaptor objects | |
+| [P2328R1](https://wg21.link/p2328r1) | `join_view` should join all views of ranges | |
+| [P2325R3](https://wg21.link/p2325r3) | Views should not be required to be default constructible | |
+| [P2210R2](https://wg21.link/p2210r2) | Superior String Splitting | |
+| [P2367R0](https://wg21.link/p2367r0) | Remove misuses of list-initialization from Clause 24 | |
+
 
 [lwg2164]: https://wg21.cmeerw.net/lwg/issue2164
 [lwg2243]: https://wg21.cmeerw.net/lwg/issue2243

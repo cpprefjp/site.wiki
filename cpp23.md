@@ -5,6 +5,7 @@
 ## Editor's Report
 - [N4879 Editors’ Report: Programming Languages — C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4879.html)
 - [N4886 Editors' Report -- Programming Languages -- C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4886.html)
+- [N4893 Editors' Report -- Programming Languages -- C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4893.html)
 
 ## 言語機能の提案文書への対応
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
@@ -14,7 +15,12 @@
 | [P2096R2](https://wg21.link/p2096r2) | Generalized wording for partial specializations. | |
 | [P2029R4](https://wg21.link/p2029r4) | Numeric and universal character escapes in character and string literals. | |
 | [P1787R6](https://wg21.link/p1787r6) | Declarations and where to find them. | |
-| [P1102R2](https://wg21.link/P1102R2) | Down with `()`! | |
+| [P1102R2](https://wg21.link/p1102r2) | Down with `()`! | |
+| [P1938R3](https://wg21.link/p1938r3) | if consteval | |
+| [P1401R5](https://wg21.link/p1401r5) | Narrowing contextual conversions to `bool` | |
+| [P2223R2](https://wg21.link/p2223r2) | Trimming whitespaces before line splicing | |
+| [P1847R4](https://wg21.link/p1847r4) | Make declaration order layout mandated | |
+| [P2201R1](https://wg21.link/p2201r1) | Mixed string literal concatenation | |
 
 ## ライブラリ機能の提案文書への対応
 
@@ -31,6 +37,19 @@
 | [P2160R1](https://wg21.link/p2160r1) | Locks lock lockables | |
 | [P2017R1](https://wg21.link/p2017r1) | Conditionally borrowed ranges | |
 | [P1682R2](https://wg21.link/p1682r2) | `std::to_underlying` for enumerations | 完了 |
+| [P2186R2](https://wg21.link/p2186r2) | Removing Garbage Collection Support | |
+| [P2385R0](https://wg21.link/p2385r0) | C++ Standard Library Issues to be moved in Virtual Plenary, June 2021 | |
+| [P1132R8](https://wg21.link/p1132r8) | `out_ptr` - a scalable output pointer abstraction | |
+| [P1328R1](https://wg21.link/p1328r1) | Making `std::type_info::operator==` `constexpr` | |
+| [P0448R4](https://wg21.link/p0448r4) | A `strstream` replacement using `span` as buffer | |
+| [P1425R4](https://wg21.link/p1425r4) | Iterators pair constructors for `stack` and `queue` | |
+| [P1518R2](https://wg21.link/p1518r2) | Stop overconstraining allocators in container deduction guides | |
+| [P0401R6](https://wg21.link/p0401r6) | Providing size feedback in the Allocator interface | |
+| [P1659R3](https://wg21.link/p1659r3) | `starts_with` and `ends_with` | |
+| [P1951R1](https://wg21.link/p1951r1) | Default Arguments for `pair`'s Forwarding Constructor | |
+| [P1989R2](https://wg21.link/p1989r2) | Range constructor for `std::string_view` 2: Constrain Harder | |
+| [P2136R3](https://wg21.link/p2136r3) | `invoke_r` | |
+| [P2166R1](https://wg21.link/p2166r1) | A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from `nullptr` | |
 
 まだ入っていなかった：
 
@@ -41,4 +60,12 @@
 | [P1450R2](https://wg21.link/p1450r2) | Enriching type modification traits | |
 
 ## Core Issueへの対応
+
+| issue | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|----------|----------------------------------------------|
+| [P2386R0](https://wg21.link/p2386r0) | Core Language Working Group "ready" Issues for the June, 2021 meeting | |
+| [P1949R7](https://wg21.link/p1949r7) | C++ Identifier Syntax using Unicode Standard Annex 31 | |
+| [P2156R1](https://wg21.link/p2156r1) | Allow Duplicate Attributes | |
+
+
 ## Library Issueへの対応

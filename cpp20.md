@@ -75,7 +75,7 @@
 | [P1084R2][p1084] | Today's return-type-requirements Are Insufficient | 完了 |
 | [P1289R1][p1289] | Access control in contract conditions | |
 | [P1002R1][p1002] | constexpr関数内でのtry-catchブロックを許可 | 完了 |
-| [P1327R1][p1327] | 定数式での`dynamic_cast`、多態的な`typeid`を許可 | |
+| [P1327R1][p1327] | 定数式での`dynamic_cast`、多態的な`typeid`を許可 | 完了 |
 | [P1236R1][p1236] | 符号付き整数型が2の補数表現であることを規定 | 完了 |
 | [P0482R6][p0486] | UTF-8エンコーディングされた文字の型として`char8_t`を追加 | 完了 |
 | [P1353R0][p1353] | Missing feature test macros | |
@@ -96,7 +96,7 @@
 | [P1185R2][p1185] | `<=> != ==` | |
 | [P0912R5][p0912] | コルーチン | 完了 |
 | [P1161R3][p1161] | Deprecate uses of the comma operator in subscripting expressions | 完了 |
-| [P1331R2][p1131] | Permitting trivial default initialization in constexpr contexts | |
+| [P1331R2][p1131] | Permitting trivial default initialization in constexpr contexts | 完了 |
 | [P0735R1][p0735] | Interaction of `memory_order_consume` with release sequences | |
 | [P0848R3][p0848] | Conditionally trivial special member functions | |
 | [P1186R3][p1186] | When do you actually use `<=>`? | 完了 |
@@ -105,7 +105,7 @@
 | [P1630R1][p1630] | Spaceship needs a tune-up | 完了 |
 | [P1616R1][p1616] | Using unconstrained template template parameters with constrained templates | |
 | [P1816R0][p1816] | Class template argument deduction for aggregates | 完了 |
-| [P1668R1][p1668] | Enabling `constexpr` intrinsics by permitting unevaluated inline assembly in `constexpr` functions | |
+| [P1668R1][p1668] | Enabling `constexpr` intrinsics by permitting unevaluated inline assembly in `constexpr` functions | 完了 |
 | [P1766R1][p1766] | Mitigating minor modules maladies (DR) | 完了 |
 | [P1811R0][p1811] | Relaxing redefinition restrictions for re-exportation robustness | 完了 |
 | [P0388R4][p0388] | Permit conversions to arrays of unknown bound | 完了 |

@@ -42,7 +42,7 @@
 | [P1132R8](https://wg21.link/p1132r8) | `out_ptr` - a scalable output pointer abstraction | |
 | [P1328R1](https://wg21.link/p1328r1) | Making `std::type_info::operator==` `constexpr` | |
 | [P0448R4](https://wg21.link/p0448r4) | A `strstream` replacement using `span` as buffer | |
-| [P1425R4](https://wg21.link/p1425r4) | Iterators pair constructors for `stack` and `queue` | |
+| [P1425R4](https://wg21.link/p1425r4) | Iterators pair constructors for `stack` and `queue` | 完了 |
 | [P1518R2](https://wg21.link/p1518r2) | Stop overconstraining allocators in container deduction guides | |
 | [P0401R6](https://wg21.link/p0401r6) | Providing size feedback in the Allocator interface | |
 | [P1659R3](https://wg21.link/p1659r3) | `starts_with` and `ends_with` | |

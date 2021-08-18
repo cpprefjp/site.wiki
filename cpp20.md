@@ -306,7 +306,7 @@
 | [P0898R3][p0898] | Standard library concepts | 完了 |
 | [P1123R0][p1123] | Editorial guidance for merging [P0019R8](http://wg21.link/p0019r8) and [P0528R3](http://wg21.link/p0528r3) | |
 | [P0487R1][p0487] | Fixing `operator>>(basic_istream&, CharT*)` | 完了 |
-| [P0602R4][p0602] | `variant` and `optional` should propagate copy/move triviality | |
+| [P0602R4][p0602] | `variant` and `optional` should propagate copy/move triviality | 完了 |
 | [P0655R1][p0655] | `visit<R>`: explicit return type for `visit` | 完了 |
 | [P0972R0][p0972] | `<chrono>` `zero()`, `min()`, and `max()` should be `noexcept` | 完了 |
 | [P1006R1][p1006] | `constexpr` in `std::pointer_traits` | 完了 |

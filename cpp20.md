@@ -378,7 +378,7 @@
 | [P0466R5][p0466] | Layout-compatibility and pointer-interconvertibility traits | 完了 |
 | [P1208R6][p1208] | `source_location` | 完了 |
 | [P1855R0][p1855] | Make `<compare>` freestanding | |
-| [P1690R1][p1690] | Refinement proposal for P0919 heterogeneous lookup for unordered containers | |
+| [P1690R1][p1690] | Refinement proposal for P0919 heterogeneous lookup for unordered containers | 完了 |
 | [P1872R0][p1872] | `span` should have `size_type`, not `index_type` | 完了 |
 | [P1965R0][p1965] | Hidden friends | 完了 |
 | [P1716R3][p1716] | `ranges` comparison algorithms are over-constrained | |

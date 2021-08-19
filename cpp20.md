@@ -391,7 +391,7 @@
 | [P1394R4][p1394] | Range constructor for `std::span` | 完了 |
 | [P1862R1][p1862] | Ranges adaptors for non-copyable iterators | |
 | [P1870R1][p1870] | `forwarding-range<T>` is too subtle" | |
-| [P1865R1][p1865] | Add `max()` to `latch` and `barrier` | |
+| [P1865R1][p1865] | Add `max()` to `latch` and `barrier` | 完了 |
 | [P1960R0][p1960] | NB comment changes reviewed by SG1 | `counting_semaphore`以外は完了 |
 | [P1902R1][p1902] | Missing feature-test macros 2017-2019 | |
 | [P0883R2][p0883] | Fixing atomic initialization | 完了 |

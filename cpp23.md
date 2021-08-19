@@ -40,7 +40,7 @@
 | [P2186R2](https://wg21.link/p2186r2) | Removing Garbage Collection Support | |
 | [P2385R0](https://wg21.link/p2385r0) | C++ Standard Library Issues to be moved in Virtual Plenary, June 2021 | |
 | [P1132R8](https://wg21.link/p1132r8) | `out_ptr` - a scalable output pointer abstraction | |
-| [P1328R1](https://wg21.link/p1328r1) | Making `std::type_info::operator==` `constexpr` | |
+| [P1328R1](https://wg21.link/p1328r1) | Making `std::type_info::operator==` `constexpr` | 完了 |
 | [P0448R4](https://wg21.link/p0448r4) | A `strstream` replacement using `span` as buffer | |
 | [P1425R4](https://wg21.link/p1425r4) | Iterators pair constructors for `stack` and `queue` | 完了 |
 | [P1518R2](https://wg21.link/p1518r2) | Stop overconstraining allocators in container deduction guides | |

@@ -990,7 +990,7 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3403][lwg3403] | Domain of `ranges::ssize(E)` doesn't match `ranges::size(E)` | |
 | [3306][lwg3306] | `ranges::advance` violates its preconditions | |
 | [3171][lwg3171] | LWG2989 breaks `directory_entry` stream insertion | |
-| [3036][lwg3036] | `polymorphic_allocator::destroy` is extraneous | |
+| [3036][lwg3036] | `polymorphic_allocator::destroy` is extraneous | 完了 |
 | [3170][lwg3170] | `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal | |
 | [3120][lwg3120] | Unclear behavior of `monotonic_buffer_resource::release()` | |
 | [2820][lwg2820] | Clarify `<cstdint>` macros | |

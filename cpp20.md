@@ -130,7 +130,7 @@
 | [P1779R3][p1779] | ABI isolation for member functions | |
 | [P1857R3][p1857] | Modules Dependency Discovery | |
 | [P0593R6][p0593] | Implicit creation of objects for low-level object manipulation | |
-| [P1957R2][p1957] | Converting from `T*` to `bool` should be considered narrowing (re: US 212) | |
+| [P1957R2][p1957] | Converting from `T*` to `bool` should be considered narrowing (re: US 212) | 言語側のみ完了 |
 | [P2104R0][p2104] | Disallow changing concept values | |
 | [P2107R0][p2107] | Core Issue 2436: US064 Copy semantics of coroutine parameters | |
 | [P2092R0][p2092] | Disambiguating Nested-Requirements | |

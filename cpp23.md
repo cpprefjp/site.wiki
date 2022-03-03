@@ -59,6 +59,22 @@
 | [P1989R2](https://wg21.link/p1989r2) | Range constructor for `std::string_view` 2: Constrain Harder | 完了 |
 | [P2136R3](https://wg21.link/p2136r3) | `invoke_r` | |
 | [P2166R1](https://wg21.link/p2166r1) | A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from `nullptr` | 完了 |
+| [P0288R9](https://wg21.link/p0288r9) | `move_only_function` | |
+| [P0798R8](https://wg21.link/p0798r8) | Monadic operations for `std::optional` | |
+| [P0849R8](https://wg21.link/p0849r8) | `move_only_function` | |
+| [P0288R9](https://wg21.link/p0288r9) | `auto(x)`: decay-copy in the language | |
+| [P1072R10](https://wg21.link/p1072r10) | `basic_string::resize_and_overwrite` | |
+| [P1147R1](https://wg21.link/p1147r1) | Printing volatile Pointers | |
+| [P1272R4](https://wg21.link/p1272r4) | Byteswapping for fun&&nuf | 完了 |
+| [P1675R2](https://wg21.link/p1675r2) | Printing volatile Pointers | |
+| [P1147R1](https://wg21.link/p1147r1) | `rethrow_exception` must be allowed to copy | |
+| [P2077R3](https://wg21.link/p2077r3) | Heterogeneous erasure overloads for associative containers | |
+| [P2251R1](https://wg21.link/p2251r1) | Require `span` & `basic_string_view` to be Trivially Copyable | |
+| [P2301R1](https://wg21.link/p2301r1) | Add a pmr alias for `std::stacktrace` | |
+| [P2321R2](https://wg21.link/p2321r2) | `zip` | |
+| [P2340R1](https://wg21.link/p2340r1) | Clarifying the status of the "C headers" | |
+| [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | |
+| [P2401R0](https://wg21.link/p2401r0) | Add a conditional noexcept specification to std::exchange | |
 
 まだ入っていなかった：
 
@@ -79,3 +95,11 @@
 | [P2036R3](https://wg21.link/p2036r3) | Change scope of lambda trailing-return-type | |
 
 ## Library Issueへの対応
+
+| issue | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|----------|----------------------------------------------|
+| [P2450R0](https://wg21.link/p2450r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Oct. 2021 | |
+| [P2372R3](https://wg21.link/p2372r3) | Fixing locale handling in chrono formatters | |
+| [P2415R2](https://wg21.link/p2415r2) | What is a view? | |
+| [P2418R2](https://wg21.link/p2418r2) | Add support for `std::generator`-like types to `std::format` | |
+| [P2432R1](https://wg21.link/p2432r1) | fix `istream_view` | |

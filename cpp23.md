@@ -6,6 +6,7 @@
 - [N4879 Editors’ Report: Programming Languages — C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4879.html)
 - [N4886 Editors' Report -- Programming Languages -- C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4886.html)
 - [N4893 Editors' Report -- Programming Languages -- C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4893.html)
+- [N4902 Editors’ Report – Programming Languages – C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4902.html)
 
 ## 言語機能の提案文書への対応
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
@@ -21,6 +22,14 @@
 | [P2223R2](https://wg21.link/p2223r2) | Trimming whitespaces before line splicing | |
 | [P1847R4](https://wg21.link/p1847r4) | Make declaration order layout mandated | |
 | [P2201R1](https://wg21.link/p2201r1) | Mixed string literal concatenation | |
+| [P2242R3](https://wg21.link/p2242r3) | Non-literal variables (and labels and gotos) in constexpr functions) | |
+| [P0847R7](https://wg21.link/p0847r7) | Deducing `this` | |
+| [P2316R2](https://wg21.link/p2316r2) | Consistent character literal encoding | |
+| [P2334R1](https://wg21.link/p2334r1) | Add support for preprocessing directives `elifdef` and `elifndef` | |
+| [P2246R1](https://wg21.link/p2246r1) | Character encoding of diagnostic text | |
+| [P2360R0](https://wg21.link/p2360r0) | Extend init-statement to allow alias-declaration | |
+| [P2128R6](https://wg21.link/p2128r6) | Multidimensional subscript operator) | |
+| [P2314R4](https://wg21.link/p2314r4) | Character sets and encodings | |
 
 ## ライブラリ機能の提案文書への対応
 
@@ -66,6 +75,7 @@
 | [P2386R0](https://wg21.link/p2386r0) | Core Language Working Group "ready" Issues for the June, 2021 meeting | |
 | [P1949R7](https://wg21.link/p1949r7) | C++ Identifier Syntax using Unicode Standard Annex 31 | |
 | [P2156R1](https://wg21.link/p2156r1) | Allow Duplicate Attributes | |
-
+| [P2462R0](https://wg21.link/p2462r0) | Core Language Working Group "ready" Issues for the October, 2021 meeting | |
+| [P2036R3](https://wg21.link/p2036r3) | Change scope of lambda trailing-return-type | |
 
 ## Library Issueへの対応

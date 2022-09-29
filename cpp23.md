@@ -8,6 +8,7 @@
 - [N4893 Editors' Report -- Programming Languages -- C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4893.html)
 - [N4902 Editors’ Report – Programming Languages – C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4902.html)
 - [N4911 Editors’ Report – Programming Languages – C++](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4911.html)
+- [N4911 Editors’ Report – Programming Languages – C++](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4918.html)
 
 ## 言語機能の提案文書への対応
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
@@ -33,6 +34,19 @@
 | [P2314R4](https://wg21.link/p2314r4) | Character sets and encodings | |
 | [P2173R1](https://wg21.link/p2173r1) | Attributes on Lambda-Expressions | | <!-- 以下N4911 -->
 | [P2493R0](https://wg21.link/p2493r0) | Missing feature test macros for C++20 core papers | | <!-- 以上N4911 -->
+| [P2622R0](https://wg21.link/p2622r0) | Core Language Working Group "ready" Issues for the July, 2022 meeting | | <!-- 以下N4918 -->
+| [P2437R1](https://wg21.link/p2437r1) | Support for `#warning` | |
+| [P2362R3](https://wg21.link/p2362r3) | Remove non-encodable wide character literals and multicharacter wide character literals | |
+| [P2324R2](https://wg21.link/p2324r2) | Labels at the end of compound statements (C compatibility) | |
+| [P2290R3](https://wg21.link/p2290r3) | Delimited escape sequences | |
+| [P2448R2](https://wg21.link/p2448r2) | Relaxing some `constexpr` restrictions | |
+| [P2266R3](https://wg21.link/p2266r3) | Simpler implicit move | |
+| [P2071R2](https://wg21.link/p2071r2) | Named universal character escapes | |
+| [P1169R4](https://wg21.link/p1169r4) | static `operator()` | |
+| [P1467R9](https://wg21.link/p1467r9) | Extended floating-point types and standard names | |
+| [P2582R1](https://wg21.link/p2582r1) | Wording for class template argument deduction from inherited constructors | |
+| [P1774R8](https://wg21.link/p1774r8) | Portable assumptions | |
+| [P2295R6](https://wg21.link/p2295r6) | Support for UTF-8 as a portable source file encoding | | <!-- 以上N4918 -->
 
 ## ライブラリ機能の提案文書への対応
 
@@ -91,6 +105,44 @@
 | [P2441R2](https://wg21.link/p2441r2) | `views::join_with` | |
 | [P2442R1](https://wg21.link/p2442r1) | Windowing range adaptors: `views::chunk` and `views::slide` | |
 | [P2443R1](https://wg21.link/p2443r1) | `views::chunk_by` | | <!-- 以上N4911 -->
+| [P2618R0](https://wg21.link/p2618r0)  | C++ Standard Library Issues to be moved in Virtual Plenary, Jul. 2022 | | <!-- 以下N4918 -->
+| [P0009R18](https://wg21.link/p0009r18) | MDSPAN | |
+| [P2599R2](https://wg21.link/p2599r2) | `index_type` & `size_type` in `mdspan` | |
+| [P2604R0](https://wg21.link/p2604r0) | `mdspan`: rename `pointer` and `contiguous` | |
+| [P2613R1](https://wg21.link/p2613r1) | Add the missing `empty` to `mdspan` | |
+| [P0429R9](https://wg21.link/p0429r9) | A Standard `flat_map` | |
+| [P1222R4](https://wg21.link/p1222r4) | A Standard `flat_set` | |
+| [P1223R5](https://wg21.link/p1223r5) | `find_last` | |
+| [P1642R11](https://wg21.link/p1642r11) | Freestanding Library: Easy [utilities], [ranges], and [iterators] | |
+| [P1899R3](https://wg21.link/p1899r3) | `stride_view` | |
+| [P2093R14](https://wg21.link/p2093r14) | Formatted output | |
+| [P2165R4](https://wg21.link/p2165r4) | Compatibility between `tuple`, `pair` and _tuple-like_ objects | |
+| [P2278R4](https://wg21.link/p2278r4) | `cbegin` should always return a constant iterator | |
+| [P2286R8](https://wg21.link/p2286r8) | Formatting Ranges | |
+| [P2291R3](https://wg21.link/p2291r3) | Add Constexpr Modifiers to Functions `to_chars` and `from_chars` for Integral Types in `<charconv>` Header | |
+| [P2302R4](https://wg21.link/p2302r4) | `std::ranges::contains` | |
+| [P2322R6](https://wg21.link/p2322r6) | `ranges::fold` | |
+| [P2374R4](https://wg21.link/p2374r4) | `views::cartesian_product` | |
+| [P2540R1](https://wg21.link/p2540r1) | Empty Product for certain Views | |
+| [P2404R3](https://wg21.link/p2404r3) | Move-only types for `equality_comparable_with`, `totally_ordered_with`, and `three_way_comparable_with` | |
+| [P2408R5](https://wg21.link/p2408r5) | Ranges iterators as inputs to non-Ranges algorithms | |
+| [P2417R2](https://wg21.link/p2417r2) | A more constexpr bitset | |
+| [P2419R2](https://wg21.link/p2419r2) | Clarify handling of encodings in localized formatting of chrono types | |
+| [P2438R2](https://wg21.link/p2438r2) | `std::string::substr() &&` | |
+| [P2446R2](https://wg21.link/p2446r2) | `views::as_rvalue` | |
+| [P2465R3](https://wg21.link/p2465r3) | Standard Library Modules `std` and `std.compat` | |
+| [P2445R1](https://wg21.link/p2445r1) | `std::forward_like` | |
+| [P2467R1](https://wg21.link/p2467r1) | Support exclusive mode for fstreams | |
+| [P2474R2](https://wg21.link/p2474r2) | `views::repeat` | |
+| [P2494R2](https://wg21.link/p2494r2) | Relaxing range adaptors to allow for move only types | |
+| [P2499R0](https://wg21.link/p2499r0) | `string_view` range constructor should be `explicit` | |
+| [P2502R2](https://wg21.link/p2502r2) | `std::generator`: Synchronous Coroutine Generator for Ranges | |
+| [P2508R1](https://wg21.link/p2508r1) | Exposing <code>std::<em>basic-format-string</em>&lt;charT, Args...&gt;</code> | |
+| [P2517R1](https://wg21.link/p2517r1) | Add a conditional `noexcept` specification to `std::apply` | |
+| [P2520R0](https://wg21.link/p2520r0) | `move_iterator<T*>` should be a random access iterator | |
+| [P2549R1](https://wg21.link/p2549r1) | `std::unexpected<E>` should have `error()` as member accessor | |
+| [P2585R1](https://wg21.link/p2585r1) | Improving default container formatting | |
+| [P2590R2](https://wg21.link/p2590r2) | Explicit lifetime management | | <!-- 以上N4918 -->
 
 まだ入っていなかった：
 
@@ -110,6 +162,14 @@
 | [P2462R0](https://wg21.link/p2462r0) | Core Language Working Group "ready" Issues for the October, 2021 meeting | |
 | [P2036R3](https://wg21.link/p2036r3) | Change scope of lambda trailing-return-type | |
 | [P2533R0](https://wg21.link/p2533r0) | Core Language Working Group "ready" Issues for the February, 2022 meeting | | <!-- N4911 -->
+| [P2622R0](https://wg21.link/p2622r0) | Core Language Working Group "ready" Issues for the July, 2022 meeting | | <!-- 以下N4918 -->
+| [P2468R2](https://wg21.link/p2468r2) | The Equality Operator You Are Looking For | |
+| [P2327R1](https://wg21.link/p2327r1) | De-deprecating volatile compound operations | |
+| [P2280R4](https://wg21.link/p2280r4) | Using unknown pointers and references in constant expressions | |
+| [P2493R0](https://wg21.link/p2493r0) | Missing feature test macros for C++20 core papers | |
+| [P2513R3](https://wg21.link/p2513r3) | `char8_t` Compatibility and Portability Fix | |
+| [P2460R2](https://wg21.link/p2460r2) | Relax requirements on `wchar_t` to match existing practices | |
+| [P2579R0](https://wg21.link/p2579r0) | Mitigation strategies for P2036 "Changing scope for lambda trailing-return-type" | | <!-- 以上N4918 -->
 
 ## Library Issueへの対応
 

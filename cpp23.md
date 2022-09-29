@@ -31,6 +31,8 @@
 | [P2360R0](https://wg21.link/p2360r0) | Extend init-statement to allow alias-declaration | |
 | [P2128R6](https://wg21.link/p2128r6) | Multidimensional subscript operator) | |
 | [P2314R4](https://wg21.link/p2314r4) | Character sets and encodings | |
+| [P2173R1](https://wg21.link/p2173r1) | Attributes on Lambda-Expressions | | <!-- 以下N4911 -->
+| [P2493R0](https://wg21.link/p2493r0) | Missing feature test macros for C++20 core papers | | <!-- 以上N4911 -->
 
 ## ライブラリ機能の提案文書への対応
 
@@ -76,6 +78,19 @@
 | [P2340R1](https://wg21.link/p2340r1) | Clarifying the status of the "C headers" | |
 | [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | |
 | [P2401R0](https://wg21.link/p2401r0) | Add a conditional noexcept specification to std::exchange | |
+| [P2531R0](https://wg21.link/p2531r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2022 | | <!-- 以下N4911 -->
+| [P0323R12](https://wg21.link/p0323r12) | `std::expected` | |
+| [P0533R9](https://wg21.link/p0533r9) | constexpr for `<cmath>` and `<cstdlib>` | |
+| [P0627R6](https://wg21.link/p0627r6) | Function to mark unreachable code | |
+| [P1206R7](https://wg21.link/p1206r7) | ranges::to: A function to convert any range to a container | |
+| [P1413R3](https://wg21.link/p1413r3) | Deprecate `std::aligned_storage` and `std::aligned_union` | |
+| [P2255R2](https://wg21.link/p2255r2)  | A type trait to detect reference binding to temporary | |
+| [P2273R3](https://wg21.link/p2273r3) | Making `std::unique_ptr` constexpr | |
+| [P2387R3](https://wg21.link/p2387r3) | Pipe support for user-defined range adaptors | |
+| [P2440R1](https://wg21.link/p2440r1) | `ranges::iota`, `ranges::shift_left` and `ranges::shift_right` | |
+| [P2441R2](https://wg21.link/p2441r2) | `views::join_with` | |
+| [P2442R1](https://wg21.link/p2442r1) | Windowing range adaptors: `views::chunk` and `views::slide` | |
+| [P2443R1](https://wg21.link/p2443r1) | `views::chunk_by` | | <!-- 以上N4911 -->
 
 まだ入っていなかった：
 
@@ -94,6 +109,7 @@
 | [P2156R1](https://wg21.link/p2156r1) | Allow Duplicate Attributes | |
 | [P2462R0](https://wg21.link/p2462r0) | Core Language Working Group "ready" Issues for the October, 2021 meeting | |
 | [P2036R3](https://wg21.link/p2036r3) | Change scope of lambda trailing-return-type | |
+| [P2533R0](https://wg21.link/p2533r0) | Core Language Working Group "ready" Issues for the February, 2022 meeting | | <!-- N4911 -->
 
 ## Library Issueへの対応
 

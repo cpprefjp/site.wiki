@@ -117,7 +117,7 @@
 | [P1814R0][p1814] | Class template argument deduction for alias templates | faithandbrave |
 | [P1825R0][p1825] | Merged wording for P0527R1 and P1155R3 (DR) (more implicit move) | |
 | [P1703R1][p1703] | Recognizing header unit imports requires full preprocessing | 完了 |
-| [P0784R7][p0784] | More `constexpr` containers | allocator, allocator_traitsは完了 |
+| [P0784R7][p0784] | More `constexpr` containers | 完了 |
 | [P1971R0][p1971] | Core Language Changes for NB Comments at the November, 2019 (Belfast) meeting | |
 | [P1972R0][p1972] | US105 Check satisfaction of constraints for non-templates when forming pointer to function | |
 | [P1975R0][p1975] | Fixing the wording of parenthesized aggregate-initialization | |

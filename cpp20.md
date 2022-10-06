@@ -370,8 +370,8 @@
 | [P1035R7][p1035] | Input range adaptors | |
 | [P1638R1][p1638] | `basic_istream_view::iterator` should not be copyable | |
 | [P1522R1][p1522] | Iterator difference type and integer overflow | `<iterator>`の部分は完了 |
-| [P1004R2][p1004] | Making `std::vector` constexpr | |
-| [P0980R1][p0980] | Making `std::string` constexpr | |
+| [P1004R2][p1004] | Making `std::vector` constexpr | 完了 |
+| [P0980R1][p0980] | Making `std::string` constexpr | 完了 |
 | [P0660R10][p0660] | Stop token and joining thread | |
 | [P1474R1][p1474] | Helpful pointers for `ContiguousIterator` | `<iterator>`の部分は完了 |
 | [P1523R1][p1523] | Views and size types | |

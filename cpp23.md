@@ -177,6 +177,6 @@
 |-------|----------|----------------------------------------------|
 | [P2450R0](https://wg21.link/p2450r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Oct. 2021 | |
 | [P2372R3](https://wg21.link/p2372r3) | Fixing locale handling in chrono formatters | |
-| [P2415R2](https://wg21.link/p2415r2) | What is a view? | |
+| [P2415R2](https://wg21.link/p2415r2) | What is a view? | 完了 |
 | [P2418R2](https://wg21.link/p2418r2) | Add support for `std::generator`-like types to `std::format` | |
 | [P2432R1](https://wg21.link/p2432r1) | fix `istream_view` | |

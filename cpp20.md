@@ -845,7 +845,7 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3042][lwg3042] | `is_literal_type_v` should be `inline` | 完了 |
 | [3043][lwg3043] | Bogus postcondition for `filesystem_error` constructor | 完了 |
 | [3045][lwg3045] | `atomic<`floating-point`>` doesn't have `value_type` or `difference_type` | 完了 |
-| [3048][lwg3048] | `transform_reduce(exec, first1, last1, first2, init)` discards execution policy | |
+| [3048][lwg3048] | `transform_reduce(exec, first1, last1, first2, init)` discards execution policy | 完了 |
 | [3051][lwg3051] | Floating point classifications were inadvertently changed in [P0175](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | |
 | [2946][lwg2946] | [LWG 2758](https://wg21.cmeerw.net/lwg/issue2758)'s resolution missed further corrections | 完了 |
 | [3075][lwg3075] | `basic_string` needs deduction guides from `basic_string_view` | 完了 |

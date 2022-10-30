@@ -1015,7 +1015,7 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [P2328R1](https://wg21.link/p2328r1) | `join_view` should join all views of ranges | |
 | [P2325R3](https://wg21.link/p2325r3) | Views should not be required to be default constructible | 完了 |
 | [P2210R2](https://wg21.link/p2210r2) | Superior String Splitting | |
-| [P2367R0](https://wg21.link/p2367r0) | Remove misuses of list-initialization from Clause 24 | |
+| [P2367R0](https://wg21.link/p2367r0) | Remove misuses of list-initialization from Clause 24 | 完了 |
 
 
 [lwg2164]: https://wg21.cmeerw.net/lwg/issue2164

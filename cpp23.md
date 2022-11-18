@@ -131,7 +131,7 @@
 | [P2438R2](https://wg21.link/p2438r2) | `std::string::substr() &&` | |
 | [P2446R2](https://wg21.link/p2446r2) | `views::as_rvalue` | |
 | [P2465R3](https://wg21.link/p2465r3) | Standard Library Modules `std` and `std.compat` | |
-| [P2445R1](https://wg21.link/p2445r1) | `std::forward_like` | |
+| [P2445R1](https://wg21.link/p2445r1) | `std::forward_like` | 完了 |
 | [P2467R1](https://wg21.link/p2467r1) | Support exclusive mode for fstreams | |
 | [P2474R2](https://wg21.link/p2474r2) | `views::repeat` | |
 | [P2494R2](https://wg21.link/p2494r2) | Relaxing range adaptors to allow for move only types | |

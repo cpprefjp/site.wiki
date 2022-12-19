@@ -3,12 +3,12 @@
 - [N4852 Prague 2020 LEWG Summary](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4852.pdf)
 
 ## Editor's Report
-- [N4879 Editors’ Report: Programming Languages — C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4879.html)
-- [N4886 Editors' Report -- Programming Languages -- C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4886.html)
-- [N4893 Editors' Report -- Programming Languages -- C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4893.html)
-- [N4902 Editors’ Report – Programming Languages – C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4902.html)
-- [N4911 Editors’ Report – Programming Languages – C++](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4911.html)
-- [N4918 Editors’ Report – Programming Languages – C++](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4918.html)
+- [N4879 Editors’ Report: Programming Languages — C++ (2022年12月)](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/n4879.html)
+- [N4886 Editors' Report -- Programming Languages -- C++ (2021年03月)](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4886.html)
+- [N4893 Editors' Report -- Programming Languages -- C++ (2021年06月)](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4893.html)
+- [N4902 Editors’ Report – Programming Languages – C++ (2021年10月)](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4902.html)
+- [N4911 Editors’ Report – Programming Languages – C++ (2022年03月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4911.html)
+- [N4918 Editors’ Report – Programming Languages – C++ (2022年09月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4918.html)
 
 ## 言語機能の提案文書への対応
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |

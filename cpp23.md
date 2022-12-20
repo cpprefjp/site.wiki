@@ -144,13 +144,6 @@
 | [P2585R1](https://wg21.link/p2585r1) | Improving default container formatting | |
 | [P2590R2](https://wg21.link/p2590r2) | Explicit lifetime management | | <!-- 以上N4918 -->
 
-まだ入っていなかった：
-
-| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
-|-------|---------|-----------------------------------------|
-| [P1901R1](https://wg21.link/p1901r1) | Enabling the Use of `weak_ptr` as Keys in Unordered Associative Containers | |
-| [P1413R2](https://wg21.link/P1413R2) | Deprecate `std::aligned_storage` and `std::aligned_union` | 完了 |
-| [P1450R2](https://wg21.link/p1450r2) | Enriching type modification traits | |
 
 ## Core Issueへの対応
 

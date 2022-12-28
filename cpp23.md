@@ -78,13 +78,11 @@
 | [P2166R1](https://wg21.link/p2166r1) | A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from `nullptr` | 完了 |
 | [P0288R9](https://wg21.link/p0288r9) | `move_only_function` | |
 | [P0798R8](https://wg21.link/p0798r8) | Monadic operations for `std::optional` | |
-| [P0849R8](https://wg21.link/p0849r8) | `move_only_function` | |
 | [P0288R9](https://wg21.link/p0288r9) | `auto(x)`: decay-copy in the language | |
 | [P1072R10](https://wg21.link/p1072r10) | `basic_string::resize_and_overwrite` | |
 | [P1147R1](https://wg21.link/p1147r1) | Printing volatile Pointers | |
 | [P1272R4](https://wg21.link/p1272r4) | Byteswapping for fun&&nuf | 完了 |
-| [P1675R2](https://wg21.link/p1675r2) | Printing volatile Pointers | |
-| [P1147R1](https://wg21.link/p1147r1) | `rethrow_exception` must be allowed to copy | |
+| [P1675R2](https://wg21.link/p1675r2) | `rethrow_exception` must be allowed to copy | |
 | [P2077R3](https://wg21.link/p2077r3) | Heterogeneous erasure overloads for associative containers | |
 | [P2251R1](https://wg21.link/p2251r1) | Require `span` & `basic_string_view` to be Trivially Copyable | |
 | [P2301R1](https://wg21.link/p2301r1) | Add a pmr alias for `std::stacktrace` | |

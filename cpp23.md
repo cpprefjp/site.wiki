@@ -89,7 +89,7 @@
 | [P2321R2](https://wg21.link/p2321r2) | `zip` | |
 | [P2340R1](https://wg21.link/p2340r1) | Clarifying the status of the "C headers" | |
 | [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | |
-| [P2401R0](https://wg21.link/p2401r0) | Add a conditional noexcept specification to std::exchange | |
+| [P2401R0](https://wg21.link/p2401r0) | Add a conditional noexcept specification to std::exchange | 完了 |
 | [P2531R0](https://wg21.link/p2531r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2022 | | <!-- 以下N4911 -->
 | [P0323R12](https://wg21.link/p0323r12) | `std::expected` | |
 | [P0533R9](https://wg21.link/p0533r9) | constexpr for `<cmath>` and `<cstdlib>` | |
@@ -134,9 +134,9 @@
 | [P2474R2](https://wg21.link/p2474r2) | `views::repeat` | |
 | [P2494R2](https://wg21.link/p2494r2) | Relaxing range adaptors to allow for move only types | |
 | [P2499R0](https://wg21.link/p2499r0) | `string_view` range constructor should be `explicit` | |
-| [P2502R2](https://wg21.link/p2502r2) | `std::generator`: Synchronous Coroutine Generator for Ranges | |
+| [P2502R2](https://wg21.link/p2502r2) | `std::generator`: Synchronous Coroutine Generator for Ranges | 完了 |
 | [P2508R1](https://wg21.link/p2508r1) | Exposing <code>std::<em>basic-format-string</em>&lt;charT, Args...&gt;</code> | |
-| [P2517R1](https://wg21.link/p2517r1) | Add a conditional `noexcept` specification to `std::apply` | |
+| [P2517R1](https://wg21.link/p2517r1) | Add a conditional `noexcept` specification to `std::apply` | 完了 |
 | [P2520R0](https://wg21.link/p2520r0) | `move_iterator<T*>` should be a random access iterator | |
 | [P2549R1](https://wg21.link/p2549r1) | `std::unexpected<E>` should have `error()` as member accessor | |
 | [P2585R1](https://wg21.link/p2585r1) | Improving default container formatting | |

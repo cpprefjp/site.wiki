@@ -270,7 +270,7 @@
 | [P0674R1][p0674] | Extending `make_shared` to support arrays | 完了 |
 | [P0768R1][p0768] | 宇宙船演算子をライブラリサポート | 完了 |
 | [P0550R2][p0550] | Transformation trait `remove_cvref` | 完了 |
-| [P0777R1][p0777] | Treating unnecessary `decay` | |
+| [P0777R1][p0777] | Treating unnecessary `decay` | 完了 |
 | [P0600R1][p0600] | `[[nodiscard]]` in the Library | 完了 |
 | [P0439R0][p0439] | Make `std::memory_order` a scoped enumeration | 完了 |
 | [P0053R7][p0053] | Synchronized buffered `ostream` | 完了 |

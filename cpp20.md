@@ -39,13 +39,13 @@
 | [P0428R2][p0428] | ジェネリックラムダのテンプレート構文 | 完了 |
 | [P0734R0][p0734] | Wording Paper, C++ extensions for Concepts | 完了 |
 | [P0614R1][p0614] | 初期化式をともなう範囲for文 | 完了 |
-| [P0588R1][p0588] | 暗黙のラムダキャプチャを簡略化 | |
+| [P0588R1][p0588] | 暗黙のラムダキャプチャを簡略化 | 完了 |
 | [P0846R0][p0846] | 関数テンプレートに明示的に型指定した場合にADLで見つからない問題を修正 | 完了 |
-| [P0641R2][p0641] | デフォルトのコピーコンストラクタと非`const`なコンストラクタが衝突する問題を修正 | |
+| [P0641R2][p0641] | デフォルトのコピーコンストラクタと非`const`なコンストラクタが衝突する問題を修正 | 完了 |
 | [P0859R0][p0859] | 評価されない文脈での定数式評価によって特殊メンバ関数がインスタンス化されることを規定 | 完了 |
 | [P0515R3][p0515] | 一貫性ある比較 | 完了 |
 | [P0857R0][p0857] | ラムダ式の制約 | 完了 |
-| [P0692R1][p0692] | 特殊化のアクセスチェック | |
+| [P0692R1][p0692] | 特殊化のアクセスチェック | 完了 |
 | [P0624R2][p0624] | 状態を持たないラムダ式を、デフォルト構築可能、代入可能とする | 完了 |
 | [P0767R1][p0767] | PODを非推奨化 | 完了 |
 | [P0315R4][p0315] | 評価されない文脈でのラムダ式 | 完了 |
@@ -93,7 +93,7 @@
 | [P0960R3][p0960] | 丸カッコの値リストからの集成体初期化を許可 | 完了 |
 | [P1009R2][p1009] | `new`式での配列要素数の推論 | 完了 |
 | [P1103R3][p1103] | モジュール | 完了 |
-| [P1185R2][p1185] | `<=> != ==` | |
+| [P1185R2][p1185] | `<=> != ==` | 完了 |
 | [P0912R5][p0912] | コルーチン | 完了 |
 | [P1161R3][p1161] | Deprecate uses of the comma operator in subscripting expressions | 完了 |
 | [P1331R2][p1131] | Permitting trivial default initialization in constexpr contexts | 完了 |
@@ -114,7 +114,7 @@
 | [P1452R2][p1452] | On the non-uniform semantics of return-type-requirements | 完了 |
 | [P1152R4][p1152] | Deprecating `volatile` | |
 | [P1771R1][p1711] | `[[nodiscard]]` for constructors (DR) | 完了 |
-| [P1814R0][p1814] | Class template argument deduction for alias templates | faithandbrave |
+| [P1814R0][p1814] | Class template argument deduction for alias templates | 完了 |
 | [P1825R0][p1825] | Merged wording for P0527R1 and P1155R3 (DR) (more implicit move) | |
 | [P1703R1][p1703] | Recognizing header unit imports requires full preprocessing | 完了 |
 | [P0784R7][p0784] | More `constexpr` containers | 完了 |

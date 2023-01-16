@@ -47,6 +47,17 @@
 | [P2582R1](https://wg21.link/p2582r1) | Wording for class template argument deduction from inherited constructors | |
 | [P1774R8](https://wg21.link/p1774r8) | Portable assumptions | |
 | [P2295R6](https://wg21.link/p2295r6) | Support for UTF-8 as a portable source file encoding | | <!-- 以上N4918 -->
+| [P2709R0](https://wg21.link/p2709r0) | Core Language Working Group "ready" Issues for the November, 2022 meeting | | <!-- 以下4929 -->
+| [P2710R0](https://wg21.link/p2710r0) | Core Language Working Group NB comment resolutions for the November, 2022 meeting | |
+| [P2589R1](https://wg21.link/p2589r1) | `static operator[]` | |
+| [P2647R1](https://wg21.link/p2647r1) | Permitting `static constexpr` variables in `constexpr` functions | |
+| [P2564R3](https://wg21.link/p2564r3) | `consteval` needs to propagate up | |
+| [P2706R0](https://wg21.link/p2706r0) | US 26-061: Redundant specification for defaulted functions | |
+| [P2615R1](https://wg21.link/p2615r1) | Meaningful exports | |
+| [P2718R0](https://wg21.link/p2718r0) | Wording for P2644R1 Fix for Range-based for Loop | |
+| [](https://wg21.link/) | | |
+| [](https://wg21.link/) | | |
+| [](https://wg21.link/) | | |
 
 ## ライブラリ機能の提案文書への対応
 

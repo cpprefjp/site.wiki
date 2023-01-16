@@ -97,7 +97,7 @@
 | [P1206R7](https://wg21.link/p1206r7) | ranges::to: A function to convert any range to a container | |
 | [P1413R3](https://wg21.link/p1413r3) | Deprecate `std::aligned_storage` and `std::aligned_union` | |
 | [P2255R2](https://wg21.link/p2255r2)  | A type trait to detect reference binding to temporary | |
-| [P2273R3](https://wg21.link/p2273r3) | Making `std::unique_ptr` constexpr | |
+| [P2273R3](https://wg21.link/p2273r3) | Making `std::unique_ptr` constexpr | 完了 |
 | [P2387R3](https://wg21.link/p2387r3) | Pipe support for user-defined range adaptors | |
 | [P2440R1](https://wg21.link/p2440r1) | `ranges::iota`, `ranges::shift_left` and `ranges::shift_right` | |
 | [P2441R2](https://wg21.link/p2441r2) | `views::join_with` | |
@@ -124,9 +124,9 @@
 | [P2540R1](https://wg21.link/p2540r1) | Empty Product for certain Views | |
 | [P2404R3](https://wg21.link/p2404r3) | Move-only types for `equality_comparable_with`, `totally_ordered_with`, and `three_way_comparable_with` | |
 | [P2408R5](https://wg21.link/p2408r5) | Ranges iterators as inputs to non-Ranges algorithms | |
-| [P2417R2](https://wg21.link/p2417r2) | A more constexpr bitset | |
+| [P2417R2](https://wg21.link/p2417r2) | A more constexpr bitset | 完了 |
 | [P2419R2](https://wg21.link/p2419r2) | Clarify handling of encodings in localized formatting of chrono types | |
-| [P2438R2](https://wg21.link/p2438r2) | `std::string::substr() &&` | |
+| [P2438R2](https://wg21.link/p2438r2) | `std::string::substr() &&` | 完了 |
 | [P2446R2](https://wg21.link/p2446r2) | `views::as_rvalue` | |
 | [P2465R3](https://wg21.link/p2465r3) | Standard Library Modules `std` and `std.compat` | |
 | [P2445R1](https://wg21.link/p2445r1) | `std::forward_like` | 完了 |

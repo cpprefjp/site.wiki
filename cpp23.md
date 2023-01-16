@@ -54,10 +54,7 @@
 | [P2564R3](https://wg21.link/p2564r3) | `consteval` needs to propagate up | |
 | [P2706R0](https://wg21.link/p2706r0) | US 26-061: Redundant specification for defaulted functions | |
 | [P2615R1](https://wg21.link/p2615r1) | Meaningful exports | |
-| [P2718R0](https://wg21.link/p2718r0) | Wording for P2644R1 Fix for Range-based for Loop | |
-| [](https://wg21.link/) | | |
-| [](https://wg21.link/) | | |
-| [](https://wg21.link/) | | |
+| [P2718R0](https://wg21.link/p2718r0) | Wording for P2644R1 Fix for Range-based for Loop | | <!-- 以下4929 -->
 
 ## ライブラリ機能の提案文書への対応
 

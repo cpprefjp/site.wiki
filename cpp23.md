@@ -46,7 +46,7 @@
 | [P1169R4](https://wg21.link/p1169r4) | static `operator()` | |
 | [P1467R9](https://wg21.link/p1467r9) | Extended floating-point types and standard names | |
 | [P2582R1](https://wg21.link/p2582r1) | Wording for class template argument deduction from inherited constructors | |
-| [P1774R8](https://wg21.link/p1774r8) | Portable assumptions | |
+| [P1774R8](https://wg21.link/p1774r8) | Portable assumptions | 完了 |
 | [P2295R6](https://wg21.link/p2295r6) | Support for UTF-8 as a portable source file encoding | | <!-- 以上N4918 -->
 | [P2709R0](https://wg21.link/p2709r0) | Core Language Working Group "ready" Issues for the November, 2022 meeting | | <!-- 以下4929 -->
 | [P2710R0](https://wg21.link/p2710r0) | Core Language Working Group NB comment resolutions for the November, 2022 meeting | |
@@ -102,7 +102,7 @@
 | [P2531R0](https://wg21.link/p2531r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2022 | | <!-- 以下N4911 -->
 | [P0323R12](https://wg21.link/p0323r12) | `std::expected` | |
 | [P0533R9](https://wg21.link/p0533r9) | constexpr for `<cmath>` and `<cstdlib>` | |
-| [P0627R6](https://wg21.link/p0627r6) | Function to mark unreachable code | |
+| [P0627R6](https://wg21.link/p0627r6) | Function to mark unreachable code | 完了 |
 | [P1206R7](https://wg21.link/p1206r7) | ranges::to: A function to convert any range to a container | |
 | [P1413R3](https://wg21.link/p1413r3) | Deprecate `std::aligned_storage` and `std::aligned_union` | |
 | [P2255R2](https://wg21.link/p2255r2)  | A type trait to detect reference binding to temporary | |

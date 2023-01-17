@@ -72,7 +72,7 @@
 | [P2160R1](https://wg21.link/p2160r1) | Locks lock lockables | |
 | [P2017R1](https://wg21.link/p2017r1) | Conditionally borrowed ranges | |
 | [P1682R2](https://wg21.link/p1682r2) | `std::to_underlying` for enumerations | 完了 |
-| [P2186R2](https://wg21.link/p2186r2) | Removing Garbage Collection Support | |
+| [P2186R2](https://wg21.link/p2186r2) | Removing Garbage Collection Support | 完了 |
 | [P2385R0](https://wg21.link/p2385r0) | C++ Standard Library Issues to be moved in Virtual Plenary, June 2021 | |
 | [P1132R8](https://wg21.link/p1132r8) | `out_ptr` - a scalable output pointer abstraction | |
 | [P1328R1](https://wg21.link/p1328r1) | Making `std::type_info::operator==` `constexpr` | 完了 |
@@ -83,7 +83,7 @@
 | [P1659R3](https://wg21.link/p1659r3) | `starts_with` and `ends_with` | |
 | [P1951R1](https://wg21.link/p1951r1) | Default Arguments for `pair`'s Forwarding Constructor | 完了 |
 | [P1989R2](https://wg21.link/p1989r2) | Range constructor for `std::string_view` 2: Constrain Harder | 完了 |
-| [P2136R3](https://wg21.link/p2136r3) | `invoke_r` | |
+| [P2136R3](https://wg21.link/p2136r3) | `invoke_r` | 完了 |
 | [P2166R1](https://wg21.link/p2166r1) | A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from `nullptr` | 完了 |
 | [P0288R9](https://wg21.link/p0288r9) | `move_only_function` | |
 | [P0798R8](https://wg21.link/p0798r8) | Monadic operations for `std::optional` | |

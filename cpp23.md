@@ -9,6 +9,7 @@
 - [N4902 Editors’ Report – Programming Languages – C++ (2021年10月)](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/n4902.html)
 - [N4911 Editors’ Report – Programming Languages – C++ (2022年03月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4911.html)
 - [N4918 Editors’ Report – Programming Languages – C++ (2022年09月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4918.html)
+- [N4929 Editors' Report -- Programming Languages -- C++ (2022年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4929.html)
 
 ## 言語機能の提案文書への対応
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
@@ -149,6 +150,14 @@
 | [P2549R1](https://wg21.link/p2549r1) | `std::unexpected<E>` should have `error()` as member accessor | |
 | [P2585R1](https://wg21.link/p2585r1) | Improving default container formatting | |
 | [P2590R2](https://wg21.link/p2590r2) | Explicit lifetime management | | <!-- 以上N4918 -->
+| [P2703R0](https://wg21.link/p2703r0) | C++ Standard Library Issues to be moved in Kona, Nov. 2022 | | <!-- 以下N4929 -->
+| [P2704R0](https://wg21.link/p2704r0) | C++ Standard Library Immediate Issues to be moved in Kona, Nov. 2022 | |
+| [P2602R2](https://wg21.link/p2602r2) | Poison Pills are Too Toxic | |
+| [P2167R3](https://wg21.link/p2167r3) | Improved Proposed Wording for LWG 2114 (contextually convertible to `bool`) | |
+| [P2539R4](https://wg21.link/p2539r4) | Should the output of `std::print` to a terminal be synchronized with the underlying stream? | |
+| [P1264R2](https://wg21.link/p1264r2) | Revising the wording of stream input operations | |
+| [P2505R5](https://wg21.link/p2505r5) | Monadic Functions for `std::expected` | |
+| [P2696R0](https://wg21.link/p2696r0) | Introduce Cpp17Swappable as additional convenience requirements | | <!-- 以上N4929 -->
 
 
 ## Core Issueへの対応

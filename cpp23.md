@@ -86,12 +86,12 @@
 | [P2136R3](https://wg21.link/p2136r3) | `invoke_r` | 完了 |
 | [P2166R1](https://wg21.link/p2166r1) | A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from `nullptr` | 完了 |
 | [P0288R9](https://wg21.link/p0288r9) | `move_only_function` | |
-| [P0798R8](https://wg21.link/p0798r8) | Monadic operations for `std::optional` | |
+| [P0798R8](https://wg21.link/p0798r8) | Monadic operations for `std::optional` | 完了 |
 | [P0288R9](https://wg21.link/p0288r9) | `auto(x)`: decay-copy in the language | |
 | [P1072R10](https://wg21.link/p1072r10) | `basic_string::resize_and_overwrite` | |
 | [P1147R1](https://wg21.link/p1147r1) | Printing volatile Pointers | |
 | [P1272R4](https://wg21.link/p1272r4) | Byteswapping for fun&&nuf | 完了 |
-| [P1675R2](https://wg21.link/p1675r2) | `rethrow_exception` must be allowed to copy | |
+| [P1675R2](https://wg21.link/p1675r2) | `rethrow_exception` must be allowed to copy | 完了 |
 | [P2077R3](https://wg21.link/p2077r3) | Heterogeneous erasure overloads for associative containers | |
 | [P2251R1](https://wg21.link/p2251r1) | Require `span` & `basic_string_view` to be Trivially Copyable | |
 | [P2301R1](https://wg21.link/p2301r1) | Add a pmr alias for `std::stacktrace` | |
@@ -126,7 +126,7 @@
 | [P2165R4](https://wg21.link/p2165r4) | Compatibility between `tuple`, `pair` and _tuple-like_ objects | |
 | [P2278R4](https://wg21.link/p2278r4) | `cbegin` should always return a constant iterator | |
 | [P2286R8](https://wg21.link/p2286r8) | Formatting Ranges | |
-| [P2291R3](https://wg21.link/p2291r3) | Add Constexpr Modifiers to Functions `to_chars` and `from_chars` for Integral Types in `<charconv>` Header | |
+| [P2291R3](https://wg21.link/p2291r3) | Add Constexpr Modifiers to Functions `to_chars` and `from_chars` for Integral Types in `<charconv>` Header | 完了 |
 | [P2302R4](https://wg21.link/p2302r4) | `std::ranges::contains` | |
 | [P2322R6](https://wg21.link/p2322r6) | `ranges::fold` | |
 | [P2374R4](https://wg21.link/p2374r4) | `views::cartesian_product` | |

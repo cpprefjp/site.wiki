@@ -85,7 +85,7 @@
 | [P1989R2](https://wg21.link/p1989r2) | Range constructor for `std::string_view` 2: Constrain Harder | 完了 |
 | [P2136R3](https://wg21.link/p2136r3) | `invoke_r` | 完了 |
 | [P2166R1](https://wg21.link/p2166r1) | A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from `nullptr` | 完了 |
-| [P0288R9](https://wg21.link/p0288r9) | `move_only_function` | |
+| [P0288R9](https://wg21.link/p0288r9) | `move_only_function` | 完了 |
 | [P0798R8](https://wg21.link/p0798r8) | Monadic operations for `std::optional` | 完了 |
 | [P0288R9](https://wg21.link/p0288r9) | `auto(x)`: decay-copy in the language | |
 | [P1072R10](https://wg21.link/p1072r10) | `basic_string::resize_and_overwrite` | |

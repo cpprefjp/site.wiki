@@ -100,7 +100,7 @@
 | [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | |
 | [P2401R0](https://wg21.link/p2401r0) | Add a conditional noexcept specification to std::exchange | 完了 |
 | [P2531R0](https://wg21.link/p2531r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2022 | | <!-- 以下N4911 -->
-| [P0323R12](https://wg21.link/p0323r12) | `std::expected` | |
+| [P0323R12](https://wg21.link/p0323r12) | `std::expected` | 完了 |
 | [P0533R9](https://wg21.link/p0533r9) | constexpr for `<cmath>` and `<cstdlib>` | |
 | [P0627R6](https://wg21.link/p0627r6) | Function to mark unreachable code | 完了 |
 | [P1206R7](https://wg21.link/p1206r7) | ranges::to: A function to convert any range to a container | |
@@ -147,7 +147,7 @@
 | [P2508R1](https://wg21.link/p2508r1) | Exposing <code>std::<em>basic-format-string</em>&lt;charT, Args...&gt;</code> | |
 | [P2517R1](https://wg21.link/p2517r1) | Add a conditional `noexcept` specification to `std::apply` | 完了 |
 | [P2520R0](https://wg21.link/p2520r0) | `move_iterator<T*>` should be a random access iterator | |
-| [P2549R1](https://wg21.link/p2549r1) | `std::unexpected<E>` should have `error()` as member accessor | |
+| [P2549R1](https://wg21.link/p2549r1) | `std::unexpected<E>` should have `error()` as member accessor | 完了 |
 | [P2585R1](https://wg21.link/p2585r1) | Improving default container formatting | |
 | [P2590R2](https://wg21.link/p2590r2) | Explicit lifetime management | | <!-- 以上N4918 -->
 | [P2703R0](https://wg21.link/p2703r0) | C++ Standard Library Issues to be moved in Kona, Nov. 2022 | | <!-- 以下N4929 -->
@@ -156,7 +156,7 @@
 | [P2167R3](https://wg21.link/p2167r3) | Improved Proposed Wording for LWG 2114 (contextually convertible to `bool`) | |
 | [P2539R4](https://wg21.link/p2539r4) | Should the output of `std::print` to a terminal be synchronized with the underlying stream? | |
 | [P1264R2](https://wg21.link/p1264r2) | Revising the wording of stream input operations | |
-| [P2505R5](https://wg21.link/p2505r5) | Monadic Functions for `std::expected` | |
+| [P2505R5](https://wg21.link/p2505r5) | Monadic Functions for `std::expected` | 完了 |
 | [P2696R0](https://wg21.link/p2696r0) | Introduce Cpp17Swappable as additional convenience requirements | | <!-- 以上N4929 -->
 
 

@@ -10,6 +10,7 @@
 - [N4911 Editors’ Report – Programming Languages – C++ (2022年03月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4911.html)
 - [N4918 Editors’ Report – Programming Languages – C++ (2022年09月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4918.html)
 - [N4929 Editors' Report -- Programming Languages -- C++ (2022年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4929.html)
+- [N4945 Editors' Report -- Programming Languages -- C++ (2023年4月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4945.html)
 
 ## 言語機能の提案文書への対応
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
@@ -33,9 +34,19 @@
 | [P2360R0](https://wg21.link/p2360r0) | Extend init-statement to allow alias-declaration | |
 | [P2128R6](https://wg21.link/p2128r6) | Multidimensional subscript operator) | |
 | [P2314R4](https://wg21.link/p2314r4) | Character sets and encodings | |
-| [P2173R1](https://wg21.link/p2173r1) | Attributes on Lambda-Expressions | | <!-- 以下N4911 -->
-| [P2493R0](https://wg21.link/p2493r0) | Missing feature test macros for C++20 core papers | | <!-- 以上N4911 -->
-| [P2622R0](https://wg21.link/p2622r0) | Core Language Working Group "ready" Issues for the July, 2022 meeting | | <!-- 以下N4918 -->
+
+以下N4911
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P2173R1](https://wg21.link/p2173r1) | Attributes on Lambda-Expressions | |
+| [P2493R0](https://wg21.link/p2493r0) | Missing feature test macros for C++20 core papers | |
+
+以下N4918
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P2622R0](https://wg21.link/p2622r0) | Core Language Working Group "ready" Issues for the July, 2022 meeting | |
 | [P2437R1](https://wg21.link/p2437r1) | Support for `#warning` | |
 | [P2362R3](https://wg21.link/p2362r3) | Remove non-encodable wide character literals and multicharacter wide character literals | |
 | [P2324R2](https://wg21.link/p2324r2) | Labels at the end of compound statements (C compatibility) | |
@@ -47,15 +58,32 @@
 | [P1467R9](https://wg21.link/p1467r9) | Extended floating-point types and standard names | |
 | [P2582R1](https://wg21.link/p2582r1) | Wording for class template argument deduction from inherited constructors | |
 | [P1774R8](https://wg21.link/p1774r8) | Portable assumptions | 完了 |
-| [P2295R6](https://wg21.link/p2295r6) | Support for UTF-8 as a portable source file encoding | | <!-- 以上N4918 -->
-| [P2709R0](https://wg21.link/p2709r0) | Core Language Working Group "ready" Issues for the November, 2022 meeting | | <!-- 以下4929 -->
+| [P2295R6](https://wg21.link/p2295r6) | Support for UTF-8 as a portable source file encoding | |
+
+
+以下4929
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P2709R0](https://wg21.link/p2709r0) | Core Language Working Group "ready" Issues for the November, 2022 meeting | |
 | [P2710R0](https://wg21.link/p2710r0) | Core Language Working Group NB comment resolutions for the November, 2022 meeting | |
 | [P2589R1](https://wg21.link/p2589r1) | `static operator[]` | |
 | [P2647R1](https://wg21.link/p2647r1) | Permitting `static constexpr` variables in `constexpr` functions | |
 | [P2564R3](https://wg21.link/p2564r3) | `consteval` needs to propagate up | |
 | [P2706R0](https://wg21.link/p2706r0) | US 26-061: Redundant specification for defaulted functions | |
 | [P2615R1](https://wg21.link/p2615r1) | Meaningful exports | |
-| [P2718R0](https://wg21.link/p2718r0) | Wording for P2644R1 Fix for Range-based for Loop | | <!-- 以下4929 -->
+| [P2718R0](https://wg21.link/p2718r0) | Wording for P2644R1 Fix for Range-based for Loop | |
+
+以下N4945
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P2796R0](https://wg21.link/p2796r0) | Core Language Working Group "ready" Issues for the February, 2023 meeting | |
+| [P2647R1](https://wg21.link/p2647r1) | Permitting static constexpr variables in constexpr functions | |
+| [P2736R2](https://wg21.link/p2736r2) | Referencing The Unicode Standard | |
+| [P2788R0](https://wg21.link/p2788r0) | Linkage for modular constants | |
+| [P2797R0](https://wg21.link/p2797r0) | Proposed resolution for CWG2692 Static and explicit object member functions with the same parameter-type-lists | |
+
 
 ## ライブラリ機能の提案文書への対応
 
@@ -99,7 +127,12 @@
 | [P2340R1](https://wg21.link/p2340r1) | Clarifying the status of the "C headers" | |
 | [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | |
 | [P2401R0](https://wg21.link/p2401r0) | Add a conditional noexcept specification to std::exchange | 完了 |
-| [P2531R0](https://wg21.link/p2531r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2022 | | <!-- 以下N4911 -->
+
+以下N4911
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P2531R0](https://wg21.link/p2531r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2022 | |
 | [P0323R12](https://wg21.link/p0323r12) | `std::expected` | 完了 |
 | [P0533R9](https://wg21.link/p0533r9) | constexpr for `<cmath>` and `<cstdlib>` | |
 | [P0627R6](https://wg21.link/p0627r6) | Function to mark unreachable code | 完了 |
@@ -111,8 +144,13 @@
 | [P2440R1](https://wg21.link/p2440r1) | `ranges::iota`, `ranges::shift_left` and `ranges::shift_right` | |
 | [P2441R2](https://wg21.link/p2441r2) | `views::join_with` | |
 | [P2442R1](https://wg21.link/p2442r1) | Windowing range adaptors: `views::chunk` and `views::slide` | |
-| [P2443R1](https://wg21.link/p2443r1) | `views::chunk_by` | | <!-- 以上N4911 -->
-| [P2618R0](https://wg21.link/p2618r0)  | C++ Standard Library Issues to be moved in Virtual Plenary, Jul. 2022 | | <!-- 以下N4918 -->
+| [P2443R1](https://wg21.link/p2443r1) | `views::chunk_by` | |
+
+ 以下N4918
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P2618R0](https://wg21.link/p2618r0)  | C++ Standard Library Issues to be moved in Virtual Plenary, Jul. 2022 | |
 | [P0009R18](https://wg21.link/p0009r18) | MDSPAN | |
 | [P2599R2](https://wg21.link/p2599r2) | `index_type` & `size_type` in `mdspan` | |
 | [P2604R0](https://wg21.link/p2604r0) | `mdspan`: rename `pointer` and `contiguous` | |
@@ -149,15 +187,43 @@
 | [P2520R0](https://wg21.link/p2520r0) | `move_iterator<T*>` should be a random access iterator | |
 | [P2549R1](https://wg21.link/p2549r1) | `std::unexpected<E>` should have `error()` as member accessor | 完了 |
 | [P2585R1](https://wg21.link/p2585r1) | Improving default container formatting | |
-| [P2590R2](https://wg21.link/p2590r2) | Explicit lifetime management | | <!-- 以上N4918 -->
-| [P2703R0](https://wg21.link/p2703r0) | C++ Standard Library Issues to be moved in Kona, Nov. 2022 | | <!-- 以下N4929 -->
+| [P2590R2](https://wg21.link/p2590r2) | Explicit lifetime management | |
+
+以下N4929
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P2703R0](https://wg21.link/p2703r0) | C++ Standard Library Issues to be moved in Kona, Nov. 2022 | |
 | [P2704R0](https://wg21.link/p2704r0) | C++ Standard Library Immediate Issues to be moved in Kona, Nov. 2022 | |
 | [P2602R2](https://wg21.link/p2602r2) | Poison Pills are Too Toxic | |
 | [P2167R3](https://wg21.link/p2167r3) | Improved Proposed Wording for LWG 2114 (contextually convertible to `bool`) | |
 | [P2539R4](https://wg21.link/p2539r4) | Should the output of `std::print` to a terminal be synchronized with the underlying stream? | |
 | [P1264R2](https://wg21.link/p1264r2) | Revising the wording of stream input operations | |
 | [P2505R5](https://wg21.link/p2505r5) | Monadic Functions for `std::expected` | 完了 |
-| [P2696R0](https://wg21.link/p2696r0) | Introduce Cpp17Swappable as additional convenience requirements | | <!-- 以上N4929 -->
+| [P2696R0](https://wg21.link/p2696r0) | Introduce Cpp17Swappable as additional convenience requirements | |
+
+以下N4945
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P2789R0](https://wg21.link/p2789r0) | C++ Standard Library Issues to be moved in Issaquah, Feb. 2023 | |
+| [P2790R0](https://wg21.link/p2790r0) | C++ Standard Library Immediate Issues to be moved in Issaquah, Feb. 2023 | |
+| [P2770R0](https://wg21.link/p2770r0) | Stashing stashing iterators for proper flattening | |
+| [P2164R9](https://wg21.link/p2164r9) | `views::enumerate` | |
+| [P2711R1](https://wg21.link/p2711r1) | Making multi-param constructors of views explicit | |
+| [P2609R3](https://wg21.link/p2609r3) | Relaxing Ranges Just A Smidge | |
+| [P2713R1](https://wg21.link/p2713r1) | Escaping improvements in `std::format` | |
+| [P2675R1](https://wg21.link/p2675r1) | `format`'s width estimation is too approximate and not forward compatible | |
+| [P2572R1](https://wg21.link/p2572r1) | `std::format` fill character allowances | |
+| [P2693R1](https://wg21.link/p2693r1) | Formatting `thread::id` and `stacktrace` | |
+| [P2679R2](https://wg21.link/p2679r2) | Fixing `std::start_lifetime_as` for arrays | |
+| [P2674R1](https://wg21.link/p2674r1) | A trait for implicit lifetime types | |
+| [P2655R3](https://wg21.link/p2655r3) | `common_reference_t` of reference_wrapper Should Be a Reference Type | |
+| [P2652R2](https://wg21.link/p2652r2) | Disallow User Specialization of `allocator_traits` | |
+| [P2787R1](https://wg21.link/p2787r1) | `pmr::generator` - Promise Types are not Values | |
+| [P2614R2](https://wg21.link/p2614r2) | Deprecate `numeric_limits::has_denorm` | |
+| [P2588R3](https://wg21.link/p2588r3) | `barrier`'s phase completion guarantees | |
+| [P2763R1](https://wg21.link/p2763r1) | `layout_stride` static extents default constructor fix | |
 
 
 ## Core Issueへの対応

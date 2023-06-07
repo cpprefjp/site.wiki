@@ -221,7 +221,7 @@
 | [P2674R1](https://wg21.link/p2674r1) | A trait for implicit lifetime types | |
 | [P2655R3](https://wg21.link/p2655r3) | `common_reference_t` of reference_wrapper Should Be a Reference Type | |
 | [P2652R2](https://wg21.link/p2652r2) | Disallow User Specialization of `allocator_traits` | |
-| [P2787R1](https://wg21.link/p2787r1) | `pmr::generator` - Promise Types are not Values | |
+| [P2787R1](https://wg21.link/p2787r1) | `pmr::generator` - Promise Types are not Values | 完了 |
 | [P2614R2](https://wg21.link/p2614r2) | Deprecate `numeric_limits::has_denorm` | 完了 |
 | [P2588R3](https://wg21.link/p2588r3) | `barrier`'s phase completion guarantees | 完了 |
 | [P2763R1](https://wg21.link/p2763r1) | `layout_stride` static extents default constructor fix | |

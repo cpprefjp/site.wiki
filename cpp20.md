@@ -112,7 +112,7 @@
 | [P1823R0][p1823] | Remove contracts | 完了 |
 | [P1143R2][p1143] | Adding the `constinit` keyword | 完了 |
 | [P1452R2][p1452] | On the non-uniform semantics of return-type-requirements | 完了 |
-| [P1152R4][p1152] | Deprecating `volatile` | |
+| [P1152R4][p1152] | Deprecating `volatile` | 完了 |
 | [P1771R1][p1711] | `[[nodiscard]]` for constructors (DR) | 完了 |
 | [P1814R0][p1814] | Class template argument deduction for alias templates | 完了 |
 | [P1825R0][p1825] | Merged wording for P0527R1 and P1155R3 (DR) (more implicit move) | |

@@ -121,7 +121,7 @@
 | [P1147R1](https://wg21.link/p1147r1) | Printing volatile Pointers | |
 | [P1272R4](https://wg21.link/p1272r4) | Byteswapping for fun&&nuf | 完了 |
 | [P1675R2](https://wg21.link/p1675r2) | `rethrow_exception` must be allowed to copy | 完了 |
-| [P2077R3](https://wg21.link/p2077r3) | Heterogeneous erasure overloads for associative containers | |
+| [P2077R3](https://wg21.link/p2077r3) | Heterogeneous erasure overloads for associative containers | 完了 |
 | [P2251R1](https://wg21.link/p2251r1) | Require `span` & `basic_string_view` to be Trivially Copyable | 完了 |
 | [P2301R1](https://wg21.link/p2301r1) | Add a pmr alias for `std::stacktrace` | |
 | [P2321R2](https://wg21.link/p2321r2) | `zip` | |

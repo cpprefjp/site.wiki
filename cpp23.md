@@ -96,11 +96,11 @@
 | [P2227R0](https://wg21.link/p2227r0) | Update normative reference to POSIX. | 完了 |
 | [P1048R1](https://wg21.link/p1048r1) | A proposal for a type trait to detect scoped enumerations. | 完了 |
 | [P0943R6](https://wg21.link/p0943r6) | Support C atomics in C++ | 完了 |
-| [P2259R1](https://wg21.link/p2259r1) | Repairing input range adaptors and `counted_iterator` | |
+| [P2259R1](https://wg21.link/p2259r1) | Repairing input range adaptors and `counted_iterator` | `counted_iterator`部分は完了 |
 | [P2212R2](https://wg21.link/p2212r2) | Relax Requirements for `time_point::clock` | |
 | [P2162R2](https://wg21.link/p2162r2) | Inheriting from `std::variant` | |
 | [P2160R1](https://wg21.link/p2160r1) | Locks lock lockables | |
-| [P2017R1](https://wg21.link/p2017r1) | Conditionally borrowed ranges | |
+| [P2017R1](https://wg21.link/p2017r1) | Conditionally borrowed ranges | 完了 |
 | [P1682R2](https://wg21.link/p1682r2) | `std::to_underlying` for enumerations | 完了 |
 | [P2186R2](https://wg21.link/p2186r2) | Removing Garbage Collection Support | 完了 |
 | [P2385R0](https://wg21.link/p2385r0) | C++ Standard Library Issues to be moved in Virtual Plenary, June 2021 | |

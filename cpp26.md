@@ -15,7 +15,7 @@
 | [P2621R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2621r2.pdf) | UB? In my Lexer? | |
 | [P1854R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1854r4.pdf) | Making non-encodable string literals ill-formed | |
 | [P2361R6](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2361r6.pdf) | Unevaluated strings | |
-| [P2558R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2558r2.html | Add @, $, and \` to the basic character set | |
+| [P2558R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2558r2.html) | Add @, $, and \` to the basic character set | |
 | [P2738R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2738r1.pdf) | `constexpr` cast from `void*`: towards `constexpr` type-erasure | |
 | [P2915R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2915r0.pdf) | Proposed resolution for CWG1223 | |
 | [P2552R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2552r3.pdf) | On the ignorability of standard attributes | |

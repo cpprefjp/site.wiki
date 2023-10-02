@@ -4,4 +4,5 @@
 * [C++17の対応状況](https://github.com/cpprefjp/site/wiki/cpp17)
 * [C++20の対応状況](https://github.com/cpprefjp/site/wiki/cpp20)
 * [C++23の対応状況](https://github.com/cpprefjp/site/wiki/cpp23)
+* [C++26の対応状況](https://github.com/cpprefjp/site/wiki/cpp26)
 * [編集スタイル](/cpprefjp/site/wiki/%E7%B7%A8%E9%9B%86%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB)

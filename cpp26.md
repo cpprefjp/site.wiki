@@ -3,6 +3,7 @@
 
 ## Editor's Report
 - [N4959 Editors' Report -- Programming Languages -- C++ (2023年08月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4959.html)
+- [N4965 Editors’ Report — Programming Languages — C++](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4965.html)
 
 
 ## 言語機能の提案文書への対応

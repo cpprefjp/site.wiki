@@ -56,7 +56,7 @@
 | [P2697R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2697r1.pdf) | Interfacing `bitset` with `string_view` | |
 | [P1383R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1383r2.pdf) | More `constexpr` for `<cmath>` and `<complex>` | |
 | [P2734R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2734r0.pdf) | Adding the new 2022 SI prefixes | 完了 |
-| [P2548R6](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2548r6.pdf) | `copyable_function` | |
+| [P2548R6](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2548r6.pdf) | `copyable_function` | 完了 |
 | [P2714R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2714r1.html) | Bind front and back to NTTP callables | |
 | [P2630R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2630r4.html) | `submdspan` | |
 

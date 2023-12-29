@@ -128,6 +128,7 @@
 | [P2340R1](https://wg21.link/p2340r1) | Clarifying the status of the "C headers" | |
 | [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | |
 | [P2401R0](https://wg21.link/p2401r0) | Add a conditional noexcept specification to std::exchange | 完了 |
+| [P2231R1](https://wg21.link/p2231r1) | Missing `constexpr` in `std::optional` and `std::variant` | 完了 |
 
 以下N4911
 

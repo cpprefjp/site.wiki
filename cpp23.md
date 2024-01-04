@@ -27,7 +27,7 @@
 | [P2223R2](https://wg21.link/p2223r2) | Trimming whitespaces before line splicing | |
 | [P1847R4](https://wg21.link/p1847r4) | Make declaration order layout mandated | |
 | [P2201R1](https://wg21.link/p2201r1) | Mixed string literal concatenation | |
-| [P2242R3](https://wg21.link/p2242r3) | Non-literal variables (and labels and gotos) in constexpr functions) | |
+| [P2242R3](https://wg21.link/p2242r3) | Non-literal variables (and labels and gotos) in constexpr functions) | 完了 |
 | [P0847R7](https://wg21.link/p0847r7) | Deducing `this` | |
 | [P2316R2](https://wg21.link/p2316r2) | Consistent character literal encoding | |
 | [P2334R1](https://wg21.link/p2334r1) | Add support for preprocessing directives `elifdef` and `elifndef` | |
@@ -53,7 +53,7 @@
 | [P2362R3](https://wg21.link/p2362r3) | Remove non-encodable wide character literals and multicharacter wide character literals | |
 | [P2324R2](https://wg21.link/p2324r2) | Labels at the end of compound statements (C compatibility) | |
 | [P2290R3](https://wg21.link/p2290r3) | Delimited escape sequences | |
-| [P2448R2](https://wg21.link/p2448r2) | Relaxing some `constexpr` restrictions | |
+| [P2448R2](https://wg21.link/p2448r2) | Relaxing some `constexpr` restrictions | 完了 |
 | [P2266R3](https://wg21.link/p2266r3) | Simpler implicit move | |
 | [P2071R2](https://wg21.link/p2071r2) | Named universal character escapes | |
 | [P1169R4](https://wg21.link/p1169r4) | static `operator()` | |

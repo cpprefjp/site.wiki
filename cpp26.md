@@ -3,7 +3,8 @@
 
 ## Editor's Report
 - [N4959 Editors' Report -- Programming Languages -- C++ (2023年08月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4959.html)
-- [N4965 Editors’ Report — Programming Languages — C++](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4965.html)
+- [N4965 Editors’ Report — Programming Languages — C++ (2023年10月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4965.html)
+- [N4972 Editors’ Report: Programming Languages — C++ (2023年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4972.html)
 
 
 ## 言語機能の提案文書への対応
@@ -23,6 +24,15 @@
 | [P2752R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2752r3.html) | Static storage for braced initializers | |
 | [P2741R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2741r3.pdf) | User-generated `static_assert` messages | |
 | [P2169R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2169r4.pdf) | A nice placeholder with no name | |
+
+以下N4972
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P3046R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p3046r0.html) | Core Language Working Group "ready" Issues for the November, 2023 meeting (as defect report) |
+| [P2308R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2308r1.html) | Template parameter initialization (as defect report) |
+| [P2662R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2662r3.pdf) | Pack Indexing |
+| [P2864R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2864r2.pdf) | Remove Deprecated Arithmetic Conversion on Enumerations From C++26 |
 
 ## ライブラリ機能の提案文書への対応
 

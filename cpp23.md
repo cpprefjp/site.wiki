@@ -153,10 +153,10 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
 | [P2618R0](https://wg21.link/p2618r0)  | C++ Standard Library Issues to be moved in Virtual Plenary, Jul. 2022 | |
-| [P0009R18](https://wg21.link/p0009r18) | MDSPAN | |
-| [P2599R2](https://wg21.link/p2599r2) | `index_type` & `size_type` in `mdspan` | |
-| [P2604R0](https://wg21.link/p2604r0) | `mdspan`: rename `pointer` and `contiguous` | |
-| [P2613R1](https://wg21.link/p2613r1) | Add the missing `empty` to `mdspan` | |
+| [P0009R18](https://wg21.link/p0009r18) | MDSPAN | 完了 |
+| [P2599R2](https://wg21.link/p2599r2) | `index_type` & `size_type` in `mdspan` | 完了 |
+| [P2604R0](https://wg21.link/p2604r0) | `mdspan`: rename `pointer` and `contiguous` | 完了 |
+| [P2613R1](https://wg21.link/p2613r1) | Add the missing `empty` to `mdspan` | 完了 |
 | [P0429R9](https://wg21.link/p0429r9) | A Standard `flat_map` | |
 | [P1222R4](https://wg21.link/p1222r4) | A Standard `flat_set` | |
 | [P1223R5](https://wg21.link/p1223r5) | `find_last` | |
@@ -225,7 +225,7 @@
 | [P2787R1](https://wg21.link/p2787r1) | `pmr::generator` - Promise Types are not Values | 完了 |
 | [P2614R2](https://wg21.link/p2614r2) | Deprecate `numeric_limits::has_denorm` | 完了 |
 | [P2588R3](https://wg21.link/p2588r3) | `barrier`'s phase completion guarantees | 完了 |
-| [P2763R1](https://wg21.link/p2763r1) | `layout_stride` static extents default constructor fix | |
+| [P2763R1](https://wg21.link/p2763r1) | `layout_stride` static extents default constructor fix | 完了 |
 
 
 ## Core Issueへの対応

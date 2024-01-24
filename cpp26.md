@@ -53,7 +53,7 @@
 | [P2198R7](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2198r7.html) | Freestanding Feature-Test Macros and Implementation-Defined Extensions | |
 | [P2338R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2338r4.html) | Freestanding Library: Character primitives and the C library | |
 | [P2013R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2013r5.html) | Freestanding Language: Optional `::operator new` | |
-| [P0493R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0493r4.pdf) | Atomic maximum/minimum | |
+| [P0493R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0493r4.pdf) | Atomic maximum/minimum | (まだapplyされていなかったので保留) |
 | [P2363R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2363r5.html) | Extending associative containers with the remaining heterogeneous overloads | |
 | [P1901R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1901r2.html) | Enabling the Use of `weak_ptr` as Keys in Unordered Associative Containers | |
 | [P1885R12](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1885r12.pdf) | Naming Text Encodings to Demystify Them | |
@@ -64,7 +64,7 @@
 | [P2641R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2641r4.html) | Checking if a union alternative is active | |
 | [P1759R6](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1759r6.html) | Native handles and file streams | |
 | [P2697R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2697r1.pdf) | Interfacing `bitset` with `string_view` | |
-| [P1383R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1383r2.pdf) | More `constexpr` for `<cmath>` and `<complex>` | |
+| [P1383R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1383r2.pdf) | More `constexpr` for `<cmath>` and `<complex>` | 完了 |
 | [P2734R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2734r0.pdf) | Adding the new 2022 SI prefixes | 完了 |
 | [P2548R6](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2548r6.pdf) | `copyable_function` | 完了 |
 | [P2714R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2714r1.html) | Bind front and back to NTTP callables | |
@@ -81,11 +81,11 @@
 | [P2918R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2918r2.html) | Runtime format strings II | |
 | [P2909R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2909r4.html) | Fix formatting of code units as integers (Dude, where's my char?) (as defect report) | |
 | [P0952R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0952r2.html) | A new specification for std::generate_canonical | |
-| [P2447R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2447r6.html) | `std::span` over an initializer list | |
-| [P2821R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2821r5.html) | `span.at()` | |
+| [P2447R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2447r6.html) | `std::span` over an initializer list | 完了 |
+| [P2821R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2821r5.html) | `span.at()` | 完了 |
 | [P2868R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2868r3.pdf) | Remove Deprecated `std::allocator` Typedef From C++26 | |
 | [P2870R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2870r3.pdf) | Remove `basic_string::reserve()` From C++26 | 完了 |
-| [P2871R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2871r3.pdf) | Remove Deprecated Unicode Conversion Facets from C++26 | |
+| [P2871R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2871r3.pdf) | Remove Deprecated Unicode Conversion Facets from C++26 | 完了 |
 | [P2819R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2819r2.pdf) | Add tuple protocol to complex | |
 | [P2937R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2937r0.html) | Freestanding: Remove `strtok` | |
 | [P2833R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2833r2.html) | Freestanding Library: inout expected `span` | |

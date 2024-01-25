@@ -359,7 +359,7 @@
 | [P1614R2][p1614] | The mothership has landed | 完了 |
 | [P0325R4][p0325] | `to_array` from LFTS with updates | 完了 |
 | [P0408R7][p0408] | Efficient access to `basic_stringbuf`'s buffer | |
-| [P1423R3][p1423] | `char8_t` backward compatibility remediation | |
+| [P1423R3][p1423] | `char8_t` backward compatibility remediation | 完了 |
 | [P1502R1][p1502] | Standard library header units | |
 | [P1612R1][p1612] | Relocate `endian`'s specification | 完了 |
 | [P1661R1][p1661] | Remove dedicated precalculated hash lookup interface | 完了 |

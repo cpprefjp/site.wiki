@@ -1006,7 +1006,7 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3211][lwg3211] | `std::tuple<>` should be trivially constructible | |
 | [3195][lwg3195] | What is the stored pointer value of an empty `weak_ptr`? | |
 | [3143][lwg3143] | `monotonic_buffer_resource` growth policy is unclear | |
-| [3117][lwg3117] | Missing `packaged_task` deduction guides | |
+| [3117][lwg3117] | Missing `packaged_task` deduction guides | 完了 |
 | [2839][lwg2839] | Self-move-assignment of library types, again | |
 | [P2315R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2021/p2315r0.html) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2021 | |
 | [P2231R1](https://wg21.link/p2231r1) | Missing `constexpr` in `std::optional` and `std::variant` | |

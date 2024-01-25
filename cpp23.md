@@ -56,7 +56,7 @@
 | [P2448R2](https://wg21.link/p2448r2) | Relaxing some `constexpr` restrictions | 完了 |
 | [P2266R3](https://wg21.link/p2266r3) | Simpler implicit move | |
 | [P2071R2](https://wg21.link/p2071r2) | Named universal character escapes | |
-| [P1169R4](https://wg21.link/p1169r4) | static `operator()` | |
+| [P1169R4](https://wg21.link/p1169r4) | static `operator()` | 完了 |
 | [P1467R9](https://wg21.link/p1467r9) | Extended floating-point types and standard names | |
 | [P2582R1](https://wg21.link/p2582r1) | Wording for class template argument deduction from inherited constructors | |
 | [P1774R8](https://wg21.link/p1774r8) | Portable assumptions | 完了 |
@@ -69,7 +69,7 @@
 |-------|---------|-----------------------------------------|
 | [P2709R0](https://wg21.link/p2709r0) | Core Language Working Group "ready" Issues for the November, 2022 meeting | |
 | [P2710R0](https://wg21.link/p2710r0) | Core Language Working Group NB comment resolutions for the November, 2022 meeting | |
-| [P2589R1](https://wg21.link/p2589r1) | `static operator[]` | |
+| [P2589R1](https://wg21.link/p2589r1) | `static operator[]` | 完了 |
 | [P2647R1](https://wg21.link/p2647r1) | Permitting `static constexpr` variables in `constexpr` functions | |
 | [P2564R3](https://wg21.link/p2564r3) | `consteval` needs to propagate up | |
 | [P2706R0](https://wg21.link/p2706r0) | US 26-061: Redundant specification for defaulted functions | |

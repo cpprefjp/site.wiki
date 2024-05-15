@@ -70,18 +70,18 @@
 | [P2709R0](https://wg21.link/p2709r0) | Core Language Working Group "ready" Issues for the November, 2022 meeting | |
 | [P2710R0](https://wg21.link/p2710r0) | Core Language Working Group NB comment resolutions for the November, 2022 meeting | |
 | [P2589R1](https://wg21.link/p2589r1) | `static operator[]` | 完了 |
-| [P2647R1](https://wg21.link/p2647r1) | Permitting `static constexpr` variables in `constexpr` functions | |
-| [P2564R3](https://wg21.link/p2564r3) | `consteval` needs to propagate up | |
+| [P2647R1](https://wg21.link/p2647r1) | Permitting `static constexpr` variables in `constexpr` functions | 完了 |
+| [P2564R3](https://wg21.link/p2564r3) | `consteval` needs to propagate up | 完了 |
 | [P2706R0](https://wg21.link/p2706r0) | US 26-061: Redundant specification for defaulted functions | |
 | [P2615R1](https://wg21.link/p2615r1) | Meaningful exports | |
-| [P2718R0](https://wg21.link/p2718r0) | Wording for P2644R1 Fix for Range-based for Loop | |
+| [P2718R0](https://wg21.link/p2718r0) | Wording for P2644R1 Fix for Range-based for Loop | 完了 |
 
 以下N4945
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
 | [P2796R0](https://wg21.link/p2796r0) | Core Language Working Group "ready" Issues for the February, 2023 meeting | |
-| [P2647R1](https://wg21.link/p2647r1) | Permitting static constexpr variables in constexpr functions | |
+| [P2647R1](https://wg21.link/p2647r1) | Permitting static constexpr variables in constexpr functions | 完了 |
 | [P2736R2](https://wg21.link/p2736r2) | Referencing The Unicode Standard | |
 | [P2788R0](https://wg21.link/p2788r0) | Linkage for modular constants | |
 | [P2797R0](https://wg21.link/p2797r0) | Proposed resolution for CWG2692 Static and explicit object member functions with the same parameter-type-lists | |
@@ -92,7 +92,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
 | [P1679R3](https://wg21.link/p1679r3) | string contains function. | 完了 |
-| [P0881R7](https://wg21.link/p0881r7) | A proposal to add stacktrace library. | faithandbrave |
+| [P0881R7](https://wg21.link/p0881r7) | A proposal to add stacktrace library. | 完了 |
 | [P2227R0](https://wg21.link/p2227r0) | Update normative reference to POSIX. | 完了 |
 | [P1048R1](https://wg21.link/p1048r1) | A proposal for a type trait to detect scoped enumerations. | 完了 |
 | [P0943R6](https://wg21.link/p0943r6) | Support C atomics in C++ | 完了 |
@@ -123,7 +123,7 @@
 | [P1675R2](https://wg21.link/p1675r2) | `rethrow_exception` must be allowed to copy | 完了 |
 | [P2077R3](https://wg21.link/p2077r3) | Heterogeneous erasure overloads for associative containers | 完了 |
 | [P2251R1](https://wg21.link/p2251r1) | Require `span` & `basic_string_view` to be Trivially Copyable | 完了 |
-| [P2301R1](https://wg21.link/p2301r1) | Add a pmr alias for `std::stacktrace` | |
+| [P2301R1](https://wg21.link/p2301r1) | Add a pmr alias for `std::stacktrace` | 完了 |
 | [P2321R2](https://wg21.link/p2321r2) | `zip` | |
 | [P2340R1](https://wg21.link/p2340r1) | Clarifying the status of the "C headers" | |
 | [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | |
@@ -162,10 +162,10 @@
 | [P1223R5](https://wg21.link/p1223r5) | `find_last` | |
 | [P1642R11](https://wg21.link/p1642r11) | Freestanding Library: Easy [utilities], [ranges], and [iterators] | |
 | [P1899R3](https://wg21.link/p1899r3) | `stride_view` | |
-| [P2093R14](https://wg21.link/p2093r14) | Formatted output | |
+| [P2093R14](https://wg21.link/p2093r14) | Formatted output | 完了 |
 | [P2165R4](https://wg21.link/p2165r4) | Compatibility between `tuple`, `pair` and _tuple-like_ objects | |
 | [P2278R4](https://wg21.link/p2278r4) | `cbegin` should always return a constant iterator | 完了 |
-| [P2286R8](https://wg21.link/p2286r8) | Formatting Ranges | |
+| [P2286R8](https://wg21.link/p2286r8) | Formatting Ranges | 完了 |
 | [P2291R3](https://wg21.link/p2291r3) | Add Constexpr Modifiers to Functions `to_chars` and `from_chars` for Integral Types in `<charconv>` Header | 完了 |
 | [P2302R4](https://wg21.link/p2302r4) | `std::ranges::contains` | |
 | [P2322R6](https://wg21.link/p2322r6) | `ranges::fold` | |
@@ -177,9 +177,9 @@
 | [P2419R2](https://wg21.link/p2419r2) | Clarify handling of encodings in localized formatting of chrono types | |
 | [P2438R2](https://wg21.link/p2438r2) | `std::string::substr() &&` | 完了 |
 | [P2446R2](https://wg21.link/p2446r2) | `views::as_rvalue` | |
-| [P2465R3](https://wg21.link/p2465r3) | Standard Library Modules `std` and `std.compat` | |
+| [P2465R3](https://wg21.link/p2465r3) | Standard Library Modules `std` and `std.compat` | 完了 |
 | [P2445R1](https://wg21.link/p2445r1) | `std::forward_like` | 完了 |
-| [P2467R1](https://wg21.link/p2467r1) | Support exclusive mode for fstreams | |
+| [P2467R1](https://wg21.link/p2467r1) | Support exclusive mode for fstreams | 完了 |
 | [P2474R2](https://wg21.link/p2474r2) | `views::repeat` | |
 | [P2494R2](https://wg21.link/p2494r2) | Relaxing range adaptors to allow for move only types | |
 | [P2499R0](https://wg21.link/p2499r0) | `string_view` range constructor should be `explicit` | |
@@ -217,7 +217,7 @@
 | [P2713R1](https://wg21.link/p2713r1) | Escaping improvements in `std::format` | |
 | [P2675R1](https://wg21.link/p2675r1) | `format`'s width estimation is too approximate and not forward compatible | |
 | [P2572R1](https://wg21.link/p2572r1) | `std::format` fill character allowances | |
-| [P2693R1](https://wg21.link/p2693r1) | Formatting `thread::id` and `stacktrace` | |
+| [P2693R1](https://wg21.link/p2693r1) | Formatting `thread::id` and `stacktrace` | 完了 |
 | [P2679R2](https://wg21.link/p2679r2) | Fixing `std::start_lifetime_as` for arrays | |
 | [P2674R1](https://wg21.link/p2674r1) | A trait for implicit lifetime types | |
 | [P2655R3](https://wg21.link/p2655r3) | `common_reference_t` of reference_wrapper Should Be a Reference Type | |

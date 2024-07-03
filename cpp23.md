@@ -11,7 +11,7 @@
 - [N4918 Editors’ Report – Programming Languages – C++ (2022年09月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/n4918.html)
 - [N4929 Editors' Report -- Programming Languages -- C++ (2022年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4929.html)
 - [N4945 Editors' Report -- Programming Languages -- C++ (2023年4月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4945.html)
-- [N4951 Editors’ Report: Programming Languages — C++](https://htmlpreview.github.io/?https://github.com/cplusplus/draft/blob/main/papers/n4951.html)
+- [N4951 Editors’ Report: Programming Languages — C++](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4951.html)
 
 ## 言語機能の提案文書への対応
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |

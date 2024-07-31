@@ -114,7 +114,7 @@
 | [P2389R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2389r2.html) | `dextents` Index Type Parameter | |
 | [P3168R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3168r2.html) | Give `std::optional` Range Support | |
 | [P3217R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3217r0.html) | Adjoints to "Enabling list-initialization for algorithms": `find_last` | |
-| [P2985R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2985r0.html) | A type trait for detecting virtual base classes | |
+| [P2985R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2985r0.html) | A type trait for detecting virtual base classes | |
 | [P0843R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0843r14.html) | `inplace_vector` | |
 | [P3235R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3235r3.html) | `std::print` more types faster with less memory | |
 | [P2968R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2968r2.html) | Make `std::ignore` a first-class object | |

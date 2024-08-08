@@ -137,7 +137,7 @@
 | [P2591R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2591r5.html) | Concatenation of strings and string views | |
 | [P2248R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2248r8.html) | Enabling list-initialization for algorithms | |
 | [P2810R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2810r4.html) | `is_debugger_present` `is_replaceable` | |
-| [P1068R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1068r11.html) | Vector API for random number generation | |
+| [P1068R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1068r11.pdf) | Vector API for random number generation | |
 | [P2944R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2944r3.html) | Comparisons for `reference_wrapper` | |
 | [P2642R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2642r6.pdf) | Padded `mdspan` layouts | |
 | [P3029R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3029r1.html) | Better `mdspan`'s CTAD | |

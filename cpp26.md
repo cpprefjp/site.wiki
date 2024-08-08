@@ -5,6 +5,7 @@
 - [N4959 Editors' Report -- Programming Languages -- C++ (2023年08月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4959.html)
 - [N4965 Editors’ Report — Programming Languages — C++ (2023年10月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4965.html)
 - [N4972 Editors’ Report: Programming Languages — C++ (2023年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/n4972.html)
+- [N4982 Editors’ Report: Programming Languages — C++ (2024年04月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/n4982.html)
 - [N4987 Editors’ Report: Programming Languages — C++ (2024年07月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/n4987.html)
 
 
@@ -34,6 +35,20 @@
 | [P2308R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2308r1.html) | Template parameter initialization (as defect report) | |
 | [P2662R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2662r3.pdf) | Pack Indexing | |
 | [P2864R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2864r2.pdf) | Remove Deprecated Arithmetic Conversion on Enumerations From C++26 | |
+
+以下N4982
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P3196R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3196r0.html) | Core Language Working Group "ready" Issues for the March, 2024 meeting | |
+| [P2748R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2748r5.html) | Disallow Binding a Returned Glvalue to a Temporary | |
+| [P3106R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3106r1.html) | Clarifying rules for brace elision in aggregate initialization | |
+| [P0609R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0609r3.pdf) | Attributes for Structured Bindings | |
+| [P3034R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3034r1.html) | Module Declarations Shouldn’t be Macros | |
+| [P2809R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2809r3.html) | Trivial infinite loops are not Undefined Behavior | |
+| [P2795R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2795r5.html) | Erroneous behaviour for uninitialized reads | |
+| [P2573R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2573r2.html) | `= delete("should have a reason");` | |
+| [P2893R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2893r3.html) | Variadic friends | |
 
 以下N4987
 
@@ -104,6 +119,28 @@
 | [P2836R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2836r1.html) | `std::basic_const_iterator` should follow its underlying type's convertibility (defect report) | |
 | [P2264R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2264r7.html) | Make `assert()` macro user friendly for C and C++ | |
 | [P1673R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1673r13.html) | A free function linear algebra interface based on the BLAS | |
+
+以下N4982
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P3180R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3180r0.html) | C++ Standard Library Ready Issues to be moved in Tokyo, Mar. 2024 | |
+| [P2875R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2875r4.pdf) | Undeprecate `polymorphic_allocator::destroy` for C++26 | |
+| [P2867R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2867r2.html) | Remove Deprecated `strstream`s From C++26 | |
+| [P2869R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2869r4.pdf) | Remove Deprecated `shared_ptr` Atomic Access APIs from C++26 | |
+| [P2872R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2872r3.pdf) | Remove `wstring_convert` From C++26 | |
+| [P3107R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3107r5.html) | Permit an efficient implementation of `std::print` | |
+| [P3142R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3142r0.pdf) | Printing Blank Lines with `println` | |
+| [P2845R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2845r8.html) | Formatting of `std::filesystem::path` | |
+| [P0493R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0493r5.pdf) | Atomic minimum/maximum | |
+| [P2542R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2542r8.html) | `views::concat` | |
+| [P2591R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2591r5.html) | Concatenation of strings and string views | |
+| [P2248R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2248r8.html) | Enabling list-initialization for algorithms | |
+| [P2810R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2810r4.html) | `is_debugger_present` `is_replaceable` | |
+| [P1068R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1068r11.html) | Vector API for random number generation | |
+| [P2944R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2944r3.html) | Comparisons for `reference_wrapper` | |
+| [P2642R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2642r6.pdf) | Padded `mdspan` layouts | |
+| [P3029R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3029r1.html) | Better `mdspan`'s CTAD | |
 
 以下N4987
 

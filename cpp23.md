@@ -138,15 +138,15 @@
 | [P0323R12](https://wg21.link/p0323r12) | `std::expected` | 完了 |
 | [P0533R9](https://wg21.link/p0533r9) | constexpr for `<cmath>` and `<cstdlib>` | |
 | [P0627R6](https://wg21.link/p0627r6) | Function to mark unreachable code | 完了 |
-| [P1206R7](https://wg21.link/p1206r7) | ranges::to: A function to convert any range to a container | |
+| [P1206R7](https://wg21.link/p1206r7) | ranges::to: A function to convert any range to a container | 完了 |
 | [P1413R3](https://wg21.link/p1413r3) | Deprecate `std::aligned_storage` and `std::aligned_union` | 完了 |
 | [P2255R2](https://wg21.link/p2255r2)  | A type trait to detect reference binding to temporary | |
 | [P2273R3](https://wg21.link/p2273r3) | Making `std::unique_ptr` constexpr | 完了 |
-| [P2387R3](https://wg21.link/p2387r3) | Pipe support for user-defined range adaptors | |
-| [P2440R1](https://wg21.link/p2440r1) | `ranges::iota`, `ranges::shift_left` and `ranges::shift_right` | |
-| [P2441R2](https://wg21.link/p2441r2) | `views::join_with` | |
-| [P2442R1](https://wg21.link/p2442r1) | Windowing range adaptors: `views::chunk` and `views::slide` | |
-| [P2443R1](https://wg21.link/p2443r1) | `views::chunk_by` | |
+| [P2387R3](https://wg21.link/p2387r3) | Pipe support for user-defined range adaptors | 完了 |
+| [P2440R1](https://wg21.link/p2440r1) | `ranges::iota`, `ranges::shift_left` and `ranges::shift_right` | 完了 |
+| [P2441R2](https://wg21.link/p2441r2) | `views::join_with` | 完了 |
+| [P2442R1](https://wg21.link/p2442r1) | Windowing range adaptors: `views::chunk` and `views::slide` | 完了 |
+| [P2443R1](https://wg21.link/p2443r1) | `views::chunk_by` | 完了 |
 
  以下N4918
 
@@ -161,26 +161,26 @@
 | [P1222R4](https://wg21.link/p1222r4) | A Standard `flat_set` | |
 | [P1223R5](https://wg21.link/p1223r5) | `find_last` | 完了 |
 | [P1642R11](https://wg21.link/p1642r11) | Freestanding Library: Easy [utilities], [ranges], and [iterators] | |
-| [P1899R3](https://wg21.link/p1899r3) | `stride_view` | |
+| [P1899R3](https://wg21.link/p1899r3) | `stride_view` | 完了 |
 | [P2093R14](https://wg21.link/p2093r14) | Formatted output | 完了 |
 | [P2165R4](https://wg21.link/p2165r4) | Compatibility between `tuple`, `pair` and _tuple-like_ objects | |
 | [P2278R4](https://wg21.link/p2278r4) | `cbegin` should always return a constant iterator | 完了 |
 | [P2286R8](https://wg21.link/p2286r8) | Formatting Ranges | 完了 |
 | [P2291R3](https://wg21.link/p2291r3) | Add Constexpr Modifiers to Functions `to_chars` and `from_chars` for Integral Types in `<charconv>` Header | 完了 |
-| [P2302R4](https://wg21.link/p2302r4) | `std::ranges::contains` | |
-| [P2322R6](https://wg21.link/p2322r6) | `ranges::fold` | |
-| [P2374R4](https://wg21.link/p2374r4) | `views::cartesian_product` | |
+| [P2302R4](https://wg21.link/p2302r4) | `std::ranges::contains` | 完了 |
+| [P2322R6](https://wg21.link/p2322r6) | `ranges::fold` | 完了 |
+| [P2374R4](https://wg21.link/p2374r4) | `views::cartesian_product` | 完了 |
 | [P2540R1](https://wg21.link/p2540r1) | Empty Product for certain Views | |
 | [P2404R3](https://wg21.link/p2404r3) | Move-only types for `equality_comparable_with`, `totally_ordered_with`, and `three_way_comparable_with` | |
 | [P2408R5](https://wg21.link/p2408r5) | Ranges iterators as inputs to non-Ranges algorithms | |
 | [P2417R2](https://wg21.link/p2417r2) | A more constexpr bitset | 完了 |
 | [P2419R2](https://wg21.link/p2419r2) | Clarify handling of encodings in localized formatting of chrono types | |
 | [P2438R2](https://wg21.link/p2438r2) | `std::string::substr() &&` | 完了 |
-| [P2446R2](https://wg21.link/p2446r2) | `views::as_rvalue` | |
+| [P2446R2](https://wg21.link/p2446r2) | `views::as_rvalue` | 完了 |
 | [P2465R3](https://wg21.link/p2465r3) | Standard Library Modules `std` and `std.compat` | 完了 |
 | [P2445R1](https://wg21.link/p2445r1) | `std::forward_like` | 完了 |
 | [P2467R1](https://wg21.link/p2467r1) | Support exclusive mode for fstreams | 完了 |
-| [P2474R2](https://wg21.link/p2474r2) | `views::repeat` | |
+| [P2474R2](https://wg21.link/p2474r2) | `views::repeat` | 完了 |
 | [P2494R2](https://wg21.link/p2494r2) | Relaxing range adaptors to allow for move only types | |
 | [P2499R0](https://wg21.link/p2499r0) | `string_view` range constructor should be `explicit` | 完了 |
 | [P2502R2](https://wg21.link/p2502r2) | `std::generator`: Synchronous Coroutine Generator for Ranges | 完了 |
@@ -211,7 +211,7 @@
 | [P2789R0](https://wg21.link/p2789r0) | C++ Standard Library Issues to be moved in Issaquah, Feb. 2023 | |
 | [P2790R0](https://wg21.link/p2790r0) | C++ Standard Library Immediate Issues to be moved in Issaquah, Feb. 2023 | |
 | [P2770R0](https://wg21.link/p2770r0) | Stashing stashing iterators for proper flattening | |
-| [P2164R9](https://wg21.link/p2164r9) | `views::enumerate` | |
+| [P2164R9](https://wg21.link/p2164r9) | `views::enumerate` | 完了 |
 | [P2711R1](https://wg21.link/p2711r1) | Making multi-param constructors of views explicit | |
 | [P2609R3](https://wg21.link/p2609r3) | Relaxing Ranges Just A Smidge | |
 | [P2713R1](https://wg21.link/p2713r1) | Escaping improvements in `std::format` | |

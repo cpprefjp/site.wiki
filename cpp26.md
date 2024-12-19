@@ -134,7 +134,7 @@
 | [P2833R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2833r2.html) | Freestanding Library: inout expected `span` | |
 | [P2836R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2836r1.html) | `std::basic_const_iterator` should follow its underlying type's convertibility (defect report) | |
 | [P2264R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2264r7.html) | Make `assert()` macro user friendly for C and C++ | |
-| [P1673R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1673r13.html) | A free function linear algebra interface based on the BLAS | |
+| [P1673R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1673r13.html) | A free function linear algebra interface based on the BLAS | 完了 |
 
 以下N4982
 
@@ -155,8 +155,8 @@
 | [P2810R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2810r4.html) | `is_debugger_present` `is_replaceable` | |
 | [P1068R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1068r11.pdf) | Vector API for random number generation | |
 | [P2944R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2944r3.html) | Comparisons for `reference_wrapper` | |
-| [P2642R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2642r6.pdf) | Padded `mdspan` layouts | |
-| [P3029R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3029r1.html) | Better `mdspan`'s CTAD | |
+| [P2642R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2642r6.pdf) | Padded `mdspan` layouts | 完了 |
+| [P3029R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3029r1.html) | Better `mdspan`'s CTAD | 完了 |
 
 以下N4987
 
@@ -164,7 +164,7 @@
 |-------|---------|-----------------------------------------|
 | [P3341R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3341r0.html) | C++ Standard Library Ready Issues to be moved in St. Louis, Jun. 2024 | |
 | [P2997R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2997r1.html) | Removing the common reference requirement from the indirectly invocable concepts | |
-| [P2389R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2389r2.html) | `dextents` Index Type Parameter | |
+| [P2389R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2389r2.html) | `dextents` Index Type Parameter | 完了 |
 | [P3168R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3168r2.html) | Give `std::optional` Range Support | |
 | [P3217R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3217r0.html) | Adjoints to "Enabling list-initialization for algorithms": `find_last` | |
 | [P2985R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2985r0.html) | A type trait for detecting virtual base classes | |
@@ -185,7 +185,7 @@
 | [P3379R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3379r0.html) | Constrain `std::expected` equality operators | |
 | [P2862R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2862r1.html) | `text_encoding::name()` should never return null values | |
 | [P2897R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2897r7.html) | `aligned_accessor`: An `mdspan` accessor expressing pointer over-alignment | |
-| [P3355R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3355r1.html) | Fix `submdspan` for C++26 | |
+| [P3355R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3355r1.html) | Fix `submdspan` for C++26 | 完了 |
 | [P3222R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3222r0.html) | Fix C++26 by adding transposed special cases for P2642 layouts | |
 | [P3050R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3050r2.html) | Fix C++26 by optimizing `linalg::conjugated` for noncomplex value types | |
 | [P3396R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3396r1.html) | `std::execution` wording fixes | |

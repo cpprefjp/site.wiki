@@ -74,7 +74,7 @@
 | [P3247R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3247r2.html) | Deprecate the notion of trivial types | |
 | [P2865R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2865r6.pdf) | Remove Deprecated Array Comparisons from C++26 | |
 | [P1061R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1061r10.html) | Structured Bindings can introduce a Pack | |
-| [P3176R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3176r1.html) | The Oxford variadic comma | |
+| [P3176R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3176r0.html) | The Oxford variadic comma | |
 
 
 ## ライブラリ機能の提案文書への対応

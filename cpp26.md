@@ -9,6 +9,7 @@
 - [N4987 Editors’ Report: Programming Languages — C++ (2024年07月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/n4987.html)
 - [N4994 Editors’ Report: Programming Languages — C++ (2024年10月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/n4994.html)
     - 編集レベルの修正のみ
+- [N5002 Editors’ Report: Programming Languages — C++ (2024年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/n5002.html)
 
 
 ## 言語機能の提案文書への対応
@@ -61,6 +62,19 @@
 | [P3144R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3144r2.pdf) | Deleting a Pointer to an Incomplete Type Should be Ill-formed | |
 | [P2963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2963r3.pdf) | Ordering of constraints involving fold expressions | |
 | [P0963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0963r3.html) | Structured binding declaration as a condition | |
+
+以下N5002
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P3524R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3524r0.html) | Core Language Working Group "ready" Issues for the November, 2024 meeting | |
+| [P3340R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3340r0.pdf) | A Consistent Grammar for Sequences | |
+| [P2686R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2686r5.pdf) | `constexpr` structured bindings and references to `constexpr` variables | |
+| [P3068R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3068r6.html) | Allowing exception throwing in constant-evaluation | |
+| [P3247R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3247r2.html) | Deprecate the notion of trivial types | |
+| [P2865R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2865r6.pdf) | Remove Deprecated Array Comparisons from C++26 | |
+| [P1061R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1061r10.html) | Structured Bindings can introduce a Pack | |
+| [P3176R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3176r1.html) | The Oxford variadic comma | |
 
 
 ## ライブラリ機能の提案文書への対応
@@ -157,6 +171,29 @@
 | [P0843R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0843r14.html) | `inplace_vector` | |
 | [P3235R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3235r3.html) | `std::print` more types faster with less memory | |
 | [P2968R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2968r2.html) | Make `std::ignore` a first-class object | |
+
+以下N5002
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P3504R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3504r0.html) | C++ Standard Library Ready Issues to be moved in Wrocław, Nov. 2024 | |
+| [P3136R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3136r1.html) | Retiring niebloids | |
+| [P3138R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3138r5.html) | `views::cache_latest` | |
+| [P3379R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3379r0.html) | Constrain `std::expected` equality operators | |
+| [P2862R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2862r1.html) | `text_encoding::name()` should never return null values | |
+| [P2897R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2897r7.html) | `aligned_accessor`: An `mdspan` accessor expressing pointer over-alignment | |
+| [P3355R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3355r1.html) | Fix `submdspan` for C++26 | |
+| [P3222R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3222r0.html) | Fix C++26 by adding transposed special cases for P2642 layouts | |
+| [P3050R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3050r2.html) | Fix C++26 by optimizing `linalg::conjugated` for noncomplex value types | |
+| [P3396R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3396r1.html) | `std::execution` wording fixes | |
+| [P2835R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2835r7.html) | Expose `std::atomic_ref`'s object address | |
+| [P3323R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3323r1.html) | cv-qualified types in `atomic` and `atomic_ref` | |
+| [P3508R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3508r0.html) | Wording for "`constexpr` for specialized memory algorithms") | |
+| [P3369R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3369r0.html) | `constexpr` for `uninitialized_default_construct` | |
+| [P3370R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3370r1.html) | Add new library headers from C23 | |
+| [P3309R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3309r3.html) | `constexpr atomic` and `atomic_ref` | |
+| [P1928R15](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1928r15.pdf) | `std::simd` — merge data-parallel types from the Parallelism TS 2 | |
+| [P3325R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3325r5.html) | A Utility for Creating Execution Environments | |
 
 ## Core Issueへの対応
 

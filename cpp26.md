@@ -184,7 +184,7 @@
 | [P3138R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3138r5.html) | `views::cache_latest` | |
 | [P3379R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3379r0.html) | Constrain `std::expected` equality operators | |
 | [P2862R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2862r1.html) | `text_encoding::name()` should never return null values | |
-| [P2897R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2897r7.html) | `aligned_accessor`: An `mdspan` accessor expressing pointer over-alignment | |
+| [P2897R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2897r7.html) | `aligned_accessor`: An `mdspan` accessor expressing pointer over-alignment | 完了 |
 | [P3355R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3355r1.html) | Fix `submdspan` for C++26 | 完了 |
 | [P3222R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3222r0.html) | Fix C++26 by adding transposed special cases for P2642 layouts | 完了 |
 | [P3050R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3050r2.html) | Fix C++26 by optimizing `linalg::conjugated` for noncomplex value types | 完了 |

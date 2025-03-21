@@ -10,6 +10,7 @@
 - [N4994 Editors’ Report: Programming Languages — C++ (2024年10月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/n4994.html)
     - 編集レベルの修正のみ
 - [N5002 Editors’ Report: Programming Languages — C++ (2024年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/n5002.html)
+- [N5009 Editors’ Report: Programming Languages — C++ (2025年3月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/n5009.html)
 
 
 ## 言語機能の提案文書への対応

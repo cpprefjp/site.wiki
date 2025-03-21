@@ -77,6 +77,20 @@
 | [P1061R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1061r10.html) | Structured Bindings can introduce a Pack | |
 | [P3176R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3176r0.html) | The Oxford variadic comma | |
 
+以下N5009
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P3638R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3638r0.html) | Core Language Working Group "ready" Issues for the February, 2025 meeting | |
+| [P3542R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3542r0.html) | Abolish the term "converting constructor" | |
+| [P3074R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3074r7.html) | trivial unions (was `std::uninitialized`) | |
+| [P1494R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1494r5.html) | Partial program correctness | |
+| [P2900R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2900r14.pdf) | Contracts for C++ | |
+| [P3475R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3475r2.pdf) | Defang and deprecate `memory_order::consume` | |
+| [P2841R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2841r7.pdf) | Concept and variable-template template-parameters | |
+| [P2786R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2786r13.html) | Trivial Relocatability For C++26 | |
+| [P1967R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1967r14.html) | `#embed` - a simple, scannable preprocessor-based resource acquisition method | |
+
 
 ## ライブラリ機能の提案文書への対応
 
@@ -198,6 +212,28 @@
 | [P3309R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3309r3.html) | `constexpr atomic` and `atomic_ref` | |
 | [P1928R15](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1928r15.pdf) | `std::simd` — merge data-parallel types from the Parallelism TS 2 | |
 | [P3325R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3325r5.html) | A Utility for Creating Execution Environments | |
+
+以下N5009
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P3615R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3615r0.html) | C++ Standard Library Ready Issues to be moved in Hagenberg, Feb. 2025 | |
+| [P3137R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3137r3.html) | `views::to_input` | |
+| [P0472R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0472r3.pdf) | Put `std::monostate` in `<utility>` | |
+| [P3349R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3349r1.html) | Converting contiguous iterators to pointers | |
+| [P3372R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3372r3.html) | `constexpr` containers and adaptors | |
+| [P3378R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3378r2.html) | `constexpr` exception types | |
+| [P3441R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3441r2.html) | Rename `simd_split` to `simd_chunk` | |
+| [P3287R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3287r3.pdf) | Exploration of namespaces for `std::simd` | |
+| [P2976R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2976r1.html) | Freestanding Library: algorithm, numeric, and random | |
+| [P3430R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3430r3.pdf) | SIMD issues: explicit, unsequenced, identity-element position, and members of disabled SIMD | |
+| [P2663R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2663r7.html) | Interleaved complex values support in `std::simd` | |
+| [P2933R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2933r4.html) | Extend `<bit>` header function with overloads for `std::simd` | |
+| [P2846R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2846r6.pdf) | `reserve_hint`: Eagerly reserving memory for not-quite-sized lazy ranges | |
+| [P3471R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3471r4.html) | Standard Library Hardening | |
+| [P0447R28](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0447r28.html) | Introduction of `std::hive` to the standard library | |
+| [P3019R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3019r14.pdf) | `indirect` and `polymorphic`: Vocabulary Types for Composite Class Design | |
+
 
 ## Core Issueへの対応
 

@@ -157,9 +157,9 @@
 |-------|--------|----|
 | [P3180R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3180r0.html) | C++ Standard Library Ready Issues to be moved in Tokyo, Mar. 2024 | |
 | [P2875R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2875r4.pdf) | Undeprecate `polymorphic_allocator::destroy` for C++26 | 完了 |
-| [P2867R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2867r2.html) | Remove Deprecated `strstream`s From C++26 | |
-| [P2869R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2869r4.pdf) | Remove Deprecated `shared_ptr` Atomic Access APIs from C++26 | |
-| [P2872R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2872r3.pdf) | Remove `wstring_convert` From C++26 | |
+| [P2867R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2867r2.html) | Remove Deprecated `strstream`s From C++26 | 完了 |
+| [P2869R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2869r4.pdf) | Remove Deprecated `shared_ptr` Atomic Access APIs from C++26 | 完了 |
+| [P2872R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2872r3.pdf) | Remove `wstring_convert` From C++26 | 完了 |
 | [P3107R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3107r5.html) | Permit an efficient implementation of `std::print` | 完了 |
 | [P3142R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3142r0.pdf) | Printing Blank Lines with `println` | 完了 |
 | [P2845R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2845r8.html) | Formatting of `std::filesystem::path` | 完了 |

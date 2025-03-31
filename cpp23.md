@@ -184,7 +184,7 @@
 | [P2494R2](https://wg21.link/p2494r2) | Relaxing range adaptors to allow for move only types | |
 | [P2499R0](https://wg21.link/p2499r0) | `string_view` range constructor should be `explicit` | 完了 |
 | [P2502R2](https://wg21.link/p2502r2) | `std::generator`: Synchronous Coroutine Generator for Ranges | 完了 |
-| [P2508R1](https://wg21.link/p2508r1) | Exposing <code>std::<em>basic-format-string</em>&lt;charT, Args...&gt;</code> | |
+| [P2508R1](https://wg21.link/p2508r1) | Exposing <code>std::<em>basic-format-string</em>&lt;charT, Args...&gt;</code> | 完了 |
 | [P2517R1](https://wg21.link/p2517r1) | Add a conditional `noexcept` specification to `std::apply` | 完了 |
 | [P2520R0](https://wg21.link/p2520r0) | `move_iterator<T*>` should be a random access iterator | |
 | [P2549R1](https://wg21.link/p2549r1) | `std::unexpected<E>` should have `error()` as member accessor | 完了 |

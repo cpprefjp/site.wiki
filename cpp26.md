@@ -134,7 +134,7 @@
 |-------|---------|-----------------------------------------|
 | [P0543R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0543r3.html) | Saturation arithmetic | 完了 |
 | [P2407R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2407r5.html) | Freestanding Library: Partial Classes | |
-| [P2546R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2546r5.html) | Debugging Support | |
+| [P2546R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2546r5.html) | Debugging Support | 完了 |
 | [P2905R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2905r2.html) | Runtime format strings (as defect report) | |
 | [P2918R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2918r2.html) | Runtime format strings II | |
 | [P2909R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2909r4.html) | Fix formatting of code units as integers (Dude, where's my char?) (as defect report) | |
@@ -167,7 +167,7 @@
 | [P2542R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2542r8.html) | `views::concat` | 完了 |
 | [P2591R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2591r5.html) | Concatenation of strings and string views | |
 | [P2248R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2248r8.html) | Enabling list-initialization for algorithms | |
-| [P2810R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2810r4.html) | `is_debugger_present` `is_replaceable` | |
+| [P2810R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2810r4.html) | `is_debugger_present` `is_replaceable` | 完了 |
 | [P1068R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1068r11.pdf) | Vector API for random number generation | |
 | [P2944R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2944r3.html) | Comparisons for `reference_wrapper` | |
 | [P2642R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2642r6.pdf) | Padded `mdspan` layouts | 完了 |

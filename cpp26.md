@@ -186,7 +186,7 @@
 | [P0843R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0843r14.html) | `inplace_vector` | |
 | [P3235R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3235r3.html) | `std::print` more types faster with less memory | |
 | [P2968R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2968r2.html) | Make `std::ignore` a first-class object | |
-| [P2075R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2075r6.html) | Philox as an extension of the C++ RNG engines | |
+| [P2075R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2075r6.html) | Philox as an extension of the C++ RNG engines | 完了 |
 | [P2422R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2422r1.html) | Remove `nodiscard` annotations from the standard library specification | |
 | [P2300R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2300r10.html) | `std::execution` | |
 

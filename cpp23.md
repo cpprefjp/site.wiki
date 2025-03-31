@@ -188,7 +188,7 @@
 | [P2517R1](https://wg21.link/p2517r1) | Add a conditional `noexcept` specification to `std::apply` | 完了 |
 | [P2520R0](https://wg21.link/p2520r0) | `move_iterator<T*>` should be a random access iterator | |
 | [P2549R1](https://wg21.link/p2549r1) | `std::unexpected<E>` should have `error()` as member accessor | 完了 |
-| [P2585R1](https://wg21.link/p2585r1) | Improving default container formatting | |
+| [P2585R1](https://wg21.link/p2585r1) | Improving default container formatting | 完了 |
 | [P2590R2](https://wg21.link/p2590r2) | Explicit lifetime management | |
 
 以下N4929

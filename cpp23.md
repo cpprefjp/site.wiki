@@ -170,7 +170,7 @@
 | [P2302R4](https://wg21.link/p2302r4) | `std::ranges::contains` | 完了 |
 | [P2322R6](https://wg21.link/p2322r6) | `ranges::fold` | 完了 |
 | [P2374R4](https://wg21.link/p2374r4) | `views::cartesian_product` | 完了 |
-| [P2540R1](https://wg21.link/p2540r1) | Empty Product for certain Views | |
+| [P2540R1](https://wg21.link/p2540r1) | Empty Product for certain Views | 完了 |
 | [P2404R3](https://wg21.link/p2404r3) | Move-only types for `equality_comparable_with`, `totally_ordered_with`, and `three_way_comparable_with` | |
 | [P2408R5](https://wg21.link/p2408r5) | Ranges iterators as inputs to non-Ranges algorithms | |
 | [P2417R2](https://wg21.link/p2417r2) | A more constexpr bitset | 完了 |

@@ -136,7 +136,7 @@
 | [P2407R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2407r5.html) | Freestanding Library: Partial Classes | |
 | [P2546R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2546r5.html) | Debugging Support | 完了 |
 | [P2905R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2905r2.html) | Runtime format strings (as defect report) | |
-| [P2918R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2918r2.html) | Runtime format strings II | |
+| [P2918R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2918r2.html) | Runtime format strings II | 完了 |
 | [P2909R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2909r4.html) | Fix formatting of code units as integers (Dude, where's my char?) (as defect report) | |
 | [P0952R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0952r2.html) | A new specification for std::generate_canonical | |
 | [P2447R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2447r6.html) | `std::span` over an initializer list | 完了 |

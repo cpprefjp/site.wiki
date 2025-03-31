@@ -132,7 +132,7 @@
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
-| [P0543R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0543r3.html) | Saturation arithmetic | |
+| [P0543R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0543r3.html) | Saturation arithmetic | 完了 |
 | [P2407R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2407r5.html) | Freestanding Library: Partial Classes | |
 | [P2546R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2546r5.html) | Debugging Support | |
 | [P2905R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2905r2.html) | Runtime format strings (as defect report) | |

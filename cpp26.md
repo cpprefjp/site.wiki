@@ -205,7 +205,7 @@
 | [P3050R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3050r2.html) | Fix C++26 by optimizing `linalg::conjugated` for noncomplex value types | 完了 |
 | [P3396R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3396r1.html) | `std::execution` wording fixes | |
 | [P2835R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2835r7.html) | Expose `std::atomic_ref`'s object address | 完了 |
-| [P3323R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3323r1.html) | cv-qualified types in `atomic` and `atomic_ref` | |
+| [P3323R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3323r1.html) | cv-qualified types in `atomic` and `atomic_ref` | 完了 |
 | [P3508R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3508r0.html) | Wording for "`constexpr` for specialized memory algorithms") | |
 | [P3369R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3369r0.html) | `constexpr` for `uninitialized_default_construct` | |
 | [P3370R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3370r1.html) | Add new library headers from C23 | |

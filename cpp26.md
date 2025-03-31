@@ -197,7 +197,7 @@
 | [P3504R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3504r0.html) | C++ Standard Library Ready Issues to be moved in Wrocław, Nov. 2024 | |
 | [P3136R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3136r1.html) | Retiring niebloids | |
 | [P3138R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3138r5.html) | `views::cache_latest` | |
-| [P3379R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3379r0.html) | Constrain `std::expected` equality operators | |
+| [P3379R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3379r0.html) | Constrain `std::expected` equality operators | 完了 |
 | [P2862R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2862r1.html) | `text_encoding::name()` should never return null values | |
 | [P2897R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2897r7.html) | `aligned_accessor`: An `mdspan` accessor expressing pointer over-alignment | 完了 |
 | [P3355R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3355r1.html) | Fix `submdspan` for C++26 | 完了 |

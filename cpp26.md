@@ -99,7 +99,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
 | [P2910R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2910r0.html) | C++ Standard Library Issues to be moved in Varna, Jun. 2023 | |
-| [P2497R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2497r0.html) | Testing for success or failure of `<charconv>` functions | |
+| [P2497R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2497r0.html) | Testing for success or failure of `<charconv>` functions | 完了 |
 | [P2592R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2592r3.html) | Hashing support for `std::chrono` value classes | 完了 |
 | [P2587R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2587r3.html) | `to_string` or not `to_string` | |
 | [P2562R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2562r1.pdf) | `constexpr` Stable Sorting | 完了 |

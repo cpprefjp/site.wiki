@@ -111,7 +111,7 @@
 | [P2198R7](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2198r7.html) | Freestanding Feature-Test Macros and Implementation-Defined Extensions | |
 | [P2338R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2338r4.html) | Freestanding Library: Character primitives and the C library | |
 | [P2013R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2013r5.html) | Freestanding Language: Optional `::operator new` | |
-| [P0493R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0493r4.pdf) | Atomic maximum/minimum | (まだapplyされていなかったので保留) |
+| [P0493R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0493r4.pdf) | Atomic maximum/minimum | (→P0493R5) |
 | [P2363R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2363r5.html) | Extending associative containers with the remaining heterogeneous overloads | |
 | [P1901R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1901r2.html) | Enabling the Use of `weak_ptr` as Keys in Unordered Associative Containers | |
 | [P1885R12](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1885r12.pdf) | Naming Text Encodings to Demystify Them | |
@@ -163,7 +163,7 @@
 | [P3107R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3107r5.html) | Permit an efficient implementation of `std::print` | |
 | [P3142R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3142r0.pdf) | Printing Blank Lines with `println` | 完了 |
 | [P2845R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2845r8.html) | Formatting of `std::filesystem::path` | 完了 |
-| [P0493R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0493r5.pdf) | Atomic minimum/maximum | |
+| [P0493R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0493r5.pdf) | Atomic minimum/maximum | 完了 |
 | [P2542R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2542r8.html) | `views::concat` | 完了 |
 | [P2591R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2591r5.html) | Concatenation of strings and string views | |
 | [P2248R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2248r8.html) | Enabling list-initialization for algorithms | |

@@ -209,7 +209,7 @@
 | [P3508R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3508r0.html) | Wording for "`constexpr` for specialized memory algorithms") | |
 | [P3369R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3369r0.html) | `constexpr` for `uninitialized_default_construct` | |
 | [P3370R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3370r1.html) | Add new library headers from C23 | |
-| [P3309R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3309r3.html) | `constexpr atomic` and `atomic_ref` | |
+| [P3309R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3309r3.html) | `constexpr atomic` and `atomic_ref` | 完了 |
 | [P1928R15](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1928r15.pdf) | `std::simd` — merge data-parallel types from the Parallelism TS 2 | |
 | [P3325R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3325r5.html) | A Utility for Creating Execution Environments | |
 

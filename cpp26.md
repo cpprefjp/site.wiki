@@ -86,7 +86,7 @@
 | [P3074R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3074r7.html) | trivial unions (was `std::uninitialized`) | |
 | [P1494R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1494r5.html) | Partial program correctness | |
 | [P2900R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2900r14.pdf) | Contracts for C++ | |
-| [P3475R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3475r2.pdf) | Defang and deprecate `memory_order::consume` | |
+| [P3475R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3475r2.pdf) | Defang and deprecate `memory_order::consume` | 完了 |
 | [P2841R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2841r7.pdf) | Concept and variable-template template-parameters | |
 | [P2786R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2786r13.html) | Trivial Relocatability For C++26 | |
 | [P1967R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1967r14.html) | `#embed` - a simple, scannable preprocessor-based resource acquisition method | |

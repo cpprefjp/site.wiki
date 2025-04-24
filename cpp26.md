@@ -47,12 +47,12 @@
 | [P3196R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3196r0.html) | Core Language Working Group "ready" Issues for the March, 2024 meeting | |
 | [P2748R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2748r5.html) | Disallow Binding a Returned Glvalue to a Temporary | |
 | [P3106R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3106r1.html) | Clarifying rules for brace elision in aggregate initialization | |
-| [P0609R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0609r3.pdf) | Attributes for Structured Bindings | |
-| [P3034R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3034r1.html) | Module Declarations Shouldn’t be Macros | |
-| [P2809R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2809r3.html) | Trivial infinite loops are not Undefined Behavior | |
-| [P2795R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2795r5.html) | Erroneous behaviour for uninitialized reads | |
-| [P2573R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2573r2.html) | `= delete("should have a reason");` | |
-| [P2893R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2893r3.html) | Variadic friends | |
+| [P0609R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0609r3.pdf) | Attributes for Structured Bindings | 完了 |
+| [P3034R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3034r1.html) | Module Declarations Shouldn’t be Macros | 完了 |
+| [P2809R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2809r3.html) | Trivial infinite loops are not Undefined Behavior | 完了 |
+| [P2795R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2795r5.html) | Erroneous behaviour for uninitialized reads | 完了 |
+| [P2573R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2573r2.html) | `= delete("should have a reason");` | 完了 |
+| [P2893R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2893r3.html) | Variadic friends | 完了 |
 
 以下N4987
 
@@ -62,7 +62,7 @@
 | [P2747R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2747r2.html) | constexpr placement new | |
 | [P3144R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3144r2.pdf) | Deleting a Pointer to an Incomplete Type Should be Ill-formed | |
 | [P2963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2963r3.pdf) | Ordering of constraints involving fold expressions | |
-| [P0963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0963r3.html) | Structured binding declaration as a condition | |
+| [P0963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0963r3.html) | Structured binding declaration as a condition | 完了 |
 
 以下N5002
 
@@ -71,11 +71,11 @@
 | [P3524R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3524r0.html) | Core Language Working Group "ready" Issues for the November, 2024 meeting | |
 | [P3340R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3340r0.pdf) | A Consistent Grammar for Sequences | |
 | [P2686R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2686r5.pdf) | `constexpr` structured bindings and references to `constexpr` variables | |
-| [P3068R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3068r6.html) | Allowing exception throwing in constant-evaluation | |
+| [P3068R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3068r6.html) | Allowing exception throwing in constant-evaluation | 完了 |
 | [P3247R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3247r2.html) | Deprecate the notion of trivial types | 完了 |
 | [P2865R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2865r6.pdf) | Remove Deprecated Array Comparisons from C++26 | |
-| [P1061R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1061r10.html) | Structured Bindings can introduce a Pack | |
-| [P3176R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3176r0.html) | The Oxford variadic comma | |
+| [P1061R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1061r10.html) | Structured Bindings can introduce a Pack | 完了 |
+| [P3176R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3176r0.html) | The Oxford variadic comma | 完了 |
 
 以下N5009
 
@@ -85,11 +85,11 @@
 | [P3542R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3542r0.html) | Abolish the term "converting constructor" | |
 | [P3074R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3074r7.html) | trivial unions (was `std::uninitialized`) | |
 | [P1494R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1494r5.html) | Partial program correctness | |
-| [P2900R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2900r14.pdf) | Contracts for C++ | |
+| [P2900R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2900r14.pdf) | Contracts for C++ | 言語は一旦完了 (追記するかも？)、ライブラリはまだ |
 | [P3475R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3475r2.pdf) | Defang and deprecate `memory_order::consume` | 完了 |
 | [P2841R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2841r7.pdf) | Concept and variable-template template-parameters | |
 | [P2786R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2786r13.html) | Trivial Relocatability For C++26 | |
-| [P1967R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1967r14.html) | `#embed` - a simple, scannable preprocessor-based resource acquisition method | |
+| [P1967R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1967r14.html) | `#embed` - a simple, scannable preprocessor-based resource acquisition method | 完了 |
 
 
 ## ライブラリ機能の提案文書への対応
@@ -220,7 +220,7 @@
 | [P3615R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3615r0.html) | C++ Standard Library Ready Issues to be moved in Hagenberg, Feb. 2025 | |
 | [P3137R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3137r3.html) | `views::to_input` | |
 | [P0472R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0472r3.pdf) | Put `std::monostate` in `<utility>` | |
-| [P3349R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3349r1.html) | Converting contiguous iterators to pointers | |
+| [P3349R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3349r1.html) | Converting contiguous iterators to pointers | 完了 |
 | [P3372R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3372r3.html) | `constexpr` containers and adaptors | |
 | [P3378R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3378r2.html) | `constexpr` exception types | |
 | [P3441R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3441r2.html) | Rename `simd_split` to `simd_chunk` | |

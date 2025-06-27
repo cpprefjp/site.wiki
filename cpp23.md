@@ -110,7 +110,7 @@
 | [P1425R4](https://wg21.link/p1425r4) | Iterators pair constructors for `stack` and `queue` | 完了 |
 | [P1518R2](https://wg21.link/p1518r2) | Stop overconstraining allocators in container deduction guides | |
 | [P0401R6](https://wg21.link/p0401r6) | Providing size feedback in the Allocator interface | |
-| [P1659R3](https://wg21.link/p1659r3) | `starts_with` and `ends_with` | |
+| [P1659R3](https://wg21.link/p1659r3) | `starts_with` and `ends_with` | 完了 |
 | [P1951R1](https://wg21.link/p1951r1) | Default Arguments for `pair`'s Forwarding Constructor | 完了 |
 | [P1989R2](https://wg21.link/p1989r2) | Range constructor for `std::string_view` 2: Constrain Harder | 完了 |
 | [P2136R3](https://wg21.link/p2136r3) | `invoke_r` | 完了 |

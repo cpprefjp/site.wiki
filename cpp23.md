@@ -199,7 +199,7 @@
 | [P2704R0](https://wg21.link/p2704r0) | C++ Standard Library Immediate Issues to be moved in Kona, Nov. 2022 | |
 | [P2602R2](https://wg21.link/p2602r2) | Poison Pills are Too Toxic | |
 | [P2167R3](https://wg21.link/p2167r3) | Improved Proposed Wording for LWG 2114 (contextually convertible to `bool`) | |
-| [P2539R4](https://wg21.link/p2539r4) | Should the output of `std::print` to a terminal be synchronized with the underlying stream? | |
+| [P2539R4](https://wg21.link/p2539r4) | Should the output of `std::print` to a terminal be synchronized with the underlying stream? | 完了 |
 | [P1264R2](https://wg21.link/p1264r2) | Revising the wording of stream input operations | |
 | [P2505R5](https://wg21.link/p2505r5) | Monadic Functions for `std::expected` | 完了 |
 | [P2696R0](https://wg21.link/p2696r0) | Introduce Cpp17Swappable as additional convenience requirements | |

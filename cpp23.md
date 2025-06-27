@@ -33,7 +33,7 @@
 | [P2334R1](https://wg21.link/p2334r1) | Add support for preprocessing directives `elifdef` and `elifndef` | |
 | [P2246R1](https://wg21.link/p2246r1) | Character encoding of diagnostic text | |
 | [P2360R0](https://wg21.link/p2360r0) | Extend init-statement to allow alias-declaration | |
-| [P2128R6](https://wg21.link/p2128r6) | Multidimensional subscript operator) | |
+| [P2128R6](https://wg21.link/p2128r6) | Multidimensional subscript operator | 完了 |
 | [P2314R4](https://wg21.link/p2314r4) | Character sets and encodings | |
 | [P0849R8](https://wg21.link/p0849r8) | `auto(x)`: decay-copy in the language | |
 

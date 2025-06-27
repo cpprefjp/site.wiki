@@ -158,7 +158,7 @@
 | [P2604R0](https://wg21.link/p2604r0) | `mdspan`: rename `pointer` and `contiguous` | 完了 |
 | [P2613R1](https://wg21.link/p2613r1) | Add the missing `empty` to `mdspan` | 完了 |
 | [P0429R9](https://wg21.link/p0429r9) | A Standard `flat_map` | |
-| [P1222R4](https://wg21.link/p1222r4) | A Standard `flat_set` | |
+| [P1222R4](https://wg21.link/p1222r4) | A Standard `flat_set` | 完了 |
 | [P1223R5](https://wg21.link/p1223r5) | `find_last` | 完了 |
 | [P1642R11](https://wg21.link/p1642r11) | Freestanding Library: Easy [utilities], [ranges], and [iterators] | |
 | [P1899R3](https://wg21.link/p1899r3) | `stride_view` | 完了 |

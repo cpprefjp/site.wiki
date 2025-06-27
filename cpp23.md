@@ -21,7 +21,7 @@
 | [P2096R2](https://wg21.link/p2096r2) | Generalized wording for partial specializations. | |
 | [P2029R4](https://wg21.link/p2029r4) | Numeric and universal character escapes in character and string literals. | |
 | [P1787R6](https://wg21.link/p1787r6) | Declarations and where to find them. | |
-| [P1102R2](https://wg21.link/p1102r2) | Down with `()`! | |
+| [P1102R2](https://wg21.link/p1102r2) | Down with `()`! | 完了 |
 | [P1938R3](https://wg21.link/p1938r3) | if consteval | 完了 |
 | [P1401R5](https://wg21.link/p1401r5) | Narrowing contextual conversions to `bool` | 完了 |
 | [P2223R2](https://wg21.link/p2223r2) | Trimming whitespaces before line splicing | 完了 |

@@ -57,7 +57,7 @@
 | [P2266R3](https://wg21.link/p2266r3) | Simpler implicit move | |
 | [P2071R2](https://wg21.link/p2071r2) | Named universal character escapes | |
 | [P1169R4](https://wg21.link/p1169r4) | static `operator()` | 完了 |
-| [P1467R9](https://wg21.link/p1467r9) | Extended floating-point types and standard names | |
+| [P1467R9](https://wg21.link/p1467r9) | Extended floating-point types and standard names | 完了 |
 | [P2582R1](https://wg21.link/p2582r1) | Wording for class template argument deduction from inherited constructors | |
 | [P1774R8](https://wg21.link/p1774r8) | Portable assumptions | 完了 |
 | [P2295R6](https://wg21.link/p2295r6) | Support for UTF-8 as a portable source file encoding | 完了 |

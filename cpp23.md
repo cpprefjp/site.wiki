@@ -136,7 +136,7 @@
 |-------|---------|-----------------------------------------|
 | [P2531R0](https://wg21.link/p2531r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2022 | |
 | [P0323R12](https://wg21.link/p0323r12) | `std::expected` | 完了 |
-| [P0533R9](https://wg21.link/p0533r9) | constexpr for `<cmath>` and `<cstdlib>` | |
+| [P0533R9](https://wg21.link/p0533r9) | constexpr for `<cmath>` and `<cstdlib>` | 完了 |
 | [P0627R6](https://wg21.link/p0627r6) | Function to mark unreachable code | 完了 |
 | [P1206R7](https://wg21.link/p1206r7) | ranges::to: A function to convert any range to a container | 完了 |
 | [P1413R3](https://wg21.link/p1413r3) | Deprecate `std::aligned_storage` and `std::aligned_union` | 完了 |

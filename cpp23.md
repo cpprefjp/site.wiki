@@ -54,7 +54,7 @@
 | [P2324R2](https://wg21.link/p2324r2) | Labels at the end of compound statements (C compatibility) | |
 | [P2290R3](https://wg21.link/p2290r3) | Delimited escape sequences | |
 | [P2448R2](https://wg21.link/p2448r2) | Relaxing some `constexpr` restrictions | 完了 |
-| [P2266R3](https://wg21.link/p2266r3) | Simpler implicit move | |
+| [P2266R3](https://wg21.link/p2266r3) | Simpler implicit move | 完了 |
 | [P2071R2](https://wg21.link/p2071r2) | Named universal character escapes | |
 | [P1169R4](https://wg21.link/p1169r4) | static `operator()` | 完了 |
 | [P1467R9](https://wg21.link/p1467r9) | Extended floating-point types and standard names | 完了 |

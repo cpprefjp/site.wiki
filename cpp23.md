@@ -73,7 +73,7 @@
 | [P2647R1](https://wg21.link/p2647r1) | Permitting `static constexpr` variables in `constexpr` functions | 完了 |
 | [P2564R3](https://wg21.link/p2564r3) | `consteval` needs to propagate up | 完了 |
 | [P2706R0](https://wg21.link/p2706r0) | US 26-061: Redundant specification for defaulted functions | |
-| [P2615R1](https://wg21.link/p2615r1) | Meaningful exports | |
+| [P2615R1](https://wg21.link/p2615r1) | Meaningful exports | 完了 |
 | [P2718R0](https://wg21.link/p2718r0) | Wording for P2644R1 Fix for Range-based for Loop | 完了 |
 
 以下N4945

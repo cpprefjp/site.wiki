@@ -124,7 +124,7 @@
 | [P2077R3](https://wg21.link/p2077r3) | Heterogeneous erasure overloads for associative containers | 完了 |
 | [P2251R1](https://wg21.link/p2251r1) | Require `span` & `basic_string_view` to be Trivially Copyable | 完了 |
 | [P2301R1](https://wg21.link/p2301r1) | Add a pmr alias for `std::stacktrace` | 完了 |
-| [P2321R2](https://wg21.link/p2321r2) | `zip` | |
+| [P2321R2](https://wg21.link/p2321r2) | `zip` | 完了 |
 | [P2340R1](https://wg21.link/p2340r1) | Clarifying the status of the "C headers" | |
 | [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | |
 | [P2401R0](https://wg21.link/p2401r0) | Add a conditional noexcept specification to std::exchange | 完了 |

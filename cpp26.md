@@ -46,7 +46,7 @@
 |-------|--------|----|
 | [P3196R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3196r0.html) | Core Language Working Group "ready" Issues for the March, 2024 meeting | |
 | [P2748R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2748r5.html) | Disallow Binding a Returned Glvalue to a Temporary | |
-| [P3106R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3106r1.html) | Clarifying rules for brace elision in aggregate initialization | |
+| [P3106R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3106r1.html) | Clarifying rules for brace elision in aggregate initialization | 完了 |
 | [P0609R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0609r3.pdf) | Attributes for Structured Bindings | 完了 |
 | [P3034R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3034r1.html) | Module Declarations Shouldn’t be Macros | 完了 |
 | [P2809R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2809r3.html) | Trivial infinite loops are not Undefined Behavior | 完了 |

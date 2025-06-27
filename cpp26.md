@@ -166,7 +166,7 @@
 | [P0493R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0493r5.pdf) | Atomic minimum/maximum | 完了 |
 | [P2542R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2542r8.html) | `views::concat` | 完了 |
 | [P2591R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2591r5.html) | Concatenation of strings and string views | |
-| [P2248R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2248r8.html) | Enabling list-initialization for algorithms | |
+| [P2248R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2248r8.html) | Enabling list-initialization for algorithms | 完了 |
 | [P2810R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2810r4.html) | `is_debugger_present` `is_replaceable` | 完了 |
 | [P1068R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1068r11.pdf) | Vector API for random number generation | 完了 |
 | [P2944R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2944r3.html) | Comparisons for `reference_wrapper` | 完了 |
@@ -181,7 +181,7 @@
 | [P2997R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2997r1.html) | Removing the common reference requirement from the indirectly invocable concepts | 完了 |
 | [P2389R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2389r2.html) | `dextents` Index Type Parameter | 完了 |
 | [P3168R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3168r2.html) | Give `std::optional` Range Support | |
-| [P3217R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3217r0.html) | Adjoints to "Enabling list-initialization for algorithms": `find_last` | |
+| [P3217R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3217r0.html) | Adjoints to "Enabling list-initialization for algorithms": `find_last` | 完了 |
 | [P2985R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2985r0.html) | A type trait for detecting virtual base classes | |
 | [P0843R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0843r14.html) | `inplace_vector` | |
 | [P3235R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3235r3.html) | `std::print` more types faster with less memory | 完了 |

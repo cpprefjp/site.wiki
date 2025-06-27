@@ -51,7 +51,7 @@
 | [P2622R0](https://wg21.link/p2622r0) | Core Language Working Group "ready" Issues for the July, 2022 meeting | |
 | [P2437R1](https://wg21.link/p2437r1) | Support for `#warning` | |
 | [P2362R3](https://wg21.link/p2362r3) | Remove non-encodable wide character literals and multicharacter wide character literals | |
-| [P2324R2](https://wg21.link/p2324r2) | Labels at the end of compound statements (C compatibility) | |
+| [P2324R2](https://wg21.link/p2324r2) | Labels at the end of compound statements (C compatibility) | 完了 |
 | [P2290R3](https://wg21.link/p2290r3) | Delimited escape sequences | 完了 |
 | [P2448R2](https://wg21.link/p2448r2) | Relaxing some `constexpr` restrictions | 完了 |
 | [P2266R3](https://wg21.link/p2266r3) | Simpler implicit move | 完了 |

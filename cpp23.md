@@ -181,7 +181,7 @@
 | [P2445R1](https://wg21.link/p2445r1) | `std::forward_like` | 完了 |
 | [P2467R1](https://wg21.link/p2467r1) | Support exclusive mode for fstreams | 完了 |
 | [P2474R2](https://wg21.link/p2474r2) | `views::repeat` | 完了 |
-| [P2494R2](https://wg21.link/p2494r2) | Relaxing range adaptors to allow for move only types | |
+| [P2494R2](https://wg21.link/p2494r2) | Relaxing range adaptors to allow for move only types | 完了 |
 | [P2499R0](https://wg21.link/p2499r0) | `string_view` range constructor should be `explicit` | 完了 |
 | [P2502R2](https://wg21.link/p2502r2) | `std::generator`: Synchronous Coroutine Generator for Ranges | 完了 |
 | [P2508R1](https://wg21.link/p2508r1) | Exposing <code>std::<em>basic-format-string</em>&lt;charT, Args...&gt;</code> | 完了 |

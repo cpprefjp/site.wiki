@@ -59,7 +59,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|--------|----|
 | [P3345R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3345r0.html) | Core Language Working Group "ready" Issues for the June, 2024 meeting | |
-| [P2747R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2747r2.html) | constexpr placement new | |
+| [P2747R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2747r2.html) | constexpr placement new | 完了 |
 | [P3144R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3144r2.pdf) | Deleting a Pointer to an Incomplete Type Should be Ill-formed | |
 | [P2963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2963r3.pdf) | Ordering of constraints involving fold expressions | |
 | [P0963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0963r3.html) | Structured binding declaration as a condition | 完了 |

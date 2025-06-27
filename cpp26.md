@@ -112,7 +112,7 @@
 | [P2338R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2338r4.html) | Freestanding Library: Character primitives and the C library | |
 | [P2013R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2013r5.html) | Freestanding Language: Optional `::operator new` | |
 | [P0493R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0493r4.pdf) | Atomic maximum/minimum | (→P0493R5) |
-| [P2363R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2363r5.html) | Extending associative containers with the remaining heterogeneous overloads | |
+| [P2363R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2363r5.html) | Extending associative containers with the remaining heterogeneous overloads | 完了 |
 | [P1901R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1901r2.html) | Enabling the Use of `weak_ptr` as Keys in Unordered Associative Containers | |
 | [P1885R12](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1885r12.pdf) | Naming Text Encodings to Demystify Them | |
 | [P0792R14](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0792r14.html) | `function_ref`: a type-erased callable reference | 完了 |

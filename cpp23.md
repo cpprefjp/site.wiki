@@ -60,7 +60,7 @@
 | [P1467R9](https://wg21.link/p1467r9) | Extended floating-point types and standard names | |
 | [P2582R1](https://wg21.link/p2582r1) | Wording for class template argument deduction from inherited constructors | |
 | [P1774R8](https://wg21.link/p1774r8) | Portable assumptions | 完了 |
-| [P2295R6](https://wg21.link/p2295r6) | Support for UTF-8 as a portable source file encoding | |
+| [P2295R6](https://wg21.link/p2295r6) | Support for UTF-8 as a portable source file encoding | 完了 |
 
 
 以下4929

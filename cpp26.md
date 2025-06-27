@@ -37,7 +37,7 @@
 |-------|--------|----|
 | [P3046R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p3046r0.html) | Core Language Working Group "ready" Issues for the November, 2023 meeting (as defect report) | |
 | [P2308R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2308r1.html) | Template parameter initialization (as defect report) | |
-| [P2662R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2662r3.pdf) | Pack Indexing | |
+| [P2662R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2662r3.pdf) | Pack Indexing | 完了 |
 | [P2864R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2864r2.pdf) | Remove Deprecated Arithmetic Conversion on Enumerations From C++26 | |
 
 以下N4982

@@ -188,7 +188,7 @@
 | [P2968R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2968r2.html) | Make `std::ignore` a first-class object | |
 | [P2075R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2075r6.html) | Philox as an extension of the C++ RNG engines | 完了 |
 | [P2422R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2422r1.html) | Remove `nodiscard` annotations from the standard library specification | 完了 |
-| [P2300R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2300r10.html) | `std::execution` | |
+| [P2300R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2300r10.html) | `std::execution` | 完了 |
 
 以下N5002
 
@@ -203,7 +203,7 @@
 | [P3355R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3355r1.html) | Fix `submdspan` for C++26 | 完了 |
 | [P3222R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3222r0.html) | Fix C++26 by adding transposed special cases for P2642 layouts | 完了 |
 | [P3050R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3050r2.html) | Fix C++26 by optimizing `linalg::conjugated` for noncomplex value types | 完了 |
-| [P3396R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3396r1.html) | `std::execution` wording fixes | |
+| [P3396R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3396r1.html) | `std::execution` wording fixes | 完了 |
 | [P2835R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2835r7.html) | Expose `std::atomic_ref`'s object address | 完了 |
 | [P3323R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3323r1.html) | cv-qualified types in `atomic` and `atomic_ref` | 完了 |
 | [P3508R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3508r0.html) | Wording for "`constexpr` for specialized memory algorithms") | 完了 |
@@ -211,7 +211,7 @@
 | [P3370R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3370r1.html) | Add new library headers from C23 | |
 | [P3309R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3309r3.html) | `constexpr atomic` and `atomic_ref` | 完了 |
 | [P1928R15](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1928r15.pdf) | `std::simd` — merge data-parallel types from the Parallelism TS 2 | |
-| [P3325R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3325r5.html) | A Utility for Creating Execution Environments | |
+| [P3325R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3325r5.html) | A Utility for Creating Execution Environments | 完了 |
 
 以下N5009
 

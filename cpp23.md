@@ -41,7 +41,7 @@
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
-| [P2173R1](https://wg21.link/p2173r1) | Attributes on Lambda-Expressions | |
+| [P2173R1](https://wg21.link/p2173r1) | Attributes on Lambda-Expressions | 完了 |
 | [P2493R0](https://wg21.link/p2493r0) | Missing feature test macros for C++20 core papers | |
 
 以下N4918

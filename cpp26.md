@@ -106,7 +106,7 @@
 | [P2545R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2545r4.pdf) | Read-Copy Update (RCU) | 完了 |
 | [P2530R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2530r3.pdf) | Hazard Pointers for C++26 | |
 | [P2538R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2538r1.html) | ADL-proof `std::projected` | |
-| [P2495R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2495r3.pdf) | Interfacing `stringstreams` with `string_view` | |
+| [P2495R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2495r3.pdf) | Interfacing `stringstreams` with `string_view` | 完了 |
 | [P2510R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2510r3.pdf) | Formatting pointers | 完了 |
 | [P2198R7](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2198r7.html) | Freestanding Feature-Test Macros and Implementation-Defined Extensions | |
 | [P2338R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2338r4.html) | Freestanding Library: Character primitives and the C library | |

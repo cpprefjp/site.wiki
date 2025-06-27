@@ -218,7 +218,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|--------|----|
 | [P3615R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3615r0.html) | C++ Standard Library Ready Issues to be moved in Hagenberg, Feb. 2025 | |
-| [P3137R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3137r3.html) | `views::to_input` | |
+| [P3137R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3137r3.html) | `views::to_input` | 完了 |
 | [P0472R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0472r3.pdf) | Put `std::monostate` in `<utility>` | |
 | [P3349R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3349r1.html) | Converting contiguous iterators to pointers | 完了 |
 | [P3372R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3372r3.html) | `constexpr` containers and adaptors | |

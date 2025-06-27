@@ -24,7 +24,7 @@
 | [P1102R2](https://wg21.link/p1102r2) | Down with `()`! | |
 | [P1938R3](https://wg21.link/p1938r3) | if consteval | |
 | [P1401R5](https://wg21.link/p1401r5) | Narrowing contextual conversions to `bool` | |
-| [P2223R2](https://wg21.link/p2223r2) | Trimming whitespaces before line splicing | |
+| [P2223R2](https://wg21.link/p2223r2) | Trimming whitespaces before line splicing | 完了 |
 | [P1847R4](https://wg21.link/p1847r4) | Make declaration order layout mandated | 完了 |
 | [P2201R1](https://wg21.link/p2201r1) | Mixed string literal concatenation | 完了 |
 | [P2242R3](https://wg21.link/p2242r3) | Non-literal variables (and labels and gotos) in constexpr functions) | 完了 |

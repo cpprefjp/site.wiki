@@ -73,7 +73,7 @@
 | [P2686R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2686r5.pdf) | `constexpr` structured bindings and references to `constexpr` variables | 完了 |
 | [P3068R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3068r6.html) | Allowing exception throwing in constant-evaluation | 完了 |
 | [P3247R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3247r2.html) | Deprecate the notion of trivial types | 完了 |
-| [P2865R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2865r6.pdf) | Remove Deprecated Array Comparisons from C++26 | |
+| [P2865R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2865r6.pdf) | Remove Deprecated Array Comparisons from C++26 | 完了 |
 | [P1061R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1061r10.html) | Structured Bindings can introduce a Pack | 完了 |
 | [P3176R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3176r0.html) | The Oxford variadic comma | 完了 |
 

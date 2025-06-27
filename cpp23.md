@@ -118,7 +118,7 @@
 | [P0288R9](https://wg21.link/p0288r9) | `move_only_function` | 完了 |
 | [P0798R8](https://wg21.link/p0798r8) | Monadic operations for `std::optional` | 完了 |
 | [P1072R10](https://wg21.link/p1072r10) | `basic_string::resize_and_overwrite` | 完了 |
-| [P1147R1](https://wg21.link/p1147r1) | Printing volatile Pointers | |
+| [P1147R1](https://wg21.link/p1147r1) | Printing volatile Pointers | 完了 |
 | [P1272R4](https://wg21.link/p1272r4) | Byteswapping for fun&&nuf | 完了 |
 | [P1675R2](https://wg21.link/p1675r2) | `rethrow_exception` must be allowed to copy | 完了 |
 | [P2077R3](https://wg21.link/p2077r3) | Heterogeneous erasure overloads for associative containers | 完了 |

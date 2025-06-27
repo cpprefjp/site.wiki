@@ -140,7 +140,7 @@
 | [P0627R6](https://wg21.link/p0627r6) | Function to mark unreachable code | 完了 |
 | [P1206R7](https://wg21.link/p1206r7) | ranges::to: A function to convert any range to a container | 完了 |
 | [P1413R3](https://wg21.link/p1413r3) | Deprecate `std::aligned_storage` and `std::aligned_union` | 完了 |
-| [P2255R2](https://wg21.link/p2255r2)  | A type trait to detect reference binding to temporary | |
+| [P2255R2](https://wg21.link/p2255r2)  | A type trait to detect reference binding to temporary | 完了 |
 | [P2273R3](https://wg21.link/p2273r3) | Making `std::unique_ptr` constexpr | 完了 |
 | [P2387R3](https://wg21.link/p2387r3) | Pipe support for user-defined range adaptors | 完了 |
 | [P2440R1](https://wg21.link/p2440r1) | `ranges::iota`, `ranges::shift_left` and `ranges::shift_right` | 完了 |

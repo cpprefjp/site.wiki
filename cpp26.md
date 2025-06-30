@@ -29,7 +29,7 @@
 | [P2552R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2552r3.pdf) | On the ignorability of standard attributes | 完了 |
 | [P2752R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2752r3.html) | Static storage for braced initializers | 完了 |
 | [P2741R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2741r3.pdf) | User-generated `static_assert` messages | |
-| [P2169R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2169r4.pdf) | A nice placeholder with no name | |
+| [P2169R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2169r4.pdf) | A nice placeholder with no name | 完了 |
 
 以下N4972
 

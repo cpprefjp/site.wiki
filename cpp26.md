@@ -11,7 +11,8 @@
     - 編集レベルの修正のみ
 - [N5002 Editors’ Report: Programming Languages — C++ (2024年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/n5002.html)
 - [N5009 Editors’ Report: Programming Languages — C++ (2025年3月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/n5009.html)
-- [N5015 Editors’ Report: Programming Languages — C++ (2025年8月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/n5015.html)
+- [N5015 Editors' Report: Programming Languages — C++ (2025年8月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/n5015.html)
+- [N5033 Editors' Report: Programming Languages — C++ (2025年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/n5033.html)
 
 
 ## 言語機能の提案文書への対応
@@ -106,6 +107,15 @@
 | [P3096R12](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3096r12.pdf) | Function Parameter Reflection in Reflection for C++26 | |
 | [P3533R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3533r2.html) | `constexpr` virtual inheritance | |
 | [P2843R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2843r3.pdf) | Preprocessing is never undefined | |
+
+以下N5033
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P3921R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3921r0.html) | Core Language Working Group "ready" Issues for the November, 2025 meeting | |
+| [P3920R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3920r0.html) | Wording for NB comment resolution on trivial relocation | |
+| [P3868R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3868r1.html) | Allow `#line` before module declarations | |
+| [P3684R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3684r1.html) | Fix erroneous behaviour termination semantics for C++26 | |
 
 
 ## ライブラリ機能の提案文書への対応
@@ -289,6 +299,33 @@
 | [P3697R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3697r1.html) | Minor additions to C++26 standard library hardening | |
 | [P3552R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3552r3.html) | Add a Coroutine Task Type | |
 | [P1317R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1317r2.pdf) | Remove return type deduction in `std::apply` | |
+
+以下N5033
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P3905R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3905r0.html) | C++ Standard Library Ready Issues to be moved in Kona, Nov. 2025 | |
+| [P3906R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3906r0.html) | C++ Standard Library Immediate Issues to be moved in Kona, Nov. 2025 | |
+| [P3016R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3016r6.html) | Resolve inconsistencies in `begin`/`end` for `valarray` and braced initializer lists | |
+| [P3567R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3567r2.html) | `flat_meow` fixes | |
+| [P3663R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3663r3.html) | Future-proof `submdspan_mapping` | |
+| [P3914R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3914r0.html) | Assorted NB comment resolutions for Kona 2025 | |
+| [P3836R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3836r2.html) | Make `optional<T&>` trivially copyable | |
+| [P3860R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3860r1.html) | Proposed Resolution for NB Comment GB13-309 `atomic_ref<T>` convertibility | |
+| [P3388R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3388r3.html) | When Do You Know `connect` Doesn't Throw? | |
+| [P3774R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3774r1.html) | Rename `std::nontype`, and make it broadly useful | |
+| [P3819R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3819r0.html) | Remove `evaluation_exception()` from contract-violation handling | |
+| [P3612R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3612r1.html) | Harmonize proxy-reference operations | |
+| [P3778R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3778r0.html) | Fix for `type_order` template definition | |
+| [P1789R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1789r3.html) | Library Support for Expansion Statements | |
+| [P3922R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3922r1.html) | Missing deduction guide from simd::mask to simd::vec | |
+| [P3815R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3815r1.html) | Add `scope_association` concept to P3149 | |
+| [P3878R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3878r1.html) | Standard library hardening should not use the 'observe' semantic | |
+| [P3887R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3887r1.html) | Make `when_all` a Ronseal Algorithm | |
+| [P3923R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3923r0.html) | Additional NB comment resolutions for Kona 2025 | |
+| [P3371R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3371r5.html) | Fix C++26 BLAS rank updates consistency | |
+| [P3391R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3391r2.html) | `constexpr std::format` | |
+| [P3913R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3913r1.html) | Optimize for `std::optional` in range adaptors | |
 
 
 ## Core Issueへの対応

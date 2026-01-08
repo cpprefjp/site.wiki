@@ -90,7 +90,7 @@
 | [P2900R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2900r14.pdf) | Contracts for C++ | 言語は一旦完了 (追記するかも？)、ライブラリはまだ |
 | [P3475R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3475r2.pdf) | Defang and deprecate `memory_order::consume` | 完了 |
 | [P2841R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2841r7.pdf) | Concept and variable-template template-parameters | |
-| [P2786R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2786r13.html) | Trivial Relocatability For C++26 | |
+| [P2786R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2786r13.html) | Trivial Relocatability For C++26 | 対応しない。C++29に先送り |
 | [P1967R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1967r14.html) | `#embed` - a simple, scannable preprocessor-based resource acquisition method | 完了 |
 
 以下N5015
@@ -113,7 +113,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|--------|----|
 | [P3921R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3921r0.html) | Core Language Working Group "ready" Issues for the November, 2025 meeting | |
-| [P3920R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3920r0.html) | Wording for NB comment resolution on trivial relocation | |
+| [P3920R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3920r0.html) | Wording for NB comment resolution on trivial relocation | 完了。C++29に先送り |
 | [P3868R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3868r1.html) | Allow `#line` before module declarations | |
 | [P3684R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3684r1.html) | Fix erroneous behaviour termination semantics for C++26 | |
 

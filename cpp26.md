@@ -321,7 +321,7 @@
 | [P3922R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3922r1.pdf) | Missing deduction guide from `simd::mask` to `simd::vec` | |
 | [P3815R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3815r1.html) | Add `scope_association` concept to P3149 | |
 | [P3878R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3878r1.html) | Standard library hardening should not use the 'observe' semantic | |
-| [P3887R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3887r1.html) | Make `when_all` a Ronseal Algorithm | |
+| [P3887R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3887r1.pdf) | Make `when_all` a Ronseal Algorithm | |
 | [P3923R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3923r0.html) | Additional NB comment resolutions for Kona 2025 | |
 | [P3371R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3371r5.html) | Fix C++26 BLAS rank updates consistency | |
 | [P3391R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3391r2.html) | `constexpr std::format` | |

@@ -314,7 +314,7 @@
 | [P3860R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3860r1.html) | Proposed Resolution for NB Comment GB13-309 `atomic_ref<T>` convertibility | |
 | [P3388R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3388r3.pdf) | When Do You Know `connect` Doesn't Throw? | |
 | [P3774R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3774r1.html) | Rename `std::nontype`, and make it broadly useful | |
-| [P3819R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3819r0.html) | Remove `evaluation_exception()` from contract-violation handling | |
+| [P3819R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3819r0.pdf) | Remove `evaluation_exception()` from contract-violation handling | |
 | [P3612R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3612r1.html) | Harmonize proxy-reference operations | |
 | [P3778R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3778r0.html) | Fix for `type_order` template definition | |
 | [P1789R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1789r3.html) | Library Support for Expansion Statements | |

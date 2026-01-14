@@ -318,7 +318,7 @@
 | [P3612R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3612r1.html) | Harmonize proxy-reference operations | |
 | [P3778R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3778r0.html) | Fix for `type_order` template definition | |
 | [P1789R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1789r3.pdf) | Library Support for Expansion Statements | |
-| [P3922R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3922r1.html) | Missing deduction guide from `simd::mask` to `simd::vec` | |
+| [P3922R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3922r1.pdf) | Missing deduction guide from `simd::mask` to `simd::vec` | |
 | [P3815R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3815r1.html) | Add `scope_association` concept to P3149 | |
 | [P3878R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3878r1.html) | Standard library hardening should not use the 'observe' semantic | |
 | [P3887R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3887r1.html) | Make `when_all` a Ronseal Algorithm | |

@@ -325,7 +325,7 @@
 | [P3923R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3923r0.html) | Additional NB comment resolutions for Kona 2025 | |
 | [P3371R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3371r5.html) | Fix C++26 BLAS rank updates consistency | |
 | [P3391R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3391r2.html) | `constexpr std::format` | |
-| [P3913R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3913r1.html) | Optimize for `std::optional` in range adaptors | |
+| [P3913R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3913r1.pdf) | Optimize for `std::optional` in range adaptors | |
 
 
 ## Core Issueへの対応

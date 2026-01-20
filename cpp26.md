@@ -268,7 +268,7 @@
 | [P2988R12](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2988r12.pdf) | `std::optional<‍T&‍>` | |
 | [P3348R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3348r4.pdf) | C++26 should refer to C23 not C17 | |
 | [P3037R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3037r6.pdf) | `constexpr std::shared_ptr` and friends | |
-| [P3284R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3284r4.html) | `write_env` and `unstoppable` Sender Adaptor | |
+| [P3284R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3284r4.html) | `write_env` and `unstoppable` Sender Adaptor | 完了 |
 | [P3179R9](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3179r9.html) | Parallel Range Algorithms | |
 | [P3709R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3709r2.html) | Reconsider parallel `ranges::rotate_copy` and `ranges::reverse_copy` | |
 | [P3641R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3641r0.html) | Rename `std::observable` to `std::observable_checkpoint`, and add a feature-test macro | |

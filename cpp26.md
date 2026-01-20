@@ -281,7 +281,7 @@
 | [P2927R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2927r3.html) | Inspecting `exception_ptr` | |
 | [P3748R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3748r0.html) | Inspecting `exception_ptr` should be `constexpr` | |
 | [P2830R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2830r10.html) | Standardized Constexpr Type Ordering | |
-| [P3570R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3570r2.html) | optional variants in sender/receiver | |
+| [P3570R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3570r2.html) | optional variants in sender/receiver | 完了 |
 | [P3481R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3481r5.html) | `std::execution::bulk()` issues | |
 | [P3433R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3433r1.pdf) | Allocator Support for Operation States | |
 | [P3149R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3149r11.html) | `async_scope` - Creating scopes for non-sequential concurrency | |

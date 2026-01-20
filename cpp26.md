@@ -286,7 +286,7 @@
 | [P3433R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3433r1.pdf) | Allocator Support for Operation States | 完了 |
 | [P3149R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3149r11.html) | `async_scope` - Creating scopes for non-sequential concurrency | 完了 |
 | [P3682R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3682r0.pdf) | Remove `std::execution::split` | 完了 |
-| [P2079R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2079r10.html) | Parallel scheduler | |
+| [P2079R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2079r10.html) | Parallel scheduler | 完了 |
 | [P3557R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3557r3.html) | High-Quality Sender Diagnostics with Constexpr Exceptions | |
 | [P3560R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3560r2.html) | Error Handling in Reflection | |
 | [P3503R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3503r3.html) | Make type-erased allocator use in `promise` and `packaged_task` consistent | |

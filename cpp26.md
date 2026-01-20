@@ -297,7 +297,7 @@
 | [P3223R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3223r2.html) | Making `std::istream::ignore` less surprising | |
 | [P2781R9](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2781r9.html) | `std::constant_wrapper` | |
 | [P3697R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3697r1.html) | Minor additions to C++26 standard library hardening | |
-| [P3552R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3552r3.html) | Add a Coroutine Task Type | |
+| [P3552R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3552r3.html) | Add a Coroutine Task Type | 完了 |
 | [P1317R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1317r2.pdf) | Remove return type deduction in `std::apply` | |
 
 以下N5033

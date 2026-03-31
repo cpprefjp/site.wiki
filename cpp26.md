@@ -277,7 +277,7 @@
 | [P3480R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3480r6.pdf) | `std::simd` is a range | |
 | [P2664R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2664r11.html) | Extend `std::simd` with permutation API | |
 | [P3691R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3691r1.pdf) | Reconsider naming of the namespace for “`std::simd`” | |
-| [P3383R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3383r3.html) | `mdspan.at()` | |
+| [P3383R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3383r3.html) | `mdspan.at()` | 完了 |
 | [P2927R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2927r3.html) | Inspecting `exception_ptr` | |
 | [P3748R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3748r0.html) | Inspecting `exception_ptr` should be `constexpr` | |
 | [P2830R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2830r10.html) | Standardized Constexpr Type Ordering | |

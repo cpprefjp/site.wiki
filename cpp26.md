@@ -294,7 +294,7 @@
 | [P3111R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3111r8.html) | Atomic Reduction Operations | |
 | [P3060R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3060r3.html) | Add `std::views::indices(n)` | |
 | [P2319R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2319r5.html) | Prevent path presentation problems | |
-| [P3223R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3223r2.html) | Making `std::istream::ignore` less surprising | |
+| [P3223R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3223r2.html) | Making `std::istream::ignore` less surprising | 完了 |
 | [P2781R9](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2781r9.html) | `std::constant_wrapper` | |
 | [P3697R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3697r1.html) | Minor additions to C++26 standard library hardening | |
 | [P3552R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3552r3.html) | Add a Coroutine Task Type | 完了 |

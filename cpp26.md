@@ -308,7 +308,7 @@
 | [P3906R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3906r0.html) | C++ Standard Library Immediate Issues to be moved in Kona, Nov. 2025 | |
 | [P3016R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3016r6.html) | Resolve inconsistencies in `begin`/`end` for `valarray` and braced initializer lists | |
 | [P3567R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3567r2.html) | `flat_meow` fixes | |
-| [P3663R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3663r3.html) | Future-proof `submdspan_mapping` | |
+| [P3663R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3663r3.html) | Future-proof `submdspan_mapping` | 完了 |
 | [P3914R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3914r0.html) | Assorted NB comment resolutions for Kona 2025 | |
 | [P3836R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3836r2.html) | Make `optional<T&>` trivially copyable | |
 | [P3860R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3860r1.html) | Proposed Resolution for NB Comment GB13-309 `atomic_ref<T>` convertibility | |

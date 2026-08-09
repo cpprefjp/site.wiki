@@ -18,9 +18,9 @@
 |-------|---------|-----------------------------------------|
 | [P2238R0](https://wg21.link/p2238r0) | Core Language Working Group "tentatively ready" Issues for the November, 2020 virtual meeting | |
 | [P0330R8](https://wg21.link/p0330r8) | Literal Suffix for (signed) `size_t`. | 完了 |
-| [P2096R2](https://wg21.link/p2096r2) | Generalized wording for partial specializations. | |
-| [P2029R4](https://wg21.link/p2029r4) | Numeric and universal character escapes in character and string literals. | |
-| [P1787R6](https://wg21.link/p1787r6) | Declarations and where to find them. | |
+| [P2096R2](https://wg21.link/p2096r2) | Generalized wording for partial specializations. | 完了 |
+| [P2029R4](https://wg21.link/p2029r4) | Numeric and universal character escapes in character and string literals. | 完了 |
+| [P1787R6](https://wg21.link/p1787r6) | Declarations and where to find them. | 完了 |
 | [P1102R2](https://wg21.link/p1102r2) | Down with `()`! | 完了 |
 | [P1938R3](https://wg21.link/p1938r3) | if consteval | 完了 |
 | [P1401R5](https://wg21.link/p1401r5) | Narrowing contextual conversions to `bool` | 完了 |
@@ -55,7 +55,7 @@
 | [P2290R3](https://wg21.link/p2290r3) | Delimited escape sequences | 完了 |
 | [P2448R2](https://wg21.link/p2448r2) | Relaxing some `constexpr` restrictions | 完了 |
 | [P2266R3](https://wg21.link/p2266r3) | Simpler implicit move | 完了 |
-| [P2071R2](https://wg21.link/p2071r2) | Named universal character escapes | |
+| [P2071R2](https://wg21.link/p2071r2) | Named universal character escapes | 完了 |
 | [P1169R4](https://wg21.link/p1169r4) | static `operator()` | 完了 |
 | [P1467R9](https://wg21.link/p1467r9) | Extended floating-point types and standard names | 完了 |
 | [P2582R1](https://wg21.link/p2582r1) | Wording for class template argument deduction from inherited constructors | 完了 |
@@ -82,7 +82,7 @@
 |-------|---------|-----------------------------------------|
 | [P2796R0](https://wg21.link/p2796r0) | Core Language Working Group "ready" Issues for the February, 2023 meeting | |
 | [P2647R1](https://wg21.link/p2647r1) | Permitting static constexpr variables in constexpr functions | 完了 |
-| [P2736R2](https://wg21.link/p2736r2) | Referencing The Unicode Standard | |
+| [P2736R2](https://wg21.link/p2736r2) | Referencing The Unicode Standard | 完了 |
 | [P2788R0](https://wg21.link/p2788r0) | Linkage for modular constants | |
 | [P2797R0](https://wg21.link/p2797r0) | Proposed resolution for CWG2692 Static and explicit object member functions with the same parameter-type-lists | |
 
@@ -106,9 +106,9 @@
 | [P2385R0](https://wg21.link/p2385r0) | C++ Standard Library Issues to be moved in Virtual Plenary, June 2021 | |
 | [P1132R8](https://wg21.link/p1132r8) | `out_ptr` - a scalable output pointer abstraction | 完了 |
 | [P1328R1](https://wg21.link/p1328r1) | Making `std::type_info::operator==` `constexpr` | 完了 |
-| [P0448R4](https://wg21.link/p0448r4) | A `strstream` replacement using `span` as buffer | |
+| [P0448R4](https://wg21.link/p0448r4) | A `strstream` replacement using `span` as buffer | 完了 |
 | [P1425R4](https://wg21.link/p1425r4) | Iterators pair constructors for `stack` and `queue` | 完了 |
-| [P1518R2](https://wg21.link/p1518r2) | Stop overconstraining allocators in container deduction guides | |
+| [P1518R2](https://wg21.link/p1518r2) | Stop overconstraining allocators in container deduction guides | 完了 |
 | [P0401R6](https://wg21.link/p0401r6) | Providing size feedback in the Allocator interface | 完了 |
 | [P1659R3](https://wg21.link/p1659r3) | `starts_with` and `ends_with` | 完了 |
 | [P1951R1](https://wg21.link/p1951r1) | Default Arguments for `pair`'s Forwarding Constructor | 完了 |
@@ -126,7 +126,7 @@
 | [P2301R1](https://wg21.link/p2301r1) | Add a pmr alias for `std::stacktrace` | 完了 |
 | [P2321R2](https://wg21.link/p2321r2) | `zip` | 完了 |
 | [P2340R1](https://wg21.link/p2340r1) | Clarifying the status of the "C headers" | |
-| [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | |
+| [P2393R1](https://wg21.link/p2393r1) | Cleaning up integer-class types | 完了 |
 | [P2401R0](https://wg21.link/p2401r0) | Add a conditional noexcept specification to std::exchange | 完了 |
 | [P2231R1](https://wg21.link/p2231r1) | Missing `constexpr` in `std::optional` and `std::variant` | 完了 |
 
@@ -171,7 +171,7 @@
 | [P2322R6](https://wg21.link/p2322r6) | `ranges::fold` | 完了 |
 | [P2374R4](https://wg21.link/p2374r4) | `views::cartesian_product` | 完了 |
 | [P2540R1](https://wg21.link/p2540r1) | Empty Product for certain Views | 完了 |
-| [P2404R3](https://wg21.link/p2404r3) | Move-only types for `equality_comparable_with`, `totally_ordered_with`, and `three_way_comparable_with` | |
+| [P2404R3](https://wg21.link/p2404r3) | Move-only types for `equality_comparable_with`, `totally_ordered_with`, and `three_way_comparable_with` | 完了 |
 | [P2408R5](https://wg21.link/p2408r5) | Ranges iterators as inputs to non-Ranges algorithms | |
 | [P2417R2](https://wg21.link/p2417r2) | A more constexpr bitset | 完了 |
 | [P2419R2](https://wg21.link/p2419r2) | Clarify handling of encodings in localized formatting of chrono types | |
@@ -189,7 +189,7 @@
 | [P2520R0](https://wg21.link/p2520r0) | `move_iterator<T*>` should be a random access iterator | 完了 |
 | [P2549R1](https://wg21.link/p2549r1) | `std::unexpected<E>` should have `error()` as member accessor | 完了 |
 | [P2585R1](https://wg21.link/p2585r1) | Improving default container formatting | 完了 |
-| [P2590R2](https://wg21.link/p2590r2) | Explicit lifetime management | |
+| [P2590R2](https://wg21.link/p2590r2) | Explicit lifetime management | 完了 |
 
 以下N4929
 
@@ -197,10 +197,10 @@
 |-------|---------|-----------------------------------------|
 | [P2703R0](https://wg21.link/p2703r0) | C++ Standard Library Issues to be moved in Kona, Nov. 2022 | |
 | [P2704R0](https://wg21.link/p2704r0) | C++ Standard Library Immediate Issues to be moved in Kona, Nov. 2022 | |
-| [P2602R2](https://wg21.link/p2602r2) | Poison Pills are Too Toxic | |
+| [P2602R2](https://wg21.link/p2602r2) | Poison Pills are Too Toxic | 完了 |
 | [P2167R3](https://wg21.link/p2167r3) | Improved Proposed Wording for LWG 2114 (contextually convertible to `bool`) | |
 | [P2539R4](https://wg21.link/p2539r4) | Should the output of `std::print` to a terminal be synchronized with the underlying stream? | 完了 |
-| [P1264R2](https://wg21.link/p1264r2) | Revising the wording of stream input operations | |
+| [P1264R2](https://wg21.link/p1264r2) | Revising the wording of stream input operations | 完了 |
 | [P2505R5](https://wg21.link/p2505r5) | Monadic Functions for `std::expected` | 完了 |
 | [P2696R0](https://wg21.link/p2696r0) | Introduce Cpp17Swappable as additional convenience requirements | |
 
@@ -218,9 +218,9 @@
 | [P2675R1](https://wg21.link/p2675r1) | `format`'s width estimation is too approximate and not forward compatible | |
 | [P2572R1](https://wg21.link/p2572r1) | `std::format` fill character allowances | |
 | [P2693R1](https://wg21.link/p2693r1) | Formatting `thread::id` and `stacktrace` | 完了 |
-| [P2679R2](https://wg21.link/p2679r2) | Fixing `std::start_lifetime_as` for arrays | |
-| [P2674R1](https://wg21.link/p2674r1) | A trait for implicit lifetime types | |
-| [P2655R3](https://wg21.link/p2655r3) | `common_reference_t` of reference_wrapper Should Be a Reference Type | |
+| [P2679R2](https://wg21.link/p2679r2) | Fixing `std::start_lifetime_as` for arrays | 完了 |
+| [P2674R1](https://wg21.link/p2674r1) | A trait for implicit lifetime types | 完了 |
+| [P2655R3](https://wg21.link/p2655r3) | `common_reference_t` of reference_wrapper Should Be a Reference Type | 完了 |
 | [P2652R2](https://wg21.link/p2652r2) | Disallow User Specialization of `allocator_traits` | |
 | [P2787R1](https://wg21.link/p2787r1) | `pmr::generator` - Promise Types are not Values | 完了 |
 | [P2614R2](https://wg21.link/p2614r2) | Deprecate `numeric_limits::has_denorm` | 完了 |
@@ -240,7 +240,7 @@
 | [P2533R0](https://wg21.link/p2533r0) | Core Language Working Group "ready" Issues for the February, 2022 meeting | | <!-- N4911 -->
 | [P2622R0](https://wg21.link/p2622r0) | Core Language Working Group "ready" Issues for the July, 2022 meeting | | <!-- 以下N4918 -->
 | [P2468R2](https://wg21.link/p2468r2) | The Equality Operator You Are Looking For | |
-| [P2327R1](https://wg21.link/p2327r1) | De-deprecating volatile compound operations | |
+| [P2327R1](https://wg21.link/p2327r1) | De-deprecating volatile compound operations | 完了 |
 | [P2280R4](https://wg21.link/p2280r4) | Using unknown pointers and references in constant expressions | |
 | [P2493R0](https://wg21.link/p2493r0) | Missing feature test macros for C++20 core papers | |
 | [P2513R3](https://wg21.link/p2513r3) | `char8_t` Compatibility and Portability Fix | |
@@ -252,7 +252,7 @@
 | issue | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|----------------------------------------------|
 | [P2450R0](https://wg21.link/p2450r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Oct. 2021 | |
-| [P2372R3](https://wg21.link/p2372r3) | Fixing locale handling in chrono formatters | |
+| [P2372R3](https://wg21.link/p2372r3) | Fixing locale handling in chrono formatters | 完了 |
 | [P2415R2](https://wg21.link/p2415r2) | What is a view? | 完了 |
-| [P2418R2](https://wg21.link/p2418r2) | Add support for `std::generator`-like types to `std::format` | |
+| [P2418R2](https://wg21.link/p2418r2) | Add support for `std::generator`-like types to `std::format` | 完了 |
 | [P2432R1](https://wg21.link/p2432r1) | fix `istream_view` | |

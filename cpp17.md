@@ -151,7 +151,7 @@
 | [P0607R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0607r0.html) | inline variables for the standard library | 完了 |
 | [P0618R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0618r0.html) | Deprecating `<codecvt>` | 完了 |
 | [P0599R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0599r1.pdf) | `noexcept` for `hash` functions | |
-| [P0433R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0433r2.html) | Integrating template deduction for class templates into the standard library | |
+| [P0433R2](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0433r2.html) | Integrating template deduction for class templates into the standard library | 完了 |
 | [P0558R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0558r1.pdf) | Resolving `atomic<T>` named base class inconsistencies | 完了 |
 | [P0548R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0548r1.pdf) | `common_type` and `duration` | 完了 |
 
@@ -290,7 +290,7 @@
 | [P0612R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0612r0.html) | NB comment CH 2: volatile | |
 | [P0613R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0613r0.html) | NB comment GB15: Resolution of Core Issue 2011 | |
 | [P0615R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0615r0.html) | Renaming for structured bindings | 完了 |
-| [P0620R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0620r0.html) | Drafting for class template argument deduction issues | |
+| [P0620R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0620r0.html) | Drafting for class template argument deduction issues | 完了 |
 | [P0270R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0270r3.html) | Removing C dependencies from signal handler wording | |
 | [P0250R3](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0250r3.html) | Wording improvements for initialization and thread ids | |
 | | `__cplusplus`マクロの値を`201402L`から`201703L`に更新 | 完了 |
@@ -310,7 +310,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2277][cwg2277] | Ambiguity inheriting constructors with default arguments (no changes, resolved by 2273) | |
 | [2287][cwg2287] | Pointer-interconvertibility in non-standard-layout unions | |
 | [2290][cwg2290] | Unclear specification for overload resolution and deleted special member functions | |
-| [P0702R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0702r1.html) | Language support for constructor template argument deduction | |
+| [P0702R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0702r1.html) | Language support for constructor template argument deduction | 完了 |
 | [P0727R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0727r0.html) | Temporary objects vs temporary expressions | |
 | [2342][cwg2342] | Reference reinterpret_cast and pointer-interconvertibility | |
 | [1862][cwg1862] | Determining "corresponding members" for friendship | |
@@ -719,7 +719,7 @@ C++17の規格書には入らないが、実際にはC++17に含まれる変更�
 | [2901][lwg2901] | `variant`s cannot properly support allocators | |
 | [2956][lwg2956] | `filesystem::canonical()` still defined in terms of `absolute(p, base)` | 完了 |
 | [2952][lwg2952] | `iterator_traits` should work for pointers to cv `T` | 完了 |
-| [P0682R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0682r1.html) | Repairing elementary string conversions | |
+| [P0682R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0682r1.html) | Repairing elementary string conversions | 完了 |
 | [P0739R0](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0739r0.html) | Some improvements to class template argument deduction integration into the standard library | 完了 |
 | [2870][lwg2870] | Default value of parameter theta of polar should be dependent | |
 | [2935][lwg2935] | What should `create_directories` do when `p` already exists but is not a directory? | |

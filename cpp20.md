@@ -705,7 +705,7 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 
 | CWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
-| [P1787R6](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1787r6.html) | Declarations and where to find them | |
+| [P1787R6](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1787r6.html) | Declarations and where to find them | 完了 |
 
 [cwg1893]: https://wg21.cmeerw.net/cwg/issue1893
 [cwg1910]: https://wg21.cmeerw.net/cwg/issue1910
@@ -1009,12 +1009,12 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3117][lwg3117] | Missing `packaged_task` deduction guides | 完了 |
 | [2839][lwg2839] | Self-move-assignment of library types, again | |
 | [P2315R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2021/p2315r0.html) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2021 | |
-| [P2231R1](https://wg21.link/p2231r1) | Missing `constexpr` in `std::optional` and `std::variant` | |
-| [P2216R3](https://wg21.link/p2216r3) | `std::format` improvements | |
+| [P2231R1](https://wg21.link/p2231r1) | Missing `constexpr` in `std::optional` and `std::variant` | 完了 |
+| [P2216R3](https://wg21.link/p2216r3) | `std::format` improvements | 完了 |
 | [P2281R1](https://wg21.link/p2281r1) | Clarifying range adaptor objects | |
 | [P2328R1](https://wg21.link/p2328r1) | `join_view` should join all views of ranges | 完了 |
 | [P2325R3](https://wg21.link/p2325r3) | Views should not be required to be default constructible | 完了 |
-| [P2210R2](https://wg21.link/p2210r2) | Superior String Splitting | |
+| [P2210R2](https://wg21.link/p2210r2) | Superior String Splitting | 完了 |
 | [P2367R0](https://wg21.link/p2367r0) | Remove misuses of list-initialization from Clause 24 | 完了 |
 
 

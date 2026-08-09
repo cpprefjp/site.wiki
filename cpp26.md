@@ -24,14 +24,14 @@
 |-------|--------|----|
 | [P2922R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2922r0.html) | Core Language Working Group "ready" Issues for the June, 2023 meeting | |
 | [P2621R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2621r2.pdf) | UB? In my Lexer? | |
-| [P1854R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1854r4.pdf) | Making non-encodable string literals ill-formed | |
-| [P2361R6](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2361r6.pdf) | Unevaluated strings | |
-| [P2558R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2558r2.html) | Add @, $, and \` to the basic character set | |
+| [P1854R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1854r4.pdf) | Making non-encodable string literals ill-formed | 完了 |
+| [P2361R6](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2361r6.pdf) | Unevaluated strings | 完了 |
+| [P2558R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2558r2.html) | Add @, $, and \` to the basic character set | 完了 |
 | [P2738R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2738r1.pdf) | `constexpr` cast from `void*`: towards `constexpr` type-erasure | 完了 |
 | [P2915R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2915r0.pdf) | Proposed resolution for CWG1223 | |
 | [P2552R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2552r3.pdf) | On the ignorability of standard attributes | 完了 |
 | [P2752R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2752r3.html) | Static storage for braced initializers | 完了 |
-| [P2741R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2741r3.pdf) | User-generated `static_assert` messages | |
+| [P2741R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2741r3.pdf) | User-generated `static_assert` messages | 完了 |
 | [P2169R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2169r4.pdf) | A nice placeholder with no name | 完了 |
 
 以下N4972
@@ -64,7 +64,7 @@
 | [P3345R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3345r0.html) | Core Language Working Group "ready" Issues for the June, 2024 meeting | |
 | [P2747R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2747r2.html) | constexpr placement new | 完了 |
 | [P3144R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3144r2.pdf) | Deleting a Pointer to an Incomplete Type Should be Ill-formed |  完了 |
-| [P2963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2963r3.pdf) | Ordering of constraints involving fold expressions | |
+| [P2963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2963r3.pdf) | Ordering of constraints involving fold expressions | 完了 |
 | [P0963R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0963r3.html) | Structured binding declaration as a condition | 完了 |
 
 以下N5002
@@ -86,11 +86,11 @@
 |-------|--------|----|
 | [P3638R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3638r0.html) | Core Language Working Group "ready" Issues for the February, 2025 meeting | |
 | [P3542R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3542r0.html) | Abolish the term "converting constructor" | |
-| [P3074R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3074r7.html) | trivial unions (was `std::uninitialized`) | |
-| [P1494R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1494r5.html) | Partial program correctness | |
+| [P3074R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3074r7.html) | trivial unions (was `std::uninitialized`) | 完了 |
+| [P1494R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1494r5.html) | Partial program correctness | 完了 |
 | [P2900R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2900r14.pdf) | Contracts for C++ | 言語は一旦完了 (追記するかも？)、ライブラリはまだ |
 | [P3475R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3475r2.pdf) | Defang and deprecate `memory_order::consume` | 完了 |
-| [P2841R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2841r7.pdf) | Concept and variable-template template-parameters | |
+| [P2841R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2841r7.pdf) | Concept and variable-template template-parameters | 完了 |
 | [P2786R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2786r13.html) | Trivial Relocatability For C++26 | 対応しない。C++29に先送り |
 | [P1967R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1967r14.html) | `#embed` - a simple, scannable preprocessor-based resource acquisition method | 完了 |
 
@@ -99,15 +99,15 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|--------|----|
 | [P3752R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3752r0.html) | Core Language Working Group “ready” Issues for the June, 2025 meeting | |
-| [P3618R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3618r0.html) | Allow attaching main to the global module | |
-| [P2996R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2996r13.html) | Reflection for C++26 | |
-| [P3394R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3394r4.html) | Annotations for Reflection | |
-| [P3293R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3293r3.html) | Splicing a base class subobject | |
-| [P3491R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3491r3.html) | `define_static_{string,object,array}` | |
-| [P1306R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1306r5.html) | Expansion Statements | |
-| [P3096R12](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3096r12.pdf) | Function Parameter Reflection in Reflection for C++26 | |
-| [P3533R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3533r2.html) | `constexpr` virtual inheritance | |
-| [P2843R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2843r3.pdf) | Preprocessing is never undefined | |
+| [P3618R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3618r0.html) | Allow attaching main to the global module | 完了 |
+| [P2996R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2996r13.html) | Reflection for C++26 | 完了 |
+| [P3394R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3394r4.html) | Annotations for Reflection | 完了 |
+| [P3293R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3293r3.html) | Splicing a base class subobject | 完了 |
+| [P3491R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3491r3.html) | `define_static_{string,object,array}` | 完了 |
+| [P1306R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1306r5.html) | Expansion Statements | 完了 |
+| [P3096R12](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3096r12.pdf) | Function Parameter Reflection in Reflection for C++26 | 完了 |
+| [P3533R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3533r2.html) | `constexpr` virtual inheritance | 完了 |
+| [P2843R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2843r3.pdf) | Preprocessing is never undefined | 完了 |
 
 以下N5033
 
@@ -115,8 +115,8 @@
 |-------|--------|----|
 | [P3921R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3921r0.html) | Core Language Working Group "ready" Issues for the November, 2025 meeting | |
 | [P3920R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3920r0.html) | Wording for NB comment resolution on trivial relocation | 完了。C++29に先送り |
-| [P3868R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3868r1.html) | Allow `#line` before module declarations | |
-| [P3684R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3684r1.html) | Fix erroneous behaviour termination semantics for C++26 | |
+| [P3868R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3868r1.html) | Allow `#line` before module declarations | 完了 |
+| [P3684R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3684r1.html) | Fix erroneous behaviour termination semantics for C++26 | 完了 |
 
 以下N5047
 
@@ -124,14 +124,14 @@
 |-------|--------|----|
 | [P4160R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4160r0.html) | Core Language Working Group "ready" Issues for the March, 2026 meeting | |
 | [P3924R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3924r1.html) | Fix inappropriate font choices for "declaration" | |
-| [P4136R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4136r2.pdf) | `#line` is not in line with existing implementation | |
-| [P4004R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4004r1.pdf) | Reconsider CWG 1395 "Partial ordering of variadic templates reconsidered" | |
-| [P3865R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3865r3.pdf) | Class template argument deduction (CTAD) for type template template parameters | |
-| [P3598R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3598r0.pdf) | CWG 3158 – `const`-ification of Splice Expressions | |
+| [P4136R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4136r2.pdf) | `#line` is not in line with existing implementation | 完了 |
+| [P4004R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4004r1.pdf) | Reconsider CWG 1395 "Partial ordering of variadic templates reconsidered" | 完了 |
+| [P3865R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3865r3.pdf) | Class template argument deduction (CTAD) for type template template parameters | 完了 |
+| [P3598R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3598r0.pdf) | CWG 3158 – `const`-ification of Splice Expressions | 完了 |
 | [P3726R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3726r2.html) | Adjustments to Union Lifetime Rules | |
 | [P4143R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4143r0.html) | Constant evaluation when? | |
 | [P4149R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4149r1.html) | Define "immediate context" | |
-| [P3769R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3769r1.html) | Clarification of placement new deallocation | |
+| [P3769R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3769r1.html) | Clarification of placement new deallocation | 完了 |
 
 
 ## ライブラリ機能の提案文書への対応
@@ -155,13 +155,13 @@
 | [P2013R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2013r5.html) | Freestanding Language: Optional `::operator new` | |
 | [P0493R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0493r4.pdf) | Atomic maximum/minimum | (→P0493R5) |
 | [P2363R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2363r5.html) | Extending associative containers with the remaining heterogeneous overloads | 完了 |
-| [P1901R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1901r2.html) | Enabling the Use of `weak_ptr` as Keys in Unordered Associative Containers | |
-| [P1885R12](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1885r12.pdf) | Naming Text Encodings to Demystify Them | |
+| [P1901R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1901r2.html) | Enabling the Use of `weak_ptr` as Keys in Unordered Associative Containers | 完了 |
+| [P1885R12](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1885r12.pdf) | Naming Text Encodings to Demystify Them | 完了 |
 | [P0792R14](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0792r14.html) | `function_ref`: a type-erased callable reference | 完了 |
 | [P2874R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2874r2.pdf) | Mandating Annex D | |
-| [P2757R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2757r3.html) | Type checking format args | |
-| [P2637R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2637r3.html) | Member `visit` | |
-| [P2641R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2641r4.html) | Checking if a union alternative is active | |
+| [P2757R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2757r3.html) | Type checking format args | 完了 |
+| [P2637R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2637r3.html) | Member `visit` | 完了 |
+| [P2641R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2641r4.html) | Checking if a union alternative is active | 完了 |
 | [P1759R6](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1759r6.html) | Native handles and file streams | 完了 |
 | [P2697R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2697r1.pdf) | Interfacing `bitset` with `string_view` | 完了 |
 | [P1383R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1383r2.pdf) | More `constexpr` for `<cmath>` and `<complex>` | 完了 |
@@ -177,10 +177,10 @@
 | [P0543R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0543r3.html) | Saturation arithmetic | 完了 |
 | [P2407R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2407r5.html) | Freestanding Library: Partial Classes | |
 | [P2546R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2546r5.html) | Debugging Support | 完了 |
-| [P2905R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2905r2.html) | Runtime format strings (as defect report) | |
+| [P2905R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2905r2.html) | Runtime format strings (as defect report) | 完了 |
 | [P2918R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2918r2.html) | Runtime format strings II | 完了 |
 | [P2909R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2909r4.html) | Fix formatting of code units as integers (Dude, where's my char?) (as defect report) | |
-| [P0952R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0952r2.html) | A new specification for std::generate_canonical | |
+| [P0952R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0952r2.html) | A new specification for std::generate_canonical | 完了 |
 | [P2447R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2447r6.html) | `std::span` over an initializer list | 完了 |
 | [P2821R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2821r5.html) | `span.at()` | 完了 |
 | [P2868R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2868r3.pdf) | Remove Deprecated `std::allocator` Typedef From C++26 | 完了 |
@@ -207,7 +207,7 @@
 | [P2845R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2845r8.html) | Formatting of `std::filesystem::path` | 完了 |
 | [P0493R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0493r5.pdf) | Atomic minimum/maximum | 完了 |
 | [P2542R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2542r8.html) | `views::concat` | 完了 |
-| [P2591R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2591r5.html) | Concatenation of strings and string views | |
+| [P2591R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2591r5.html) | Concatenation of strings and string views | 完了 |
 | [P2248R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2248r8.html) | Enabling list-initialization for algorithms | 完了 |
 | [P2810R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2810r4.html) | `is_debugger_present` `is_replaceable` | 完了 |
 | [P1068R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1068r11.pdf) | Vector API for random number generation | 完了 |
@@ -222,10 +222,10 @@
 | [P3341R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3341r0.html) | C++ Standard Library Ready Issues to be moved in St. Louis, Jun. 2024 | |
 | [P2997R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2997r1.html) | Removing the common reference requirement from the indirectly invocable concepts | 完了 |
 | [P2389R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2389r2.html) | `dextents` Index Type Parameter | 完了 |
-| [P3168R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3168r2.html) | Give `std::optional` Range Support | |
+| [P3168R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3168r2.html) | Give `std::optional` Range Support | 完了 |
 | [P3217R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3217r0.html) | Adjoints to "Enabling list-initialization for algorithms": `find_last` | 完了 |
 | [P2985R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2985r0.html) | A type trait for detecting virtual base classes | 完了 |
-| [P0843R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0843r14.html) | `inplace_vector` | |
+| [P0843R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0843r14.html) | `inplace_vector` | 完了 |
 | [P3235R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3235r3.html) | `std::print` more types faster with less memory | 完了 |
 | [P2968R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2968r2.html) | Make `std::ignore` a first-class object | 完了 |
 | [P2075R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2075r6.html) | Philox as an extension of the C++ RNG engines | 完了 |
@@ -238,9 +238,9 @@
 |-------|--------|----|
 | [P3504R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3504r0.html) | C++ Standard Library Ready Issues to be moved in Wrocław, Nov. 2024 | |
 | [P3136R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3136r1.html) | Retiring niebloids | |
-| [P3138R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3138r5.html) | `views::cache_latest` | |
+| [P3138R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3138r5.html) | `views::cache_latest` | 完了 |
 | [P3379R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3379r0.html) | Constrain `std::expected` equality operators | 完了 |
-| [P2862R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2862r1.html) | `text_encoding::name()` should never return null values | |
+| [P2862R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2862r1.html) | `text_encoding::name()` should never return null values | 完了 |
 | [P2897R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2897r7.html) | `aligned_accessor`: An `mdspan` accessor expressing pointer over-alignment | 完了 |
 | [P3355R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3355r1.html) | Fix `submdspan` for C++26 | 完了 |
 | [P3222R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3222r0.html) | Fix C++26 by adding transposed special cases for P2642 layouts | 完了 |
@@ -250,9 +250,9 @@
 | [P3323R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3323r1.html) | cv-qualified types in `atomic` and `atomic_ref` | 完了 |
 | [P3508R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3508r0.html) | Wording for "`constexpr` for specialized memory algorithms") | 完了 |
 | [P3369R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3369r0.html) | `constexpr` for `uninitialized_default_construct` | 完了 |
-| [P3370R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3370r1.html) | Add new library headers from C23 | |
+| [P3370R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3370r1.html) | Add new library headers from C23 | 完了 |
 | [P3309R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3309r3.html) | `constexpr atomic` and `atomic_ref` | 完了 |
-| [P1928R15](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1928r15.pdf) | `std::simd` — merge data-parallel types from the Parallelism TS 2 | |
+| [P1928R15](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p1928r15.pdf) | `std::simd` — merge data-parallel types from the Parallelism TS 2 | 完了 |
 | [P3325R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3325r5.html) | A Utility for Creating Execution Environments | 完了 |
 
 以下N5009
@@ -263,40 +263,40 @@
 | [P3137R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3137r3.html) | `views::to_input` | 完了 |
 | [P0472R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0472r3.pdf) | Put `std::monostate` in `<utility>` | |
 | [P3349R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3349r1.html) | Converting contiguous iterators to pointers | 完了 |
-| [P3372R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3372r3.html) | `constexpr` containers and adaptors | |
+| [P3372R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3372r3.html) | `constexpr` containers and adaptors | 完了 |
 | [P3378R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3378r2.html) | `constexpr` exception types | 完了 |
-| [P3441R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3441r2.html) | Rename `simd_split` to `simd_chunk` | |
-| [P3287R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3287r3.pdf) | Exploration of namespaces for `std::simd` | |
+| [P3441R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3441r2.html) | Rename `simd_split` to `simd_chunk` | 完了 |
+| [P3287R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3287r3.pdf) | Exploration of namespaces for `std::simd` | 完了 |
 | [P2976R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2976r1.html) | Freestanding Library: algorithm, numeric, and random | |
 | [P3430R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3430r3.pdf) | SIMD issues: explicit, unsequenced, identity-element position, and members of disabled SIMD | |
-| [P2663R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2663r7.html) | Interleaved complex values support in `std::simd` | |
-| [P2933R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2933r4.html) | Extend `<bit>` header function with overloads for `std::simd` | |
-| [P2846R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2846r6.pdf) | `reserve_hint`: Eagerly reserving memory for not-quite-sized lazy ranges | |
-| [P3471R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3471r4.html) | Standard Library Hardening | |
-| [P0447R28](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0447r28.html) | Introduction of `std::hive` to the standard library | |
-| [P3019R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3019r14.pdf) | `indirect` and `polymorphic`: Vocabulary Types for Composite Class Design | |
+| [P2663R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2663r7.html) | Interleaved complex values support in `std::simd` | 完了 |
+| [P2933R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2933r4.html) | Extend `<bit>` header function with overloads for `std::simd` | 完了 |
+| [P2846R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2846r6.pdf) | `reserve_hint`: Eagerly reserving memory for not-quite-sized lazy ranges | 完了 |
+| [P3471R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3471r4.html) | Standard Library Hardening | 完了 |
+| [P0447R28](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p0447r28.html) | Introduction of `std::hive` to the standard library | 完了 |
+| [P3019R14](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3019r14.pdf) | `indirect` and `polymorphic`: Vocabulary Types for Composite Class Design | 完了 |
 
 以下N5015
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|--------|----|
 | [P3742R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3742r0.html) | C++ Standard Library Issues to be moved in Sofia, Jun. 2025 | |
-| [P2988R12](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2988r12.pdf) | `std::optional<‍T&‍>` | |
-| [P3348R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3348r4.pdf) | C++26 should refer to C23 not C17 | |
-| [P3037R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3037r6.pdf) | `constexpr std::shared_ptr` and friends | |
+| [P2988R12](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2988r12.pdf) | `std::optional<‍T&‍>` | 完了 |
+| [P3348R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3348r4.pdf) | C++26 should refer to C23 not C17 | 完了 |
+| [P3037R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3037r6.pdf) | `constexpr std::shared_ptr` and friends | 完了 |
 | [P3284R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3284r4.html) | `write_env` and `unstoppable` Sender Adaptor | 完了 |
-| [P3179R9](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3179r9.html) | Parallel Range Algorithms | |
-| [P3709R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3709r2.html) | Reconsider parallel `ranges::rotate_copy` and `ranges::reverse_copy` | |
-| [P3641R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3641r0.html) | Rename `std::observable` to `std::observable_checkpoint`, and add a feature-test macro | |
-| [P3044R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3044r2.pdf) | sub-`string_view` from `string` | |
-| [P2876R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2876r3.html) | Proposal to extend `std::simd` with more constructors and accessors | |
-| [P3480R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3480r6.pdf) | `std::simd` is a range | |
-| [P2664R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2664r11.html) | Extend `std::simd` with permutation API | |
-| [P3691R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3691r1.pdf) | Reconsider naming of the namespace for “`std::simd`” | |
+| [P3179R9](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3179r9.html) | Parallel Range Algorithms | 完了 |
+| [P3709R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3709r2.html) | Reconsider parallel `ranges::rotate_copy` and `ranges::reverse_copy` | 完了 |
+| [P3641R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3641r0.html) | Rename `std::observable` to `std::observable_checkpoint`, and add a feature-test macro | 完了 |
+| [P3044R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3044r2.pdf) | sub-`string_view` from `string` | 完了 |
+| [P2876R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2876r3.html) | Proposal to extend `std::simd` with more constructors and accessors | 完了 |
+| [P3480R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3480r6.pdf) | `std::simd` is a range | 完了 |
+| [P2664R11](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2664r11.html) | Extend `std::simd` with permutation API | 完了 |
+| [P3691R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3691r1.pdf) | Reconsider naming of the namespace for “`std::simd`” | 完了 |
 | [P3383R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3383r3.html) | `mdspan.at()` | 完了 |
-| [P2927R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2927r3.html) | Inspecting `exception_ptr` | |
-| [P3748R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3748r0.html) | Inspecting `exception_ptr` should be `constexpr` | |
-| [P2830R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2830r10.html) | Standardized Constexpr Type Ordering | |
+| [P2927R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2927r3.html) | Inspecting `exception_ptr` | 完了 |
+| [P3748R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3748r0.html) | Inspecting `exception_ptr` should be `constexpr` | 完了 |
+| [P2830R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2830r10.html) | Standardized Constexpr Type Ordering | 完了 |
 | [P3570R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3570r2.html) | optional variants in sender/receiver | 完了 |
 | [P3481R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3481r5.html) | `std::execution::bulk()` issues | 完了 |
 | [P3433R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3433r1.pdf) | Allocator Support for Operation States | 完了 |
@@ -304,17 +304,17 @@
 | [P3682R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3682r0.pdf) | Remove `std::execution::split` | 完了 |
 | [P2079R10](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2079r10.html) | Parallel scheduler | 完了 |
 | [P3557R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3557r3.html) | High-Quality Sender Diagnostics with Constexpr Exceptions | 完了 |
-| [P3560R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3560r2.html) | Error Handling in Reflection | |
-| [P3503R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3503r3.html) | Make type-erased allocator use in `promise` and `packaged_task` consistent | |
-| [P3008R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3008r6.html) | Atomic floating-point min/max | |
-| [P3111R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3111r8.html) | Atomic Reduction Operations | |
-| [P3060R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3060r3.html) | Add `std::views::indices(n)` | |
-| [P2319R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2319r5.html) | Prevent path presentation problems | |
+| [P3560R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3560r2.html) | Error Handling in Reflection | 完了 |
+| [P3503R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3503r3.html) | Make type-erased allocator use in `promise` and `packaged_task` consistent | 完了 |
+| [P3008R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3008r6.html) | Atomic floating-point min/max | 完了 |
+| [P3111R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3111r8.html) | Atomic Reduction Operations | 完了 |
+| [P3060R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3060r3.html) | Add `std::views::indices(n)` | 完了 |
+| [P2319R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2319r5.html) | Prevent path presentation problems | 完了 |
 | [P3223R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3223r2.html) | Making `std::istream::ignore` less surprising | 完了 |
-| [P2781R9](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2781r9.html) | `std::constant_wrapper` | |
-| [P3697R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3697r1.html) | Minor additions to C++26 standard library hardening | |
+| [P2781R9](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2781r9.html) | `std::constant_wrapper` | 完了 |
+| [P3697R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3697r1.html) | Minor additions to C++26 standard library hardening | 完了 |
 | [P3552R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3552r3.html) | Add a Coroutine Task Type | 完了 |
-| [P1317R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1317r2.pdf) | Remove return type deduction in `std::apply` | |
+| [P1317R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1317r2.pdf) | Remove return type deduction in `std::apply` | 完了 |
 
 以下N5033
 
@@ -322,26 +322,26 @@
 |-------|--------|----|
 | [P3905R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3905r0.html) | C++ Standard Library Ready Issues to be moved in Kona, Nov. 2025 | |
 | [P3906R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3906r0.html) | C++ Standard Library Immediate Issues to be moved in Kona, Nov. 2025 | |
-| [P3016R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3016r6.html) | Resolve inconsistencies in `begin`/`end` for `valarray` and braced initializer lists | |
-| [P3567R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3567r2.html) | `flat_meow` fixes | |
+| [P3016R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3016r6.html) | Resolve inconsistencies in `begin`/`end` for `valarray` and braced initializer lists | 完了 |
+| [P3567R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3567r2.html) | `flat_meow` fixes | 完了 |
 | [P3663R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3663r3.html) | Future-proof `submdspan_mapping` | 完了 |
-| [P3914R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3914r0.html) | Assorted NB comment resolutions for Kona 2025 | |
-| [P3836R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3836r2.html) | Make `optional<T&>` trivially copyable | |
+| [P3914R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3914r0.html) | Assorted NB comment resolutions for Kona 2025 | 完了 |
+| [P3836R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3836r2.html) | Make `optional<T&>` trivially copyable | 完了 |
 | [P3860R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3860r1.html) | Proposed Resolution for NB Comment GB13-309 `atomic_ref<T>` convertibility | |
 | [P3388R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3388r3.pdf) | When Do You Know `connect` Doesn't Throw? | 完了 |
 | [P3774R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3774r1.html) | Rename `std::nontype`, and make it broadly useful | 完了 |
-| [P3819R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3819r0.pdf) | Remove `evaluation_exception()` from contract-violation handling | |
-| [P3612R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3612r1.html) | Harmonize proxy-reference operations | |
-| [P3778R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3778r0.html) | Fix for `type_order` template definition | |
-| [P1789R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1789r3.pdf) | Library Support for Expansion Statements | |
-| [P3922R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3922r1.pdf) | Missing deduction guide from `simd::mask` to `simd::vec` | |
+| [P3819R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3819r0.pdf) | Remove `evaluation_exception()` from contract-violation handling | 完了 |
+| [P3612R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3612r1.html) | Harmonize proxy-reference operations | 完了 |
+| [P3778R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3778r0.html) | Fix for `type_order` template definition | 完了 |
+| [P1789R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p1789r3.pdf) | Library Support for Expansion Statements | 完了 |
+| [P3922R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3922r1.pdf) | Missing deduction guide from `simd::mask` to `simd::vec` | 完了 |
 | [P3815R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3815r1.html) | Add `scope_association` concept to P3149 | 完了 |
-| [P3878R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3878r1.html) | Standard library hardening should not use the 'observe' semantic | |
+| [P3878R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3878r1.html) | Standard library hardening should not use the 'observe' semantic | 完了 |
 | [P3887R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3887r1.pdf) | Make `when_all` a Ronseal Algorithm | 完了 |
-| [P3923R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3923r0.html) | Additional NB comment resolutions for Kona 2025 | |
+| [P3923R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3923r0.html) | Additional NB comment resolutions for Kona 2025 | 完了 |
 | [P3371R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3371r5.html) | Fix C++26 BLAS rank updates consistency | |
-| [P3391R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3391r2.html) | `constexpr std::format` | |
-| [P3913R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3913r1.pdf) | Optimize for `std::optional` in range adaptors | |
+| [P3391R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3391r2.html) | `constexpr std::format` | 完了 |
+| [P3913R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3913r1.pdf) | Optimize for `std::optional` in range adaptors | 完了 |
 
 以下N5047
 
@@ -349,42 +349,42 @@
 |-------|--------|----|
 | [P4145R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4145r0.html) | C++ Standard Library Ready Issues to be moved in Croydon, Mar. 2026 | |
 | [P4146R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4146r0.html) | C++ Standard Library Immediate Issues to be moved in Croydon, Mar. 2026 | |
-| [P3690R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3690r1.pdf) | Consistency fix: Make `simd` reductions SIMD-generic | |
+| [P3690R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3690r1.pdf) | Consistency fix: Make `simd` reductions SIMD-generic | 完了 |
 | [P3844R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3844r4.pdf) | Reword [simd.math] for consteval conversions | |
 | [P3932R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3932r0.pdf) | Fix LWG4470: Fix integer-from in [simd] | |
 | [P4012R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4012r1.pdf) | Value-preserving consteval broadcast to `simd::vec` | |
 | [P3886R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3886r0.pdf) | Wording for AT1-057 | |
-| [P3936R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3936r1.pdf) | Safer `atomic_ref::address` (FR-030-310) | |
-| [P4140R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4140r0.html) | Proposed resolution for US70-126: allow incomplete types in `type_order` | |
-| [P3373R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3373r4.pdf) | Of Operation States and Their Lifetimes | |
-| [P3986R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3986r1.pdf) | A Wording Strategy for Inlinable Receivers | |
-| [P3059R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3059r2.html) | Making user-defined constructors of view iterators/sentinels private | |
-| [P3725R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3725r3.pdf) | Filter View Extensions for Safer Use, Rev 3 | |
-| [P3828R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3828r1.pdf) | Rename the `to_input` view to `as_input` | |
-| [P3795R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3795r2.html) | Miscellaneous Reflection Cleanup | |
-| [P3948R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3948r1.pdf) | `constant_wrapper` is the only tool needed for passing constant expressions via function arguments | |
-| [P3978R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3978r3.pdf) | `constant_wrapper` should unwrap on call and subscript | |
-| [P3961R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3961r1.html) | Less double indirection in `function_ref` | |
-| [P3981R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3981r2.html) | Better return types in `std::inplace_vector` and `std::exception_ptr_cast` | |
-| [P4022R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4022r0.html) | Remove `try_append_range` from `inplace_vector` for now | |
-| [P4037R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4037r1.html) | Supporting `signed char` and `unsigned char` in random number generation | |
+| [P3936R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3936r1.pdf) | Safer `atomic_ref::address` (FR-030-310) | 完了 |
+| [P4140R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4140r0.html) | Proposed resolution for US70-126: allow incomplete types in `type_order` | 完了 |
+| [P3373R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3373r4.pdf) | Of Operation States and Their Lifetimes | 完了 |
+| [P3986R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3986r1.pdf) | A Wording Strategy for Inlinable Receivers | 完了 |
+| [P3059R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3059r2.html) | Making user-defined constructors of view iterators/sentinels private | 完了 |
+| [P3725R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3725r3.pdf) | Filter View Extensions for Safer Use, Rev 3 | 完了 |
+| [P3828R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3828r1.pdf) | Rename the `to_input` view to `as_input` | 完了 |
+| [P3795R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3795r2.html) | Miscellaneous Reflection Cleanup | 完了 |
+| [P3948R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3948r1.pdf) | `constant_wrapper` is the only tool needed for passing constant expressions via function arguments | 完了 |
+| [P3978R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3978r3.pdf) | `constant_wrapper` should unwrap on call and subscript | 完了 |
+| [P3961R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3961r1.html) | Less double indirection in `function_ref` | 完了 |
+| [P3981R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3981r2.html) | Better return types in `std::inplace_vector` and `std::exception_ptr_cast` | 完了 |
+| [P4022R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4022r0.html) | Remove `try_append_range` from `inplace_vector` for now | 完了 |
+| [P4037R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4037r1.html) | Supporting `signed char` and `unsigned char` in random number generation | 完了 |
 | [P3450R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3450r1.html) | Extend `std::is_within_lifetime` | |
 | [P3982R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3982r2.html) | Split `strided_slice` into `extent_slice` and `range_slice` for C++26 | |
-| [P4144R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4144r1.html) | Remove `span`'s `initializer_list` constructor for C++26 | |
-| [P3804R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3804r2.html) | Iterating on `parallel_scheduler` | |
-| [P3787R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3787r2.html) | Adjoints to "Enabling list-initialization for algorithms": `uninitialized_fill` | |
-| [P3842R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3842r2.pdf) | A conservative fix for `constexpr uncaught_exceptions()` and `current_exception()` | |
-| [P3826R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3826r5.html) | Fix Sender Algorithm Customization | |
-| [P3980R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3980r1.html) | Task's Allocator Use | |
-| [P4156R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4156r0.html) | Rename `meta::has_ellipsis_parameter` to `meta::is_vararg_function` | |
-| [P3953R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3953r3.html) | Rename `std::runtime_format` | |
-| [P4052R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4052r0.html) | Renaming saturation arithmetic functions | |
-| [P3941R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3941r4.html) | Scheduler Affinity | |
-| [P3856R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3856r8.pdf) | New reflection metafunction - `is_structural_type` | |
-| [P3927R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3927r2.html) | `task_scheduler` support for parallel `bulk` execution | |
-| [P4151R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4151r1.pdf) | Rename `affine_on` | |
-| [P4159R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4159r0.html) | Make `sender_in` and `receiver_of` exposition-only | |
-| [P4154R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4154r0.html) | Renaming various execution things | |
+| [P4144R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4144r1.html) | Remove `span`'s `initializer_list` constructor for C++26 | 完了 |
+| [P3804R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3804r2.html) | Iterating on `parallel_scheduler` | 完了 |
+| [P3787R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3787r2.html) | Adjoints to "Enabling list-initialization for algorithms": `uninitialized_fill` | 完了 |
+| [P3842R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3842r2.pdf) | A conservative fix for `constexpr uncaught_exceptions()` and `current_exception()` | 完了 |
+| [P3826R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3826r5.html) | Fix Sender Algorithm Customization | 完了 |
+| [P3980R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3980r1.html) | Task's Allocator Use | 完了 |
+| [P4156R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4156r0.html) | Rename `meta::has_ellipsis_parameter` to `meta::is_vararg_function` | 完了 |
+| [P3953R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3953r3.html) | Rename `std::runtime_format` | 完了 |
+| [P4052R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4052r0.html) | Renaming saturation arithmetic functions | 完了 |
+| [P3941R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3941r4.html) | Scheduler Affinity | 完了 |
+| [P3856R8](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3856r8.pdf) | New reflection metafunction - `is_structural_type` | 完了 |
+| [P3927R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3927r2.html) | `task_scheduler` support for parallel `bulk` execution | 完了 |
+| [P4151R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4151r1.pdf) | Rename `affine_on` | 完了 |
+| [P4159R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4159r0.html) | Make `sender_in` and `receiver_of` exposition-only | 完了 |
+| [P4154R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4154r0.html) | Renaming various execution things | 完了 |
 
 
 ## Core Issueへの対応

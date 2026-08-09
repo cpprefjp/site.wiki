@@ -146,7 +146,7 @@
 | [P2587R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2587r3.html) | `to_string` or not `to_string` | 完了 |
 | [P2562R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2562r1.pdf) | `constexpr` Stable Sorting | 完了 |
 | [P2545R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2545r4.pdf) | Read-Copy Update (RCU) | 完了 |
-| [P2530R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2530r3.pdf) | Hazard Pointers for C++26 | |
+| [P2530R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2530r3.pdf) | Hazard Pointers for C++26 | 完了 |
 | [P2538R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2538r1.html) | ADL-proof `std::projected` | 完了 |
 | [P2495R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2495r3.pdf) | Interfacing `stringstreams` with `string_view` | 完了 |
 | [P2510R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2510r3.pdf) | Formatting pointers | 完了 |

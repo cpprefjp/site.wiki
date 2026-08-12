@@ -339,7 +339,7 @@
 | [P3878R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3878r1.html) | Standard library hardening should not use the 'observe' semantic | 完了 |
 | [P3887R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3887r1.pdf) | Make `when_all` a Ronseal Algorithm | 完了 |
 | [P3923R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3923r0.html) | Additional NB comment resolutions for Kona 2025 | 完了 |
-| [P3371R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3371r5.html) | Fix C++26 BLAS rank updates consistency | |
+| [P3371R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3371r5.html) | Fix C++26 BLAS rank updates consistency | 完了 |
 | [P3391R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3391r2.html) | `constexpr std::format` | 完了 |
 | [P3913R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3913r1.pdf) | Optimize for `std::optional` in range adaptors | 完了 |
 

@@ -268,7 +268,7 @@
 | [P3441R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3441r2.html) | Rename `simd_split` to `simd_chunk` | 完了 |
 | [P3287R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3287r3.pdf) | Exploration of namespaces for `std::simd` | 完了 |
 | [P2976R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2976r1.html) | Freestanding Library: algorithm, numeric, and random | |
-| [P3430R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3430r3.pdf) | SIMD issues: explicit, unsequenced, identity-element position, and members of disabled SIMD | |
+| [P3430R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3430r3.pdf) | SIMD issues: explicit, unsequenced, identity-element position, and members of disabled SIMD | 完了 |
 | [P2663R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2663r7.html) | Interleaved complex values support in `std::simd` | 完了 |
 | [P2933R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2933r4.html) | Extend `<bit>` header function with overloads for `std::simd` | 完了 |
 | [P2846R6](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2846r6.pdf) | `reserve_hint`: Eagerly reserving memory for not-quite-sized lazy ranges | 完了 |
@@ -350,9 +350,9 @@
 | [P4145R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4145r0.html) | C++ Standard Library Ready Issues to be moved in Croydon, Mar. 2026 | |
 | [P4146R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4146r0.html) | C++ Standard Library Immediate Issues to be moved in Croydon, Mar. 2026 | |
 | [P3690R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3690r1.pdf) | Consistency fix: Make `simd` reductions SIMD-generic | 完了 |
-| [P3844R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3844r4.pdf) | Reword [simd.math] for consteval conversions | |
-| [P3932R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3932r0.pdf) | Fix LWG4470: Fix integer-from in [simd] | |
-| [P4012R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4012r1.pdf) | Value-preserving consteval broadcast to `simd::vec` | |
+| [P3844R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3844r4.pdf) | Reword [simd.math] for consteval conversions | 完了 |
+| [P3932R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3932r0.pdf) | Fix LWG4470: Fix integer-from in [simd] | 完了 |
+| [P4012R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4012r1.pdf) | Value-preserving consteval broadcast to `simd::vec` | 完了 |
 | [P3886R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3886r0.pdf) | Wording for AT1-057 | |
 | [P3936R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3936r1.pdf) | Safer `atomic_ref::address` (FR-030-310) | 完了 |
 | [P4140R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4140r0.html) | Proposed resolution for US70-126: allow incomplete types in `type_order` | 完了 |

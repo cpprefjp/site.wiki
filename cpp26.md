@@ -348,7 +348,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|--------|----|
 | [P4145R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4145r0.html) | C++ Standard Library Ready Issues to be moved in Croydon, Mar. 2026 | |
-| [P4146R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4146r0.html) | C++ Standard Library Immediate Issues to be moved in Croydon, Mar. 2026 | |
+| [P4146R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4146r0.html) | C++ Standard Library Immediate Issues to be moved in Croydon, Mar. 2026 | 完了（issue単位で対応）。LWG4552は対応しない（spurious failure時に`expected`へ書き戻す値のパディングビットに関するRemarksの明確化で、cpprefjpは該当する内部仕様を記載していないため） |
 | [P3690R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3690r1.pdf) | Consistency fix: Make `simd` reductions SIMD-generic | 完了 |
 | [P3844R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3844r4.pdf) | Reword [simd.math] for consteval conversions | 完了 |
 | [P3932R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3932r0.pdf) | Fix LWG4470: Fix integer-from in [simd] | 完了 |

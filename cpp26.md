@@ -267,7 +267,7 @@
 | [P3378R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3378r2.html) | `constexpr` exception types | 完了 |
 | [P3441R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3441r2.html) | Rename `simd_split` to `simd_chunk` | 完了 |
 | [P3287R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3287r3.pdf) | Exploration of namespaces for `std::simd` | 完了 |
-| [P2976R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2976r1.html) | Freestanding Library: algorithm, numeric, and random | |
+| [P2976R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2976r1.html) | Freestanding Library: algorithm, numeric, and random | 完了。フリースタンディング包括対応の一環として、algorithm/numeric/random/memory/execution の各ヘッダページにフリースタンディングセクションを記載し、経緯としてP2976R1を参照に追記 |
 | [P3430R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3430r3.pdf) | SIMD issues: explicit, unsequenced, identity-element position, and members of disabled SIMD | 完了 |
 | [P2663R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2663r7.html) | Interleaved complex values support in `std::simd` | 完了 |
 | [P2933R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p2933r4.html) | Extend `<bit>` header function with overloads for `std::simd` | 完了 |

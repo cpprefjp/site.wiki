@@ -150,9 +150,9 @@
 | [P2538R1](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2538r1.html) | ADL-proof `std::projected` | 完了 |
 | [P2495R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2495r3.pdf) | Interfacing `stringstreams` with `string_view` | 完了 |
 | [P2510R3](http://open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2510r3.pdf) | Formatting pointers | 完了 |
-| [P2198R7](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2198r7.html) | Freestanding Feature-Test Macros and Implementation-Defined Extensions | |
-| [P2338R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2338r4.html) | Freestanding Library: Character primitives and the C library | |
-| [P2013R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2013r5.html) | Freestanding Language: Optional `::operator new` | |
+| [P2198R7](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2198r7.html) | Freestanding Feature-Test Macros and Implementation-Defined Extensions | 完了。フリースタンディング包括対応の一環。機能テストマクロページ(cpp26)の参照に追記 |
+| [P2338R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2338r4.html) | Freestanding Library: Character primitives and the C library | 完了。フリースタンディング包括対応の一環。string(char_traits)/charconv/cstringの参照に追記 |
+| [P2013R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2013r5.html) | Freestanding Language: Optional `::operator new` | 完了。フリースタンディング包括対応の一環。new.mdに参照追記（フリースタンディングで置換可能な大域operator new/deleteを省略可） |
 | [P0493R4](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0493r4.pdf) | Atomic maximum/minimum | (→P0493R5) |
 | [P2363R5](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2363r5.html) | Extending associative containers with the remaining heterogeneous overloads | 完了 |
 | [P1901R2](http://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1901r2.html) | Enabling the Use of `weak_ptr` as Keys in Unordered Associative Containers | 完了 |
@@ -175,7 +175,7 @@
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
 | [P0543R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p0543r3.html) | Saturation arithmetic | 完了 |
-| [P2407R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2407r5.html) | Freestanding Library: Partial Classes | |
+| [P2407R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2407r5.html) | Freestanding Library: Partial Classes | 完了。フリースタンディング包括対応の一環。optional/variant/string_view/arrayの参照に追記（partial classes） |
 | [P2546R5](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2546r5.html) | Debugging Support | 完了 |
 | [P2905R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2905r2.html) | Runtime format strings (as defect report) | 完了 |
 | [P2918R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2918r2.html) | Runtime format strings II | 完了 |
@@ -187,8 +187,8 @@
 | [P2870R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2870r3.pdf) | Remove `basic_string::reserve()` From C++26 | 完了 |
 | [P2871R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2871r3.pdf) | Remove Deprecated Unicode Conversion Facets from C++26 | 完了 |
 | [P2819R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2819r2.pdf) | Add tuple protocol to complex | 完了 |
-| [P2937R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2937r0.html) | Freestanding: Remove `strtok` | |
-| [P2833R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2833r2.html) | Freestanding Library: inout expected `span` | |
+| [P2937R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2937r0.html) | Freestanding: Remove `strtok` | 完了。フリースタンディング包括対応の一環。cstring.mdの参照に追記（strtokはフリースタンディングで提供されない） |
+| [P2833R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2833r2.html) | Freestanding Library: inout expected `span` | 完了。フリースタンディング包括対応の一環。expected/span/mdspanの参照に追記 |
 | [P2836R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2836r1.html) | `std::basic_const_iterator` should follow its underlying type's convertibility (defect report) | |
 | [P2264R7](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2264r7.html) | Make `assert()` macro user friendly for C and C++ | 完了 |
 | [P1673R13](https://open-std.org/jtc1/sc22/wg21/docs/papers/2023/p1673r13.html) | A free function linear algebra interface based on the BLAS | 完了 |

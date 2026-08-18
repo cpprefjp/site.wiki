@@ -160,7 +160,7 @@
 | [P0429R9](https://wg21.link/p0429r9) | A Standard `flat_map` | 完了 |
 | [P1222R4](https://wg21.link/p1222r4) | A Standard `flat_set` | 完了 |
 | [P1223R5](https://wg21.link/p1223r5) | `find_last` | 完了 |
-| [P1642R11](https://wg21.link/p1642r11) | Freestanding Library: Easy [utilities], [ranges], and [iterators] | |
+| [P1642R11](https://wg21.link/p1642r11) | Freestanding Library: Easy [utilities], [ranges], and [iterators] | 完了。C++23で`<utility>`/`<tuple>`/`<memory>`/`<functional>`/`<ratio>`/`<iterator>`/`<ranges>`をフリースタンディング化する提案。各ヘッダのフリースタンディング節は既に反映済みのため、該当ヘッダページの参照にP1642R11を追記（`<utility>`/`<tuple>`/`<ratio>`=全機能、`<memory>`/`<functional>`/`<iterator>`/`<ranges>`=一部機能、`<atomic>`=要件整理）。`<cstdlib>`はコアの`abort`/`exit`等が本提案以前からフリースタンディングであり参照節も無いため追記せず |
 | [P1899R3](https://wg21.link/p1899r3) | `stride_view` | 完了 |
 | [P2093R14](https://wg21.link/p2093r14) | Formatted output | 完了 |
 | [P2165R4](https://wg21.link/p2165r4) | Compatibility between `tuple`, `pair` and _tuple-like_ objects | 完了 |

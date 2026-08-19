@@ -134,7 +134,7 @@
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
-| [P2531R0](https://wg21.link/p2531r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2022 | |
+| [P2531R0](https://wg21.link/p2531r0) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2022 | 3088：`forward_list::merge`の自己マージがno-opであることを反映＋参照<br>3471：`memory_resource::allocate`の暗黙オブジェクト生成の参照を追加<br>3525：`uses_allocator_construction_args`の(10)追加の参照を追加（本文反映済み）<br>3598：`system_category().default_error_condition(0)`の特例を反映＋参照<br>3601：対応不要（説明専用型`postfix-proxy`の内部仕様を扱っていない）<br>3607：`contiguous_iterator`の`iter_move`/`iter_swap`意味論要件を反映＋参照<br>3610：`iota_view::size`の`is-integer-like`化の参照を追加（本文反映済み）<br>3612：ポインタ型のデフォルトアライメントが右寄せに統一されたことを反映＋参照<br>3616：`basic_syncbuf`非メンバ`swap`の`noexcept`除去を反映＋参照<br>3618：対応不要（`transform_view::iterator`の内部`iter_move`を扱っていない）<br>3619：`vformat_to`の出力文字数`N`の定義修正を反映＋参照<br>3621：`__cpp_lib_monadic_optional`削除・`__cpp_lib_optional`更新の参照を機能テストマクロページに追加（値は反映済み）<br>3632：`unique_ptr`のCTAD抑止wording変更の参照を追加（振る舞い反映済み）<br>3643：`counted_iterator`後置`++`への`constexpr`付与を反映＋参照<br>3648：`format`で`bool`に`c`不可を反映＋参照<br>3649：対応不要（`[fund.ts.v3]`のTS向け）<br>3650：対応不要（constexpr iterator要件をこの粒度で扱っていない）<br>3654：`basic_format_context::arg`の`noexcept`付与を反映＋参照<br>3657：`hash<path>`特殊化の個別ページを作成し、`path`クラスページにハッシュサポートとして記載＋参照<br>3660：対応不要（`operator->`の戻り値型として既に正しく記述）<br>3661：`atomic<shared_ptr<T>>`の`atomic(nullptr_t)`追加を反映＋参照 |
 | [P0323R12](https://wg21.link/p0323r12) | `std::expected` | 完了 |
 | [P0533R9](https://wg21.link/p0533r9) | constexpr for `<cmath>` and `<cstdlib>` | 完了 |
 | [P0627R6](https://wg21.link/p0627r6) | Function to mark unreachable code | 完了 |

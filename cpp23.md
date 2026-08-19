@@ -103,7 +103,7 @@
 | [P2017R1](https://wg21.link/p2017r1) | Conditionally borrowed ranges | 完了 |
 | [P1682R2](https://wg21.link/p1682r2) | `std::to_underlying` for enumerations | 完了 |
 | [P2186R2](https://wg21.link/p2186r2) | Removing Garbage Collection Support | 完了 |
-| [P2385R0](https://wg21.link/p2385r0) | C++ Standard Library Issues to be moved in Virtual Plenary, June 2021 | |
+| [P2385R0](https://wg21.link/p2385r0) | C++ Standard Library Issues to be moved in Virtual Plenary, June 2021 | 2774：`function`のコンストラクタ変更。本文・参照とも反映済み<br>2818：対応不要（規格の名前解決規約のeditorial変更）<br>2997：`{forward_,}list::unique`に`pred`が同値関係という事前条件を追記、効果・計算量を整理＋参照<br>3410：`lexicographical_compare_three_way`の簡潔化。本文・参照とも反映済み<br>3430：`fstream`系のコンストラクタ・`open`の`path`版を`is_same_v<T, path>`制約付きテンプレート化（filebuf/ifstream/ofstream/fstream の計7ページ）＋参照<br>3462：formatter要件の出力依存先に`fc.arg(n)`を追記＋参照<br>3481：`viewable_range`のモデル散文に`constructible_from`条件を反映＋参照サブ注記（コード・参照は反映済み）<br>3506：`priority_queue`のアロケータ拡張コンストラクタの参照を追加（本文反映済み）<br>3517：対応不要（説明専用イテレータのhidden friend `iter_swap`制約を扱っていない）<br>3518：char_traitsの例外要件（規定された式が例外を送出しない）を備考にバージョンごとに記載＋参照<br>3519：対応不要（`<random>`シノプシス完全化のeditorial。メンバは一覧に既出）<br>3520：対応不要（`transform_view::iterator`の`iter_swap`を文書化していない）<br>3521：qsort専用ページを新規作成し、bsearch/qsortにtrivially copyable事前条件（bsearchは要件削除）を反映＋参照<br>3522：`priority_queue`のイテレータ範囲コンストラクタの入力イテレータ制約を備考に追記＋参照<br>3523：`iota_view`のイテレータ対コンストラクタ(4)の第2引数型・効果の場合分けを反映＋参照 |
 | [P1132R8](https://wg21.link/p1132r8) | `out_ptr` - a scalable output pointer abstraction | 完了 |
 | [P1328R1](https://wg21.link/p1328r1) | Making `std::type_info::operator==` `constexpr` | 完了 |
 | [P0448R4](https://wg21.link/p0448r4) | A `strstream` replacement using `span` as buffer | 完了 |

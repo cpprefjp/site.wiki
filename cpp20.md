@@ -818,8 +818,8 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 
 | LWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
-| [2164][lwg2164] | What are the semantics of `vector.emplace(vector.begin(), vector.back())`? | |
-| [2243][lwg2243] | `istream::putback` problem | |
+| [2164][lwg2164] | What are the semantics of `vector.emplace(vector.begin(), vector.back())`? | 完了 |
+| [2243][lwg2243] | `istream::putback` problem | 完了 |
 | [2816][lwg2816] | `resize_file` has impossible postcondition | 完了 |
 | [2843][lwg2843] | Unclear behavior of `std::pmr::memory_resource::do_allocate()` | 完了 |
 | [2849][lwg2849] | Why does `!is_regular_file(from)` cause `copy_file` to report a "file already exists" error? | 完了 |
@@ -829,110 +829,110 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [2989][lwg2989] | `path`'s stream insertion operator lets you insert everything under the sun | 完了 |
 | [3000][lwg3000] | `monotonic_memory_resource::do_is_equal` uses `dynamic_cast` unnecessarily | 完了 |
 | [3004][lwg3004] | [string.capacity] and [vector.capacity] should specify time complexity for `capacity()` | 完了 |
-| [3005][lwg3005] | Destruction order of arrays by `make_shared`/`allocate_shared` only recommended? | |
-| [3007][lwg3007] | `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction | |
+| [3005][lwg3005] | Destruction order of arrays by `make_shared`/`allocate_shared` only recommended? | 完了 |
+| [3007][lwg3007] | `allocate_shared` should rebind allocator to cv-unqualified `value_type` for construction | 完了 |
 | [3009][lwg3009] | Including `<string_view>` doesn't provide `std::size/empty/data` | 完了 |
 | [3013][lwg3013] | (`recursive_`)`directory_iterator` construction and traversal should not be `noexcept` | 完了 |
 | [3014][lwg3014] | More `noexcept` issues with filesystem operations | 完了 |
 | [3015][lwg3015] | `copy_options::unspecified` underspecified | 完了 |
 | [3017][lwg3017] | `list` `splice` functions should use `addressof` | 完了 |
 | [3026][lwg3026] | `filesystem::weakly_canonical` still defined in terms of `canonical(p, base)` | 完了 |
-| [3030][lwg3030] | Who shall meet the requirements of `try_lock`? | |
-| [3034][lwg3034] | [P0767R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0767r1.html) breaks previously-standard-layout types | |
-| [3035][lwg3035] | `std::allocator`'s constructors should be `constexpr` | |
+| [3030][lwg3030] | Who shall meet the requirements of `try_lock`? | 完了 |
+| [3034][lwg3034] | [P0767R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0767r1.html) breaks previously-standard-layout types | 完了 |
+| [3035][lwg3035] | `std::allocator`'s constructors should be `constexpr` | 完了 |
 | [3039][lwg3039] | Unnecessary `decay` in `thread` and `packaged_task` | 完了 |
 | [3041][lwg3041] | Unnecessary `decay` in `reference_wrapper` | 完了 |
 | [3042][lwg3042] | `is_literal_type_v` should be `inline` | 完了 |
 | [3043][lwg3043] | Bogus postcondition for `filesystem_error` constructor | 完了 |
 | [3045][lwg3045] | `atomic<`floating-point`>` doesn't have `value_type` or `difference_type` | 完了 |
 | [3048][lwg3048] | `transform_reduce(exec, first1, last1, first2, init)` discards execution policy | 完了 |
-| [3051][lwg3051] | Floating point classifications were inadvertently changed in [P0175](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | |
+| [3051][lwg3051] | Floating point classifications were inadvertently changed in [P0175](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0175r1.html) | 完了 |
 | [2946][lwg2946] | [LWG 2758](https://wg21.cmeerw.net/lwg/issue2758)'s resolution missed further corrections | 完了 |
 | [3075][lwg3075] | `basic_string` needs deduction guides from `basic_string_view` | 完了 |
-| [2139][lwg2139] | What is a user-defined type? | |
+| [2139][lwg2139] | What is a user-defined type? | 対応不要（規格の用語定義・editorial変更） |
 | [2970][lwg2970] | Return type of `std::visit` misspecified | 完了 |
-| [3058][lwg3058] | Parallel `adjacent_difference` shouldn't require creating temporaries | |
-| [3062][lwg3062] | Unnecessary `decay_t` in `is_execution_policy_v` should be `remove_cvref_t` | |
+| [3058][lwg3058] | Parallel `adjacent_difference` shouldn't require creating temporaries | 完了 |
+| [3062][lwg3062] | Unnecessary `decay_t` in `is_execution_policy_v` should be `remove_cvref_t` | 対応不要（is_execution_policyの内部詳細で本文非記載） |
 | [3067][lwg3067] | `recursive_directory_iterator::pop` must invalidate | 完了 |
 | [3074][lwg3074] | Non-member functions for `valarray` should only deduce from the `valarray` | 完了 |
-| [3076][lwg3076] | `basic_string` CTAD ambiguity | |
-| [3079][lwg3079] | LWG 2935 forgot to fix the `existing_p` overloads of `create_directory` | |
+| [3076][lwg3076] | `basic_string` CTAD ambiguity | 完了 |
+| [3079][lwg3079] | LWG 2935 forgot to fix the `existing_p` overloads of `create_directory` | 完了 |
 | [3080][lwg3080] | Floating point `from_chars` pattern specification breaks round-tripping | 完了 |
-| [3083][lwg3083] | What should `ios::iword(-1)` do? | |
+| [3083][lwg3083] | What should `ios::iword(-1)` do? | 完了 |
 | [3094][lwg3094] | [time.duration.io] p4 makes surprising claims about encoding | 完了 |
 | [3100][lwg3100] | Unnecessary and confusing "empty span" wording | 完了 |
 | [3102][lwg3102] | Clarify span iterator and `const_iterator` behavior | 完了 |
 | [3104][lwg3104] | Fixing `duration` division | 完了 |
-| [2511][lwg2511] | Guaranteed copy elision for piecewise construction | |
-| [2183][lwg2183] | Muddled allocator requirements for `match_results` constructors | |
-| [2184][lwg2184] | Muddled allocator requirements for `match_results` assignments | |
+| [2511][lwg2511] | Guaranteed copy elision for piecewise construction | 対応不要（ステータスがResolvedでC++20非採択。WPへの変更なし） |
+| [2183][lwg2183] | Muddled allocator requirements for `match_results` constructors | 完了 |
+| [2184][lwg2184] | Muddled allocator requirements for `match_results` assignments | 完了 |
 | [2412][lwg2412] | `promise::set_value()` and `promise::get_future()` should not race | 完了 |
 | [2682][lwg2682] | `filesystem::copy()` won't create a symlink to a directory | 完了 |
-| [2936][lwg2936] | Path comparison is defined in terms of the generic format | |
-| [2943][lwg2943] | Problematic specification of the wide version of `basic_filebuf::open` | |
-| [2995][lwg2995] | `basic_stringbuf` default constructor forbids it from using SSO capacity | |
+| [2936][lwg2936] | Path comparison is defined in terms of the generic format | 完了 |
+| [2943][lwg2943] | Problematic specification of the wide version of `basic_filebuf::open` | 完了 |
+| [2995][lwg2995] | `basic_stringbuf` default constructor forbids it from using SSO capacity | 完了 |
 | [2996][lwg2996] | Missing rvalue overloads for `shared_ptr` operations | 完了 |
-| [3008][lwg3008] | `make_shared` (sub)object destruction semantics are not specified | |
+| [3008][lwg3008] | `make_shared` (sub)object destruction semantics are not specified | 完了 |
 | [3025][lwg3025] | Map-like container deduction guides should use `pair<Key, T>`, not `pair<const Key, T>` | 完了 |
-| [3031][lwg3031] | Algorithms and predicates with non-const reference arguments | |
+| [3031][lwg3031] | Algorithms and predicates with non-const reference arguments | 対応不要（アルゴリズム要件節の変更で、要件定義を解説する専用ページが存在しない） |
 | [3037][lwg3037] | `polymorphic_allocator` and incomplete types | 完了 |
 | [3038][lwg3038] | `polymorphic_allocator::allocate` should not allow integer overflow to create vulnerabilities | 完了 |
-| [3054][lwg3054] | `uninitialized_copy` appears to not be able to meet its exception-safety guarantee | |
-| [3065][lwg3065] | LWG 2989 missed that all path's other operators should be hidden friends as well | |
-| [3096][lwg3096] | `path::lexically_relative` is confused by trailing slashes | |
-| [3116][lwg3116] | OUTERMOST_ALLOC_TRAITS needs `remove_reference_t` | |
-| [3122][lwg3122] | `__cpp_lib_chrono_udls` was accidentally dropped | |
-| [3127][lwg3127] | `basic_osyncstream::rdbuf` needs a `const_cast` | |
-| [3128][lwg3128] | `strstream::rdbuf` needs a const_cast | |
-| [3129][lwg3129] | `regex_token_iterator` constructor uses wrong pointer arithmetic | |
+| [3054][lwg3054] | `uninitialized_copy` appears to not be able to meet its exception-safety guarantee | 完了 |
+| [3065][lwg3065] | LWG 2989 missed that all path's other operators should be hidden friends as well | 完了 |
+| [3096][lwg3096] | `path::lexically_relative` is confused by trailing slashes | 完了 |
+| [3116][lwg3116] | OUTERMOST_ALLOC_TRAITS needs `remove_reference_t` | 完了 |
+| [3122][lwg3122] | `__cpp_lib_chrono_udls` was accidentally dropped | 完了 |
+| [3127][lwg3127] | `basic_osyncstream::rdbuf` needs a `const_cast` | 完了 |
+| [3128][lwg3128] | `strstream::rdbuf` needs a const_cast | 対応不要（strstream/istrstream/ostrstreamの専用ページがcpprefjpに存在しない） |
+| [3129][lwg3129] | `regex_token_iterator` constructor uses wrong pointer arithmetic | 完了 |
 | [3130][lwg3130] | [input.output] needs many `addressof` | stringstream以外完了 |
 | [3131][lwg3131] | `addressof` all the things | 完了 |
-| [3132][lwg3132] | Library needs to ban macros named expects or ensures | |
-| [3137][lwg3137] | Header for `__cpp_lib_to_chars` | |
+| [3132][lwg3132] | Library needs to ban macros named expects or ensures | 対応不要（予約マクロ名規定[macro.names]の解説ページが存在しない） |
+| [3137][lwg3137] | Header for `__cpp_lib_to_chars` | 完了 |
 | [3140][lwg3140] | COMMON_REF is unimplementable as specified
 | [3145][lwg3145] | `file_clock` breaks ABI for C++17 implementations | 完了 |
-| [3147][lwg3147] | Definitions of likely and unlikely are likely to cause problems | |
+| [3147][lwg3147] | Definitions of likely and unlikely are likely to cause problems | 対応不要（likely/unlikelyのマクロ名衝突規定の解説ページが存在しない） |
 | [3148][lwg3148] | `<concepts>` should be freestanding | 完了 |
 | [3153][lwg3153] | `Common` and `common_type` have too little in common | 完了 |
 | [3154][lwg3154] | `Common` and `CommonReference` have a common defect | 完了 |
 | [3160][lwg3160] | `atomic_ref() = delete;` should be deleted | 完了 |
 | [3012][lwg3012] | `atomic` is unimplementable for non-`is_trivially_copy_constructible` `T` | 完了 |
 | [3040][lwg3040] | `basic_string_view::starts_with` Effects are incorrect | 完了 |
-| [3077][lwg3077] | (`push`&#x7C;`emplace`)`_back` should invalidate the end iterator | |
+| [3077][lwg3077] | (`push`&#x7C;`emplace`)`_back` should invalidate the end iterator | 完了 |
 | [3087][lwg3087] | One final `&x` in [list.ops] | 完了 |
 | [3101][lwg3101] | `span`'s Container constructors need another constraint | 完了 |
 | [3112][lwg3112] | `system_error` and `filesystem_error` constructors taking a `string` may not be able to meet their postconditions | `system_error`以外は完了 |
-| [3119][lwg3119] | Program-definedness of closure types | |
-| [3133][lwg3133] | Modernizing numeric type requirements | |
+| [3119][lwg3119] | Program-definedness of closure types | 対応不要（program-defined type定義用語の整備で、該当解説ページが存在しない） |
+| [3133][lwg3133] | Modernizing numeric type requirements | 対応不要（[numeric.requirements]の文面整理で、該当規格節を文書化していない） |
 | [3144][lwg3144] | `span` does not have a `const_pointer` typedef | 完了 |
-| [3173][lwg3173] | Enable CTAD for ref-view | |
-| [3179][lwg3179] | `subrange` should always model `Range` | |
-| [3180][lwg3180] | Inconsistently named return type for `ranges::minmax_element` | |
+| [3173][lwg3173] | Enable CTAD for ref-view | 完了 |
+| [3179][lwg3179] | `subrange` should always model `Range` | 完了 |
+| [3180][lwg3180] | Inconsistently named return type for `ranges::minmax_element` | 完了 |
 | [3182][lwg3182] | Specification of `Same` could be clearer | 完了 |
 | [3209][lwg3209] | Expression in `year::ok()` returns clause is ill-formed | 完了 |
 | [3208][lwg3208] | `Boolean`'s expression requirements are ordered inconsistently | 完了 |
 | [3206][lwg3206] | `year_month_day` conversion to `sys_days` uses not-existing member function | 完了 |
-| [3202][lwg3202] | P0318R1 was supposed to be revised | |
-| [3199][lwg3199] | `istream >> bitset<0>` fails | |
+| [3202][lwg3202] | P0318R1 was supposed to be revised | 完了 |
+| [3199][lwg3199] | `istream >> bitset<0>` fails | 完了 |
 | [3198][lwg3198] | Bad constraint on `std::span::span()` | 完了 |
 | [3196][lwg3196] | `std::optional<T>` is ill-formed if `T` is an array | 完了 |
-| [3191][lwg3191] | `std::ranges::shuffle` synopsis does not match algorithm definition | |
-| [3187][lwg3187] | P0591R4 reverted DR 2586 fixes to `scoped_allocator_adaptor::construct()` | |
-| [3186][lwg3186] | Ranges `remove`, `partition`, and `partial_sort_copy` algorithms discard useful information | |
-| [3185][lwg3185] | Uses-allocator construction functions missing `constexpr` and `noexcept` | |
+| [3191][lwg3191] | `std::ranges::shuffle` synopsis does not match algorithm definition | 完了 |
+| [3187][lwg3187] | P0591R4 reverted DR 2586 fixes to `scoped_allocator_adaptor::construct()` | 完了 |
+| [3186][lwg3186] | Ranges `remove`, `partition`, and `partial_sort_copy` algorithms discard useful information | 完了 |
+| [3185][lwg3185] | Uses-allocator construction functions missing `constexpr` and `noexcept` | 完了 |
 | [3184][lwg3184] | Inconsistencies in `bind_front` wording | 対応なし |
-| [3183][lwg3183] | Normative permission to specialize ranges variable templates | |
-| [3169][lwg3169] | Ranges permutation generators discard useful information | |
-| [3158][lwg3158] | `tuple(allocator_arg_t, const Alloc&)` should be conditionally `explicit` | |
-| [3055][lwg3055] | `path::operator+=(single-character)` misspecified | |
-| [2899][lwg2899] | `is_(nothrow_)move_constructible` and `tuple`, `optional` and `unique_ptr` | |
-| [3070][lwg3070] | `path::lexically_relative` causes surprising results if a filename can also be a root-name | |
+| [3183][lwg3183] | Normative permission to specialize ranges variable templates | 完了（本文反映済み、参照追加） |
+| [3169][lwg3169] | Ranges permutation generators discard useful information | 完了 |
+| [3158][lwg3158] | `tuple(allocator_arg_t, const Alloc&)` should be conditionally `explicit` | 完了 |
+| [3055][lwg3055] | `path::operator+=(single-character)` misspecified | 完了 |
+| [2899][lwg2899] | `is_(nothrow_)move_constructible` and `tuple`, `optional` and `unique_ptr` | 完了 |
+| [3070][lwg3070] | `path::lexically_relative` causes surprising results if a filename can also be a root-name | 完了 |
 | [3103][lwg3103] | Errors in taking subview of `span` should be ill-formed where possible | 完了 |
 | [3149][lwg3149] | `default_constructible` should require default initialization | 完了 |
-| [3190][lwg3190] | `std::allocator::allocate` sometimes returns too little storage | |
+| [3190][lwg3190] | `std::allocator::allocate` sometimes returns too little storage | 完了 |
 | [3218][lwg3218] | Modifier for `%d` parse flag does not match POSIX and format specification | 完了 |
 | [3221][lwg3221] | Result of `year_month` arithmetic with `months` is ambiguous | 完了 |
-| [3222][lwg3222] | [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) introduced preconditions on non-existent parameters | |
+| [3222][lwg3222] | [P0574R1](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0574r1.html) introduced preconditions on non-existent parameters | 完了 |
 | [3224][lwg3224] | `zoned_time` constructor from `TimeZonePtr` does not specify initialization of `tp_` | 完了 |
 | [3225][lwg3225] | `zoned_time` converting constructor shall not be `noexcept` | 完了 |
 | [3230][lwg3230] | Format specifier `%y`/`%Y` is missing locale alternative versions | 完了 |
@@ -940,74 +940,74 @@ C++20の規格書には入らずC++23扱いだが、実際にはC++20に含ま�
 | [3232][lwg3232] | Inconsistency in `zoned_time` deduction guides | 完了 |
 | [3235][lwg3235] | `parse` manipulator without abbreviation is not callable | 完了 |
 | [3241][lwg3241] | chrono-spec grammar ambiguity in [time.format] | 対応なし |
-| [3244][lwg3244] | Constraints for `Source` in [fs.path.req] insufficiently constrainty | |
+| [3244][lwg3244] | Constraints for `Source` in [fs.path.req] insufficiently constrainty | 完了 |
 | [3245][lwg3245] | Unnecessary restriction on `%p` parse specifier | 完了 |
-| [3246][lwg3246] | What are the constraints on the template parameter of `basic_format_arg`? | |
-| [3253][lwg3253] | `basic_syncbuf::basic_syncbuf()` should not be `explicit` | |
-| [3256][lwg3256] | Feature testing macro for `constexpr` algorithms | |
-| [3257][lwg3257] | Missing feature testing macro update from [P0858](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0858r0.html) | |
-| [3259][lwg3259] | The definition of constexpr iterators should be adjusted | |
+| [3246][lwg3246] | What are the constraints on the template parameter of `basic_format_arg`? | 完了 |
+| [3253][lwg3253] | `basic_syncbuf::basic_syncbuf()` should not be `explicit` | 完了 |
+| [3256][lwg3256] | Feature testing macro for `constexpr` algorithms | 完了 |
+| [3257][lwg3257] | Missing feature testing macro update from [P0858](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0858r0.html) | 完了 |
+| [3259][lwg3259] | The definition of constexpr iterators should be adjusted | 対応不要（constexpr iteratorsの定義文整理で、該当解説ページが存在しない） |
 | [3266][lwg3266] | `to_chars(bool)` should be deleted | 完了 |
 | [3272][lwg3272] | `%I%p` should parse/format duration since midnight | 完了 |
 | [3273][lwg3273] | Specify `weekday_indexed` to range of `[0, 7]` | 完了 |
-| [3274][lwg3274] | Missing feature test macro for `<span>` | |
-| [3276][lwg3276] | Class `split_view::outer_iterator::value_type` should inherit from `view_interface` | |
+| [3274][lwg3274] | Missing feature test macro for `<span>` | 完了 |
+| [3276][lwg3276] | Class `split_view::outer_iterator::value_type` should inherit from `view_interface` | 対応不要（exposition-only内部型の継承という実装詳細で、記載対象外） |
 | [3277][lwg3277] | Pre-increment on prvalues is not a requirement of `weakly_incrementable` | 完了 |
 
 C++20の規格書には入らずC++23扱いだが、実際にはC++20に含まれる変更：
 
 | LWG DR | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|----------|------------|
-| [3483][lwg3483] | `transform_view::iterator`'s difference is overconstrained | |
-| [3482][lwg3482] | `drop_view`'s const begin should additionally require `sized_range` | |
-| [3477][lwg3477] | Simplify constraints for semiregular-box | |
-| [3476][lwg3476] | `thread` and `jthread` constructors require that the parameters be move-constructible but never move construct the parameters | |
-| [3474][lwg3474] | Nesting `join_views` is broken because of CTAD | |
-| [3473][lwg3473] | Normative encouragement in non-normative note | |
+| [3483][lwg3483] | `transform_view::iterator`'s difference is overconstrained | 対応不要（実際はC++23採択。transform_view内部イテレータのoperator-を文書化していない） |
+| [3482][lwg3482] | `drop_view`'s const begin should additionally require `sized_range` | 完了（実際はC++23採択。const begin()にsized_range制約を追加＋参照） |
+| [3477][lwg3477] | Simplify constraints for semiregular-box | 完了（実際はC++23採択。本文反映済み、参照追加） |
+| [3476][lwg3476] | `thread` and `jthread` constructors require that the parameters be move-constructible but never move construct the parameters | 完了（実際はC++23採択。ムーブ構築可能要件の削除を参照で記載） |
+| [3474][lwg3474] | Nesting `join_views` is broken because of CTAD | 完了（実際はC++23採択。views::joinの効果を修正＋参照） |
+| [3473][lwg3473] | Normative encouragement in non-normative note | 対応不要（実際はC++23採択。format最適化推奨のnote文言整理で本文反映対象なし） |
 | [3472][lwg3472] | `counted_iterator` is missing preconditions | 完了 |
 | [3467][lwg3467] | `bool` can't be an integer-like type | 完了 |
-| [3466][lwg3466] | Specify the requirements for `promise`/`future`/`shared_future` consistently | |
+| [3466][lwg3466] | Specify the requirements for `promise`/`future`/`shared_future` consistently | 完了（実際はC++23採択。promise/future/shared_futureに参照追加） |
 | [3465][lwg3465] | `compare_partial_order_fallback` requires `F < E` | 完了 |
 | [3461][lwg3461] | `convertible_to`'s description mishandles cv-qualified `void` | 完了 |
-| [3460][lwg3460] | Unimplementable `noop_coroutine_handle` guarantees | |
-| [3455][lwg3455] | Incorrect Postconditions on `unique_ptr` move assignment | |
+| [3460][lwg3460] | Unimplementable `noop_coroutine_handle` guarantees | 完了（実際はC++23採択。本文・参照とも反映済み） |
+| [3455][lwg3455] | Incorrect Postconditions on `unique_ptr` move assignment | 完了（実際はC++23採択。unique_ptr/op_assignに参照追加） |
 | [3453][lwg3453] | Generic code cannot call `ranges::advance(i, s)` | 完了 |
-| [3449][lwg3449] | `take_view` and `take_while_view`'s `sentinel<false>` not comparable with their `const iterator` | |
-| [3448][lwg3448] | `transform_view`'s `sentinel<false>` not comparable with `iterator<true>` | |
+| [3449][lwg3449] | `take_view` and `take_while_view`'s `sentinel<false>` not comparable with their `const iterator` | 対応不要（実際はC++23採択。説明専用sentinelのoperator==を文書化していない） |
+| [3448][lwg3448] | `transform_view`'s `sentinel<false>` not comparable with `iterator<true>` | 対応不要（実際はC++23採択。説明専用sentinelのoperator==/operator-を文書化していない） |
 | [3446][lwg3446] | `indirectly_readable_traits` ambiguity for types with both `value_type` and `element_type` | 完了 |
-| [3437][lwg3437] | `__cpp_lib_polymorphic_allocator` is in the wrong header | |
-| [3434][lwg3434] | `ios_base` never reclaims memory for `iarray` and `parray` | |
-| [3428][lwg3428] | `single_view`'s in place constructor should be explicit | |
-| [3427][lwg3427] | `operator<=>(const shared_ptr<T>&, nullptr_t)` definition ill-formed | |
-| [3426][lwg3426] | `operator<=>(const unique_ptr<T, D>&, nullptr_t)` can't get no satisfaction | |
-| [3425][lwg3425] | `condition_variable_any` fails to constrain its `Lock` parameters | |
-| [3421][lwg3421] | Imperfect ADL emulation for boolean-testable | |
-| [3420][lwg3420] | cpp17-iterator should check that the type looks like an iterator first | |
-| [3419][lwg3419] | [algorithms.requirements]/15 doesn't reserve as many rights as it intends to | |
-| [3406][lwg3406] | `elements_view::begin()` and `elements_view::end()` have incompatible constraints | |
-| [3405][lwg3405] | `common_view`'s converting constructor is bad, too | |
-| [3404][lwg3404] | Finish removing `subrange`'s conversions from `pair`-like | |
-| [3403][lwg3403] | Domain of `ranges::ssize(E)` doesn't match `ranges::size(E)` | |
-| [3306][lwg3306] | `ranges::advance` violates its preconditions | |
-| [3171][lwg3171] | LWG2989 breaks `directory_entry` stream insertion | |
+| [3437][lwg3437] | `__cpp_lib_polymorphic_allocator` is in the wrong header | 完了（実際はC++23採択。機能テストマクロのヘッダを<memory_resource>に修正＋参照） |
+| [3434][lwg3434] | `ios_base` never reclaims memory for `iarray` and `parray` | 完了（実際はC++23採択。デストラクタのメモリ解放記述＋参照） |
+| [3428][lwg3428] | `single_view`'s in place constructor should be explicit | 完了（実際はC++23採択。本文反映済み、参照追加） |
+| [3427][lwg3427] | `operator<=>(const shared_ptr<T>&, nullptr_t)` definition ill-formed | 完了（実際はC++23採択。三方比較の戻り値をstatic_cast版に修正＋参照） |
+| [3426][lwg3426] | `operator<=>(const unique_ptr<T, D>&, nullptr_t)` can't get no satisfaction | 完了（実際はC++23採択。本文・参照とも反映済み） |
+| [3425][lwg3425] | `condition_variable_any` fails to constrain its `Lock` parameters | 対応不要（実際はC++23採択。condition_variable_anyのLock制約のeditorial明確化、本文非記載） |
+| [3421][lwg3421] | Imperfect ADL emulation for boolean-testable | 対応不要（実際はC++23採択。boolean-testableのinline namespace内部文言、ページ記述範囲外） |
+| [3420][lwg3420] | cpp17-iterator should check that the type looks like an iterator first | 完了（実際はC++23採択。cpp17-iteratorのcopyable位置を修正＋参照） |
+| [3419][lwg3419] | [algorithms.requirements]/15 doesn't reserve as many rights as it intends to | 対応不要（実際はC++23採択。[algorithms.requirements]の編集的文言入替、該当ページなし） |
+| [3406][lwg3406] | `elements_view::begin()` and `elements_view::end()` have incompatible constraints | 完了（実際はC++23採択。本文反映済み、begin/endに参照追加） |
+| [3405][lwg3405] | `common_view`'s converting constructor is bad, too | 完了（実際はC++23採択。本文反映済み、参照追加） |
+| [3404][lwg3404] | Finish removing `subrange`'s conversions from `pair`-like | 完了（実際はC++23採択。本文反映済み、参照追加） |
+| [3403][lwg3403] | Domain of `ranges::ssize(E)` doesn't match `ranges::size(E)` | 完了（実際はC++23採択。ssizeの効果をranges::sizeベースに修正＋参照） |
+| [3306][lwg3306] | `ranges::advance` violates its preconditions | 完了（実際はC++23採択。ranges::advanceの事前条件(2)を緩和＋参照） |
+| [3171][lwg3171] | LWG2989 breaks `directory_entry` stream insertion | 完了（実際はC++23採択。directory_entryのoperator<<ページを新規作成＋参照） |
 | [3036][lwg3036] | `polymorphic_allocator::destroy` is extraneous | 完了 |
-| [3170][lwg3170] | `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal | |
-| [3120][lwg3120] | Unclear behavior of `monotonic_buffer_resource::release()` | |
-| [2820][lwg2820] | Clarify `<cstdint>` macros | |
-| [2743][lwg2743] | P0083R3 `node_handle` private members missing "exposition only" comment | |
-| [2731][lwg2731] | Existence of `lock_guard<MutexTypes...>::mutex_type` typedef unclear | |
-| [3464][lwg3464] | `istream::gcount()` can overflow | |
-| [3450][lwg3450] | The const overloads of `take_while_view::begin`/`end` are underconstrained | |
-| [3447][lwg3447] | Deduction guides for `take_view` and `drop_view` have different constraints | |
-| [3432][lwg3432] | Missing requirement for `comparison_category` | |
+| [3170][lwg3170] | `is_always_equal` added to `std::allocator` makes the standard library treat derived types as always equal | 完了（実際はC++23採択。is_always_equalの非推奨バージョンをC++23に修正、参照は記載済み） |
+| [3120][lwg3120] | Unclear behavior of `monotonic_buffer_resource::release()` | 完了（実際はC++23採択。release()の効果を明確化＋参照） |
+| [2820][lwg2820] | Clarify `<cstdint>` macros | 対応不要（実際はC++23採択。<cstdint>マクロのeditorial明確化、optionalityは記載済み） |
+| [2743][lwg2743] | P0083R3 `node_handle` private members missing "exposition only" comment | 対応不要（実際はC++23採択。node_handleのexposition-onlyコメント追加。私的メンバは非記載） |
+| [2731][lwg2731] | Existence of `lock_guard<MutexTypes...>::mutex_type` typedef unclear | 完了（実際はC++23採択。scoped_lockに参照追加） |
+| [3464][lwg3464] | `istream::gcount()` can overflow | 完了（実際はC++23採択。gcountのオーバーフロー時挙動を追記＋参照） |
+| [3450][lwg3450] | The const overloads of `take_while_view::begin`/`end` are underconstrained | 完了（実際はC++23採択。take_while_view begin/endに参照追加） |
+| [3447][lwg3447] | Deduction guides for `take_view` and `drop_view` have different constraints | 完了（実際はC++23採択。take_view推論補助に参照追加） |
+| [3432][lwg3432] | Missing requirement for `comparison_category` | 完了（実際はC++23採択。basic_string_view op_compare_3wayに参照追加） |
 | [3435][lwg3435] | `three_way_comparable_with<reverse_iterator<int*>, reverse_iterator<const int*>>` | 完了 |
-| [3249][lwg3249] | There are no 'pointers' in [atomics.lockfree] | |
-| [3236][lwg3236] | Random access iterator requirements lack limiting relational operators domain to comparing those from the same range | |
-| [3211][lwg3211] | `std::tuple<>` should be trivially constructible | |
-| [3195][lwg3195] | What is the stored pointer value of an empty `weak_ptr`? | |
-| [3143][lwg3143] | `monotonic_buffer_resource` growth policy is unclear | |
+| [3249][lwg3249] | There are no 'pointers' in [atomics.lockfree] | 対応不要（実際はC++23採択。[atomics.lockfree]のeditorial文言明確化、挙動変更なし） |
+| [3236][lwg3236] | Random access iterator requirements lack limiting relational operators domain to comparing those from the same range | 対応不要（実際はC++23採択。Cpp17RandomAccessIterator要件表で、独立ページなし） |
+| [3211][lwg3211] | `std::tuple<>` should be trivially constructible | 完了（実際はC++23採択。tuple<>のトリビアル構築を追記＋参照） |
+| [3195][lwg3195] | What is the stored pointer value of an empty `weak_ptr`? | 完了（実際はC++23採択。weak_ptr op_constructor/op_assignに参照追加） |
+| [3143][lwg3143] | `monotonic_buffer_resource` growth policy is unclear | 完了（実際はC++23採択。monotonic_buffer_resourceに参照追加） |
 | [3117][lwg3117] | Missing `packaged_task` deduction guides | 完了 |
-| [2839][lwg2839] | Self-move-assignment of library types, again | |
+| [2839][lwg2839] | Self-move-assignment of library types, again | 対応不要（実際はC++23採択。自己ムーブ代入の一般条項変更で、紐付くページなし） |
 | [P2315R0](http://open-std.org/jtc1/sc22/wg21/docs/papers/2021/p2315r0.html) | C++ Standard Library Issues to be moved in Virtual Plenary, Feb. 2021 | |
 | [P2231R1](https://wg21.link/p2231r1) | Missing `constexpr` in `std::optional` and `std::variant` | 完了 |
 | [P2216R3](https://wg21.link/p2216r3) | `std::format` improvements | 完了 |

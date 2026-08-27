@@ -39,7 +39,7 @@
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
-| [P4258R0](https://wg21.link/P4258R0) | C++ Standard Library Ready Issues to be moved in Brno, Jun. 2026 | |
+| [P4258R0](https://wg21.link/P4258R0) | C++ Standard Library Ready Issues to be moved in Brno, Jun. 2026 | 完了<br/>この提案文書が適用したLibrary Issue 18件の対応状況は「[Library Issueへの対応](#library-issueへの対応)」を参照 |
 | [P3319R6](https://wg21.link/P3319R6) | Add an `iota` object for SIMD (and more) | 完了 |
 | [P3798R1](https://wg21.link/P3798R1) | The unexpected in `std::expected` | |
 | [P3052R2](https://wg21.link/P3052R2) | `view_interface::at()` | |
@@ -58,3 +58,33 @@
 | [P3125R6](https://wg21.link/P3125R6) | constexpr pointer tagging | |
 | [P2019R9](https://wg21.link/P2019R9) | Thread attributes | |
 | [P3785R1](https://wg21.link/P3785R1) | Library Wording Changes for Defaulted Postfix Increment and Decrement Operations | |
+
+
+## Library Issueへの対応
+
+[P4258R0](https://wg21.link/P4258R0)「C++ Standard Library Ready Issues to be moved in Brno, Jun. 2026」によって、C++29のワーキングドラフトへ適用されたLibrary Issue18件。
+
+多くは旧バージョンの欠陥修正であり、規格としてはC++29に入るが、対象機能が追加されたバージョンへ遡及して適用される。各行の「遡及」の記載を参照。
+
+対応状況: 完了17件 / 対応しない1件
+
+| issue | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|----------|----------------------------------------------|
+| [3417](https://cplusplus.github.io/LWG/issue3417) | Missing `volatile` atomic deprecations | 完了<br/>`atomic`の`wait`/`notify_one`/`notify_all`に`volatile`版の制約を追記。記載漏れの修正のためC++20へ遡及 |
+| [4121](https://cplusplus.github.io/LWG/issue4121) | `ranges::to` constructs associative containers via `c.emplace(c.end(), *it)` | 完了<br/>`ranges::to`の説明専用コンセプトを`emplace_hint`へ修正。誤記の修正のためC++23へ遡及 |
+| [4125](https://cplusplus.github.io/LWG/issue4125) | `move_iterator`'s default constructor should be constrained | 完了<br/>`move_iterator`のデフォルトコンストラクタに制約付き`= default`宣言を追加。`default_initializable`の判定が変わるため遡及適用とは限らない旨も記載 |
+| [4158](https://cplusplus.github.io/LWG/issue4158) | `packaged_task::operator=` should abandon its shared state | 完了<br/>`packaged_task`/`promise`の`operator=`に、共有状態を放棄する規定へ整理された旨を追記。矛盾した文言の修正のためC++11へ遡及 |
+| [4182](https://cplusplus.github.io/LWG/issue4182) | Definition of `NULL` is too broad | 完了<br/>`NULL`に、ヌルポインタ定数がリテラルであることを追記。明文化のためC++98へ遡及 |
+| [4218](https://cplusplus.github.io/LWG/issue4218) | Constraint recursion in `basic_const_iterator`'s relational operators due to ADL + CWG 2369 | 完了<br/>`basic_const_iterator`の関係演算子4ページの宣言を修正。実装不可能な規定の修正のためC++23へ遡及 |
+| [4249](https://cplusplus.github.io/LWG/issue4249) | The past end issue for `lazy_split_view` | 完了<br/>`lazy_split_view`に末尾の空Rangeに関する記述を追加。欠陥修正のためC++20へ遡及 |
+| [4267](https://cplusplus.github.io/LWG/issue4267) | Uses-allocator construction is meaningless for tuple of references | 完了<br/>`tuple`コンストラクタにアロケータ構築の対象を追記。明文化のためC++11へ遡及 |
+| [4359](https://cplusplus.github.io/LWG/issue4359) | `as_awaitable(expr, p)` does not define semantics of call if `p` is not an lvalue | 完了<br/>`as_awaitable`に`p`が左辺値でない場合の規定を追記。明文化のためC++26へ遡及 |
+| [4385](https://cplusplus.github.io/LWG/issue4385) | Including `<simd>` doesn't provide `std::begin/end` | 完了<br/>`std::begin`等12ページにヘッダ一覧を整備し`<simd>`を追加。記載漏れの修正のためC++26へ遡及 |
+| [4471](https://cplusplus.github.io/LWG/issue4471) | Remove test for `get_env noexcept`-ness from `inline_scheduler` | 完了<br/>`run-loop-sender`から冗長な例外送出の規定が削除された旨を追記。動作不変のためC++26へ遡及 |
+| [4487](https://cplusplus.github.io/LWG/issue4487) | Is member `is_steady` of a Cpp17Clock type required to be usable in constant expressions? | 完了<br/>`is_clock`の要件表に`is_steady`が定数式で使える要求を追記。明文化のためC++11へ遡及 |
+| [4490](https://cplusplus.github.io/LWG/issue4490) | Allow calling `std::ranges::size` in ranges algorithms | 対応しない<br/>Rangeアルゴリズムの範囲版オーバーロードが番兵引数をどう初期化するかという規定方法の変更で、サイトに要件の記載がない |
+| [4521](https://cplusplus.github.io/LWG/issue4521) | Improve [atomics.order] p10 to have a consistent way with [intro.races] | 完了<br/>`memory_order`にRead-Modify-Write操作が読み取る値の規定を新設。文言の明確化のためC++11へ遡及 |
+| [4531](https://cplusplus.github.io/LWG/issue4531) | Should there be a feature-test macro update for constexpr `std::to_(w)string`? | 完了<br/>C++26の機能テストマクロ表に`__cpp_lib_constexpr_string`を追加。規格上はC++29だがC++26への遡及適用である旨も記載 |
+| [4567](https://cplusplus.github.io/LWG/issue4567) | Feature test macro value for `apply_result`, `is_applicable` | 完了<br/>C++26の機能テストマクロ表の`__cpp_lib_apply`を`202603L`へ更新。規格上はC++29だがC++26への遡及適用である旨も記載 |
+| [4568](https://cplusplus.github.io/LWG/issue4568) | `std::execution::spawn_future` is mishandling dependent senders | 完了<br/>`spawn_future`の説明専用実装に`env<>`を追加。実装不可能な規定の修正のためC++26へ遡及 |
+| [4579](https://cplusplus.github.io/LWG/issue4579) | `make-state<Rcvr>::state-type::complete` uses `Env` which is not in scope | 完了<br/>`when_all`の説明専用実装を`env_of_t<Rcvr>`ベースへ修正。記述上の誤りの修正のためC++26へ遡及 |

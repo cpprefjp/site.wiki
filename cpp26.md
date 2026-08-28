@@ -353,7 +353,7 @@
 | [P3844R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3844r4.pdf) | Reword [simd.math] for consteval conversions | 完了 |
 | [P3932R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3932r0.pdf) | Fix LWG4470: Fix integer-from in [simd] | 完了 |
 | [P4012R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4012r1.pdf) | Value-preserving consteval broadcast to `simd::vec` | 完了 |
-| [P3886R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3886r0.pdf) | Wording for AT1-057 | |
+| [P3886R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3886r0.pdf) | Wording for AT1-057 | 完了 |
 | [P3936R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3936r1.pdf) | Safer `atomic_ref::address` (FR-030-310) | 完了 |
 | [P4140R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4140r0.html) | Proposed resolution for US70-126: allow incomplete types in `type_order` | 完了 |
 | [P3373R4](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3373r4.pdf) | Of Operation States and Their Lifetimes | 完了 |

@@ -327,7 +327,7 @@
 | [P3663R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3663r3.html) | Future-proof `submdspan_mapping` | 完了 |
 | [P3914R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3914r0.html) | Assorted NB comment resolutions for Kona 2025 | 完了 |
 | [P3836R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3836r2.html) | Make `optional<T&>` trivially copyable | 完了 |
-| [P3860R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3860r1.html) | Proposed Resolution for NB Comment GB13-309 `atomic_ref<T>` convertibility | |
+| [P3860R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3860r1.html) | Proposed Resolution for NB Comment GB13-309 `atomic_ref<T>` convertibility | 完了 |
 | [P3388R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3388r3.pdf) | When Do You Know `connect` Doesn't Throw? | 完了 |
 | [P3774R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3774r1.html) | Rename `std::nontype`, and make it broadly useful | 完了 |
 | [P3819R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2025/p3819r0.pdf) | Remove `evaluation_exception()` from contract-violation handling | 完了 |

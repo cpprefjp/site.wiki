@@ -98,7 +98,7 @@
 | [P0943R6](https://wg21.link/p0943r6) | Support C atomics in C++ | 完了 |
 | [P2259R1](https://wg21.link/p2259r1) | Repairing input range adaptors and `counted_iterator` | `counted_iterator`部分は完了 |
 | [P2212R2](https://wg21.link/p2212r2) | Relax Requirements for `time_point::clock` | |
-| [P2162R2](https://wg21.link/p2162r2) | Inheriting from `std::variant` | |
+| [P2162R2](https://wg21.link/p2162r2) | Inheriting from `std::variant` | 完了 |
 | [P2160R1](https://wg21.link/p2160r1) | Locks lock lockables | |
 | [P2017R1](https://wg21.link/p2017r1) | Conditionally borrowed ranges | 完了 |
 | [P1682R2](https://wg21.link/p1682r2) | `std::to_underlying` for enumerations | 完了 |

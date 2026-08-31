@@ -48,7 +48,7 @@
 | [P3505R4](https://wg21.link/P3505R4) | Fix the default floating-point representation in `std::format` | |
 | [P3154R3](https://wg21.link/P3154R3) | Deprecating signed character types in iostreams | |
 | [P3428R4](https://wg21.link/P3428R4) | Hazard Pointer Batches | 完了 |
-| [P3248R5](https://wg21.link/P3248R5) | Require [`u`]`intptr_t` | |
+| [P3248R5](https://wg21.link/P3248R5) | Require [`u`]`intptr_t` | 完了 |
 | [P3793R2](https://wg21.link/P3793R2) | Better shifting | 完了 |
 | [P3242R4](https://wg21.link/P3242R4) | Copy and fill for `mdspan` | |
 | [P3692R4](https://wg21.link/P3692R4) | How to Avoid OOTA Without Really Trying | |

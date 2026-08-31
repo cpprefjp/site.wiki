@@ -174,7 +174,7 @@
 | [P2404R3](https://wg21.link/p2404r3) | Move-only types for `equality_comparable_with`, `totally_ordered_with`, and `three_way_comparable_with` | 完了 |
 | [P2408R5](https://wg21.link/p2408r5) | Ranges iterators as inputs to non-Ranges algorithms | |
 | [P2417R2](https://wg21.link/p2417r2) | A more constexpr bitset | 完了 |
-| [P2419R2](https://wg21.link/p2419r2) | Clarify handling of encodings in localized formatting of chrono types | |
+| [P2419R2](https://wg21.link/p2419r2) | Clarify handling of encodings in localized formatting of chrono types | 完了 |
 | [P2438R2](https://wg21.link/p2438r2) | `std::string::substr() &&` | 完了 |
 | [P2446R2](https://wg21.link/p2446r2) | `views::as_rvalue` | 完了 |
 | [P2465R3](https://wg21.link/p2465r3) | Standard Library Modules `std` and `std.compat` | 完了 |

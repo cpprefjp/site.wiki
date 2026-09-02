@@ -369,7 +369,7 @@
 | [P4022R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4022r0.html) | Remove `try_append_range` from `inplace_vector` for now | 完了 |
 | [P4037R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4037r1.html) | Supporting `signed char` and `unsigned char` in random number generation | 完了 |
 | [P3450R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3450r1.html) | Extend `std::is_within_lifetime` | |
-| [P3982R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3982r2.html) | Split `strided_slice` into `extent_slice` and `range_slice` for C++26 | |
+| [P3982R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3982r2.html) | Split `strided_slice` into `extent_slice` and `range_slice` for C++26 | 完了 |
 | [P4144R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4144r1.html) | Remove `span`'s `initializer_list` constructor for C++26 | 完了 |
 | [P3804R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3804r2.html) | Iterating on `parallel_scheduler` | 完了 |
 | [P3787R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3787r2.html) | Adjoints to "Enabling list-initialization for algorithms": `uninitialized_fill` | 完了 |

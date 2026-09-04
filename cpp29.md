@@ -18,7 +18,7 @@
 | [P3668R4](https://wg21.link/P3668R4) | Defaulting Postfix Increment and Decrement Operations | |
 | [P2953R5](https://wg21.link/P2953R5) | Adding restrictions to defaulted assignment operator functions | |
 | [P2434R5](https://wg21.link/P2434R5) | Nondeterministic pointer provenance | 完了 |
-| [P3347R6](https://wg21.link/P3347R6) | Invalid Pointer Operations | |
+| [P3347R6](https://wg21.link/P3347R6) | Invalid Pointer Operations | 完了 |
 | [P3658R1](https://wg21.link/P3658R1) | Adjust `identifier` following new Unicode recommendations | |
 | [P3950R1](https://wg21.link/P3950R1) | `return_value` & `return_void` Are Not Mutually Exclusive | |
 | [P3733R1](https://wg21.link/P3733R1) | More named universal character escapes | |

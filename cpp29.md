@@ -28,7 +28,7 @@
 | [P3822R2](https://wg21.link/P3822R2) | Conditional `noexcept` specifiers in compound requirements | 完了 |
 | [P3097R3](https://wg21.link/P3097R3) | Contracts for C++: Virtual functions | 完了 |
 | [P4101R1](https://wg21.link/P4101R1) | Consteval-only Values for C++26 | |
-| [P2414R12](https://wg21.link/P2414R12) | Pointer lifetime-end zap proposed solutions | |
+| [P2414R12](https://wg21.link/P2414R12) | Pointer lifetime-end zap proposed solutions | 完了 |
 | [P3670R4](https://wg21.link/P3670R4) | Pack Indexing for Template Names | 完了 |
 | [P3540R3](https://wg21.link/P3540R3) | `#embed` offset parameter | |
 

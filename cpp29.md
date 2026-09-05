@@ -21,8 +21,8 @@
 | [P3347R6](https://wg21.link/P3347R6) | Invalid Pointer Operations | 完了 |
 | [P3658R1](https://wg21.link/P3658R1) | Adjust `identifier` following new Unicode recommendations | |
 | [P3950R1](https://wg21.link/P3950R1) | `return_value` & `return_void` Are Not Mutually Exclusive | |
-| [P3733R1](https://wg21.link/P3733R1) | More named universal character escapes | |
-| [P3847R1](https://wg21.link/P3847R1) | Lexical order for lambdas | |
+| [P3733R1](https://wg21.link/P3733R1) | More named universal character escapes | 完了 |
+| [P3847R1](https://wg21.link/P3847R1) | Lexical order for lambdas | 完了 |
 | [P2243R0](https://wg21.link/P2243R0) | Language linkage for templates | |
 | [P3424R2](https://wg21.link/P3424R2) | Deallocation Functions with Throwing Exception Specification Are Ill-formed | |
 | [P3822R2](https://wg21.link/P3822R2) | Conditional `noexcept` specifiers in compound requirements | 完了 |

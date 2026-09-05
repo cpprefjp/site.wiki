@@ -24,7 +24,7 @@
 | [P3733R1](https://wg21.link/P3733R1) | More named universal character escapes | 完了 |
 | [P3847R1](https://wg21.link/P3847R1) | Lexical order for lambdas | 完了 |
 | [P2243R0](https://wg21.link/P2243R0) | Language linkage for templates | |
-| [P3424R2](https://wg21.link/P3424R2) | Deallocation Functions with Throwing Exception Specification Are Ill-formed | |
+| [P3424R2](https://wg21.link/P3424R2) | Deallocation Functions with Throwing Exception Specification Are Ill-formed | 完了 |
 | [P3822R2](https://wg21.link/P3822R2) | Conditional `noexcept` specifiers in compound requirements | 完了 |
 | [P3097R3](https://wg21.link/P3097R3) | Contracts for C++: Virtual functions | 完了 |
 | [P4101R1](https://wg21.link/P4101R1) | Consteval-only Values for C++26 | |

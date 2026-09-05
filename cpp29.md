@@ -16,7 +16,7 @@
 | [P2287R6](https://wg21.link/P2287R6) | Designated-initializers for Base Classes | 完了 |
 | [P3899R3](https://wg21.link/P3899R3) | Clarify the behavior of floating-point overflow | 完了 |
 | [P3668R4](https://wg21.link/P3668R4) | Defaulting Postfix Increment and Decrement Operations | |
-| [P2953R5](https://wg21.link/P2953R5) | Adding restrictions to defaulted assignment operator functions | |
+| [P2953R5](https://wg21.link/P2953R5) | Adding restrictions to defaulted assignment operator functions | 完了 |
 | [P2434R5](https://wg21.link/P2434R5) | Nondeterministic pointer provenance | 完了 |
 | [P3347R6](https://wg21.link/P3347R6) | Invalid Pointer Operations | 完了 |
 | [P3658R1](https://wg21.link/P3658R1) | Adjust `identifier` following new Unicode recommendations | |

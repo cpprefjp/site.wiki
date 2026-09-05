@@ -13,7 +13,7 @@
 |-------|--------|----|
 | [P4271R0](https://wg21.link/P4271R0) | Core Language Working Group "ready" Issues for the June, 2026 meeting | |
 | [P3596R3](https://wg21.link/P3596R3) | Undefined Behavior and IFNDR Annexes | |
-| [P2287R6](https://wg21.link/P2287R6) | Designated-initializers for Base Classes | |
+| [P2287R6](https://wg21.link/P2287R6) | Designated-initializers for Base Classes | 完了 |
 | [P3899R3](https://wg21.link/P3899R3) | Clarify the behavior of floating-point overflow | 完了 |
 | [P3668R4](https://wg21.link/P3668R4) | Defaulting Postfix Increment and Decrement Operations | |
 | [P2953R5](https://wg21.link/P2953R5) | Adding restrictions to defaulted assignment operator functions | |

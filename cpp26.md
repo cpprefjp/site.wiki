@@ -128,9 +128,9 @@
 | [P4004R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4004r1.pdf) | Reconsider CWG 1395 "Partial ordering of variadic templates reconsidered" | 完了 |
 | [P3865R3](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3865r3.pdf) | Class template argument deduction (CTAD) for type template template parameters | 完了 |
 | [P3598R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3598r0.pdf) | CWG 3158 – `const`-ification of Splice Expressions | 完了 |
-| [P3726R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3726r2.html) | Adjustments to Union Lifetime Rules | |
+| [P3726R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3726r2.html) | Adjustments to Union Lifetime Rules | 完了 |
 | [P4143R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4143r0.html) | Constant evaluation when? | |
-| [P4149R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4149r1.html) | Define "immediate context" | |
+| [P4149R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4149r1.html) | Define "immediate context" | 完了 |
 | [P3769R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3769r1.html) | Clarification of placement new deallocation | 完了 |
 
 

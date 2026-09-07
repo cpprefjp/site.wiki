@@ -41,10 +41,10 @@
 |-------|---------|-----------------------------------------|
 | [P4258R0](https://wg21.link/P4258R0) | C++ Standard Library Ready Issues to be moved in Brno, Jun. 2026 | 完了<br/>この提案文書が適用したLibrary Issue 18件の対応状況は「[Library Issueへの対応](#library-issueへの対応)」を参照 |
 | [P3319R6](https://wg21.link/P3319R6) | Add an `iota` object for SIMD (and more) | 完了 |
-| [P3798R1](https://wg21.link/P3798R1) | The unexpected in `std::expected` | |
+| [P3798R1](https://wg21.link/P3798R1) | The unexpected in `std::expected` | 完了 |
 | [P3052R2](https://wg21.link/P3052R2) | `view_interface::at()` | 完了 |
 | [P4206R0](https://wg21.link/P4206R0) | Revert string support in `std::constant_wrapper` | 完了 |
-| [P3395R6](https://wg21.link/P3395R6) | Fix encoding issues and add a formatter for `std::error_code` | |
+| [P3395R6](https://wg21.link/P3395R6) | Fix encoding issues and add a formatter for `std::error_code` | 完了 |
 | [P3505R4](https://wg21.link/P3505R4) | Fix the default floating-point representation in `std::format` | 完了 |
 | [P3154R3](https://wg21.link/P3154R3) | Deprecating signed character types in iostreams | 完了 |
 | [P3428R4](https://wg21.link/P3428R4) | Hazard Pointer Batches | 完了 |

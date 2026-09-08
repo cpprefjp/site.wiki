@@ -28,7 +28,7 @@
 | [P1847R4](https://wg21.link/p1847r4) | Make declaration order layout mandated | 完了 |
 | [P2201R1](https://wg21.link/p2201r1) | Mixed string literal concatenation | 完了 |
 | [P2242R3](https://wg21.link/p2242r3) | Non-literal variables (and labels and gotos) in constexpr functions) | 完了 |
-| [P0847R7](https://wg21.link/p0847r7) | Deducing `this` | |
+| [P0847R7](https://wg21.link/p0847r7) | Deducing `this` | 完了 |
 | [P2316R2](https://wg21.link/p2316r2) | Consistent character literal encoding | 完了 |
 | [P2334R1](https://wg21.link/p2334r1) | Add support for preprocessing directives `elifdef` and `elifndef` | 完了 |
 | [P2246R1](https://wg21.link/p2246r1) | Character encoding of diagnostic text | 完了 |

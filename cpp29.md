@@ -15,7 +15,7 @@
 | [P3596R3](https://wg21.link/P3596R3) | Undefined Behavior and IFNDR Annexes | 完了 |
 | [P2287R6](https://wg21.link/P2287R6) | Designated-initializers for Base Classes | 完了 |
 | [P3899R3](https://wg21.link/P3899R3) | Clarify the behavior of floating-point overflow | 完了 |
-| [P3668R4](https://wg21.link/P3668R4) | Defaulting Postfix Increment and Decrement Operations | |
+| [P3668R4](https://wg21.link/P3668R4) | Defaulting Postfix Increment and Decrement Operations | 完了 |
 | [P2953R5](https://wg21.link/P2953R5) | Adding restrictions to defaulted assignment operator functions | 完了 |
 | [P2434R5](https://wg21.link/P2434R5) | Nondeterministic pointer provenance | 完了 |
 | [P3347R6](https://wg21.link/P3347R6) | Invalid Pointer Operations | 完了 |
@@ -50,14 +50,14 @@
 | [P3428R4](https://wg21.link/P3428R4) | Hazard Pointer Batches | 完了 |
 | [P3248R5](https://wg21.link/P3248R5) | Require [`u`]`intptr_t` | 完了 |
 | [P3793R2](https://wg21.link/P3793R2) | Better shifting | 完了 |
-| [P3242R4](https://wg21.link/P3242R4) | Copy and fill for `mdspan` | |
-| [P3692R4](https://wg21.link/P3692R4) | How to Avoid OOTA Without Really Trying | |
+| [P3242R4](https://wg21.link/P3242R4) | Copy and fill for `mdspan` | 完了 |
+| [P3692R4](https://wg21.link/P3692R4) | How to Avoid OOTA Without Really Trying | 完了（`memory_order`ページの備考に「relaxed操作とout-of-thin-air（無から生じる）値」として記載。非規範的な注記の追加のみで新規ページは不要） |
 | [P3104R6](https://wg21.link/P3104R6) | Bit permutations | 完了 |
 | [P3772R2](https://wg21.link/P3772R2) | `std::simd` overloads for bit permutations | 完了 |
-| [P3091R6](https://wg21.link/P3091R6) | Better Lookups for `map`, `unordered_map`, and `flat_map` | |
-| [P3125R6](https://wg21.link/P3125R6) | constexpr pointer tagging | |
-| [P2019R9](https://wg21.link/P2019R9) | Thread attributes | |
-| [P3785R1](https://wg21.link/P3785R1) | Library Wording Changes for Defaulted Postfix Increment and Decrement Operations | |
+| [P3091R6](https://wg21.link/P3091R6) | Better Lookups for `map`, `unordered_map`, and `flat_map` | 完了 |
+| [P3125R6](https://wg21.link/P3125R6) | constexpr pointer tagging | 完了 |
+| [P2019R9](https://wg21.link/P2019R9) | Thread attributes | 完了 |
+| [P3785R1](https://wg21.link/P3785R1) | Library Wording Changes for Defaulted Postfix Increment and Decrement Operations | 完了（`basic_const_iterator`・`move_iterator`・`common_iterator`・`counted_iterator`・`istream_iterator`・`regex_iterator`・`regex_token_iterator`・`filter_view`のイテレータの後置`++`／`--`ページ12件の宣言にC++29の`= default`形式を追記し、備考と参照を追加。動作は変わらない。<br>その他のrangesビューのイテレータは演算子の個別ページがないため対応不要） |
 
 
 ## Library Issueへの対応

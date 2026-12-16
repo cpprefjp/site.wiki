@@ -14,6 +14,8 @@
 - [N5015 Editors' Report: Programming Languages — C++ (2025年8月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/n5015.html)
 - [N5033 Editors' Report: Programming Languages — C++ (2025年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/n5033.html)
 - [N5047 Editors' Report: Programming Languages — C++ (2026年5月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/n5047.html)
+- [N5071 Editors’ Report: Programming Languages — C++ (2026年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/n5071.html)
+    - C++26 DIS Version 1の投票が否決されたため、Version 2を作成することになった。それにともない`__cplusplus`が`202603L`から`202611L`へ更新された
 
 
 ## 言語機能の提案文書への対応
@@ -132,6 +134,14 @@
 | [P4143R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4143r0.html) | Constant evaluation when? | |
 | [P4149R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4149r1.html) | Define "immediate context" | 完了 |
 | [P3769R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3769r1.html) | Clarification of placement new deallocation | 完了 |
+
+以下N5071
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P4488R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4488r0.html) | Core Language Working Group "ready" Issues for the November, 2026 meeting | C++26に適用されたのはCWG 3241・3242のみ（残りはC++29のワーキングドラフトのみに適用） |
+| [P4466R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4466r2.html) | Selectively transparent `using-declarator`s (response to FI-067) | |
+| [P4451R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4451r2.pdf) | Early Adoption of an Always-Enforced Label | |
 
 
 ## ライブラリ機能の提案文書への対応
@@ -385,6 +395,13 @@
 | [P4151R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4151r1.pdf) | Rename `affine_on` | 完了 |
 | [P4159R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4159r0.html) | Make `sender_in` and `receiver_of` exposition-only | 完了 |
 | [P4154R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4154r0.html) | Renaming various execution things | 完了 |
+
+以下N5071
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P4453R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4453r1.html) | Memory allocation with senders/receivers; a response to IE-133 | |
+| [P3861R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3861r1.pdf) | Pragmatic approach to standard structural types | |
 
 
 ## Core Issueへの対応

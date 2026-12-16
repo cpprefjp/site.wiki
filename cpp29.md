@@ -4,6 +4,8 @@
 ## Editor's Report
 - [N5051 Editors’ Report: Programming Languages — C++ (2026年7月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/n5051.html)
 - [N5055 Editors’ Report: Programming Languages — C++ (2026年7月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/n5055.html)
+- [N5071 Editors’ Report: Programming Languages — C++ (2026年12月)](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2026/n5071.html)
+    - ワーキングドラフトが[N5070](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/n5070.pdf)へ更新された。C++26 DIS Version 2の作成にともない、`__cplusplus`が`202611L`へ更新された
 
 ## 言語機能の提案文書への対応
 
@@ -32,6 +34,19 @@
 | [P3670R4](https://wg21.link/P3670R4) | Pack Indexing for Template Names | 完了 |
 | [P3540R3](https://wg21.link/P3540R3) | `#embed` offset parameter | 完了 |
 
+以下N5071
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|--------|----|
+| [P4488R0](https://wg21.link/P4488R0) | Core Language Working Group "ready" Issues for the November, 2026 meeting | |
+| [P4466R2](https://wg21.link/P4466R2) | Selectively transparent `using-declarator`s (response to FI-067) | |
+| [P4451R2](https://wg21.link/P4451R2) | Early Adoption of an Always-Enforced Label | |
+| [P0085R5](https://wg21.link/P0085R5) | Oo… adding a coherent character sequence to begin octal-literals | |
+| [P2952R5](https://wg21.link/P2952R5) | Deduced return types for defaulted operator functions | |
+| [P4176R2](https://wg21.link/P4176R2) | Grammar non-terminals for postfix-expressions | |
+| [P4284R2](https://wg21.link/P4284R2) | Addenda to the Undefined Behavior and IFNDR Annexes | |
+| [P3568R4](https://wg21.link/P3568R4) | `break label;` and `continue label;` | |
+
 
 ## ライブラリ機能の提案文書への対応
 
@@ -58,6 +73,20 @@
 | [P3125R6](https://wg21.link/P3125R6) | constexpr pointer tagging | 完了 |
 | [P2019R9](https://wg21.link/P2019R9) | Thread attributes | 完了 |
 | [P3785R1](https://wg21.link/P3785R1) | Library Wording Changes for Defaulted Postfix Increment and Decrement Operations | 完了（`basic_const_iterator`・`move_iterator`・`common_iterator`・`counted_iterator`・`istream_iterator`・`regex_iterator`・`regex_token_iterator`・`filter_view`のイテレータの後置`++`／`--`ページ12件の宣言にC++29の`= default`形式を追記し、備考と参照を追加。動作は変わらない。<br>その他のrangesビューのイテレータは演算子の個別ページがないため対応不要） |
+
+以下N5071
+
+| paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
+|-------|---------|-----------------------------------------|
+| [P4453R1](https://wg21.link/P4453R1) | Memory allocation with senders/receivers; a response to IE-133 | C++26にも適用された |
+| [P3861R1](https://wg21.link/P3861R1) | Pragmatic approach to standard structural types | C++26にも適用された |
+| [P4485R0](https://wg21.link/P4485R0) | C++ Standard Library Issues to be moved in Búzios, Nov. 2026 | |
+| [P3427R9](https://wg21.link/P3427R9) | Hazard Pointer Synchronous Reclamation | |
+| [P3411R7](https://wg21.link/P3411R7) | `any_view` | |
+| [P4354R0](https://wg21.link/P4354R0) | No More `transform_sender` Workarounds | |
+| [P3216R6](https://wg21.link/P3216R6) | `views::slice` | |
+| [P4189R0](https://wg21.link/P4189R0) | `get()`ing the pointer from `optional` | |
+| [P3642R8](https://wg21.link/P3642R8) | Carry-less product: `std::clmul` | |
 
 
 ## Library Issueへの対応

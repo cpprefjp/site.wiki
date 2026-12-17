@@ -141,7 +141,7 @@
 |-------|--------|----|
 | [P4488R0](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4488r0.html) | Core Language Working Group "ready" Issues for the November, 2026 meeting | C++26に適用されたのはCWG 3241・3242のみ（残りはC++29のワーキングドラフトのみに適用） |
 | [P4466R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4466r2.html) | Selectively transparent `using-declarator`s (response to FI-067) | |
-| [P4451R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4451r2.pdf) | Early Adoption of an Always-Enforced Label | |
+| [P4451R2](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4451r2.pdf) | Early Adoption of an Always-Enforced Label | 完了 |
 
 
 ## ライブラリ機能の提案文書への対応
@@ -400,7 +400,7 @@
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|--------|----|
-| [P4453R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4453r1.html) | Memory allocation with senders/receivers; a response to IE-133 | |
+| [P4453R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p4453r1.html) | Memory allocation with senders/receivers; a response to IE-133 | 対応しない（規範的な文言変更を含まないNBコメントへの応答文書で、現行仕様の設計意図を説明するもの） |
 | [P3861R1](https://open-std.org/jtc1/sc22/wg21/docs/papers/2026/p3861r1.pdf) | Pragmatic approach to standard structural types | |
 
 

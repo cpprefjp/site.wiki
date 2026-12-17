@@ -78,15 +78,15 @@
 
 | paper | タイトル | 対応状況(空 or 完了 or 対応しない or 担当名) |
 |-------|---------|-----------------------------------------|
-| [P4453R1](https://wg21.link/P4453R1) | Memory allocation with senders/receivers; a response to IE-133 | C++26にも適用された |
+| [P4453R1](https://wg21.link/P4453R1) | Memory allocation with senders/receivers; a response to IE-133 | C++26にも適用された。対応しない（規範的な文言変更を含まない応答文書） |
 | [P3861R1](https://wg21.link/P3861R1) | Pragmatic approach to standard structural types | C++26にも適用された |
 | [P4485R0](https://wg21.link/P4485R0) | C++ Standard Library Issues to be moved in Búzios, Nov. 2026 | |
 | [P3427R9](https://wg21.link/P3427R9) | Hazard Pointer Synchronous Reclamation | |
 | [P3411R7](https://wg21.link/P3411R7) | `any_view` | |
-| [P4354R0](https://wg21.link/P4354R0) | No More `transform_sender` Workarounds | |
+| [P4354R0](https://wg21.link/P4354R0) | No More `transform_sender` Workarounds | 対応しない（`let_value`・`let_error`・`let_stopped`の規定方法を整理する文言のみの変更で、利用者から見た仕様は変わらない） |
 | [P3216R6](https://wg21.link/P3216R6) | `views::slice` | |
-| [P4189R0](https://wg21.link/P4189R0) | `get()`ing the pointer from `optional` | |
-| [P3642R8](https://wg21.link/P3642R8) | Carry-less product: `std::clmul` | |
+| [P4189R0](https://wg21.link/P4189R0) | `get()`ing the pointer from `optional` | 完了 |
+| [P3642R8](https://wg21.link/P3642R8) | Carry-less product: `std::clmul` | 完了 |
 
 
 ## Library Issueへの対応
